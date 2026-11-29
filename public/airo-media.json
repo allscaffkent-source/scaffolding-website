@@ -1,0 +1,84 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+  },
+  "pages/home/services-coverage": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1340888828",
+    "requestedSize": {
+      "width": 1600,
+      "height": 700,
+      "fit": "cover"
+    }
+  },
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2269115684"
+  },
+  "accreditations/achilles-ssip-badge": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/accreditations-achilles-ssip-badge-2b61c549.jpg"
+  },
+  "accreditations/achilles-network-silver": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/accreditations-achilles-network-silver-364860a4.jpg"
+  },
+  "pages/home/fleet-team": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-fleet-team-79506d85.jpg",
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/a4deb0d71f41ee5319f2e135c0a0510d.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-fleet-team-79506d85.jpg",
+      "sourceBytes": 94916,
+      "requestedSize": {
+        "width": 800,
+        "height": 450,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/solar-panel-scaffolding/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2193961796",
+    "requestedSize": {
+      "width": 1400,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "generated/solar-panels-during-installation-detache-IKpCtl": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/solar-panels-during-installation-detache-ke2QSN.png"
+  },
+  "pages/sidcup/roofing-tiling-bexley-lane": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-sidcup-roofing-tiling-bexley-lane-57a3bbf4.jpg"
+  },
+  "pages/bromley/chimney-scaffolding": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-bromley-chimney-scaffolding-d168d808.jpg"
+  },
+  "pages/chimney-scaffolding/hanging-scaffold-chimney-stack": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-chimney-scaffolding-hanging-scaffold-chimney-stack-d333ab9d.jpg"
+  },
+  "pages/commercial-scaffolding/multi-storey-project": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-commercial-scaffolding-multi-storey-project-fe6439b3.jpg"
+  },
+  "pages/commercial-scaffolding/pavement-project-video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-commercial-scaffolding-pavement-project-video-a4815665.mp4"
+  },
+  "pages/bexley/bexleyheath-pavement-project-video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-bexley-bexleyheath-pavement-project-video-a4815665.mp4"
+  }
+}
