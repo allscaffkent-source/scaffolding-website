@@ -438,5 +438,5 @@ export default defineConfig(({
     }
   }
 }, {
-  plugins: [hmrGatePlugin()]
+  plugins: []
 }));
