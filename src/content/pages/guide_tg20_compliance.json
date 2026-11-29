@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "TG20:21 Compliance Sheets, Handover Certificates & 7-Day Inspections | All Scaffolding",
+    "description": "Need TG20:21 compliant commercial scaffolding in Kent or South East London? Learn how compliance sheets, bespoke structural designs, handover certificates, and statutory 7-day inspections work."
+  },
+  "hero": {
+    "eyebrow": "Compliance Guide — Updated November 2026",
+    "heading": "TG20:21 Compliance Sheets, Handover Certificates & 7-Day Inspections Explained",
+    "intro": "For principal contractors, site managers, and commercial surveyors across Kent and South East London, scaffolding compliance is non-negotiable. Under the Work at Height Regulations 2005, every scaffold must be properly designed, handed over safely, and inspected on schedule before any trade steps onto the boards.",
+    "disclaimer": "This guide provides general information about scaffolding compliance requirements in England under the Work at Height Regulations 2005 and NASC TG20:21. It is not legal advice. For project-specific compliance requirements, consult a qualified scaffolding contractor and your principal contractor."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Is a TG20:21 Compliance Sheet?",
+      "items": [
+        {
+          "id": "s1i1",
+          "heading": "Standard Configurations Covered",
+          "body": "NASC TG20:21 is the UK industry standard for tube-and-fitting scaffolding. When a scaffold falls within standard height, tie, and loading parameters, our engineers generate an official TG20:21 Compliance Sheet proving the structure meets wind-load and safety calculations without needing a bespoke drawing."
+        },
+        {
+          "id": "s1i2",
+          "heading": "When Bespoke Design Drawings Are Required",
+          "body": "Complex structures — including temporary tin roofs, cantilevered pavement gantries, heavy-duty loading bays, and non-standard tie patterns — fall outside standard TG20:21 limits. For these builds, we supply full bespoke structural design drawings and calculations prior to erection."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "heading": "The Scaffold Handover Certificate & Scafftag System",
+      "items": [
+        {
+          "id": "s2i1",
+          "heading": "Formal Sign-Off Before Use",
+          "body": "Once our 100% CISRS-qualified team completes the build, we issue a written Scaffold Handover Certificate confirming the safe working load (SWL), maximum number of boarded lifts, and tie requirements."
+        },
+        {
+          "id": "s2i2",
+          "heading": "Live Scafftag Status at Every Access Point",
+          "body": "Every ladder access point is fitted with a Scafftag holder displaying the current inspection status. If a scaffold is incomplete or undergoing modification, a red prohibition notice is displayed immediately."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "heading": "Statutory 7-Day Scaffold Inspections",
+      "items": [
+        {
+          "id": "s3i1",
+          "heading": "Legal Inspection Schedule",
+          "body": "Under the Work at Height Regulations 2005, scaffolding from which a person could fall 2 metres or more must be inspected before first use, every 7 days thereafter, and immediately following high winds, severe weather, or structural alterations."
+        },
+        {
+          "id": "s3i2",
+          "heading": "Digital Inspection Reports",
+          "body": "We carry out scheduled 7-day inspections and supply clear, signed inspection logs for your site safety file."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "Why Commercial Contractors Choose All Scaffolding Services Kent Ltd",
+      "items": [
+        {
+          "id": "s4i1",
+          "heading": "Constructionline Gold & Achilles SSIP Accredited",
+          "body": "Pre-qualified for main contractor, local authority, and public sector tenders."
+        },
+        {
+          "id": "s4i2",
+          "heading": "£10m Public & Employers' Liability Insurance",
+          "body": "Full commercial cover with site-specific RAMS issued before mobilisation."
+        },
+        {
+          "id": "s4i3",
+          "heading": "Rapid Tender Turnaround",
+          "body": "Send drawings or specifications to enquiries@allscaff.uk or call 07956 491594."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "heading": "Need TG20:21 Documentation for Your Project?",
+    "body": "Send your drawings or specifications to enquiries@allscaff.uk or call 07956 491594. We issue TG20:21 Compliance Sheets, Handover Certificates, and full RAMS as standard on all commercial contracts."
+  }
+}

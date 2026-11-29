@@ -1,0 +1,717 @@
+{
+  "metaTitle": "Cladding & Facade Scaffolding Kent & South East London",
+  "metaDesc": "Scaffolding and external access for cladding installers, facade contractors, builders and developers across Kent and South East London. Call 07956 491594.",
+  "h1": "Cladding & Facade Scaffolding in Kent & South East London",
+  "eyebrow": "Cladding & Facade Scaffolding",
+  "tagline": "Cladding installation, replacement and facade refurbishment often require safe external working platforms across one or more elevations. All Scaffolding Services Kent Ltd provides the scaffolding and access for cladding contractors, builders, developers, main contractors, property owners and commercial clients across Kent and South East London.",
+  "introCredentials": [
+    "Over 34 years of scaffolding industry experience",
+    "CISRS card-holding scaffolders",
+    "Constructionline Gold registered",
+    "Achilles accreditation",
+    "\u00a310m public liability insurance",
+    "Free site surveys where required",
+    "No-obligation quotations"
+  ],
+  "installersHeading": "Scaffolding for Cladding Installers & Contractors",
+  "installersBody": "Cladding contractors and facade contractors require safe, stable external access across the elevations they are working on. All Scaffolding Services Kent Ltd provides the scaffold \u2014 the cladding contractor carries out the installation.",
+  "installersItems": [
+    {
+      "id": "ci1",
+      "heading": "New Cladding Installation",
+      "body": "Working platforms across the relevant elevations for new cladding installation, including access to rooflines and parapets."
+    },
+    {
+      "id": "ci2",
+      "heading": "Cladding Replacement",
+      "body": "Access for removing existing cladding and installing replacement systems, including work around windows, doors and external features."
+    },
+    {
+      "id": "ci3",
+      "heading": "Facade Refurbishment",
+      "body": "External access for facade refurbishment projects, including repairs, replacement of individual panels and associated finishing work."
+    },
+    {
+      "id": "ci4",
+      "heading": "Repairs to Existing Cladding",
+      "body": "Scaffold access for repairs to existing cladding, including localised repairs and work around specific areas of the facade."
+    },
+    {
+      "id": "ci5",
+      "heading": "Work Around Windows & Doors",
+      "body": "Access around window and door openings, including reveals, external finishes and associated cladding work."
+    },
+    {
+      "id": "ci6",
+      "heading": "Roofline & Parapet Access",
+      "body": "Access to roofline areas and parapets where cladding or facade work extends to the upper parts of the building."
+    }
+  ],
+  "claddingTypesHeading": "Types of Cladding Projects",
+  "claddingTypesBody": "We provide scaffolding access for a wide range of cladding applications. The scaffold arrangement is planned around the specific building, the work scope and the access requirements.",
+  "claddingTypes": [
+    {
+      "id": "ct1",
+      "heading": "Timber Cladding",
+      "body": "Scaffold access for timber cladding installation and replacement on residential and commercial buildings."
+    },
+    {
+      "id": "ct2",
+      "heading": "Composite Cladding",
+      "body": "External access for composite cladding systems on houses, extensions and commercial buildings."
+    },
+    {
+      "id": "ct3",
+      "heading": "Fibre Cement Cladding",
+      "body": "Scaffold platforms for fibre cement cladding installation and replacement across one or more elevations."
+    },
+    {
+      "id": "ct4",
+      "heading": "Metal Cladding",
+      "body": "Access for metal cladding systems on commercial, industrial and agricultural buildings."
+    },
+    {
+      "id": "ct5",
+      "heading": "Rainscreen Systems",
+      "body": "External access for rainscreen cladding installation and refurbishment on commercial and residential buildings."
+    },
+    {
+      "id": "ct6",
+      "heading": "Facade Panels & Architectural Cladding",
+      "body": "Scaffold access for architectural cladding and facade panel systems on commercial developments and refurbishments."
+    }
+  ],
+  "residentialHeading": "Residential Cladding Scaffolding",
+  "residentialBody": "Scaffolding can provide access to upper elevations for cladding installation or replacement on residential properties. The scaffold arrangement is planned around the property, the elevations being worked on and the access constraints.",
+  "residentialItems": [
+    "Detached and semi-detached houses",
+    "Terraced houses",
+    "Extensions and dormers",
+    "Loft conversions",
+    "Garages and outbuildings",
+    "Modern timber-clad properties",
+    "Facade refurbishment on period and modern homes"
+  ],
+  "residentialNote": "See also: Domestic Scaffolding, Scaffolding for Loft Conversions, Rendering Scaffolding, Conservatory & Orangery Scaffolding.",
+  "commercialHeading": "Commercial Cladding & Facade Projects",
+  "commercialBody": "Commercial facade work can involve large elevations, multiple working levels, occupied premises, pedestrian areas and coordination with other contractors. The scaffold arrangement is planned around the building, the programme and the requirements of the cladding or facade contractor.",
+  "commercialItems": [
+    "Office buildings and commercial premises",
+    "Retail units and shops",
+    "Apartment blocks and flats",
+    "Schools and educational buildings",
+    "Care facilities and healthcare premises",
+    "Hotels and hospitality buildings",
+    "Warehouses and distribution centres",
+    "Commercial developments and mixed-use buildings"
+  ],
+  "commercialNote": "For commercial scaffolding generally, see our Commercial Scaffolding page. For industrial buildings, see our Industrial Scaffolding page.",
+  "industrialHeading": "Industrial Cladding Scaffolding",
+  "industrialBody": "Industrial buildings \u2014 including warehouses, factories, distribution centres and manufacturing units \u2014 frequently require scaffold access for cladding replacement, facade repairs and external refurbishment. The scaffold arrangement is planned around the building structure, the access requirements and the work scope.",
+  "industrialItems": [
+    {
+      "id": "ind1",
+      "heading": "Cladding Replacement",
+      "body": "Access for replacing cladding on industrial buildings, including work at height across large elevations."
+    },
+    {
+      "id": "ind2",
+      "heading": "Facade Repairs",
+      "body": "Scaffold access for repairs to industrial facades, including localised repairs and wider refurbishment."
+    },
+    {
+      "id": "ind3",
+      "heading": "Roofline & Guttering Access",
+      "body": "Access to roofline areas, guttering and associated external components on industrial buildings."
+    },
+    {
+      "id": "ind4",
+      "heading": "High-Level Maintenance",
+      "body": "Scaffold access for high-level maintenance on industrial buildings where safe external access is required."
+    }
+  ],
+  "facadeRefurbHeading": "Facade Refurbishment",
+  "facadeRefurbBody": "Facade refurbishment projects frequently involve more than one external trade. Scaffolding can remain in place while multiple contractors complete their work, reducing the need for repeated erection and dismantling.",
+  "facadeRefurbItems": [
+    "Facade repairs and external wall repairs",
+    "Cladding replacement and installation",
+    "Render removal and replacement",
+    "Masonry repairs and repointing",
+    "External painting and decoration",
+    "Window replacement",
+    "External wall insulation",
+    "External finishes and making good"
+  ],
+  "windowsDoorsHeading": "Cladding Around Windows & Doors",
+  "windowsDoorsBody": "Cladding and facade work frequently involves access around window and door openings, including reveals, external finishes and associated work. The scaffold arrangement is assessed around the building and the specific work required.",
+  "windowsDoorsItems": [
+    "Windows and replacement windows",
+    "Upper-floor and bay windows",
+    "Balcony and French doors",
+    "Shopfronts and commercial facade openings",
+    "External finishes around openings",
+    "Reveals and associated cladding work"
+  ],
+  "windowsDoorsNote": "For scaffolding specifically for window installation and replacement, see our Window Installation & High-Level Glazing Scaffolding page.",
+  "insulationRenderHeading": "Cladding, Insulation & Rendering Projects",
+  "insulationRenderBody": "Some external wall refurbishment projects combine cladding, insulation, rendering and external wall preparation as part of a wider programme. Scaffolding can provide access for multiple stages of the work, with the arrangement planned around the full scope of the project.",
+  "insulationRenderItems": [
+    "External wall insulation and cladding",
+    "Cladding and rendering combined",
+    "External wall preparation and finishing",
+    "Facade refurbishment across multiple trades"
+  ],
+  "insulationRenderNote": "See also: Rendering Scaffolding for rendering-specific access requirements.",
+  "newBuildHeading": "New-Build Cladding Scaffolding",
+  "newBuildBody": "New-build projects \u2014 including houses, apartment developments, commercial buildings and industrial units \u2014 may require scaffolding during different stages of the external envelope construction. The scaffold arrangement is coordinated with the build programme and the requirements of the various external trades.",
+  "newBuildItems": [
+    {
+      "id": "nb1",
+      "heading": "New-Build Houses & Developments",
+      "body": "Scaffold access for cladding installation on new-build houses and residential developments, coordinated with the build programme."
+    },
+    {
+      "id": "nb2",
+      "heading": "Apartment & Commercial Developments",
+      "body": "External access for cladding and facade work on apartment blocks and commercial developments."
+    },
+    {
+      "id": "nb3",
+      "heading": "Timber-Frame Buildings",
+      "body": "Scaffold access for cladding installation on timber-frame buildings, coordinated with the frame erection and other external trades."
+    },
+    {
+      "id": "nb4",
+      "heading": "Extensions & Alterations",
+      "body": "Scaffold access for cladding installation on extensions and alterations, including coordination with bricklayers, roofers and window installers."
+    }
+  ],
+  "highLevelHeading": "High-Level Facade Access",
+  "highLevelBody": "Multi-storey facades, upper elevations, parapets and roofline areas require careful planning of the scaffold arrangement. The access is planned around the building, the work scope and the site conditions.",
+  "highLevelItems": [
+    "Multi-storey facade access",
+    "Upper elevation cladding and repairs",
+    "Parapet and roofline access",
+    "High-level facade refurbishment",
+    "Maintenance access at height"
+  ],
+  "restrictedHeading": "Difficult & Restricted Access",
+  "restrictedBody": "Cladding and facade projects can present access challenges where site conditions restrict the scaffold footprint. Every project is assessed individually \u2014 the scaffold arrangement is planned around the actual site rather than a standard configuration.",
+  "restrictedItems": [
+    {
+      "id": "ra1",
+      "heading": "Narrow Side Access",
+      "body": "Where side access to the property is restricted, the scaffold arrangement is planned around the available access routes."
+    },
+    {
+      "id": "ra2",
+      "heading": "Restricted Rear Access",
+      "body": "Extensions, conservatories, garages and boundary walls are assessed as part of the site survey."
+    },
+    {
+      "id": "ra3",
+      "heading": "Neighbouring Properties",
+      "body": "Where neighbouring buildings restrict the scaffold footprint, the arrangement is planned to work within the available space."
+    },
+    {
+      "id": "ra4",
+      "heading": "Commercial Sites",
+      "body": "Commercial sites with restricted access, active operations or coordination requirements are assessed individually."
+    }
+  ],
+  "pedestrianHeading": "Pedestrian & Public Protection",
+  "pedestrianBody": "Cladding and facade projects in commercial and high-street environments may require consideration of pedestrians and public areas. Where pedestrian protection is required, this is incorporated into the scaffold arrangement.",
+  "pedestrianItems": [
+    "Pedestrian protection and covered walkways",
+    "Gantry arrangements where required",
+    "Debris protection",
+    "Controlled access to the work area",
+    "Work around occupied premises"
+  ],
+  "pedestrianNote": "For pedestrian protection and gantry scaffolding, see our Pedestrian Protection & Gantry Scaffolding page.",
+  "loadingHeading": "Loading & Material Access",
+  "loadingBody": "Larger cladding and facade projects may require consideration of material access and loading arrangements. The scaffold arrangement can incorporate loading platforms where required.",
+  "loadingNote": "For scaffold loading bays and material access, see our Scaffold Loading Bays & Material Access page.",
+  "protectionHeading": "Property Protection & Site Management",
+  "protectionBody": "For domestic and occupied commercial projects, we take care with the positioning and erection of the scaffold to minimise disruption to the property and its surroundings.",
+  "protectionItems": [
+    "Protecting surfaces where practicable",
+    "Keeping access routes usable where possible",
+    "Working around gardens and driveways",
+    "Maintaining reasonable access to occupied buildings",
+    "Considering neighbouring property",
+    "Keeping the work area tidy",
+    "Coordinating scaffold with the contractor's programme"
+  ],
+  "safetyHeading": "Safety, Compliance & Accreditation",
+  "safetyBody": "All scaffolding is erected by CISRS card-holding scaffolders. We hold Constructionline Gold registration and Achilles accreditation, and carry \u00a310m public liability insurance. RAMS are provided where required.",
+  "safetyItems": [
+    "CISRS card-holding scaffolders on every job",
+    "Constructionline Gold registered",
+    "Achilles accreditation",
+    "\u00a310m public liability insurance",
+    "RAMS provided where required",
+    "Scaffold inspected and certified on handover",
+    "TG20 guidance applied where applicable",
+    "UK work-at-height requirements observed"
+  ],
+  "processHeading": "How the Process Works",
+  "processSteps": [
+    {
+      "id": "ps1",
+      "num": "1",
+      "step": "Contact us",
+      "body": "Call or message us with details of the cladding or facade project. Photos of the building are helpful."
+    },
+    {
+      "id": "ps2",
+      "num": "2",
+      "step": "Discuss the project",
+      "body": "We discuss the building, the elevations, the cladding requirements and the programme."
+    },
+    {
+      "id": "ps3",
+      "num": "3",
+      "step": "Review the requirements",
+      "body": "We review the building and work requirements to understand the access needed."
+    },
+    {
+      "id": "ps4",
+      "num": "4",
+      "step": "Site survey where required",
+      "body": "For more complex access situations, a site survey is the most reliable way to plan the scaffold arrangement."
+    },
+    {
+      "id": "ps5",
+      "num": "5",
+      "step": "Assess elevations and access",
+      "body": "We assess the elevations, access constraints and surrounding conditions."
+    },
+    {
+      "id": "ps6",
+      "num": "6",
+      "step": "No-obligation quotation",
+      "body": "We provide a clear, no-obligation quotation for the required scaffolding."
+    },
+    {
+      "id": "ps7",
+      "num": "7",
+      "step": "Agree the programme",
+      "body": "We agree the erection date and programme with the contractor or client."
+    },
+    {
+      "id": "ps8",
+      "num": "8",
+      "step": "Erect the scaffold",
+      "body": "The scaffold is erected safely by our CISRS-qualified team."
+    },
+    {
+      "id": "ps9",
+      "num": "9",
+      "step": "Inspection and handover",
+      "body": "The scaffold is inspected and handed over to the cladding or facade contractor."
+    },
+    {
+      "id": "ps10",
+      "num": "10",
+      "step": "Cladding work takes place",
+      "body": "The cladding or facade contractor carries out the work using the scaffold access."
+    },
+    {
+      "id": "ps11",
+      "num": "11",
+      "step": "Alterations if required",
+      "body": "If the project changes, the scaffold can be adapted to suit the revised requirements."
+    },
+    {
+      "id": "ps12",
+      "num": "12",
+      "step": "Dismantle on completion",
+      "body": "Once the cladding or facade work is complete, we dismantle and remove the scaffold."
+    }
+  ],
+  "pricingHeading": "What Affects the Price?",
+  "pricingBody": "Every cladding and facade scaffolding project is different. The cost depends on the specific requirements of the building, the elevations and the access. We provide a clear quotation after assessing the requirements.",
+  "pricingFactors": [
+    "Building height and number of storeys",
+    "Number of elevations requiring access",
+    "Size of facade",
+    "Type of building",
+    "Number of working levels",
+    "Number and position of windows and doors",
+    "Cladding removal requirements",
+    "Access around the building",
+    "Restricted or narrow access",
+    "Extensions, conservatories or garages",
+    "Commercial or public areas",
+    "Scaffold hire duration",
+    "Pedestrian protection requirements",
+    "Debris protection requirements",
+    "Material access and loading requirements",
+    "Alterations required during the project"
+  ],
+  "whoWeWorkWithHeading": "Who We Work With",
+  "whoWeWorkWithBody": "We work with a wide range of clients on cladding and facade scaffolding projects across Kent and South East London.",
+  "whoWeWorkWith": [
+    "Cladding contractors",
+    "Facade contractors",
+    "Builders and general contractors",
+    "Main contractors",
+    "Developers",
+    "Property managers and facilities managers",
+    "Commercial property owners",
+    "Homeowners",
+    "Insulation contractors",
+    "Rendering contractors",
+    "Window installers",
+    "Roofing contractors"
+  ],
+  "areasHeading": "Areas Covered",
+  "areasBody": "We provide cladding and facade scaffolding across Kent and South East London, including Dartford, Swanley, Gravesend, Sevenoaks, Maidstone, Medway, Rochester, Chatham, Gillingham, Bromley, Bexley, Bexleyheath, Welling, Sidcup, Crayford, Erith, Chislehurst, Orpington, Beckenham, Swanscombe and surrounding areas.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do I need scaffolding for cladding?",
+      "a": "For cladding work above ground level \u2014 particularly on upper elevations \u2014 a scaffold platform is generally the safest and most practical way to provide working access. The specific access requirements depend on the building, the elevations and the work scope."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you provide scaffold for cladding installers?",
+      "a": "Yes. We work directly with cladding contractors and facade contractors who need scaffold access for their projects. We can coordinate the erection and dismantling around the contractor's programme."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you hire scaffolding to cladding contractors?",
+      "a": "Yes. Cladding contractors can arrange scaffold hire directly with us. We coordinate the erection, any required alterations and dismantling around the installation programme."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you scaffold a house for timber cladding?",
+      "a": "Yes. We can provide scaffold access for timber cladding installation and replacement on residential properties, including detached, semi-detached and terraced houses."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you scaffold for composite cladding?",
+      "a": "Yes. We can provide scaffold access for composite cladding installation and replacement on residential and commercial buildings."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for fibre cement cladding?",
+      "a": "Yes. We can provide scaffold platforms for fibre cement cladding installation and replacement across one or more elevations."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you provide commercial cladding scaffolding?",
+      "a": "Yes. We provide scaffolding for commercial cladding and facade projects, including office buildings, retail premises, apartment blocks and other commercial buildings across Kent and South East London."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you provide industrial cladding scaffolding?",
+      "a": "Yes. We provide scaffold access for cladding replacement, facade repairs and external refurbishment on industrial buildings including warehouses, factories and distribution centres."
+    },
+    {
+      "id": "faq9",
+      "q": "Can you scaffold for facade refurbishment?",
+      "a": "Yes. We can provide scaffolding for facade refurbishment projects, including access for multiple external trades working on the same building."
+    },
+    {
+      "id": "faq10",
+      "q": "Can you scaffold for cladding replacement?",
+      "a": "Yes. We can provide scaffold access for cladding replacement projects, including removal of existing cladding and installation of new systems."
+    },
+    {
+      "id": "faq11",
+      "q": "Can scaffolding remain while several external trades work?",
+      "a": "Yes. Scaffolding can remain in place while multiple contractors complete their work on the facade, reducing the need for repeated erection and dismantling. The hire period is agreed as part of the quotation."
+    },
+    {
+      "id": "faq12",
+      "q": "Can you scaffold around windows during cladding work?",
+      "a": "Yes. The scaffold arrangement is planned around window and door openings, providing access for cladding work around reveals and external finishes."
+    },
+    {
+      "id": "faq13",
+      "q": "Can you scaffold around an extension?",
+      "a": "Yes. Where an extension affects the scaffold footprint, the arrangement is planned around the extension structure. We assess the specific access constraints as part of the site survey."
+    },
+    {
+      "id": "faq14",
+      "q": "Can you provide access for high-level facade work?",
+      "a": "Yes. We can provide scaffold access for high-level facade work, including multi-storey facades, upper elevations, parapets and roofline areas."
+    },
+    {
+      "id": "faq15",
+      "q": "Can you work on occupied commercial buildings?",
+      "a": "Yes. We regularly work on occupied commercial buildings. The scaffold arrangement and programme are planned to minimise disruption to the building's occupants and operations."
+    },
+    {
+      "id": "faq16",
+      "q": "Can you provide pedestrian protection where required?",
+      "a": "Yes. Where pedestrian protection is required for cladding or facade work in public areas, this can be incorporated into the scaffold arrangement."
+    },
+    {
+      "id": "faq17",
+      "q": "Can you provide loading access for cladding materials?",
+      "a": "Yes. Where larger cladding projects require material access and loading arrangements, loading platforms can be incorporated into the scaffold."
+    },
+    {
+      "id": "faq18",
+      "q": "How much does cladding scaffolding cost?",
+      "a": "There is no fixed price. The cost depends on the building height, the number of elevations, the size of the facade, the access constraints, the hire duration and any special requirements. We provide a clear, no-obligation quotation after assessing the requirements."
+    },
+    {
+      "id": "faq19",
+      "q": "How long can cladding scaffolding remain in place?",
+      "a": "The hire period is agreed as part of the quotation and is based on the project programme. If the work takes longer than expected, the hire period can be extended."
+    },
+    {
+      "id": "faq20",
+      "q": "Do you provide a site survey?",
+      "a": "Yes. For more complex access situations, we offer a free site survey. This is the most reliable way to plan the scaffold arrangement and provide an accurate quotation."
+    },
+    {
+      "id": "faq21",
+      "q": "Do you provide scaffold inspection and handover documentation?",
+      "a": "Yes. The scaffold is inspected and a handover certificate is provided before the cladding or facade work begins."
+    },
+    {
+      "id": "faq22",
+      "q": "Do you cover Kent and South East London?",
+      "a": "Yes. We cover Kent and South East London, including Dartford, Swanley, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Sidcup, Crayford and surrounding areas."
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding",
+      "desc": "Scaffolding for houses, extensions and domestic projects across Kent and South East London."
+    },
+    {
+      "id": "rs2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "Scaffolding for commercial buildings, offices and larger construction projects."
+    },
+    {
+      "id": "rs3",
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding",
+      "desc": "Scaffolding for industrial buildings, warehouses and manufacturing facilities."
+    },
+    {
+      "id": "rs4",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding",
+      "desc": "Scaffolding for rendering contractors across Kent and South East London."
+    },
+    {
+      "id": "rs5",
+      "label": "Window Installation & High-Level Glazing Scaffolding",
+      "href": "/window-installation-glazing-scaffolding",
+      "desc": "Scaffolding for window installers and glazing contractors."
+    },
+    {
+      "id": "rs6",
+      "label": "Scaffolding for Loft Conversions",
+      "href": "/scaffolding-for-loft-conversions",
+      "desc": "Scaffolding for loft conversions, dormers and roof alterations."
+    },
+    {
+      "id": "rs7",
+      "label": "Scaffold for Bricklayers",
+      "href": "/scaffold-for-bricklayers",
+      "desc": "Scaffolding for bricklayers and blocklayers on new builds, extensions and commercial projects."
+    },
+    {
+      "id": "rs8",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers",
+      "desc": "Scaffolding designed for roofing contractors across Kent and South East London."
+    },
+    {
+      "id": "rs9",
+      "label": "Conservatory & Orangery Scaffolding",
+      "href": "/conservatory-orangery-scaffolding",
+      "desc": "Scaffolding for conservatory and orangery construction and refurbishment."
+    },
+    {
+      "id": "rs10",
+      "label": "Scaffold Loading Bays & Material Access",
+      "href": "/scaffold-loading-bays-material-access",
+      "desc": "Loading bays and material access platforms for larger projects."
+    },
+    {
+      "id": "rs11",
+      "label": "Pedestrian Protection & Gantry Scaffolding",
+      "href": "/pedestrian-protection-gantry-scaffolding",
+      "desc": "Scaffolding with pedestrian protection for occupied commercial premises."
+    },
+    {
+      "id": "rs12",
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "Edge protection systems for roofs and working at height."
+    },
+    {
+      "id": "rs13",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "desc": "Temporary roof protection for properties exposed to the elements."
+    },
+    {
+      "id": "rs14",
+      "label": "Design & Compliance",
+      "href": "/scaffolding-design-compliance",
+      "desc": "Pre-construction scaffolding design and compliance for complex projects."
+    },
+    {
+      "id": "rs15",
+      "label": "Builders Scaffold Kent",
+      "href": "/builders-scaffold-kent",
+      "desc": "Scaffolding for builders across Kent and South East London."
+    }
+  ],
+  "areaLinks": [
+    {
+      "id": "4bf028ad",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "b43fa3a2",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "114aa5ad",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "c261a8fa",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "be869786",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "29230689",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "9e8ff803",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "a6d1203b",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "91b94ef9",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "bd3cbc91",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "01ab7b33",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "428db2f8",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "6bc96e31",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "7978f29f",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "ce61e6f1",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "e8a58bdd",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "7a72d483",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "f71bb2ba",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "f84b390f",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "bc1d3856",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "87a589c1",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "3b6827f8",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

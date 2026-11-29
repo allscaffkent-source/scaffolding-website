@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Conservatories Kent | All Scaffolding",
+    "description": "Safe scaffold access for conservatory roof repair and replacement in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Conservatories",
+    "intro": "Conservatory roof repair and replacement projects in Kent and South East London require scaffold that provides safe access to the roof without damaging the glass or polycarbonate panels below. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for conservatory projects on domestic and commercial properties."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Conservatory Work",
+    "body": "Conservatory roofs are fragile structures that cannot support the weight of an operative. A properly designed conservatory scaffold provides a safe working platform above the roof without loading the glazing, protects the glass and polycarbonate panels from damage, and ensures compliance with the Work at Height Regulations 2005."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Bridging scaffold",
+      "desc": "A scaffold that bridges over the conservatory roof, providing a working platform above the glazing without loading it."
+    },
+    {
+      "id": "a2",
+      "title": "Cantilever scaffold",
+      "desc": "A cantilever scaffold projecting from the main house wall to provide access to the conservatory roof from above."
+    },
+    {
+      "id": "a3",
+      "title": "Lightweight aluminium scaffold",
+      "desc": "A lightweight aluminium scaffold system minimising the load on the conservatory structure."
+    },
+    {
+      "id": "a4",
+      "title": "Protection boards",
+      "desc": "Scaffold boards and protection matting laid over the conservatory roof to protect the glazing during works."
+    },
+    {
+      "id": "a5",
+      "title": "Low-level access scaffold",
+      "desc": "A low-level working platform for conservatory roof work on single-storey extensions."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can scaffold be erected over a conservatory?",
+      "a": "Yes — we design bridging or cantilever scaffolds that span over the conservatory roof without loading the glazing. This is a specialist operation that requires careful planning."
+    },
+    {
+      "id": "f2",
+      "q": "Will the scaffold damage my conservatory?",
+      "a": "No — we use protection boards and padding to protect the conservatory structure and glazing. Our operatives are trained to work safely around fragile structures."
+    },
+    {
+      "id": "f3",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical conservatory roof replacement, the scaffold is usually in place for one to two weeks."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for a conservatory cost?",
+      "a": "Cost depends on the size of the conservatory, the height of the main house, and the duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you work with conservatory specialists?",
+      "a": "Yes — we work with conservatory repair and replacement specialists across Kent and South East London."
+    }
+  ]
+}

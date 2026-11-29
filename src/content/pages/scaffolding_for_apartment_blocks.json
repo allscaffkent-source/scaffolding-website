@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Apartment Blocks | Kent & South East London",
+    "description": "Scaffolding for apartment blocks and multi-storey residential buildings across Kent and South East London. Phased access, leaseholder liaison and full compliance. Free quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Apartment Blocks",
+    "intro": "Apartment blocks and multi-storey residential buildings present distinct scaffolding challenges — greater heights, occupied buildings, leaseholder considerations, managing access for multiple trades, and often complex planning and licensing requirements. All Scaffolding Services Kent Ltd provides specialist scaffolding for apartment blocks across Kent and South East London, with over 34 years of scaffolding industry experience."
+  },
+  "whySection": {
+    "heading": "Apartment Block Scaffolding — Key Considerations",
+    "body": "Scaffolding an occupied apartment block requires careful planning to minimise disruption to residents while providing safe, compliant access for maintenance and repair works. Key considerations include: phasing the scaffold to maintain access to entrances and fire escapes; managing deliveries and erection to avoid peak resident activity; ensuring the scaffold does not obstruct windows or emergency exits; and communicating clearly with residents, managing agents and leaseholders throughout the project."
+  },
+  "features": [
+    {
+      "id": "f1",
+      "title": "Phased access planning",
+      "desc": "We work with managing agents and residents to phase the scaffold erection and works programme to minimise disruption to occupied flats."
+    },
+    {
+      "id": "f2",
+      "title": "Fire escape and entrance access",
+      "desc": "The scaffold design must maintain clear access to all fire escapes, emergency exits and main entrances throughout the works."
+    },
+    {
+      "id": "f3",
+      "title": "Resident communication",
+      "desc": "We provide clear communication to residents about the scaffold programme, access arrangements and expected timescales."
+    },
+    {
+      "id": "f4",
+      "title": "Managing agent liaison",
+      "desc": "We liaise directly with managing agents, block management companies and leaseholders to coordinate the works and manage any concerns."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you scaffold an occupied apartment block?",
+      "a": "Yes. We have extensive experience of scaffolding occupied residential buildings. We work with managing agents and residents to minimise disruption and maintain safe access throughout the works."
+    },
+    {
+      "id": "f2",
+      "q": "What work typically requires scaffolding on an apartment block?",
+      "a": "Common works requiring scaffolding on apartment blocks include external wall repairs, repointing, rendering, cladding replacement, roof repairs, window replacement, external decoration, and fire safety remediation works."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with managing agents and block management companies?",
+      "a": "Yes. We work regularly with managing agents, block management companies, housing associations and local authorities on apartment block scaffolding projects."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

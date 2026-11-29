@@ -1,0 +1,208 @@
+{
+  "metaTitle": "Scaffolding for Student Accommodation | All Scaffolding Kent",
+  "metaDesc": "Specialist scaffolding for student accommodation blocks and PBSA developments across Kent, South East London and the South East. Accredited, insured.",
+  "breadcrumb": "Scaffolding for Student Accommodation",
+  "eyebrow": "Higher Education Sector",
+  "h1": "Scaffolding for Student Accommodation",
+  "tagline": "Accredited scaffolding for purpose-built student accommodation, university halls of residence and PBSA developments across Kent, South East London and the South East.",
+  "introHeading": "Student accommodation scaffolding specialists",
+  "introParagraphs": [
+    "Purpose-built student accommodation (PBSA) and university halls of residence present specific scaffolding challenges. Multi-storey blocks, high occupancy during term time, and the need to minimise disruption to residents all require a scaffolding contractor with the right experience and approach.",
+    "All Scaffold Services provides scaffolding for student accommodation developments and refurbishments across Kent, South East London and the wider South East. We hold Constructionline Gold membership and Achilles SSIP accreditation.",
+    "We work closely with developers, universities and managing agents to plan scaffold programmes that minimise disruption to residents. Where possible, we schedule major works during vacation periods and provide covered access routes to protect residents during term-time works."
+  ],
+  "constraintsHeading": "Scaffolding challenges on student accommodation sites",
+  "constraintsBody1": "Student accommodation sites present unique challenges that require careful planning and experienced operatives.",
+  "constraintsBody2": "We address these challenges through detailed pre-construction planning and close liaison with site managers and university estates teams.",
+  "constraintsItems": [
+    {
+      "id": "ci1",
+      "text": "High occupancy during term time requiring careful programme planning"
+    },
+    {
+      "id": "ci2",
+      "text": "Multi-storey blocks requiring complex scaffold design and loading calculations"
+    },
+    {
+      "id": "ci3",
+      "text": "Covered access routes to protect residents during works"
+    },
+    {
+      "id": "ci4",
+      "text": "Security requirements including scaffold netting and anti-climb measures"
+    },
+    {
+      "id": "ci5",
+      "text": "Coordination with building managers and university estates teams"
+    },
+    {
+      "id": "ci6",
+      "text": "Noise restrictions during examination and study periods"
+    }
+  ],
+  "workTypesHeading": "Student accommodation scaffolding work types",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "New PBSA development",
+      "body": "Scaffolding for new purpose-built student accommodation developments, from groundworks to roof level."
+    },
+    {
+      "id": "wt2",
+      "heading": "Facade refurbishment",
+      "body": "Scaffolding for external facade repairs, cladding replacement and window replacement on existing student accommodation blocks."
+    },
+    {
+      "id": "wt3",
+      "heading": "Roofing works",
+      "body": "Roof-level access scaffolding for re-roofing, flat roof replacement and roof maintenance on student accommodation buildings."
+    },
+    {
+      "id": "wt4",
+      "heading": "Cladding remediation",
+      "body": "Scaffolding for cladding remediation works on student accommodation blocks, including fire safety upgrades."
+    },
+    {
+      "id": "wt5",
+      "heading": "Balcony repairs",
+      "body": "Scaffolding for balcony repairs, waterproofing and replacement on student accommodation blocks."
+    },
+    {
+      "id": "wt6",
+      "heading": "Temporary roof systems",
+      "body": "Temporary roof structures to protect student accommodation buildings during major roofing works."
+    }
+  ],
+  "pricingHeading": "Student accommodation scaffolding pricing",
+  "pricingBody": "Student accommodation scaffolding costs depend on the scale and complexity of the project, the building height, and any specific requirements such as covered walkways or cladding remediation.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Building height and number of storeys"
+    },
+    {
+      "id": "pf2",
+      "text": "Duration of scaffold hire"
+    },
+    {
+      "id": "pf3",
+      "text": "Covered walkway and resident protection requirements"
+    },
+    {
+      "id": "pf4",
+      "text": "Anti-climb and security netting requirements"
+    },
+    {
+      "id": "pf5",
+      "text": "Cladding remediation or fire safety upgrade requirements"
+    },
+    {
+      "id": "pf6",
+      "text": "Temporary roof requirements"
+    }
+  ],
+  "pricingCta": "Contact us for a free site visit and written quotation for your student accommodation scaffolding project.",
+  "areasHeading": "Student accommodation scaffolding across our service area",
+  "areasBody": "We provide scaffolding for student accommodation developments and refurbishments across Kent, South East London, Essex and Surrey.",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Kent",
+      "href": "/scaffolding-kent"
+    },
+    {
+      "id": "al2",
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london"
+    },
+    {
+      "id": "al3",
+      "label": "Essex",
+      "href": "/scaffolding-essex"
+    },
+    {
+      "id": "al5",
+      "label": "Central London",
+      "href": "/scaffolding-central-london"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Scaffolding for universities",
+      "href": "/scaffolding-for-universities"
+    },
+    {
+      "id": "rs3",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding for hotels",
+      "href": "/scaffolding-for-hotels"
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffolding for new builds",
+      "href": "/scaffolding-for-new-builds"
+    },
+    {
+      "id": "rs6",
+      "label": "Sector clients overview",
+      "href": "/sector-clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you hold the accreditations required to work on student accommodation sites?",
+      "a": "Yes. We hold Constructionline Gold membership and Achilles SSIP accreditation. Our operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you work around student occupancy during term time?",
+      "a": "Yes. We are experienced in working around occupied student accommodation and can schedule major works during vacation periods where required."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide anti-climb security measures on student accommodation scaffolding?",
+      "a": "Yes. We provide anti-climb netting, sheeting and other security measures as standard on student accommodation scaffolding."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide scaffolding for cladding remediation on student accommodation blocks?",
+      "a": "Yes. We have experience providing scaffolding for cladding remediation and fire safety upgrade works on multi-storey student accommodation buildings."
+    },
+    {
+      "id": "faq5",
+      "q": "What areas do you cover for student accommodation scaffolding?",
+      "a": "We cover Kent, South East London, Essex, Surrey and the wider South East. Contact us to discuss your project's location and requirements."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for a student accommodation block that must remain occupied during the works?",
+      "a": "Yes. Maintaining safe access to the building for students is a key consideration, and we design the scaffold to preserve safe pedestrian access throughout the works. This typically involves a covered walkway or gantry over the main entrance, with clearly signed alternative access routes where necessary. We work with the building manager or facilities manager to agree the scaffold layout before erection and to communicate any access restrictions to students in advance."
+    },
+    {
+      "id": "faq7",
+      "q": "What documentation do you provide for scaffolding on a student accommodation block?",
+      "a": "We provide a full pre-construction documentation pack including method statements, risk assessments, TG20 compliance sheets and, where required, structural calculations. We produce scaffold handover certificates on completion of erection and provide updated inspection records throughout the hire period. We hold Constructionline Gold membership and SSIP accreditation through Achilles, and we carry £10 million public liability insurance."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you provide scaffolding for a purpose-built student accommodation (PBSA) development?",
+      "a": "Yes. Purpose-built student accommodation developments are typically multi-storey buildings with a mix of residential and communal spaces, and we are experienced in scaffolding this building type. We work with the developer or principal contractor to agree the scaffold programme and to ensure the scaffold is designed to the appropriate load specification for the construction phase. We can provide the documentation required by the principal contractor for CDM-notifiable projects."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Refurbishment Kent | All Scaffolding",
+    "description": "Multi-trade scaffold access for full building refurbishment in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Refurbishment",
+    "intro": "Full building refurbishment projects in Kent and South East London require scaffold that can support multiple trades working simultaneously — roofers, bricklayers, renderers, painters, and window fitters. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing robust, adaptable scaffold systems for refurbishment projects of every scale."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Refurbishment",
+    "body": "Refurbishment projects are complex. Multiple trades work in sequence and sometimes simultaneously, the programme changes as hidden defects are uncovered, and the scaffold must remain in place for the full duration of the works. A properly designed refurbishment scaffold provides safe access for all trades, can be adapted as the programme evolves, and includes loading bays, material hoists, and shrink-wrap enclosures where required."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full perimeter scaffold",
+      "desc": "A scaffold covering all four elevations — the standard solution for whole-building refurbishment."
+    },
+    {
+      "id": "a2",
+      "title": "Shrink-wrap enclosure",
+      "desc": "A weatherproof scaffold enclosure allowing work to continue in all weather conditions — essential for winter refurbishment programmes."
+    },
+    {
+      "id": "a3",
+      "title": "Loading bay scaffold",
+      "desc": "An integral loading bay providing a safe platform for delivering materials to upper floors."
+    },
+    {
+      "id": "a4",
+      "title": "Phased scaffold",
+      "desc": "A scaffold erected in phases to match the refurbishment programme — minimising cost and disruption."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the public and adjacent properties from falling materials during refurbishment."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can the scaffold be adapted during the refurbishment?",
+      "a": "Yes — we can adapt the scaffold as the programme evolves, adding or removing lifts, extending the footprint, or adding enclosures as required."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical whole-house refurbishment, the scaffold is usually in place for eight to twenty-four weeks. Larger commercial refurbishments may require the scaffold for longer."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with principal contractors?",
+      "a": "Yes — we work with principal contractors and main contractors on CDM-notifiable refurbishment projects, providing method statements, risk assessments, and handover certificates."
+    },
+    {
+      "id": "f4",
+      "q": "Can you provide a shrink-wrap enclosure?",
+      "a": "Yes — we can provide a fully weatherproof shrink-wrap enclosure for refurbishment projects where weather protection is required."
+    },
+    {
+      "id": "f5",
+      "q": "How much does scaffold for refurbishment cost?",
+      "a": "Cost depends on the size of the building, the scope of works, and the hire duration. Call us on 01322 800333 or use the contact form below for a free quotation."
+    }
+  ]
+}

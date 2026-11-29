@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Scaffolding Permits — Dover District Council | All Scaffolding",
+    "description": "How to obtain a scaffolding licence in Dover. Covers Kent County Council highway authority requirements, port proximity rules, fees, and timescales."
+  },
+  "hero": {
+    "eyebrow": "Council Permit Guide",
+    "heading": "Scaffolding Permits in Dover",
+    "intro": "A practical guide to obtaining scaffolding licences in the Dover District Council area — covering Kent County Council highway authority requirements, port proximity considerations, application process, fees and timescales."
+  },
+  "authoritySection": {
+    "heading": "Who Issues Scaffolding Licences in Dover?",
+    "body": "Dover falls within the administrative county of Kent. The highway authority for all public roads in Dover — including the A2, A20, and local streets in Dover, Deal, and Sandwich — is Kent County Council (KCC). KCC issues scaffolding licences under Section 169 of the Highways Act 1980. Dover District Council is the local planning authority and handles planning permission and environmental health, but does not issue highway scaffolding licences. Scaffold near the Port of Dover or on port access routes may be subject to additional requirements from the Port of Dover Authority."
+  },
+  "timescales": [
+    {
+      "id": "t1",
+      "label": "Standard application",
+      "value": "5–10 working days"
+    },
+    {
+      "id": "t2",
+      "label": "Emergency application",
+      "value": "24–48 hours (higher fee)"
+    },
+    {
+      "id": "t3",
+      "label": "Licence duration",
+      "value": "Up to 3 months (renewable)"
+    },
+    {
+      "id": "t4",
+      "label": "Insurance minimum",
+      "value": "£5 million public liability"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need a permit for scaffolding in Dover?",
+      "a": "Yes, if any part of the scaffold extends over or onto the public highway — including the pavement — you need a licence from Kent County Council as the highway authority."
+    },
+    {
+      "id": "f2",
+      "q": "Does port proximity affect my scaffold application?",
+      "a": "It may — scaffold near the Port of Dover or on port access routes may be subject to additional requirements from the Port of Dover Authority. We can advise on the specific requirements for your project."
+    },
+    {
+      "id": "f3",
+      "q": "How long does a Dover scaffolding permit take?",
+      "a": "KCC typically processes standard applications within 5–10 working days. We recommend applying at least two weeks before your intended start date."
+    },
+    {
+      "id": "f4",
+      "q": "Can All Scaffolding handle the permit application for me?",
+      "a": "Yes. We manage the full permit application process on your behalf for all works in the Dover area, including preparation, liaison with KCC, and compliance with all conditions."
+    }
+  ]
+}

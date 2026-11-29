@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for Roof Lanterns | All Scaffolding Kent",
+    "description": "Safe scaffold access for roof lantern installation in Kent and South East London. Constructionline Gold accredited. Free site surveys and written quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Roof Lanterns",
+    "intro": "Roof lantern installation and replacement requires scaffold that provides safe access to the flat roof surface, supports the lantern during installation, and protects the property and public during works. All Scaffolding Services Kent has over 34 years of scaffolding industry experience supporting glazing contractors, builders, and homeowners on roof lantern projects across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Roof Lantern Installation Needs Scaffold Access",
+    "body": "Roof lanterns are typically installed on flat roof extensions or orangeries. Safe access to the flat roof surface is required for removal of the old unit, preparation of the upstand, and installation of the new lantern. A properly designed scaffold provides a stable working platform at the correct height and protects the public and adjacent properties."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Flat roof access scaffold",
+      "desc": "A scaffold providing safe access to the flat roof surface for lantern installation and removal."
+    },
+    {
+      "id": "a2",
+      "title": "Crash deck",
+      "desc": "A crash deck below the lantern opening protecting the interior of the property during works."
+    },
+    {
+      "id": "a3",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all edges of the flat roof during works, as required by SG4:22."
+    },
+    {
+      "id": "a4",
+      "title": "Loading platform",
+      "desc": "A loading platform providing a safe area for receiving the new lantern unit before installation."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the garden and adjacent properties from falling materials."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for roof lantern installation?",
+      "a": "Yes. We provide scaffolding for roof lantern installation across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with glazing contractors?",
+      "a": "Yes. We regularly work alongside glazing contractors and builders, providing scaffolding that meets their programme requirements."
+    },
+    {
+      "id": "f3",
+      "q": "How quickly can you mobilise?",
+      "a": "We are based in Hextable, Swanley. For standard roof lantern projects we typically mobilise within 48-72 hours of quotation acceptance."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for roof lanterns cost?",
+      "a": "Cost depends on the roof height, lantern size, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/scaffolding-for-flat-roofs",
+    "/scaffolding-for-velux-windows",
+    "/scaffolding-for-extensions",
+    "/domestic-scaffolding"
+  ]
+}

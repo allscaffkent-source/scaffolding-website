@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Telecoms Kent | All Scaffolding",
+    "description": "Safe scaffold access for telecoms mast, antenna, and rooftop equipment installation in Kent and South East London. Over 34 years of experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Telecoms",
+    "intro": "Telecoms mast, antenna, and rooftop equipment installation projects in Kent and South East London require scaffold that provides safe access to elevated structures, often in confined or restricted locations. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for telecoms projects on rooftops, masts, and towers."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Telecoms Work",
+    "body": "Telecoms work involves working at height on structures that may be in confined or restricted locations, subject to wind loading, and adjacent to live electrical equipment. A properly designed telecoms scaffold provides a safe working platform, protects the public and adjacent equipment, and complies with the Work at Height Regulations 2005 and the Electricity at Work Regulations 1989."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Rooftop scaffold",
+      "desc": "A scaffold providing safe access to rooftop telecoms equipment, antennas, and dishes."
+    },
+    {
+      "id": "a2",
+      "title": "Mast scaffold",
+      "desc": "A scaffold providing access to telecoms masts and towers for installation, maintenance, and inspection."
+    },
+    {
+      "id": "a3",
+      "title": "Confined access scaffold",
+      "desc": "A scaffold designed for confined rooftop locations where standard scaffold cannot be erected."
+    },
+    {
+      "id": "a4",
+      "title": "Temporary works scaffold",
+      "desc": "A scaffold supporting temporary works during mast installation or replacement."
+    },
+    {
+      "id": "a5",
+      "title": "Protection scaffold",
+      "desc": "A scaffold providing a protective deck below the work area to protect the public and adjacent equipment."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you work with telecoms contractors?",
+      "a": "Yes — we work with telecoms contractors and network operators on mast, antenna, and rooftop equipment projects across Kent and South East London."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work in confined rooftop locations?",
+      "a": "Yes — we have experience designing scaffold for confined rooftop locations where standard scaffold cannot be erected."
+    },
+    {
+      "id": "f3",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical telecoms installation, the scaffold is usually in place for one to four weeks depending on the scope of works."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for telecoms work cost?",
+      "a": "Cost depends on the height, location, and duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you provide method statements and risk assessments?",
+      "a": "Yes — we provide full method statements, risk assessments, and handover certificates for all telecoms scaffold projects."
+    }
+  ]
+}

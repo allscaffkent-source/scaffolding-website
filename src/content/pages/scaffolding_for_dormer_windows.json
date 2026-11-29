@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Scaffolding for Dormer Windows | All Scaffolding Kent",
+    "description": "Safe scaffolding for dormer window installation and repair across Kent and South East London. NASC accredited. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Dormer Windows",
+    "intro": "All Scaffolding Services Kent Ltd provides safe, fully compliant scaffolding for dormer window installation, repair, and replacement across Kent and South East London. With over 34 years of scaffolding industry experience, we give your contractors the safe working platform they need."
+  },
+  "whySection": {
+    "heading": "Why Proper Scaffolding Matters for Dormer Window Work",
+    "body": "Dormer window installation and repair requires working at roof level, often on a pitched roof. A properly erected scaffold provides a safe working platform and edge protection, meeting all Working at Height Regulations requirements."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Roof-level scaffold",
+      "desc": "Scaffold erected to roof level with a working platform adjacent to the dormer, providing safe access for installation and repair."
+    },
+    {
+      "id": "at2",
+      "title": "Pitched roof scaffold",
+      "desc": "Includes roof ladders and ridge hooks where required, providing safe access to the dormer from the roof slope."
+    },
+    {
+      "id": "at3",
+      "title": "Full house scaffold",
+      "desc": "Used where the dormer project is combined with other roofline or roof works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for dormer window installation?",
+      "a": "Yes. Dormer window installation requires working at roof level and safe access under the Work at Height Regulations 2005."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffolding be up?",
+      "a": "For a typical dormer window project, scaffolding is usually in place for 2–4 weeks depending on the scope of works."
+    },
+    {
+      "id": "f3",
+      "q": "Do you cover the whole of Kent?",
+      "a": "Yes. We cover all of Kent and South East London, including Dartford, Gravesend, Maidstone, Bromley, and Bexley."
+    }
+  ]
+}

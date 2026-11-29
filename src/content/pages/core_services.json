@@ -1,0 +1,60 @@
+{
+  "metaTitle": "Core Scaffolding Services | All Scaffolding Services Kent",
+  "metaDesc": "Emergency, commercial, domestic, industrial, temporary roof, scaffolding hire and chimney scaffolding across Kent and South East London. Constructionline.",
+  "h1": "Core Scaffolding Services",
+  "intro": "All Scaffolding Services Kent Ltd provides a full range of scaffolding services across Kent and South East London. Whether you need an emergency response, a long-term commercial contract, domestic access scaffolding or a specialist chimney rig, our CISRS-qualified team is ready to help.",
+  "eyebrow": "What We Do",
+  "breadcrumb": "Core Services",
+  "ctaHeading": "Get a Free Scaffolding Quote",
+  "services": [
+    {
+      "id": "emergency",
+      "heading": "Emergency Scaffolding",
+      "body": "24-hour emergency scaffolding for storm damage, structural failures and urgent access requirements. We respond quickly across Kent and South East London, erecting safe, compliant scaffolding to protect people and property.",
+      "href": "/emergency-scaffolding",
+      "label": "Emergency Scaffolding"
+    },
+    {
+      "id": "commercial",
+      "heading": "Commercial Scaffolding",
+      "body": "Scaffolding for offices, retail units, mixed-use developments, schools, care homes and public-sector buildings. We hold Constructionline Gold and Achilles SSIP accreditation, meeting the procurement requirements of most principal contractors and local authorities.",
+      "href": "/commercial-scaffolding",
+      "label": "Commercial Scaffolding"
+    },
+    {
+      "id": "domestic",
+      "heading": "Domestic Scaffolding",
+      "body": "Residential scaffolding for roof repairs, chimney work, extensions, loft conversions, rendering and painting. We work directly with homeowners and provide a free site visit and written quote before any work begins.",
+      "href": "/domestic-scaffolding",
+      "label": "Domestic Scaffolding"
+    },
+    {
+      "id": "industrial",
+      "heading": "Industrial Scaffolding",
+      "body": "Scaffolding for factories, warehouses, plant rooms, utilities infrastructure and water treatment facilities. We design and erect access solutions for complex industrial environments where standard tube-and-fitting or system scaffold may need to be adapted.",
+      "href": "/industrial-scaffolding",
+      "label": "Industrial Scaffolding"
+    },
+    {
+      "id": "temporary-roof",
+      "heading": "Temporary Roof Systems",
+      "body": "Fully weatherproof temporary roof systems that allow roofing, structural and internal works to continue in all conditions. Suitable for domestic and commercial properties, listed buildings and insurance reinstatement work.",
+      "href": "/temporary-roof-systems",
+      "label": "Temporary Roof Systems"
+    },
+    {
+      "id": "hire",
+      "heading": "Scaffolding Hire",
+      "body": "Scaffold hire for homeowners, contractors and tradespeople who need access equipment for a defined period. Every hire includes a free site visit, erection and dismantling by our own CISRS-qualified scaffolders, and a handover inspection.",
+      "href": "/scaffolding-hire",
+      "label": "Scaffolding Hire"
+    },
+    {
+      "id": "chimney",
+      "heading": "Chimney Scaffolding",
+      "body": "Specialist chimney scaffolding including hanging scaffolds, birdcage rigs and independent chimney towers. We work with homeowners, roofers, chimney sweeps and specialist contractors on stacks of all heights and conditions.",
+      "href": "/chimney-scaffolding",
+      "label": "Chimney Scaffolding"
+    }
+  ]
+}

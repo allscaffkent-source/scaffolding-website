@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "Scaffolding Costs in Kent & SE London 2026 | All Scaffolding",
+    "description": "Typical scaffolding costs for common jobs in Kent and South East London in 2026. Price ranges by job type, what affects cost, and how to get an accurate quote."
+  },
+  "hero": {
+    "heading": "Scaffolding Costs in Kent & South East London",
+    "intro": "Scaffolding costs vary widely depending on the size of the job, the height and complexity of the structure, and the duration of hire. This guide gives typical price ranges for the most common scaffolding jobs in Kent and South East London, based on our experience of over 34 years in the scaffolding industry."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Affects Scaffolding Cost?",
+      "body": "The main factors are the size and height of the structure, the complexity of the scaffold design, the duration of hire, and the location. Properties on busy roads or in town centres may require highway licences, which add to the cost. Properties with restricted access — narrow alleyways, steep slopes, or limited parking — take longer to erect and strike, which increases the labour cost. The type of work also affects cost: a simple roof repair scaffold is cheaper than a full perimeter scaffold for a major refurbishment."
+    },
+    {
+      "id": "s2",
+      "heading": "Typical Scaffolding Costs by Job Type",
+      "body": "Chimney scaffold: £350–£600. Single elevation (semi-detached, 2 lifts): £600–£900. Full perimeter (semi-detached): £900–£1,400. Single elevation (detached, 2 lifts): £700–£1,100. Full perimeter (detached): £1,200–£2,000. Loft conversion scaffold: £800–£1,500. Single-storey extension: £500–£900. Two-storey extension: £800–£1,400. These are typical ranges for Kent and South East London in 2026 and include erection, hire for up to two weeks, and strike. Longer hire periods, highway licences, and complex designs will add to the cost."
+    },
+    {
+      "id": "s3",
+      "heading": "Highway Licences and Additional Costs",
+      "body": "If the scaffold is on or adjacent to the public highway, a licence is required from the highway authority. In Kent, this is typically Kent County Council or the relevant London Borough. Licence fees vary by authority and duration — typically £100–£400 for a standard domestic scaffold. We handle all licence applications as part of our service and include the licence fee in our quotation."
+    },
+    {
+      "id": "s4",
+      "heading": "How to Get an Accurate Quote",
+      "body": "The only way to get an accurate scaffolding quote is to have a site visit. Scaffolding costs cannot be accurately estimated from a description alone — the scaffolder needs to see the property, assess the access, and understand the scope of work. We offer free site visits and quotations across Kent and South East London. Call us on 01322 800333 or use the contact form below to arrange a visit."
+    },
+    {
+      "id": "s5",
+      "heading": "How to Reduce Scaffolding Cost",
+      "body": "The most effective way to reduce scaffolding cost is to plan all the work that needs doing before the scaffold goes up. Multiple jobs completed during a single hire period share the erection and strike cost. For example, if you are having the roof repaired, also address any chimney, fascia, or pointing work at the same time. This can save hundreds of pounds compared to erecting separate scaffolds for each job."
+    }
+  ],
+  "pricingItems": [
+    {
+      "id": "p1",
+      "job": "Chimney scaffold",
+      "range": "£350–£600"
+    },
+    {
+      "id": "p2",
+      "job": "Single elevation — semi-detached (2 lifts, 2 weeks)",
+      "range": "£600–£900"
+    },
+    {
+      "id": "p3",
+      "job": "Full perimeter — semi-detached (2 weeks)",
+      "range": "£900–£1,400"
+    },
+    {
+      "id": "p4",
+      "job": "Single elevation — detached (2 lifts, 2 weeks)",
+      "range": "£700–£1,100"
+    },
+    {
+      "id": "p5",
+      "job": "Full perimeter — detached (2 weeks)",
+      "range": "£1,200–£2,000"
+    },
+    {
+      "id": "p6",
+      "job": "Loft conversion scaffold (6 weeks)",
+      "range": "£800–£1,500"
+    },
+    {
+      "id": "p7",
+      "job": "Single-storey extension (6 weeks)",
+      "range": "£500–£900"
+    },
+    {
+      "id": "p8",
+      "job": "Two-storey extension (8 weeks)",
+      "range": "£800–£1,400"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Why do scaffolding quotes vary so much?",
+      "a": "Scaffolding costs depend on many factors that can only be assessed on site — the height and complexity of the structure, the access conditions, the duration of hire, and any highway licence requirements. Two properties that look similar from the outside can have very different scaffolding requirements."
+    },
+    {
+      "id": "f2",
+      "q": "Are your prices competitive for Kent?",
+      "a": "Yes — we are a local Kent scaffolding contractor with over 34 years of experience. We offer competitive prices without compromising on safety or quality. We are happy to provide a second opinion on any quote you have received."
+    },
+    {
+      "id": "f3",
+      "q": "Is VAT included in your quotes?",
+      "a": "Our quotes are provided exclusive of VAT unless otherwise stated. VAT at the standard rate is added to the final invoice."
+    },
+    {
+      "id": "f4",
+      "q": "Do you charge for the site visit?",
+      "a": "No — site visits and quotations are free of charge with no obligation."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below. We will arrange a free site visit at a time that suits you."
+    }
+  ]
+}

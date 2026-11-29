@@ -1,0 +1,451 @@
+{
+  "metaTitle": "Scaffolding in Lambeth, SW2/SW9 | All Scaffolding Services",
+  "metaDesc": "Scaffolding contractors in Lambeth, SW2/SW9. Domestic, commercial and trade scaffolding across Brixton, Stockwell, Clapham and Kennington. Call 07956 491594.",
+  "h1": "Scaffolding in Lambeth",
+  "eyebrow": "Lambeth, South London",
+  "breadcrumb": "Scaffolding in Lambeth",
+  "tagline": "All Scaffolding Services Kent Ltd provides professional scaffolding across the London Borough of Lambeth for homeowners, builders, roofers and commercial clients. Based in Hextable, Swanley — well placed to serve Brixton, Stockwell, Clapham, Streatham, Kennington and the surrounding South London area.",
+  "coreAreaHeading": "Scaffolding Across the London Borough of Lambeth",
+  "coreAreaBody1": "The London Borough of Lambeth covers a large and varied area of South London, stretching from the Thames at Vauxhall and Lambeth Bridge southward through Kennington, Stockwell, Brixton, Herne Hill, Tulse Hill, Streatham and Norwood. The borough has a dense and diverse housing stock — Victorian and Edwardian terraces, inter-war semis, post-war estates and modern apartment blocks — generating consistent demand for scaffolding across all property types.",
+  "coreAreaBody2": "We cover the full London Borough of Lambeth for domestic and commercial scaffolding. Our team is experienced working in the tight streets and restricted access conditions typical of inner South London, and we hold all necessary licences for pavement and highway scaffolding where required.",
+  "coreAreaBody3": "Whether you need a simple roof scaffold for a chimney repair in Brixton, a full-elevation scaffold for a refurbishment in Stockwell, or a complex commercial scaffold in Clapham, we can help. Contact us for a free, no-obligation quote.",
+  "domesticHeading": "Domestic Scaffolding in Lambeth",
+  "domesticBody1": "The Victorian and Edwardian terraces that characterise much of Lambeth — particularly in Brixton, Stockwell, Clapham and Streatham — require regular maintenance and repair. Chimney stacks, bay windows, sash windows, slate roofs and rendered facades all generate demand for scaffolding access.",
+  "domesticBody2": "We provide domestic scaffolding for roof repairs, chimney work, loft conversions, extensions, rendering, repointing, fascia and gutter replacement, and general maintenance across the borough. All our domestic scaffolds are erected to NASC standards and inspected regularly throughout the hire period.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for repairs, replacement and all associated works across Lambeth's Victorian and Edwardian housing stock."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Access at chimney height for repairs, repointing, rebuilding and removal on Lambeth's dense stock of Victorian chimney stacks."
+    },
+    {
+      "id": "ds3",
+      "heading": "Loft conversion scaffolding",
+      "body": "Scaffolding for dormer, hip-to-gable and mansard loft conversions across Lambeth's Victorian and Edwardian terraces."
+    },
+    {
+      "id": "ds4",
+      "heading": "Extension scaffolding",
+      "body": "Working platforms for single and two-storey rear extensions and side returns across the borough."
+    },
+    {
+      "id": "ds5",
+      "heading": "Rendering scaffolding",
+      "body": "Stable platforms across the full elevation for renderers and plasterers working on Lambeth's period properties."
+    },
+    {
+      "id": "ds6",
+      "heading": "Repointing scaffolding",
+      "body": "Access for brickwork repointing on Victorian and Edwardian properties across the borough."
+    },
+    {
+      "id": "ds7",
+      "heading": "Fascia, soffit and gutter scaffolding",
+      "body": "Eaves-level access for fascia, soffit and gutter replacement and repair across all property types."
+    }
+  ],
+  "roofingHeading": "Roofing Scaffolding in Lambeth",
+  "roofingBody1": "Lambeth's Victorian and Edwardian housing stock has a high proportion of slate and clay tile roofs, many of which are now over 100 years old and require periodic repair or replacement. We provide roofing scaffolding for roofers, roofing contractors and homeowners across the borough.",
+  "roofingBody2": "Our roofing scaffolds are designed to provide safe, stable working platforms at ridge level, with appropriate edge protection and loading capacity for roofing materials. We work closely with roofing contractors to ensure the scaffold is positioned correctly for the work being carried out.",
+  "roofingBody3": "We also provide temporary roof systems for properties where the roof covering needs to be removed entirely, protecting the building from weather during the works.",
+  "loftExtensionHeading": "Loft Conversion and Extension Scaffolding",
+  "loftExtensionBody1": "Loft conversions are one of the most popular home improvement projects in Lambeth, where the density of housing and high property values make upward extension an attractive option. We provide scaffolding for loft conversions across the borough, including hip-to-gable conversions, dormer extensions and mansard roofs.",
+  "loftExtensionBody2": "Extension scaffolding — for single-storey and two-storey rear extensions, side returns and wrap-arounds — is another common requirement across Lambeth. We work with builders, architects and homeowners to provide scaffolding that meets the specific requirements of each project.",
+  "loftExtensionBody3": "All our loft conversion and extension scaffolds are designed to provide safe access for the full duration of the works, with appropriate loading capacity for materials and equipment.",
+  "commercialHeading": "Commercial Scaffolding in Lambeth",
+  "commercialBody1": "Lambeth has a substantial commercial property base, including retail premises on Brixton High Street and Coldharbour Lane, office buildings in Vauxhall and Waterloo, and mixed-use developments across the borough. We provide commercial scaffolding for refurbishment, maintenance and new build projects.",
+  "commercialBody2": "Our commercial scaffolding team is experienced in working in busy urban environments, including pavement scaffolding with pedestrian protection gantries, highway scaffolding with traffic management, and scaffolding in restricted access locations.",
+  "commercialBody3": "We hold all necessary licences for pavement and highway scaffolding in the London Borough of Lambeth and work closely with the council's highways team to ensure compliance.",
+  "tradeHeading": "Scaffolding for Trades in Lambeth",
+  "tradeBody1": "We work regularly with roofers, bricklayers, plasterers, painters and decorators, window fitters and other trades across Lambeth. Our scaffolding is designed to provide safe, efficient access for the specific requirements of each trade.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofers and roofing contractors",
+      "body": "Full roof-level access scaffolding for re-roofing, repairs and all associated works across Lambeth."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers and pointing contractors",
+      "body": "Working platforms at the correct height for bricklayers on extensions, repointing and repair projects."
+    },
+    {
+      "id": "ti3",
+      "heading": "Plasterers and rendering contractors",
+      "body": "Stable platforms across the full elevation for renderers and plasterers working on Lambeth properties."
+    },
+    {
+      "id": "ti4",
+      "heading": "Painters and decorators",
+      "body": "Safe access at the correct working height for painters and decorators across all elevations."
+    },
+    {
+      "id": "ti5",
+      "heading": "Window fitters and glaziers",
+      "body": "Stable platforms at the correct height for window installation and glazing work."
+    },
+    {
+      "id": "ti6",
+      "heading": "Solar panel installers",
+      "body": "Safe roof-level access for solar PV installations across Lambeth."
+    }
+  ],
+  "tradeBody2": "We offer competitive rates for trade customers and can provide scaffolding at short notice for urgent projects. Contact us to discuss your requirements.",
+  "tempRoofHeading": "Temporary Roof Systems in Lambeth",
+  "tempRoofBody1": "Where a roof covering needs to be removed entirely — for a full re-roof, structural repairs or a loft conversion — a temporary roof system provides weather protection for the building and its contents during the works.",
+  "tempRoofBody2": "We provide temporary roof systems across Lambeth for domestic and commercial properties. Our temporary roofs are designed to provide a watertight cover over the full footprint of the works, with appropriate access for the roofing team.",
+  "tempRoofBody3": "Temporary roof systems are particularly useful for properties with valuable interiors, or where the works are expected to take several weeks and the risk of weather damage is significant.",
+  "chimneyHeading": "Chimney Scaffolding in Lambeth",
+  "chimneyBody1": "Lambeth's Victorian and Edwardian terraces have a high density of chimney stacks, many of which require periodic repair, repointing or rebuilding. Chimney scaffolding requires specialist knowledge to ensure safe access to the stack while protecting the roof covering and the building below.",
+  "chimneyBody2": "We provide chimney scaffolding across Lambeth for chimney repairs, repointing, flaunching, pot replacement and full chimney rebuilds. Our chimney scaffolds are designed to provide safe, stable access to the full height of the stack.",
+  "chimneyBody3": "We also provide hanging scaffolds and birdcage scaffolds for chimney work where a traditional tube-and-fitting scaffold is not practical.",
+  "hireHeading": "Scaffolding Hire in Lambeth",
+  "hireBody1": "We offer scaffolding hire across Lambeth for domestic and commercial projects. Our hire rates are competitive and include erection, inspection and dismantling.",
+  "hireBody2": "We can provide scaffolding for hire periods from a few days to several months, depending on the requirements of the project. All our scaffolding is inspected regularly throughout the hire period to ensure it remains safe and compliant.",
+  "hireBody3": "Contact us for a free, no-obligation quote for scaffolding hire in Lambeth.",
+  "emergencyHeading": "Emergency Scaffolding in Lambeth",
+  "emergencyBody1": "We provide emergency scaffolding across Lambeth for storm damage, structural failures and other urgent situations. Our team can mobilise quickly to provide temporary support or protection for a damaged building.",
+  "emergencyBody2": "Emergency scaffolding is available 24 hours a day, 7 days a week. Contact us on 07956 491594 for emergency scaffolding in Lambeth.",
+  "propertyTypesHeading": "Property Types in Lambeth",
+  "propertyTypesBody1": "Lambeth has a diverse housing stock that reflects the borough's history and development over the past 150 years.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Victorian terraces",
+      "body": "The most common property type in Lambeth, particularly in Brixton, Stockwell, Clapham and Streatham. Many have slate roofs, chimney stacks and rendered or brick facades requiring periodic maintenance."
+    },
+    {
+      "id": "pt2",
+      "heading": "Edwardian semis and terraces",
+      "body": "Found across the southern parts of the borough, including Streatham and Tulse Hill. Similar maintenance requirements to Victorian properties."
+    },
+    {
+      "id": "pt3",
+      "heading": "Inter-war housing",
+      "body": "Found in the outer parts of the borough, including parts of Streatham and Norwood. A mix of semis and terraces with tiled roofs."
+    },
+    {
+      "id": "pt4",
+      "heading": "Post-war estates",
+      "body": "Lambeth has a significant stock of post-war council housing, including tower blocks and low-rise estates. These properties require specialist scaffolding for maintenance and refurbishment."
+    },
+    {
+      "id": "pt5",
+      "heading": "Modern apartments",
+      "body": "New residential developments in Vauxhall, Brixton and Clapham have added a significant stock of modern apartments to the borough."
+    }
+  ],
+  "highwaysHeading": "Pavement and Highway Scaffolding in Lambeth",
+  "highwaysBody1": "Many properties in Lambeth are built directly on the pavement line, requiring scaffolding that extends over the public highway. We hold all necessary licences for pavement and highway scaffolding in the London Borough of Lambeth.",
+  "highwaysBody2": "Our pavement scaffolds include pedestrian protection gantries where required, ensuring safe passage for pedestrians beneath the scaffold. We work closely with the council's highways team to ensure all necessary permits are in place before work begins.",
+  "highwaysBody3": "Highway scaffolding in Lambeth requires careful planning and coordination with the council. We handle all the necessary paperwork and liaison with the council on behalf of our clients.",
+  "highwayLinkText": "Pedestrian Protection Scaffolding",
+  "highwayLinkUrl": "/pedestrian-protection-gantry-scaffolding",
+  "howItWorksHeading": "How It Works",
+  "howItWorksIntro": "Getting scaffolding erected in Lambeth is straightforward with All Scaffolding Services Kent Ltd.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Contact us",
+      "body": "Call 07956 491594 or use our contact form to describe your project and location."
+    },
+    {
+      "id": "hw2",
+      "step": "Free quote",
+      "body": "We'll provide a free, no-obligation quote based on your requirements."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection",
+      "body": "Our CISRS-certified team will erect the scaffold safely and efficiently."
+    },
+    {
+      "id": "hw4",
+      "step": "Inspection",
+      "body": "We inspect the scaffold regularly throughout the hire period."
+    },
+    {
+      "id": "hw5",
+      "step": "Dismantling",
+      "body": "When the works are complete, we'll dismantle and remove the scaffold promptly."
+    }
+  ],
+  "credentialsHeading": "Accreditations & Compliance",
+  "credentialsBody": "All Scaffolding Services Kent Ltd holds Constructionline Gold accreditation and is SSIP-accredited through Achilles. All our scaffolders hold current CISRS cards. We carry full public liability insurance and provide NASC-compliant scaffolding on every project.",
+  "credentials": [
+    {
+      "id": "cr1",
+      "heading": "Constructionline Gold",
+      "body": "Constructionline Gold — our accreditation demonstrates compliance with industry standards."
+    },
+    {
+      "id": "cr2",
+      "heading": "SSIP Accredited (Achilles)",
+      "body": "SSIP Accredited (Achilles) — our accreditation demonstrates compliance with industry standards."
+    },
+    {
+      "id": "cr3",
+      "heading": "CISRS-certified scaffolders",
+      "body": "CISRS-certified scaffolders — our accreditation demonstrates compliance with industry standards."
+    },
+    {
+      "id": "cr4",
+      "heading": "Full public liability insurance",
+      "body": "Full public liability insurance — our accreditation demonstrates compliance with industry standards."
+    },
+    {
+      "id": "cr5",
+      "heading": "NASC-compliant scaffolding",
+      "body": "NASC-compliant scaffolding — our accreditation demonstrates compliance with industry standards."
+    }
+  ],
+  "whyHeading": "Why Choose All Scaffolding Services Kent?",
+  "whyItems": [
+    {
+      "id": "w1",
+      "text": "Local knowledge — We know the streets, access conditions and council requirements across Lambeth."
+    },
+    {
+      "id": "w2",
+      "text": "Fast mobilisation — Based in Hextable, Swanley — we can mobilise quickly across South London."
+    },
+    {
+      "id": "w3",
+      "text": "Fully accredited — Constructionline Gold, SSIP, CISRS — all the accreditations that matter."
+    },
+    {
+      "id": "w4",
+      "text": "Competitive pricing — Transparent, competitive pricing with no hidden charges."
+    },
+    {
+      "id": "w5",
+      "text": "Reliable service — We turn up when we say we will and complete the job on time."
+    }
+  ],
+  "localAreasHeading": "Areas We Cover in Lambeth",
+  "localAreasIntro": "We cover the full London Borough of Lambeth, including all the following areas:",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Brixton",
+      "description": "Brixton is the commercial and cultural heart of Lambeth, with a dense stock of Victorian terraces and a busy high street. We cover Brixton for all domestic and commercial scaffolding requirements."
+    },
+    {
+      "id": "la2",
+      "name": "Stockwell",
+      "description": "Stockwell lies to the north of Brixton, with a mix of Victorian terraces and post-war housing. We cover Stockwell for domestic and commercial scaffolding."
+    },
+    {
+      "id": "la3",
+      "name": "Clapham",
+      "description": "Clapham has a large stock of Victorian and Edwardian properties, particularly around Clapham Common and Clapham Old Town. We cover Clapham for all scaffolding requirements."
+    },
+    {
+      "id": "la4",
+      "name": "Streatham",
+      "description": "Streatham is one of the larger residential areas in Lambeth, with a mix of Victorian, Edwardian and inter-war housing. We cover Streatham for domestic and commercial scaffolding."
+    },
+    {
+      "id": "la5",
+      "name": "Kennington",
+      "description": "Kennington lies to the north of the borough, adjacent to Elephant & Castle and Vauxhall. The area has a mix of Victorian terraces and modern developments."
+    },
+    {
+      "id": "la6",
+      "name": "Tulse Hill",
+      "description": "Tulse Hill has a mix of Victorian and Edwardian properties and is within our regular working area for domestic scaffolding."
+    },
+    {
+      "id": "la7",
+      "name": "West Norwood",
+      "description": "West Norwood lies on the southern boundary of Lambeth and has a mix of Victorian and Edwardian housing. We cover West Norwood for domestic scaffolding."
+    },
+    {
+      "id": "la8",
+      "name": "Vauxhall",
+      "description": "Vauxhall is a mixed commercial and residential area on the Thames, with significant new development alongside older housing stock."
+    }
+  ],
+  "localAreasBody": "If your area is not listed above, contact us — we cover the full London Borough of Lambeth and surrounding areas.",
+  "nearbyHeading": "Nearby Areas We Also Cover",
+  "nearbyLinks": [
+    {
+      "id": "n1",
+      "label": "Camberwell",
+      "href": "/scaffolding-in-camberwell"
+    },
+    {
+      "id": "n2",
+      "label": "Herne Hill",
+      "href": "/scaffolding-in-herne-hill"
+    },
+    {
+      "id": "n3",
+      "label": "Elephant & Castle",
+      "href": "/scaffolding-in-elephant-and-castle"
+    },
+    {
+      "id": "n4",
+      "label": "Southwark",
+      "href": "/scaffolding-in-southwark"
+    },
+    {
+      "id": "n5",
+      "label": "Peckham",
+      "href": "/scaffolding-in-peckham"
+    },
+    {
+      "id": "n6",
+      "label": "Bermondsey",
+      "href": "/scaffolding-in-bermondsey"
+    },
+    {
+      "id": "n7",
+      "label": "Crystal Palace",
+      "href": "/scaffolding-in-crystal-palace"
+    },
+    {
+      "id": "n8",
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london"
+    },
+    {
+      "id": "n9",
+      "label": "All scaffolding areas",
+      "href": "/scaffolding-areas"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding Services Available in Lambeth",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Roofing Scaffolding",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl5",
+      "label": "Loft Conversion Scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl6",
+      "label": "Extension Scaffolding",
+      "href": "/extension-scaffolding"
+    },
+    {
+      "id": "sl7",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "sl8",
+      "label": "Repointing Scaffolding",
+      "href": "/repointing-scaffolding"
+    },
+    {
+      "id": "sl9",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl10",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl11",
+      "label": "Solar Panel Scaffolding",
+      "href": "/solar-panel-scaffolding"
+    },
+    {
+      "id": "sl12",
+      "label": "Pedestrian Protection",
+      "href": "/pedestrian-protection-gantry-scaffolding"
+    }
+  ],
+  "ctaHeading": "Get a Free Scaffolding Quote in Lambeth",
+  "ctaBody": "Contact All Scaffolding Services Kent Ltd for a free, no-obligation scaffolding quote anywhere in the London Borough of Lambeth. Call 07956 491594 or use our contact form.",
+  "faqHeading": "Frequently Asked Questions — Scaffolding in Lambeth",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you provide scaffolding in Brixton?",
+      "a": "Yes. Brixton is one of our regular working areas in Lambeth. We provide domestic and commercial scaffolding across Brixton and the surrounding streets."
+    },
+    {
+      "id": "faq2",
+      "q": "Do you cover Stockwell and Clapham?",
+      "a": "Yes. We cover Stockwell, Clapham and the surrounding areas of Lambeth for all scaffolding requirements."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you provide pavement scaffolding in Lambeth?",
+      "a": "Yes. We hold all necessary licences for pavement and highway scaffolding in the London Borough of Lambeth and handle all permit applications on behalf of our clients."
+    },
+    {
+      "id": "faq4",
+      "q": "How quickly can you erect scaffolding in Lambeth?",
+      "a": "We can typically erect scaffolding within 2–5 working days of receiving a confirmed order, depending on the complexity of the project and current workload."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you cover Streatham and Tulse Hill?",
+      "a": "Yes. We cover the full London Borough of Lambeth including Streatham, Tulse Hill, West Norwood and all surrounding areas."
+    },
+    {
+      "id": "faq6",
+      "q": "Are you accredited for work in Lambeth?",
+      "a": "Yes. We hold Constructionline Gold accreditation and are SSIP-accredited through Achilles. All our scaffolders hold current CISRS cards."
+    },
+    {
+      "id": "faq7-lambeth",
+      "q": "What types of scaffolding work do you carry out in Lambeth?",
+      "a": "We carry out all types of scaffolding work in Lambeth, including domestic scaffolding for roof repairs, chimney repointing, loft conversions and extensions; commercial scaffolding for offices, retail units and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Lambeth has a large stock of Victorian and Edwardian terraced properties, many of which are listed or in conservation areas. We provide a free quotation for any scaffolding project in Lambeth — call us on 07956 491594."
+    },
+    {
+      "id": "faq8-lambeth",
+      "q": "Do you need a highway licence for scaffolding in Lambeth?",
+      "a": "A highway licence may be required if the scaffold extends onto the pavement. For most properties in Lambeth with a front garden, the scaffold can be erected within the property boundary. Where a licence is needed, it is obtained from the London Borough of Lambeth. We will advise at the survey stage and can apply for the licence on your behalf."
+    },
+    {
+      "id": "faq9-lambeth",
+      "q": "How quickly can you erect scaffolding in Lambeth?",
+      "a": "In most cases we can erect scaffolding in Lambeth within two to five working days of receiving your order. We are based in Hextable, Swanley, which gives us direct access to the A2 and M25. Call us on 07956 491594 to discuss your timescale."
+    },
+    {
+      "id": "faq10-lambeth",
+      "q": "How far is Lambeth from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2 and M25. Lambeth is within our regular working area, and we cover Brixton, Streatham, Clapham, Stockwell, Waterloo and the surrounding areas. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock and access conditions. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding Searches in Lambeth",
+  "geoSearchBody": [
+    "Homeowners and contractors searching for scaffolding in Lambeth typically need access for roof repairs, chimney work, loft conversions and rendering on the borough's large stock of Victorian and Edwardian terraces.",
+    "Brixton and Stockwell generate the highest volume of enquiries from within the borough, reflecting the density of Victorian housing and the active property improvement market in these areas.",
+    "Clapham and Streatham bring enquiries from a mix of Victorian terraces, Edwardian semis and inter-war properties, with a high proportion of loft conversions and rear extensions.",
+    "Kennington and Vauxhall generate enquiries from a mix of older terraces and modern apartment developments, with a higher proportion of commercial scaffolding requirements.",
+    "We cover searches for scaffolding in Lambeth, scaffolding in Brixton, scaffolding in Stockwell, scaffolding in Clapham, scaffolding in Streatham, scaffolding in Kennington and all surrounding South London areas."
+  ],
+  "renewablesHeading": "Solar and Renewables Scaffolding in Lambeth",
+  "renewablesBody1": "Solar panel installations, heat pump installations and external wall insulation are increasingly common across Lambeth as homeowners invest in energy efficiency improvements. We provide scaffolding for all renewables and energy efficiency projects across the borough."
+}

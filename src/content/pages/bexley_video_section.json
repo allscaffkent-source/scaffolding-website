@@ -1,0 +1,25 @@
+{
+  "eyebrow": "Bexleyheath — completed project",
+  "heading": "Real Bexleyheath Project — Scaffolding Alongside a Public Pavement",
+  "intro": "This is footage from an actual scaffolding project we completed in Bexleyheath. The property sits alongside a very narrow and restricted public pavement, leaving limited space between the building and the highway. The scaffold was carefully arranged to provide the access required for the building works while maintaining a practical route for pedestrians using the pavement.",
+  "caption": "Real Bexleyheath project showing a bridged pavement scaffold, designed around a very narrow and restricted public pavement so the building works could continue while maintaining pedestrian access below.",
+  "cards": [
+    {
+      "id": "card-1",
+      "heading": "Bridging a restricted pavement",
+      "body": "Where a property sits directly alongside a narrow public pavement, the scaffold cannot be erected in a way that prevents people from passing through. The arrangement has to work around the restricted space while allowing the trades to safely carry out the building works above and around the property. On this project, the scaffold incorporates a bridged arrangement over the pavement, allowing the works to continue while maintaining pedestrian access beneath."
+    },
+    {
+      "id": "card-2",
+      "heading": "Protecting the public below",
+      "body": "The scaffold is double boarded in the areas where protection is required, with polythene between the boards to help contain dust and debris and prevent material from falling through onto the pavement below. This provides a protected working arrangement while helping keep the area below safe and usable."
+    },
+    {
+      "id": "card-3",
+      "heading": "Keeping the works moving",
+      "body": "The purpose of the arrangement is not simply to provide access to the building. It allows the trades to continue working safely while the restricted pavement remains available for pedestrians. Every pavement project has different constraints, so the scaffold has to be planned around the building, the available space, the work being carried out and the requirements for safe public access."
+    }
+  ],
+  "closingPrompt": "Need scaffolding for a property alongside a pavement or public highway in Bexleyheath or the wider London Borough of Bexley?",
+  "closingLinkText": "Contact us to discuss your project."
+}

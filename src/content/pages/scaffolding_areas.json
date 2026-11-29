@@ -1,0 +1,361 @@
+{
+  "hero": {
+    "eyebrow": "Coverage Area",
+    "headline": "Our Local Scaffolding Coverage",
+    "subtext": "All Scaffolding Services Kent Ltd covers the whole of Kent and South East London. Find your area below for dedicated scaffolding services, or call us on 07956 491594 for a free quote."
+  },
+  "intro": {
+    "headline": "Scaffolding Across Kent & South East London",
+    "body": "We are one of the most established scaffolding companies in Kent and South East London, providing scaffolding solutions for domestic, commercial and industrial clients across the whole region.",
+    "bodyLinkText": "scaffolding firms in Kent",
+    "bodyLinkHref": "/scaffolding-kent",
+    "bodyPost": "Our base in Hextable gives us fast access to the full coverage area — from South East London to the Kent coast. All scaffolding erection is carried out by our own CISRS card-holding team, working to the highest standards of health and safety on every project. Our scaffolding is designed and erected in accordance with TG20:21 guidance, and we carry £10 million public liability insurance."
+  },
+  "cta": {
+    "headline": "Get a Free Scaffolding Quote",
+    "body": "Tell us about your project and we'll get back to you with a competitive, no-obligation quote.",
+    "button": "Get a Free Quote"
+  },
+  "areas": [
+    {
+      "id": "a1",
+      "name": "Dartford",
+      "description": "Scaffolding across Dartford and the surrounding DA postcode area. Domestic, commercial and industrial."
+    },
+    {
+      "id": "a2",
+      "name": "Swanley",
+      "description": "Scaffolding in Swanley and the BR8 postcode area. Domestic and trade scaffolding."
+    },
+    {
+      "id": "a2b",
+      "name": "Hextable",
+      "description": "Scaffolding in Hextable, BR8. Our base — fast response across the local area."
+    },
+    {
+      "id": "a3",
+      "name": "Gravesend",
+      "description": "Scaffolding across Gravesend and the DA11/DA12 postcode area."
+    },
+    {
+      "id": "a4",
+      "name": "Sevenoaks",
+      "description": "Scaffolding in Sevenoaks and the TN13/TN14 postcode area."
+    },
+    {
+      "id": "a4b",
+      "name": "Westerham",
+      "description": "Scaffolding in Westerham and the TN16 postcode area."
+    },
+    {
+      "id": "a5",
+      "name": "Bexley",
+      "description": "Scaffolding across the London Borough of Bexley including Bexley village and surrounding areas."
+    },
+    {
+      "id": "a5b",
+      "name": "Bexleyheath",
+      "description": "Scaffolding in Bexleyheath, DA6/DA7. Domestic and commercial."
+    },
+    {
+      "id": "a6",
+      "name": "Bromley",
+      "description": "Scaffolding across the London Borough of Bromley including Bromley town and surrounding areas."
+    },
+    {
+      "id": "a6b",
+      "name": "Petts Wood",
+      "description": "Scaffolding in Petts Wood, BR5. Domestic and trade scaffolding."
+    },
+    {
+      "id": "a7",
+      "name": "Chislehurst",
+      "description": "Scaffolding in Chislehurst, BR7. Domestic and commercial."
+    },
+    {
+      "id": "a8",
+      "name": "Sidcup",
+      "description": "Scaffolding in Sidcup, DA14/DA15. Domestic, commercial and trade."
+    },
+    {
+      "id": "a9",
+      "name": "Crayford",
+      "description": "Scaffolding in Crayford, DA1. Domestic and commercial scaffolding."
+    },
+    {
+      "id": "a10",
+      "name": "Erith",
+      "description": "Scaffolding in Erith, DA8. Domestic, commercial and industrial."
+    },
+    {
+      "id": "a11",
+      "name": "Welling",
+      "description": "Scaffolding in Welling, DA16. Domestic and trade scaffolding."
+    },
+    {
+      "id": "a12",
+      "name": "Orpington",
+      "description": "Scaffolding in Orpington, BR5/BR6. Domestic and commercial."
+    },
+    {
+      "id": "a13",
+      "name": "Maidstone",
+      "description": "Scaffolding across Maidstone and the ME14/ME15/ME16 postcode area."
+    },
+    {
+      "id": "a14",
+      "name": "Medway",
+      "description": "Scaffolding across the Medway towns including Chatham, Rochester and Gillingham."
+    },
+    {
+      "id": "a15",
+      "name": "Rochester",
+      "description": "Scaffolding in Rochester, ME1/ME2. Domestic, commercial and heritage."
+    },
+    {
+      "id": "a16",
+      "name": "Chatham",
+      "description": "Scaffolding in Chatham, ME4/ME5. Domestic, commercial and industrial."
+    },
+    {
+      "id": "a17",
+      "name": "Gillingham",
+      "description": "Scaffolding in Gillingham, ME7/ME8. Domestic and commercial."
+    },
+    {
+      "id": "a18",
+      "name": "Beckenham",
+      "description": "Scaffolding in Beckenham, BR3. Domestic and commercial."
+    },
+    {
+      "id": "a19",
+      "name": "Swanscombe",
+      "description": "Scaffolding in Swanscombe, DA10. Domestic and commercial."
+    },
+    {
+      "id": "a20",
+      "name": "Sittingbourne",
+      "description": "Scaffolding in Sittingbourne, ME9/ME10. Domestic and commercial."
+    },
+    {
+      "id": "a21",
+      "name": "Rainham",
+      "description": "Scaffolding in Rainham, ME8. Domestic and commercial."
+    },
+    {
+      "id": "a22",
+      "name": "Brockley",
+      "description": "Scaffolding in Brockley, SE4. Domestic and trade scaffolding."
+    },
+    {
+      "id": "a23",
+      "name": "Lambeth",
+      "description": "Scaffolding across the London Borough of Lambeth."
+    },
+    {
+      "id": "a24",
+      "name": "Lewisham Borough",
+      "description": "Scaffolding across the London Borough of Lewisham."
+    },
+    {
+      "id": "c0d6fd7f",
+      "name": "Strood",
+      "description": "Scaffolding in Strood, ME2. Domestic and commercial."
+    },
+    {
+      "id": "38cc9596",
+      "name": "Thamesmead",
+      "description": "Scaffolding in Thamesmead, SE28. Domestic and commercial."
+    },
+    {
+      "id": "bc72beda",
+      "name": "Faversham",
+      "description": "Scaffolding in Faversham, ME13. Domestic and commercial."
+    },
+    {
+      "id": "4e732f51",
+      "name": "Tonbridge",
+      "description": "Scaffolding in Tonbridge, TN9/TN10. Domestic and commercial."
+    },
+    {
+      "id": "3046474f",
+      "name": "Eltham",
+      "description": "Scaffolding in Eltham, SE9. Domestic and commercial."
+    },
+    {
+      "id": "a28",
+      "name": "Greenwich",
+      "description": "Scaffolding across the Royal Borough of Greenwich."
+    },
+    {
+      "id": "t1sel01",
+      "name": "Lewisham",
+      "description": "Scaffolding in Lewisham, SE13. Domestic and trade scaffolding."
+    },
+    {
+      "id": "t1sel02",
+      "name": "Woolwich",
+      "description": "Scaffolding in Woolwich, SE18. Domestic, commercial and industrial."
+    },
+    {
+      "id": "t1sel03",
+      "name": "Blackheath",
+      "description": "Scaffolding in Blackheath, SE3. Domestic and commercial."
+    },
+    {
+      "id": "t1sel04",
+      "name": "Deptford",
+      "description": "Scaffolding in Deptford, SE8. Domestic and commercial."
+    },
+    {
+      "id": "t1sel05",
+      "name": "Bermondsey",
+      "description": "Scaffolding in Bermondsey, SE1/SE16. Domestic and commercial."
+    },
+    {
+      "id": "t1sel06",
+      "name": "Southwark",
+      "description": "Scaffolding across the London Borough of Southwark."
+    },
+    {
+      "id": "t1sel07",
+      "name": "Elephant & Castle",
+      "description": "Scaffolding in Elephant & Castle, SE1/SE17. Domestic and commercial."
+    },
+    {
+      "id": "t1sel08",
+      "name": "Camberwell",
+      "description": "Scaffolding in Camberwell, SE5. Domestic and commercial."
+    },
+    {
+      "id": "t1sel09",
+      "name": "Peckham",
+      "description": "Scaffolding in Peckham, SE15. Domestic and commercial."
+    },
+    {
+      "id": "t1k01",
+      "name": "Northfleet",
+      "description": "Scaffolding in Northfleet, DA11. Domestic and commercial."
+    },
+    {
+      "id": "t1k02",
+      "name": "Ebbsfleet",
+      "description": "Scaffolding in Ebbsfleet, DA10. Domestic and commercial."
+    },
+    {
+      "id": "t1k03",
+      "name": "West Malling",
+      "description": "Scaffolding in West Malling, ME19. Domestic and commercial."
+    },
+    {
+      "id": "t2sel01",
+      "name": "New Cross",
+      "description": "Scaffolding in New Cross, SE14. Domestic and trade scaffolding."
+    },
+    {
+      "id": "t2sel02",
+      "name": "Forest Hill",
+      "description": "Scaffolding in Forest Hill, SE23. Domestic and commercial."
+    },
+    {
+      "id": "t2sel03",
+      "name": "Sydenham",
+      "description": "Scaffolding in Sydenham, SE26. Domestic and commercial."
+    },
+    {
+      "id": "t2sel04",
+      "name": "Catford",
+      "description": "Scaffolding in Catford, SE6. Domestic and commercial."
+    },
+    {
+      "id": "t2sel05",
+      "name": "Abbey Wood",
+      "description": "Scaffolding in Abbey Wood, SE2. Domestic and commercial."
+    },
+    {
+      "id": "t2sel06",
+      "name": "Plumstead",
+      "description": "Scaffolding in Plumstead, SE18. Domestic and commercial."
+    },
+    {
+      "id": "t2sel07",
+      "name": "Rotherhithe",
+      "description": "Scaffolding in Rotherhithe, SE16. Domestic and commercial."
+    },
+    {
+      "id": "t2sel08",
+      "name": "Herne Hill",
+      "description": "Scaffolding in Herne Hill, SE24. Domestic and commercial."
+    },
+    {
+      "id": "t2sel09",
+      "name": "Penge",
+      "description": "Scaffolding in Penge, SE20. Domestic and commercial."
+    },
+    {
+      "id": "t2sel10",
+      "name": "Lee",
+      "description": "Scaffolding in Lee, SE12. Domestic and commercial."
+    },
+    {
+      "id": "t2sel11",
+      "name": "Grove Park",
+      "description": "Scaffolding in Grove Park, SE12. Domestic and commercial."
+    },
+    {
+      "id": "t2sel12",
+      "name": "Crystal Palace",
+      "description": "Scaffolding in Crystal Palace, SE19. Domestic and commercial."
+    },
+    {
+      "id": "t2k01",
+      "name": "Paddock Wood",
+      "description": "Scaffolding in Paddock Wood, TN12. Domestic and commercial."
+    },
+    {
+      "id": "t2k02",
+      "name": "Snodland",
+      "description": "Scaffolding in Snodland, ME6. Domestic and commercial."
+    },
+    {
+      "id": "t2k03",
+      "name": "Longfield",
+      "description": "Scaffolding in Longfield, DA3. Domestic and commercial."
+    },
+    {
+      "id": "t2k04",
+      "name": "Kings Hill",
+      "description": "Scaffolding in Kings Hill, ME19. Domestic and commercial."
+    },
+    {
+      "id": "cl01",
+      "name": "Westminster",
+      "description": "Scaffolding in Westminster, SW1/W1. Commercial, heritage and residential."
+    },
+    {
+      "id": "cl02",
+      "name": "Kensington & Chelsea",
+      "description": "Scaffolding in Kensington and Chelsea, W8/SW3/SW7. Heritage and high-value residential."
+    },
+    {
+      "id": "cl03",
+      "name": "Camden",
+      "description": "Scaffolding in Camden, NW1/WC1. Domestic, commercial and heritage."
+    },
+    {
+      "id": "cl04",
+      "name": "Islington",
+      "description": "Scaffolding in Islington, N1/EC1. Domestic and commercial."
+    },
+    {
+      "id": "cl05",
+      "name": "Waterloo & South Bank",
+      "description": "Scaffolding in Waterloo and South Bank, SE1. Commercial and residential."
+    },
+    {
+      "id": "essex01",
+      "name": "Thurrock (Essex)",
+      "description": "Scaffolding in Thurrock and the surrounding Essex area. RM16–RM20 and SS17 postcodes. Domestic, commercial and industrial."
+    }
+  ]
+}

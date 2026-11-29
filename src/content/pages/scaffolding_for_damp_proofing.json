@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for Damp Proofing | All Scaffolding Kent",
+    "description": "Safe scaffold access for damp proofing works in Kent and South East London. Constructionline Gold accredited. Free site surveys and written quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Damp Proofing",
+    "intro": "Damp proofing works — including injection damp proof courses, tanking, and external waterproofing — often require scaffold access to the external wall face at low level or to the full height of the building. All Scaffolding Services Kent has over 34 years of scaffolding industry experience supporting damp proofing specialists and property maintenance contractors across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Damp Proofing Works Need Scaffold Access",
+    "body": "External damp proofing treatments require safe access to the wall face at the correct working height. A properly designed scaffold provides a stable working platform for injection, tanking, and waterproofing works, and protects the public and adjacent properties during the works."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Low-level access scaffold",
+      "desc": "A low-level working platform providing safe access to the base of the wall for injection damp proof course works."
+    },
+    {
+      "id": "a2",
+      "title": "Full-height scaffold",
+      "desc": "A full-height scaffold providing access to the entire external wall face for tanking or external waterproofing."
+    },
+    {
+      "id": "a3",
+      "title": "Basement access",
+      "desc": "A scaffold providing safe access to basement walls and lightwells for tanking and waterproofing works."
+    },
+    {
+      "id": "a4",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all working edges and open excavations."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting adjacent properties and the public during works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for damp proofing?",
+      "a": "Yes. We provide scaffolding for damp proofing works across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with damp proofing specialists?",
+      "a": "Yes. We regularly work alongside damp proofing contractors, providing scaffolding that meets their access requirements."
+    },
+    {
+      "id": "f3",
+      "q": "How quickly can you mobilise?",
+      "a": "We are based in Hextable, Swanley. For standard damp proofing projects we typically mobilise within 48-72 hours of quotation acceptance."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for damp proofing cost?",
+      "a": "Cost depends on the property size, access requirements, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/scaffolding-for-brickwork-repairs",
+    "/scaffolding-for-render-removal",
+    "/scaffolding-for-insulation",
+    "/domestic-scaffolding"
+  ]
+}

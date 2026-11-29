@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "TG20:21 and CDM 2015 Scaffolding Compliance | All Scaffolding",
+    "description": "TG20:21 compliance sheets, bespoke scaffold design, CDM 2015 duties, RAMS, scaffold inspections and handover requirements — a practical UK compliance guide."
+  },
+  "hero": {
+    "eyebrow": "Compliance Guide",
+    "heading": "TG20:21 and CDM 2015 Scaffolding Compliance Guide",
+    "intro": "A practical guide to scaffolding compliance in the UK — covering TG20:21 compliance sheets, bespoke scaffold design, CDM 2015 duties, RAMS, scaffold inspections, and handover requirements."
+  },
+  "tg20": {
+    "heading": "What is TG20:21?",
+    "body1": "TG20:21 is the NASC (National Access and Scaffolding Confederation) Technical Guidance document for the design of tube-and-fitting scaffolding. It was updated in 2021 and provides a comprehensive framework for the design of standard scaffolding configurations without the need for individual structural calculations.",
+    "body2": "TG20:21 allows scaffolding contractors to produce a compliance sheet — a document that confirms that a proposed scaffold configuration complies with the TG20:21 design rules — without commissioning a bespoke structural design. Compliance sheets are produced using the NASC's eGuide software.",
+    "body3": "TG20:21 covers a wide range of standard scaffolding configurations, including independent tied scaffolds, putlog scaffolds, and cantilever scaffolds. It does not cover all possible configurations — where a proposed configuration falls outside the scope of TG20:21, a bespoke structural design is required."
+  },
+  "complianceSheets": {
+    "heading": "TG20:21 compliance sheets",
+    "body1": "A TG20:21 compliance sheet is a document produced by the scaffolding contractor that confirms that the proposed scaffold configuration complies with the TG20:21 design rules. It sets out the key parameters of the scaffold — height, bay lengths, tie patterns, loading — and confirms that these parameters are within the limits set by TG20:21.",
+    "body2": "Compliance sheets are required for all scaffolds erected in accordance with TG20:21. They form part of the scaffold handover documentation and must be retained by the scaffolding contractor and made available to the client and the principal contractor on request.",
+    "body3": "Compliance sheets are produced using the NASC's eGuide software, which is available to NASC members. Non-NASC members may use alternative software that produces equivalent output, provided that the software has been validated against TG20:21."
+  },
+  "bespokeDesign": {
+    "heading": "Bespoke scaffold design",
+    "body1": "Where a proposed scaffold configuration falls outside the scope of TG20:21 — for example, because the height, loading, or geometry exceeds the limits set by TG20:21 — a bespoke structural design is required. Bespoke designs must be produced by a chartered structural engineer.",
+    "body2": "Bespoke designs are also required for temporary roof systems, suspended scaffolds, and other non-standard configurations. The design must comply with BS EN 12811 and the relevant Eurocodes.",
+    "body3": "Bespoke designs add to the cost and lead time of the scaffolding package. They are typically required for large commercial projects, complex geometries, and projects with unusual loading requirements."
+  },
+  "cdm": {
+    "heading": "CDM 2015 and scaffolding",
+    "body1": "The Construction (Design and Management) Regulations 2015 (CDM 2015) apply to all construction projects in Great Britain, including scaffolding works. CDM 2015 places duties on clients, designers, principal designers, principal contractors, and contractors.",
+    "body2": "For notifiable projects — those lasting more than 30 working days with more than 20 workers working simultaneously at any point during the construction phase, or exceeding 500 person-days — the client must notify the Health and Safety Executive (HSE) before work begins. The client must also appoint a principal designer and a principal contractor.",
+    "body3": "Scaffolding contractors are contractors under CDM 2015 and must comply with their duties as contractors. These include: planning, managing, and monitoring the scaffolding works; ensuring that workers have the necessary skills, knowledge, training, and experience; and cooperating with the principal contractor and other contractors."
+  },
+  "rams": {
+    "heading": "RAMS — Risk Assessments and Method Statements",
+    "body1": "A Risk Assessment and Method Statement (RAMS) is a document that sets out the risks associated with a particular activity and the measures that will be taken to control those risks. RAMS are required for all scaffolding works under the Work at Height Regulations 2005 and CDM 2015.",
+    "body2": "The method statement sets out the sequence of operations for erecting, altering, and dismantling the scaffold, the equipment and materials to be used, and the safety measures to be implemented. The risk assessment identifies the hazards associated with the works and the control measures to be applied.",
+    "body3": "RAMS must be produced before the works commence and must be reviewed and updated if the scope of the works changes. They must be made available to the principal contractor and other relevant parties on request."
+  },
+  "inspection": {
+    "heading": "Scaffold inspection requirements",
+    "body1": "Under the Work at Height Regulations 2005, scaffolding must be inspected by a competent person before it is first used, after any event likely to have affected its stability (such as high winds or impact), and at intervals not exceeding seven days.",
+    "body2": "The inspection must be carried out by a person with sufficient knowledge, training, and experience to identify defects and assess their significance. For most scaffolding, this means a person holding a CISRS (Construction Industry Scaffolders Record Scheme) Advanced Scaffolder card or equivalent.",
+    "body3": "The results of each inspection must be recorded in a scaffold inspection report. The report must be completed before the end of the working period in which the inspection was carried out and must be kept available for inspection for three months."
+  },
+  "handover": {
+    "heading": "Scaffold handover",
+    "body1": "When a scaffold is ready for use, it must be formally handed over to the client or principal contractor. The handover process involves the scaffolding contractor confirming that the scaffold has been erected in accordance with the design and that it is safe for use.",
+    "body2": "The handover documentation typically includes: the TG20:21 compliance sheet or bespoke design, the scaffold inspection report, the RAMS, and any other relevant documentation. The handover documentation must be retained by the client or principal contractor for the duration of the works.",
+    "body3": "A scaffold tag system is commonly used to indicate the status of the scaffold — green for safe to use, red for do not use. The tag must be updated after each inspection and whenever the status of the scaffold changes."
+  },
+  "cisrs": {
+    "heading": "CISRS — scaffolder competence",
+    "body1": "The Construction Industry Scaffolders Record Scheme (CISRS) is the industry-recognised competence scheme for scaffolders in the UK. CISRS cards are issued at three levels: Trainee Scaffolder, Scaffolder, and Advanced Scaffolder.",
+    "body2": "CISRS Advanced Scaffolders are qualified to erect, alter, and dismantle all types of scaffolding, including complex and non-standard configurations. They are also qualified to carry out scaffold inspections and to produce TG20:21 compliance sheets.",
+    "body3": "Clients and principal contractors should check that scaffolding contractors employ CISRS-carded operatives. NASC member companies are required to employ CISRS-carded operatives for all scaffolding works."
+  },
+  "cta": {
+    "heading": "Compliant scaffolding in Kent and South East London",
+    "body": "All Scaffolding Services Kent Ltd provides fully compliant scaffolding for domestic and commercial projects across Kent and South East London. Constructionline Gold and Achilles SSIP accredited. Over 34 years of scaffolding industry experience."
+  },
+  "relatedGuides": [
+    {
+      "id": "rg1",
+      "href": "/guides/scaffolding-hire-cost-uk",
+      "label": "UK Scaffolding Hire Costs"
+    },
+    {
+      "id": "rg2",
+      "href": "/guides/temporary-roof-scaffolding-guide",
+      "label": "Temporary Roof Systems"
+    },
+    {
+      "id": "rg3",
+      "href": "/guides/scaffolding-pavement-licence-uk",
+      "label": "Pavement Licences and Highway Permits"
+    }
+  ]
+}

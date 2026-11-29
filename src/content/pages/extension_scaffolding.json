@@ -1,0 +1,453 @@
+{
+  "metaTitle": "Extension Scaffolding Kent & SE London | All Scaffolding",
+  "metaDesc": "Scaffolding for house extensions across Kent and South East London. Rear, side and double-storey extensions. over 34 years of scaffolding industry.",
+  "breadcrumb": "Extension Scaffolding",
+  "h1": "Extension Scaffolding in Kent & South East London",
+  "eyebrow": "House Extension Scaffolding",
+  "tagline": "Safe, compliant access scaffolding for every type of house extension across Kent and South East London.",
+  "introHeading": "Scaffolding for house extensions",
+  "introParagraphs": [
+    "House extensions are one of the most common reasons homeowners and builders contact us for scaffolding across Kent and South East London. Whether you are building a single-storey rear extension, a two-storey side extension, a wrap-around extension or a loft conversion with a rear dormer, the right scaffolding is essential from the first day of groundwork through to the final roof tile.",
+    "All Scaffolding Services Kent Ltd has been providing extension scaffolding across the region for over 34 years. We work directly with homeowners, main contractors, bricklayers, roofers, joiners and groundworkers to ensure the scaffold is in place when it is needed and adapted as the build progresses.",
+    "Extension scaffolding is not a one-size-fits-all product. The configuration depends on the type of extension, the height of the existing building, the proximity to boundaries, the access requirements for each trade, and the programme of works. We assess each project individually and provide a scaffold that works for the whole build, not just one phase of it."
+  ],
+  "extensionTypesHeading": "Types of extension we scaffold",
+  "extensionTypes": [
+    {
+      "id": "et1",
+      "heading": "Rear single-storey extensions",
+      "body": "The most common domestic extension type. We provide a rear elevation scaffold that gives bricklayers, roofers and joiners safe working access at eaves and ridge level. The scaffold is typically erected before the existing rear wall is broken out and remains in place until the roof is watertight and external finishes are complete."
+    },
+    {
+      "id": "et2",
+      "heading": "Two-storey rear extensions",
+      "body": "Two-storey rear extensions require a taller scaffold that provides access at both ground-floor and first-floor eaves level. We configure the scaffold to allow bricklayers to work at both levels simultaneously and to give roofers safe access to the new roof structure."
+    },
+    {
+      "id": "et3",
+      "heading": "Side extensions and side returns",
+      "body": "Side extensions and side-return infill projects often involve working in confined spaces between the house and the boundary. We have extensive experience of erecting scaffolding in narrow side passages and along boundary walls, including where party wall agreements are in place."
+    },
+    {
+      "id": "et4",
+      "heading": "Wrap-around extensions",
+      "body": "Wrap-around extensions combine a rear and side extension in a single build. The scaffold needs to cover both elevations and turn the corner. We design the configuration to give continuous working access around the full perimeter of the new structure."
+    },
+    {
+      "id": "et5",
+      "heading": "Double-storey and multi-storey extensions",
+      "body": "Larger extensions on three-storey properties or where the new structure rises above the existing eaves require a scaffold designed to the full height of the build. We provide the necessary ties, bracing and loading bays for materials at each level."
+    },
+    {
+      "id": "et6",
+      "heading": "Garage conversions and over-garage extensions",
+      "body": "Converting a garage or building above an existing garage often requires scaffolding to the front or side elevation. We provide access for the structural work, roof construction and external finishes including rendering and cladding."
+    }
+  ],
+  "tradesHeading": "Trades we support on extension projects",
+  "tradesBody": "Extension projects involve multiple trades working in sequence and sometimes simultaneously. Our scaffold is designed to support all of them without requiring repeated strip and re-erect.",
+  "tradesItems": [
+    {
+      "id": "tr1",
+      "heading": "Bricklayers",
+      "body": "Bricklayers need a stable working platform at the correct height for each course. We provide wide boards and adjustable lift heights to keep the working platform within safe reach of the brickwork throughout the build."
+    },
+    {
+      "id": "tr2",
+      "heading": "Roofers",
+      "body": "Once the walls are up, roofers need access to the new roof structure. We adapt the scaffold to provide ridge-level access and eaves-level working platforms for tile laying, felt and batten, and ridge work."
+    },
+    {
+      "id": "tr3",
+      "heading": "Joiners and carpenters",
+      "body": "Joiners working on roof structure, fascia boards, soffits and window installation need safe working access at height. Our scaffold provides the platforms and handrails required for safe joinery work."
+    },
+    {
+      "id": "tr4",
+      "heading": "Renderers and plasterers",
+      "body": "External rendering on a new extension requires a clean, stable working platform close to the wall face. We provide the correct standoff and board configuration for rendering work."
+    },
+    {
+      "id": "tr5",
+      "heading": "Window and door installers",
+      "body": "New windows and doors in the extension walls often need to be installed from the outside. We provide the working platforms and loading bays needed for window and door installation at height."
+    }
+  ],
+  "domesticHeading": "Domestic extension scaffolding",
+  "domesticBody": "The majority of our extension scaffolding work is for domestic homeowners extending their homes. We understand that a house extension is a significant investment and that the scaffold needs to be erected, adapted and struck efficiently to keep the build on programme.",
+  "domesticItems": [
+    {
+      "id": "d1",
+      "text": "Rear and side extensions on semi-detached and terraced houses"
+    },
+    {
+      "id": "d2",
+      "text": "Two-storey extensions on detached properties"
+    },
+    {
+      "id": "d3",
+      "text": "Wrap-around extensions combining rear and side"
+    },
+    {
+      "id": "d4",
+      "text": "Garage conversions and over-garage builds"
+    },
+    {
+      "id": "d5",
+      "text": "Extensions with rendering, cladding or timber-frame panels"
+    },
+    {
+      "id": "d6",
+      "text": "Extensions requiring party wall access or boundary scaffolding"
+    }
+  ],
+  "commercialHeading": "Commercial and developer extension scaffolding",
+  "commercialBody": "We also provide extension scaffolding for commercial clients and small developers building extensions on commercial premises, care homes, schools and residential developments. We are experienced in working to construction programmes and providing RAMS and method statements.",
+  "commercialItems": [
+    {
+      "id": "c1",
+      "text": "Extensions to commercial premises and retail units"
+    },
+    {
+      "id": "c2",
+      "text": "Care home and residential care extensions"
+    },
+    {
+      "id": "c3",
+      "text": "School and educational building extensions"
+    },
+    {
+      "id": "c4",
+      "text": "Small residential development extensions"
+    },
+    {
+      "id": "c5",
+      "text": "Extensions requiring hoarding and pedestrian protection"
+    }
+  ],
+  "accessHeading": "Access and safety considerations",
+  "accessBody": "Extension scaffolding must comply with the Work at Height Regulations 2005 and the relevant sections of BS EN 12811. We provide a scaffold that is safe for all trades, properly tied to the existing structure, and inspected at the required intervals.",
+  "accessItems": [
+    {
+      "id": "a1",
+      "text": "Scaffold tied to the existing building at approved tie points"
+    },
+    {
+      "id": "a2",
+      "text": "Guard rails and toe boards on all working platforms"
+    },
+    {
+      "id": "a3",
+      "text": "Safe ladder access to each working level"
+    },
+    {
+      "id": "a4",
+      "text": "Loading bays for materials at the correct height"
+    },
+    {
+      "id": "a5",
+      "text": "Scaffold inspected weekly and after adverse weather"
+    },
+    {
+      "id": "a6",
+      "text": "RAMS provided for all commercial and developer projects"
+    }
+  ],
+  "pricingHeading": "Extension scaffolding costs",
+  "pricingBody": "The cost of extension scaffolding depends on the size and height of the extension, the number of elevations to be scaffolded, the duration of the hire, and any special access requirements such as boundary working or highway licences. We provide free, no-obligation quotes for all extension scaffolding projects.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Size and footprint of the extension"
+    },
+    {
+      "id": "pf2",
+      "text": "Height of the existing building and new extension"
+    },
+    {
+      "id": "pf3",
+      "text": "Number of elevations requiring scaffold"
+    },
+    {
+      "id": "pf4",
+      "text": "Duration of the hire"
+    },
+    {
+      "id": "pf5",
+      "text": "Access constraints including boundary proximity"
+    },
+    {
+      "id": "pf6",
+      "text": "Highway licence requirements"
+    }
+  ],
+  "pricingCta": "Call us on 07956 491594 or use the contact form below for a free, no-obligation quote.",
+  "areasHeading": "Extension scaffolding across Kent and South East London",
+  "areasBody": "We provide extension scaffolding across the full coverage area including Dartford, Gravesend, Maidstone, Medway, Rochester, Chatham, Gillingham, Sittingbourne, Sevenoaks, Swanley, Swanscombe, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Beckenham, Rainham and Brockley.",
+  "areaLinks": [
+    {
+      "id": "8ae52394",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "349b4d4b",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "dd0b259a",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "61880b00",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "44854e21",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "e17026c9",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "0b4c4e4e",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "fe89aa00",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "f69d1de0",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "74372664",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "a42e6a80",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "d6436e45",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "dcbc9636",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "1a9433be",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "f51c9584",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "e22f008d",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "d0c7fee9",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "f9245f70",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "7d736c50",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "6dbcf282",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "e35eb8d1",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "09ea1c4e",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Scaffolding for Loft Conversions",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "rs3",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffold for Bricklayers",
+      "href": "/scaffold-for-bricklayers"
+    },
+    {
+      "id": "rs5",
+      "label": "New Build & Developer Scaffolding",
+      "href": "/new-build-developer-scaffolding"
+    },
+    {
+      "id": "rs6",
+      "label": "Window Installation & Glazing Scaffolding",
+      "href": "/window-installation-glazing-scaffolding"
+    },
+    {
+      "id": "rs7",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "rs8",
+      "label": "Timber Frame Scaffolding",
+      "href": "/timber-frame-scaffolding"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do I need scaffolding for a single-storey rear extension?",
+      "a": "In most cases, yes. Bricklayers, roofers and joiners all need safe working access at height during a single-storey extension build. Even a relatively low extension typically requires scaffolding for the roof structure, eaves and external finishes. The Work at Height Regulations 2005 require that any work at height is carried out from a safe working platform."
+    },
+    {
+      "id": "faq2",
+      "q": "How long will the scaffold be up during an extension build?",
+      "a": "The duration depends on the size and complexity of the extension and the programme of works. A typical single-storey rear extension scaffold might be in place for four to twelve weeks. A two-storey extension will usually require the scaffold for longer. We can adapt the scaffold as the build progresses to avoid it being in the way of trades working at lower levels."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you erect the scaffold before the groundwork starts?",
+      "a": "Yes. We can erect the scaffold before the existing rear wall is broken out, which is often the safest approach as it provides protection for the existing structure and gives trades safe access from day one. We will discuss the programme with you and agree the best time for erection."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you work in confined side passages for side extensions?",
+      "a": "Yes. We have extensive experience of erecting scaffolding in narrow side passages, including where the gap between the house and the boundary is less than a metre. We use specialist equipment and techniques to provide safe working access in confined spaces."
+    },
+    {
+      "id": "faq5",
+      "q": "Can the scaffold be adapted as the build progresses?",
+      "a": "Yes. Extension builds typically require the scaffold to be adapted at different stages — for example, raising the working platform as the brickwork rises, or adding a loading bay when materials need to be lifted to roof level. We can adapt the scaffold as required without a full strip and re-erect."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you need to tie the scaffold to the existing building?",
+      "a": "Yes. Scaffolding must be tied to the existing structure at approved tie points to prevent movement. We will identify the tie points during our site visit and agree the method with you. Ties are typically made through window openings or using through-wall ties."
+    },
+    {
+      "id": "faq7",
+      "q": "Do I need a licence to erect scaffolding on the pavement or road?",
+      "a": "If the scaffold needs to be erected on the public highway — for example, if the extension is at the front of the property or if access requires the scaffold to overhang the pavement — a licence from the local highway authority is required. We can advise on whether a licence is needed and assist with the application."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you provide scaffolding for a party wall extension?",
+      "a": "Yes. Where an extension is built on or near the party wall, the scaffold may need to be erected partly on the neighbouring property. This requires the agreement of the neighbouring owner and is typically covered by the party wall agreement. We are experienced in working in these situations and can advise on the access requirements."
+    },
+    {
+      "id": "faq9",
+      "q": "Do you provide scaffolding for extensions with rendering?",
+      "a": "Yes. External rendering on a new extension requires a clean, stable working platform close to the wall face. We provide the correct standoff and board configuration for rendering work. See our dedicated rendering scaffolding page for more information."
+    },
+    {
+      "id": "faq10",
+      "q": "How much does extension scaffolding cost?",
+      "a": "The cost depends on the size and height of the extension, the number of elevations, the duration of the hire, and any special access requirements. We provide free, no-obligation quotes for all extension scaffolding projects. Call us on 07956 491594 or use the contact form to request a quote."
+    },
+    {
+      "id": "faq11",
+      "q": "Do you cover the whole of Kent and South East London for extension scaffolding?",
+      "a": "Yes. We cover the full area including Dartford, Gravesend, Maidstone, Medway, Rochester, Chatham, Gillingham, Sittingbourne, Sevenoaks, Swanley, Swanscombe, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Beckenham, Rainham and Brockley."
+    },
+    {
+      "id": "faq12",
+      "q": "Are you CISRS-trained and insured for extension scaffolding?",
+      "a": "Yes. All our scaffolders hold CISRS cards and we carry full public liability and employers liability insurance. We are Achilles-accredited and SSIP-certified. We can provide copies of our insurance certificates and accreditation documents on request."
+    },
+    {
+      "id": "faq13",
+      "q": "Can you provide a method statement and risk assessment for an extension scaffold?",
+      "a": "Yes. We provide RAMS (risk assessment and method statement) for all commercial and developer projects. For domestic projects, we can provide RAMS on request. Our RAMS are reviewed and updated for each project."
+    },
+    {
+      "id": "faq14",
+      "q": "What is the difference between extension scaffolding and loft conversion scaffolding?",
+      "a": "Extension scaffolding typically covers the rear and/or side elevations of the property at ground and first-floor level. Loft conversion scaffolding is usually erected at roof level to give access to the roof structure, dormer construction and roof covering. Many projects require both — for example, a rear extension with a dormer above. We can provide a combined scaffold that covers both."
+    }
+  ]
+}

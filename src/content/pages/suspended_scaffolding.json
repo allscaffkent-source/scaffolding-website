@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Suspended Scaffolding Kent & SE London | All Scaffolding",
+    "description": "Suspended scaffolding and cradle access systems for high-rise facades in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Suspended Scaffolding — Kent & South East London",
+    "intro": "When conventional scaffolding cannot reach or is impractical, suspended access systems provide a safe, efficient solution for high-rise facades, bridge soffits, and complex overhead work. All Scaffolding Services Kent has over 34 years of scaffolding industry experience designing and installing suspended access for commercial and residential clients across Kent and South East London."
+  },
+  "whatIsIt": {
+    "heading": "What Is Suspended Scaffolding?",
+    "body": "Suspended scaffolding — sometimes called cradle scaffolding or suspended access equipment — is a working platform hung from above rather than built up from the ground. It is used where ground-based scaffold would be impractical, excessively costly, or where the structure prevents a conventional approach. Systems range from simple rope-suspended platforms to motorised cradles and monorail systems for tall buildings."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "High-rise facade maintenance",
+      "desc": "Cleaning, painting, repointing, and cladding replacement on buildings where ground-based scaffold is uneconomical."
+    },
+    {
+      "id": "a2",
+      "title": "Bridge and viaduct soffits",
+      "desc": "Inspection and repair access to the underside of bridges, where working from below is the only option."
+    },
+    {
+      "id": "a3",
+      "title": "Atrium and internal voids",
+      "desc": "Access to the interior of large atria, shopping centres, and industrial buildings with high internal voids."
+    },
+    {
+      "id": "a4",
+      "title": "Roof edge and parapet work",
+      "desc": "Maintenance of roof edges, parapets, and gutters on flat-roofed commercial buildings."
+    },
+    {
+      "id": "a5",
+      "title": "Temporary works over live areas",
+      "desc": "Working over live roads, railways, or occupied spaces where ground-based scaffold would cause unacceptable disruption."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What is the difference between suspended scaffolding and a MEWP?",
+      "a": "A MEWP (Mobile Elevated Work Platform) is a self-propelled machine that lifts workers. Suspended scaffolding is a platform hung from the structure above. Suspended systems are preferred for prolonged facade work, where a MEWP would need to be repositioned constantly or cannot reach the required height."
+    },
+    {
+      "id": "f2",
+      "q": "Is suspended scaffolding safe?",
+      "a": "Yes, when designed, installed, and operated by competent persons in accordance with NASC guidance and LOLER 1998. All suspended access equipment we install is inspected before use and at regular intervals throughout the hire period."
+    },
+    {
+      "id": "f3",
+      "q": "Do I need planning permission for suspended scaffolding?",
+      "a": "You may need a licence from the highway authority if the suspension points or any part of the system overhangs a public highway. We handle all licence applications as part of our service."
+    },
+    {
+      "id": "f4",
+      "q": "Can suspended scaffolding be used on residential properties?",
+      "a": "It can, but it is rarely the most cost-effective solution for standard domestic work. We will always recommend the most appropriate access system for your project and budget."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote for suspended scaffolding?",
+      "a": "Call us on 01322 800333 or use the contact form below. We will arrange a site visit to assess the structure and advise on the most suitable access solution."
+    }
+  ]
+}

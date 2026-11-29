@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Hotels Kent | All Scaffolding",
+    "description": "Scaffold for hotel exterior maintenance and refurbishment in Kent and South East London. Minimal disruption approach. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Hotels & Hospitality Buildings",
+    "intro": "Hotel exterior maintenance and refurbishment requires a contractor who understands the importance of minimising disruption to guests and operations. All Scaffolding provides scaffold for hotel owners, property managers, and refurbishment contractors across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why choose All Scaffolding for hotel projects?",
+    "body": "Working on a hotel requires careful planning to minimise disruption to guests and the hotel's reputation. We work closely with hotel management to schedule erection and dismantling at times that minimise impact on guests, and we design scaffold to maintain access to entrances and car parks wherever possible. Our scaffold is always neat, well-maintained, and branded to present a professional appearance to guests and passers-by."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Facade refurbishment scaffold",
+      "desc": "Scaffold for hotel facade refurbishment, render, and cladding replacement."
+    },
+    {
+      "id": "a2",
+      "title": "Roof maintenance scaffold",
+      "desc": "Scaffold for hotel roof maintenance, replacement, and repair."
+    },
+    {
+      "id": "a3",
+      "title": "Window replacement scaffold",
+      "desc": "Scaffold for hotel window replacement programmes."
+    },
+    {
+      "id": "a4",
+      "title": "Balcony scaffold",
+      "desc": "Scaffold for hotel balcony repair, waterproofing, and refurbishment."
+    },
+    {
+      "id": "a5",
+      "title": "Entrance protection scaffold",
+      "desc": "Scaffold designed to maintain access to hotel entrances and car parks during works."
+    },
+    {
+      "id": "a6",
+      "title": "Pavement licence scaffold",
+      "desc": "Highway-licensed scaffold for hotel works on properties with no front garden."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you minimise disruption to hotel guests?",
+      "a": "Yes. We work closely with hotel management to schedule erection and dismantling at times that minimise impact on guests, and we design scaffold to maintain access to entrances wherever possible."
+    },
+    {
+      "id": "f2",
+      "q": "Can you maintain access to the hotel entrance during works?",
+      "a": "Yes. We design our scaffold to maintain access to hotel entrances and car parks wherever possible, and we can provide covered walkways for guests."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with hotel property managers?",
+      "a": "Yes. We work with hotel owners, property managers, and refurbishment contractors on exterior maintenance and refurbishment programmes across Kent and South East London."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover Kent and South East London?",
+      "a": "Yes. We cover the whole of Kent and South East London, including Dartford, Gravesend, Bromley, Bexley, Lewisham, and all surrounding areas."
+    }
+  ]
+}

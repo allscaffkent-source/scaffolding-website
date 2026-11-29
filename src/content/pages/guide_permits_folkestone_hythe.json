@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Scaffolding Permits — Folkestone & Hythe Council | All Scaffolding",
+    "description": "How to get a scaffolding highway licence in the Folkestone & Hythe District Council area. Timescales, fees, and what your scaffolding contractor needs to know."
+  },
+  "hero": {
+    "eyebrow": "Council Permit Guide",
+    "heading": "Scaffolding Permits — Folkestone & Hythe District Council",
+    "intro": "If your scaffolding will occupy any part of the public highway in the Folkestone & Hythe District Council area — covering Folkestone, Hythe, New Romney, Lydd, and the Romney Marsh — you will need a licence from Kent County Council Highways. This guide explains the process and what your scaffolding contractor needs to arrange."
+  },
+  "authoritySection": {
+    "heading": "Who Issues the Licence?",
+    "body": "Folkestone & Hythe is a district within Kent. Highway licensing for scaffolding on the public highway is the responsibility of Kent County Council (KCC) Highways. Your scaffolding contractor applies to KCC Highways for the appropriate licence. Folkestone & Hythe District Council may also need to be consulted if the scaffold affects a conservation area — Folkestone Old Town and the Leas are designated conservation areas, and Hythe town centre has significant historic character. We have experience working across the Folkestone & Hythe area."
+  },
+  "timescales": [
+    {
+      "id": "t1",
+      "label": "Standard application",
+      "value": "10–15 working days"
+    },
+    {
+      "id": "t2",
+      "label": "Urgent application",
+      "value": "5 working days (additional fee applies)"
+    },
+    {
+      "id": "t3",
+      "label": "Licence duration",
+      "value": "Up to 3 months (renewable)"
+    },
+    {
+      "id": "t4",
+      "label": "Typical licence fee",
+      "value": "£100–£300 depending on duration and obstruction"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you cover Folkestone and Hythe?",
+      "a": "Yes — we cover the whole of the Folkestone & Hythe District, including Folkestone, Hythe, New Romney, Lydd, Sandgate, and the Romney Marsh. Call us on 01322 800333 for a free quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Who applies for the licence?",
+      "a": "Your scaffolding contractor applies for the licence on your behalf. We handle all licence applications as part of our service and include the licence fee in our quotation."
+    },
+    {
+      "id": "f3",
+      "q": "How long does the application take?",
+      "a": "KCC Highways typically processes standard applications within 10–15 working days. We recommend applying as early as possible to avoid delays to your project."
+    },
+    {
+      "id": "f4",
+      "q": "Is Folkestone Old Town a conservation area?",
+      "a": "Yes — Folkestone Old Town and the Leas are designated conservation areas. If your property is in a conservation area, there may be additional requirements regarding the appearance of the scaffold. We can advise on the specific requirements for your location."
+    },
+    {
+      "id": "f5",
+      "q": "What about the Cinque Ports area?",
+      "a": "Hythe is one of the original Cinque Ports and has significant historic character. We have experience working on historic properties in the area and can advise on the appropriate scaffold design and fixing methods."
+    }
+  ]
+}

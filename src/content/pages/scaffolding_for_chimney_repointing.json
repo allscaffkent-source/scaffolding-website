@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Chimney Repointing Kent | All Scaffolding",
+    "description": "Safe scaffold access for chimney repointing, flaunching, and lead flashing work in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Chimney Repointing",
+    "intro": "Chimney repointing, flaunching repair, and lead flashing replacement require safe access to the top of the chimney stack — often 8–12 metres above ground level. All Scaffolding provides purpose-built chimney scaffold for bricklayers, roofers, and homeowners across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why is scaffold needed for chimney repointing?",
+    "body": "Chimney stacks are among the most exposed and difficult-to-access parts of a building. Working at the top of a chimney from a ladder is extremely dangerous — the operative has no stable platform, no edge protection, and no means of carrying materials safely. A properly erected chimney scaffold provides a safe working platform around the chimney stack, allowing bricklayers to repoint, reflaunch, and replace lead flashing safely and to a high standard."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Chimney scaffold",
+      "desc": "Purpose-built scaffold around the chimney stack providing a safe working platform at chimney level."
+    },
+    {
+      "id": "a2",
+      "title": "Roof slope access scaffold",
+      "desc": "Scaffold on the roof slope providing access to the chimney from below."
+    },
+    {
+      "id": "a3",
+      "title": "Hanging scaffold",
+      "desc": "Hanging scaffold from the chimney stack for stacks that cannot be accessed from the roof slope."
+    },
+    {
+      "id": "a4",
+      "title": "Stack demolition scaffold",
+      "desc": "Scaffold for chimney stack demolition and removal, including debris containment."
+    },
+    {
+      "id": "a5",
+      "title": "Flaunching scaffold",
+      "desc": "Scaffold for flaunching repair and replacement at the base of chimney pots."
+    },
+    {
+      "id": "a6",
+      "title": "Pavement licence scaffold",
+      "desc": "Highway-licensed scaffold for chimney works on properties with no front garden."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for chimney repointing?",
+      "a": "Yes. Working at the top of a chimney from a ladder is extremely dangerous. A chimney scaffold provides a safe working platform and allows bricklayers to work to a high standard."
+    },
+    {
+      "id": "f2",
+      "q": "How long does chimney scaffold stay up?",
+      "a": "Typically 1–3 days for a standard chimney repointing job. We can erect and dismantle quickly to minimise disruption."
+    },
+    {
+      "id": "f3",
+      "q": "Can you scaffold a chimney on a hip-ended roof?",
+      "a": "Yes. We regularly build chimney scaffold on hip-ended roofs, providing access to the chimney stack from the roof slope."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover Kent and South East London?",
+      "a": "Yes. We cover the whole of Kent and South East London, including Dartford, Gravesend, Bromley, Bexley, Lewisham, and all surrounding areas."
+    }
+  ]
+}

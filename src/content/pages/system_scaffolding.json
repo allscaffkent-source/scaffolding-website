@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "System Scaffolding Kent & SE London | All Scaffolding",
+    "description": "Fast, efficient system scaffolding (Cuplok/Layher-style) for regular structures in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "System Scaffolding — Kent & South East London",
+    "intro": "System scaffolding uses proprietary components with engineered node points to create strong, regular structures quickly and efficiently. It is the preferred choice for new-build developments, refurbishment programmes, and any project where speed of erection and high load capacity are priorities. All Scaffolding Services Kent has over 34 years of scaffolding industry experience selecting and erecting the right scaffolding system for every project."
+  },
+  "whatIsIt": {
+    "heading": "What Is System Scaffolding?",
+    "body": "System scaffolding — sometimes called modular or frame scaffolding — uses proprietary standards, ledgers, and transoms that connect at engineered node points (rosettes, cups, or wedge heads depending on the system). The fixed geometry makes erection faster and more consistent than tube-and-fitting, and the engineered connections provide high load capacity. Common systems include Cuplok, Layher Allround, and Kwikstage. We select the most appropriate system for each project based on load requirements, site conditions, and programme."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "New-build residential developments",
+      "desc": "Fast, repetitive erection across multiple plots on housing developments where programme speed is critical."
+    },
+    {
+      "id": "a2",
+      "title": "Commercial refurbishment",
+      "desc": "Office blocks, retail units, and commercial buildings with regular facades where system scaffold can be erected and struck quickly."
+    },
+    {
+      "id": "a3",
+      "title": "Industrial maintenance",
+      "desc": "Planned maintenance shutdowns where scaffold must be erected and struck within a tight programme window."
+    },
+    {
+      "id": "a4",
+      "title": "Shoring and propping",
+      "desc": "Temporary support for structures during demolition, alteration, or underpinning works."
+    },
+    {
+      "id": "a5",
+      "title": "Event and temporary structures",
+      "desc": "Grandstands, stages, and temporary viewing platforms where engineered load capacity is essential."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What system scaffolding do you use?",
+      "a": "We use Cuplok and compatible systems as our primary system scaffold. For specialist applications we can source Layher Allround or Kwikstage components. We will always specify the most appropriate system for your project."
+    },
+    {
+      "id": "f2",
+      "q": "Is system scaffolding suitable for domestic properties?",
+      "a": "Yes, for straightforward domestic work — terraced houses, semi-detached properties, and regular extensions — system scaffold is often the fastest and most cost-effective option."
+    },
+    {
+      "id": "f3",
+      "q": "Can system scaffolding be used on irregular structures?",
+      "a": "System scaffold works best on regular, rectangular structures. For buildings with unusual angles, curved facades, or complex geometry, tube-and-fitting is usually more appropriate."
+    },
+    {
+      "id": "f4",
+      "q": "How does system scaffolding compare to tube-and-fitting on cost?",
+      "a": "System scaffold is generally faster to erect and strike, which reduces labour costs. For regular structures it is usually the more cost-effective option. For complex structures, tube-and-fitting may be more economical overall despite the higher erection time."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below. We will assess your project and recommend the most suitable scaffolding system."
+    }
+  ]
+}

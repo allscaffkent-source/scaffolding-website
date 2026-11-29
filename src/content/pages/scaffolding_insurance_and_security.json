@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Scaffold Security & Insurance | All Scaffolding Kent",
+    "description": "Scaffold security systems, alarm monitoring, anti-climb measures and insurance guidance for scaffolded properties across Kent and South East London. Protect your scaffold from theft and vandalism."
+  },
+  "hero": {
+    "eyebrow": "Scaffold Security & Insurance",
+    "headline": "Scaffold Security & Insurance Guidance",
+    "subheadline": "Anti-climb measures, scaffold alarm systems and practical insurance guidance for scaffolded properties across Kent and South East London. Protect your scaffold from theft, vandalism and unauthorised access."
+  },
+  "service": {
+    "name": "Scaffold Security & Insurance",
+    "description": "Anti-climb measures, scaffold alarm systems and insurance guidance to protect scaffolded properties from theft, vandalism and unauthorised access."
+  },
+  "breadcrumb_label": "Scaffold Security & Insurance",
+  "why_items": [
+    "Anti-climb paint and ladder removal protocols",
+    "Scaffold alarm system installation",
+    "Scaffold lighting for evening works",
+    "Insurance documentation for homeowner notification",
+    "Scafftag 7-day inspection records",
+    "100% CISRS-certified operatives",
+    "£10 million Public Liability Insurance",
+    "Over 34 years of scaffolding industry experience"
+  ],
+  "sectors": [
+    "Residential scaffolding security",
+    "Commercial scaffold security",
+    "Unoccupied property scaffold",
+    "Urban high-risk locations",
+    "Long-term hire security",
+    "Insurance claim scaffold works"
+  ],
+  "related": [
+    {
+      "label": "Scaffolding for Insurance Works",
+      "url": "/scaffolding-for-insurance-works"
+    },
+    {
+      "label": "Scaffolding for Facilities Management",
+      "url": "/scaffolding-for-facilities-management"
+    },
+    {
+      "label": "Project Centre",
+      "url": "/project-centre"
+    },
+    {
+      "label": "Scaffolding Hire Kent",
+      "url": "/scaffolding-hire-kent"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "q": "Is my home insurance affected while scaffold is erected?",
+        "a": "Some home insurance policies require you to notify your insurer when scaffold is erected on your property. We recommend checking your policy and notifying your insurer before works begin. We can provide our insurance documentation to support your notification."
+      },
+      {
+        "q": "What anti-climb measures do you provide?",
+        "a": "We install anti-climb paint on lower scaffold standards, remove the bottom lift of ladder access when not in use, and can install scaffold alarm systems on request. These measures deter opportunistic access."
+      },
+      {
+        "q": "Can you install a scaffold alarm?",
+        "a": "Yes. We can install a scaffold alarm system that triggers if the scaffold is accessed outside working hours. This is particularly recommended for scaffolds in urban areas or on unoccupied properties."
+      },
+      {
+        "q": "What happens if scaffold is stolen or damaged?",
+        "a": "Our scaffold is covered by our own insurance while it is erected on your property. If you believe scaffold has been tampered with, contact us immediately and do not use the scaffold until it has been inspected by a CISRS-certified operative."
+      },
+      {
+        "q": "Do you provide scaffold lighting?",
+        "a": "Yes. We can install scaffold lighting for sites where works continue into the evening or where the scaffold creates a hazard to pedestrians or vehicles."
+      }
+    ]
+  }
+}

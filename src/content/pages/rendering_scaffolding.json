@@ -1,0 +1,204 @@
+{
+  "areaLinks": [
+    {
+      "label": "Dartford",
+      "href": "/scaffolding-dartford",
+      "id": "igwNcWlK3lmaPVA38PizC"
+    },
+    {
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend",
+      "id": "DmOtB35LklPZcmHNBwTo7"
+    },
+    {
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley",
+      "id": "G5hI0qlQqjBpEnSVqzBog"
+    },
+    {
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks",
+      "id": "GKBsF_e5ExH5_AZclcyWX"
+    },
+    {
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone",
+      "id": "1n6DhllY30WQ7zsKNYfPM"
+    },
+    {
+      "label": "Medway",
+      "href": "/scaffolding-in-medway",
+      "id": "z2q19VmGHYvbXKeDasDsd"
+    },
+    {
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley",
+      "id": "HMEKtlFSYmSe97l7w18-c"
+    },
+    {
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley",
+      "id": "a4EM28X5rQJ8W5Fv9Z1H9"
+    },
+    {
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup",
+      "id": "SA2V0UZUiWDy2xKjjf05P"
+    },
+    {
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington",
+      "id": "QzaasOcjoXa9LfkNYNX6B"
+    },
+    {
+      "label": "Welling",
+      "href": "/scaffolding-in-welling",
+      "id": "7LaKHh6n1EtFEXFf2Tw_F"
+    },
+    {
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford",
+      "id": "lTuT5goraX7Revd8p25Kn"
+    },
+    {
+      "label": "Erith",
+      "href": "/scaffolding-in-erith",
+      "id": "jKduUJX3AdRZAFxJkIbsA"
+    },
+    {
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst",
+      "id": "XgkTxcsnppszuy3UjdXXp"
+    },
+    {
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london",
+      "id": "53K94L2iO8m8cVzuQkLMH"
+    },
+    {
+      "label": "Kent",
+      "href": "/scaffolding-kent",
+      "id": "gxO48ZqthLpRy4Ma30oWC"
+    },
+    {
+      "id": "22251289",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "9ebd6814",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "0ab09cdb",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "cabf6afb",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "6ab32a63",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "6b7d5cae",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "555b32c2",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "6d97c4b9",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers",
+      "desc": "Roofers and renderers often work on the same project \u2014 re-roofing and re-rendering together",
+      "id": "tOPB3ioY0QOqhVrGJKHx0"
+    },
+    {
+      "label": "Scaffolding for Bricklayers",
+      "href": "/scaffold-for-bricklayers",
+      "desc": "Brickwork and blockwork on extensions and new builds that also require rendering",
+      "id": "zNsZOMzI-WyyMUk-OhYHz"
+    },
+    {
+      "label": "Scaffolding for Loft Conversions",
+      "href": "/scaffolding-for-loft-conversions",
+      "desc": "Dormer cheeks and gable ends that need rendering after the conversion",
+      "id": "8k8S2kgoRwCzZMb8eObpL"
+    },
+    {
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "desc": "Chimney stacks are a common rendering job \u2014 lime render, sand and cement and silicone render on stacks",
+      "id": "KdSja8R6XP2y_EiO34vnL"
+    },
+    {
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding",
+      "desc": "General domestic scaffolding for homeowners across Kent and South East London",
+      "id": "2gt7e59XKbCwERDM8fX_-"
+    },
+    {
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "EWI and render systems on commercial and residential blocks",
+      "id": "dXGBoHfdAPRCehOwDeOYR"
+    },
+    {
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "Edge protection for flat-roof extensions and parapets where rendering work is also required",
+      "id": "v0jCyHzE3qraanFAVh_Gx"
+    },
+    {
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Scaffold erected and left for your own rendering contractor to work from",
+      "id": "6_j0tyQGPK7FzZ-AIj_-L"
+    }
+  ]
+}

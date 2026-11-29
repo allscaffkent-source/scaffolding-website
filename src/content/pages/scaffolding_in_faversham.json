@@ -1,0 +1,538 @@
+{
+  "metaTitle": "Scaffolding in Faversham, Kent | All Scaffolding Services",
+  "metaDesc": "Scaffolding contractors in Faversham, ME13. Domestic, commercial and heritage scaffolding across Faversham and surrounding villages. Call 07956 491594.",
+  "h1": "Scaffolding in Faversham",
+  "eyebrow": "Scaffolding Contractors — Faversham, ME13",
+  "breadcrumb": "Scaffolding in Faversham",
+  "tagline": "Professional scaffolding services across Faversham and the surrounding north Kent villages. Domestic, commercial and heritage work covered.",
+  "coreAreaHeading": "Scaffolding contractors in Faversham",
+  "coreAreaBody1": "Faversham is a historic market town in north Kent, covering the ME13 postcode. The town has a well-preserved medieval and Tudor town centre with a significant number of listed buildings and heritage properties, alongside Victorian and Edwardian residential streets and more modern housing on the outskirts. All Scaffolding Services Kent Ltd provides scaffolding across Faversham and the surrounding villages for domestic homeowners, commercial clients, heritage contractors and trade contractors.",
+  "coreAreaBody2": "Faversham is surrounded by a number of villages including Ospringe, Boughton under Blean, Selling, Hernhill, Throwley, Sheldwich and Newnham. We cover the full ME13 postcode area and the surrounding villages. The town is also close to Sittingbourne to the west and Canterbury to the east.",
+  "coreAreaBody3": "Our base in Hextable gives us access to Faversham via the M2 and A2, and we regularly work across north Kent including Sittingbourne, Maidstone and the Medway towns.",
+  "domesticHeading": "Domestic scaffolding in Faversham",
+  "domesticBody1": "Faversham has a diverse mix of domestic properties including medieval and Tudor buildings in the town centre, Victorian and Edwardian terraces and semis in the residential streets, and a range of rural properties in the surrounding villages. We provide scaffolding for all of these property types.",
+  "domesticBody2": "We work directly with homeowners across Faversham and the surrounding villages and can provide scaffolding for all types of domestic work.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roofing and chimney scaffolding",
+      "body": "Faversham has a high proportion of older properties with chimney stacks and pitched roofs. We provide chimney scaffolding and roof-level access for roofers and chimney specialists across ME13."
+    },
+    {
+      "id": "ds2",
+      "heading": "Heritage and listed building scaffolding",
+      "body": "Faversham has a significant number of listed buildings and heritage properties. We are experienced in providing scaffolding for heritage and restoration work, working with conservation specialists and heritage contractors."
+    },
+    {
+      "id": "ds3",
+      "heading": "Loft conversion and extension scaffolding",
+      "body": "We provide scaffolding for loft conversions and extensions across Faversham and the surrounding villages."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Faversham",
+  "roofingBody1": "Roofing work is one of the most common reasons for scaffolding in Faversham. The older properties in the town centre and surrounding villages have pitched roofs and chimney stacks requiring periodic maintenance.",
+  "roofingBody2": "We work with roofing contractors across north Kent and can provide scaffolding at short notice for urgent roofing repairs.",
+  "roofingBody3": "For chimney work, we provide a chimney scaffold that gives access to all four faces of the stack.",
+  "loftExtensionHeading": "Loft conversion and extension scaffolding in Faversham",
+  "loftExtensionBody1": "Loft conversions and house extensions are popular across Faversham and the surrounding villages. We provide scaffolding for all types of loft conversion and extension.",
+  "loftExtensionBody2": "We work with homeowners, main contractors and individual trades across ME13.",
+  "loftExtensionBody3": "We can adapt the scaffold as the build progresses.",
+  "commercialHeading": "Commercial scaffolding in Faversham",
+  "commercialBody1": "Faversham has commercial premises in the town centre and on the industrial estates on the outskirts. We provide scaffolding for commercial clients across ME13.",
+  "commercialBody2": "We are experienced in working on occupied commercial premises and can provide RAMS for all commercial projects.",
+  "commercialBody3": "For heritage commercial properties in the town centre, we work with conservation specialists to ensure the scaffold does not damage the existing fabric.",
+  "tradeHeading": "Trade scaffolding in Faversham",
+  "tradeBody1": "We work with trade contractors across Faversham and north Kent, providing scaffolding for roofers, bricklayers, renderers, heritage contractors and specialist contractors.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofers",
+      "body": "We provide scaffolding for roofing contractors across ME13, including roof-level access and chimney scaffolding."
+    },
+    {
+      "id": "ti2",
+      "heading": "Heritage and restoration contractors",
+      "body": "We work with heritage contractors on listed buildings and conservation areas across Faversham, providing scaffolding that meets the requirements of the conservation officer."
+    },
+    {
+      "id": "ti3",
+      "heading": "Bricklayers and pointing contractors",
+      "body": "We provide scaffolding for bricklayers and pointing contractors carrying out repointing and brick repairs on the older properties in Faversham."
+    }
+  ],
+  "tradeBody2": "Contact us to discuss your scaffolding requirements in Faversham.",
+  "tempRoofHeading": "Temporary roof systems in Faversham",
+  "tempRoofBody1": "We provide temporary roof systems across Faversham and north Kent for properties requiring a weathertight cover during roof replacement or repair.",
+  "tempRoofBody2": "For heritage properties, a temporary roof system can protect the building fabric during major roof works.",
+  "tempRoofBody3": "Contact us to discuss your temporary roof requirements.",
+  "chimneyHeading": "Chimney scaffolding in Faversham",
+  "chimneyBody1": "Chimney scaffolding is one of our most common jobs in Faversham. The older properties in the town centre and surrounding villages have chimney stacks requiring periodic repointing, flaunching and lead flashing repairs.",
+  "chimneyBody2": "We provide a chimney scaffold that gives access to all four faces of the stack.",
+  "chimneyBody3": "Contact us to discuss your chimney scaffolding requirements.",
+  "hireHeading": "Scaffolding hire in Faversham",
+  "hireBody1": "We provide scaffolding hire across Faversham and north Kent for homeowners and contractors.",
+  "hireBody2": "",
+  "hireBody3": "Contact us to discuss your scaffolding hire requirements.",
+  "emergencyHeading": "Emergency scaffolding in Faversham",
+  "emergencyBody1": "We provide emergency scaffolding across Faversham and north Kent for urgent situations.",
+  "emergencyBody2": "Call us on 07956 491594 for urgent scaffolding requirements.",
+  "propertyTypesHeading": "Property types we scaffold in Faversham",
+  "propertyTypesBody1": "Faversham has a rich and varied mix of property types.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Medieval and Tudor buildings",
+      "body": "The town centre has a significant number of medieval and Tudor buildings, many of which are listed. We are experienced in providing scaffolding for these properties."
+    },
+    {
+      "id": "pt2",
+      "heading": "Victorian and Edwardian terraces and semis",
+      "body": "The residential streets around the town centre have Victorian and Edwardian terraced and semi-detached houses."
+    },
+    {
+      "id": "pt3",
+      "heading": "Rural properties and farmhouses",
+      "body": "The surrounding villages have a mix of older cottages, farmhouses and rural properties."
+    },
+    {
+      "id": "pt4",
+      "heading": "Modern housing",
+      "body": "There is modern housing on the outskirts of Faversham and in the surrounding villages."
+    },
+    {
+      "id": "pt5",
+      "heading": "Commercial and industrial premises",
+      "body": "Faversham has commercial premises in the town centre and industrial estates on the outskirts."
+    }
+  ],
+  "highwaysHeading": "Highway licences and pavement scaffolding in Faversham",
+  "highwaysBody1": "For scaffolding on the public pavement or highway in Faversham, a licence from Swale Borough Council is required.",
+  "highwaysBody2": "",
+  "highwaysBody3": "For scaffolding in the conservation area, additional conditions may apply.",
+  "highwayLinkText": "Swale Borough Council highways",
+  "highwayLinkUrl": "https://www.swale.gov.uk",
+  "howItWorksHeading": "How we work in Faversham",
+  "howItWorksIntro": "Our process for Faversham scaffolding projects is straightforward.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "1. Contact us",
+      "body": "Call us on 07956 491594 or use the contact form."
+    },
+    {
+      "id": "hw2",
+      "step": "2. Quote",
+      "body": "We provide a free, no-obligation quote for your scaffolding project."
+    },
+    {
+      "id": "hw3",
+      "step": "3. Erection",
+      "body": "We erect the scaffold at the agreed time."
+    },
+    {
+      "id": "hw4",
+      "step": "4. Inspection",
+      "body": "We inspect the scaffold weekly and after adverse weather."
+    },
+    {
+      "id": "hw5",
+      "step": "5. Strike",
+      "body": "We strike the scaffold when your work is complete."
+    }
+  ],
+  "credentialsHeading": "Why choose All Scaffolding Services Kent Ltd in Faversham",
+  "credentialsBody": "We have been providing scaffolding across north Kent including Faversham for over 34 years.",
+  "credentials": [
+    {
+      "id": "cr1",
+      "heading": "Over 34 years of scaffolding industry experience",
+      "body": "We have been scaffolding across Kent and South East London since 1992."
+    },
+    {
+      "id": "cr2",
+      "heading": "CISRS-trained scaffolders",
+      "body": "All our scaffolders hold CISRS cards."
+    },
+    {
+      "id": "cr3",
+      "heading": "Achilles-accredited",
+      "body": "We are Achilles Network Silver accredited and SSIP-certified."
+    },
+    {
+      "id": "cr4",
+      "heading": "Heritage experience",
+      "body": "We are experienced in scaffolding listed buildings and heritage properties."
+    }
+  ],
+  "whyHeading": "Why customers in Faversham choose us",
+  "whyItems": [
+    {
+      "id": "wi1",
+      "text": "Local knowledge of Faversham and north Kent"
+    },
+    {
+      "id": "wi2",
+      "text": "Over 34 years of scaffolding industry experience"
+    },
+    {
+      "id": "wi3",
+      "text": "Experience with listed buildings and heritage properties"
+    },
+    {
+      "id": "wi4",
+      "text": "CISRS-trained scaffolders and Achilles-accredited"
+    },
+    {
+      "id": "wi5",
+      "text": "Free, no-obligation quotes"
+    },
+    {
+      "id": "wi6",
+      "text": "Fully insured with public liability cover"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Faversham",
+  "localAreasIntro": "We cover the full ME13 postcode area and the surrounding villages.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Faversham town centre",
+      "body": "The historic town centre with its medieval and Tudor buildings, conservation area and listed properties."
+    },
+    {
+      "id": "la2",
+      "name": "Ospringe",
+      "body": "The village immediately to the west of Faversham, within the ME13 postcode area."
+    },
+    {
+      "id": "la3",
+      "name": "Boughton under Blean",
+      "body": "The village to the east of Faversham, on the A2 towards Canterbury."
+    },
+    {
+      "id": "la4",
+      "name": "Selling",
+      "body": "The village to the south-east of Faversham, within our coverage area."
+    },
+    {
+      "id": "la5",
+      "name": "Hernhill",
+      "body": "The village to the east of Faversham, within our coverage area."
+    },
+    {
+      "id": "la6",
+      "name": "Throwley and Sheldwich",
+      "body": "The villages to the south of Faversham, within our coverage area."
+    },
+    {
+      "id": "la7",
+      "name": "Sittingbourne",
+      "body": "The town to the west, covered by our Sittingbourne scaffolding service."
+    },
+    {
+      "id": "la8",
+      "name": "Maidstone",
+      "body": "The county town to the south-west, covered by our Maidstone scaffolding service."
+    },
+    {
+      "id": "la9",
+      "name": "Medway",
+      "body": "The Medway towns to the west, covered by our Medway scaffolding service."
+    },
+    {
+      "id": "la10",
+      "name": "Whitstable",
+      "body": "The coastal town to the north-east, within our coverage area."
+    },
+    {
+      "id": "la11",
+      "name": "Teynham",
+      "body": "The village to the west of Faversham, within our coverage area."
+    },
+    {
+      "id": "la12",
+      "name": "Newnham and Doddington",
+      "body": "The villages to the south of Faversham, within our coverage area."
+    }
+  ],
+  "localAreasBody": "We cover the full ME13 postcode area including Faversham town centre, Ospringe, Boughton under Blean, Selling, Hernhill and the surrounding villages.",
+  "nearbyHeading": "Scaffolding in nearby areas",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Sittingbourne",
+      "href": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "nl2",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "nl3",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "nl4",
+      "label": "Rochester",
+      "href": "/scaffolding-in-rochester"
+    },
+    {
+      "id": "nl5",
+      "label": "Chatham",
+      "href": "/scaffolding-in-chatham"
+    },
+    {
+      "id": "nl6",
+      "label": "Gillingham",
+      "href": "/scaffolding-in-gillingham"
+    },
+    {
+      "id": "nl7",
+      "label": "Rainham",
+      "href": "/scaffolding-in-rainham"
+    },
+    {
+      "id": "nl8",
+      "label": "Swanscombe",
+      "href": "/scaffolding-in-swanscombe"
+    },
+    {
+      "id": "nl9",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "nl10",
+      "label": "Scaffolding across Kent",
+      "href": "/scaffolding-kent"
+    },
+    {
+      "id": "nl11",
+      "label": "All scaffolding areas",
+      "href": "/scaffolding-areas"
+    },
+    {
+      "id": "nl12",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding services available in Faversham",
+  "serviceLinks": [
+    {
+      "id": "sl01",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl02",
+      "label": "Roofing Scaffolding",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl03",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl04",
+      "label": "Loft Conversion Scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl05",
+      "label": "Extension Scaffolding",
+      "href": "/extension-scaffolding"
+    },
+    {
+      "id": "sl06",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl07",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl08",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl09",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    },
+    {
+      "id": "sl10",
+      "label": "Edge Protection",
+      "href": "/edge-protection"
+    },
+    {
+      "id": "sl11",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "sl12",
+      "label": "Repointing Scaffolding",
+      "href": "/repointing-scaffolding"
+    },
+    {
+      "id": "sl13",
+      "label": "Fascia, Soffit & Gutter Scaffolding",
+      "href": "/fascia-soffit-gutter-scaffolding"
+    },
+    {
+      "id": "sl14",
+      "label": "Solar Panel Scaffolding",
+      "href": "/solar-panel-scaffolding"
+    },
+    {
+      "id": "sl15",
+      "label": "Heat Pump Scaffolding",
+      "href": "/heat-pump-scaffolding"
+    },
+    {
+      "id": "sl16",
+      "label": "External Wall Insulation Scaffolding",
+      "href": "/external-cavity-wall-insulation-scaffolding"
+    },
+    {
+      "id": "sl17",
+      "label": "New Build & Developer Scaffolding",
+      "href": "/new-build-developer-scaffolding"
+    },
+    {
+      "id": "sl18",
+      "label": "Scaffold for Bricklayers",
+      "href": "/scaffold-for-bricklayers"
+    },
+    {
+      "id": "sl19",
+      "label": "Heritage & Restoration Scaffolding",
+      "href": "/heritage-restoration-scaffolding"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Faversham",
+  "ctaBody": "Call us on 07956 491594 or use the contact form below. We cover the full ME13 postcode area and the surrounding north Kent villages.",
+  "faqHeading": "Frequently asked questions about scaffolding in Faversham",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you provide scaffolding in Faversham?",
+      "a": "Yes. We cover the full ME13 postcode area including Faversham town centre, Ospringe, Boughton under Blean, Selling, Hernhill and the surrounding villages."
+    },
+    {
+      "id": "faq2",
+      "q": "Do you provide scaffolding for listed buildings in Faversham?",
+      "a": "Yes. We are experienced in providing scaffolding for listed buildings and heritage properties in Faversham. We work with conservation specialists and heritage contractors and understand the requirements of working in conservation areas."
+    },
+    {
+      "id": "faq3",
+      "q": "How quickly can you erect scaffolding in Faversham?",
+      "a": "For most domestic projects, we can usually erect scaffolding within a few days of enquiry. Contact us on 07956 491594 to discuss your requirements."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you provide scaffolding for chimney repairs in Faversham?",
+      "a": "Yes. Chimney scaffolding is one of our most common jobs in Faversham. We provide a chimney scaffold that gives access to all four faces of the stack for repointing, flaunching and lead flashing repairs."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you cover the villages around Faversham?",
+      "a": "Yes. We cover the surrounding villages including Ospringe, Boughton under Blean, Selling, Hernhill, Throwley, Sheldwich, Teynham, Newnham and Doddington."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you provide scaffolding for loft conversions in Faversham?",
+      "a": "Yes. We provide scaffolding for all types of loft conversion in Faversham and the surrounding villages."
+    },
+    {
+      "id": "faq7",
+      "q": "Do you provide scaffolding for extensions in Faversham?",
+      "a": "Yes. We provide scaffolding for rear extensions, side extensions and two-storey extensions across Faversham and the surrounding villages."
+    },
+    {
+      "id": "faq8",
+      "q": "Are you insured for scaffolding work in Faversham?",
+      "a": "Yes. We carry full public liability and employers liability insurance. We are Achilles-accredited and SSIP-certified."
+    },
+    {
+      "id": "faq9",
+      "q": "Do you provide scaffolding for commercial properties in Faversham?",
+      "a": "Yes. We provide scaffolding for commercial clients across Faversham including retail units, offices and commercial properties in the town centre."
+    },
+    {
+      "id": "faq10",
+      "q": "How much does scaffolding cost in Faversham?",
+      "a": "The cost depends on the size and type of project, the height of the building and the duration of the hire. We provide free, no-obligation quotes. Call us on 07956 491594 or use the contact form."
+    },
+    {
+      "id": "faq11",
+      "q": "Do you provide emergency scaffolding in Faversham?",
+      "a": "Yes. We provide emergency scaffolding across Faversham and north Kent. Call us on 07956 491594 for urgent requirements."
+    },
+    {
+      "id": "faq12",
+      "q": "Do you provide scaffolding for solar panel installations in Faversham?",
+      "a": "Yes. We provide scaffolding for solar panel installations across Faversham and north Kent."
+    },
+    {
+      "id": "faq13",
+      "q": "Do you provide scaffolding for repointing in Faversham?",
+      "a": "Yes. We provide scaffolding for brick repointing and mortar repair across Faversham. Many of the older properties in the town have brick elevations requiring periodic repointing."
+    },
+    {
+      "id": "faq14",
+      "q": "Do you provide scaffolding for fascia and gutter replacement in Faversham?",
+      "a": "Yes. We provide scaffolding for fascia board replacement, soffit work and guttering across Faversham and the surrounding villages."
+    },
+    {
+      "id": "faq15",
+      "q": "Do you provide scaffolding for heat pump installations in Faversham?",
+      "a": "Yes. We provide scaffolding for air source heat pump installations across Faversham and north Kent."
+    },
+    {
+      "id": "faq16",
+      "q": "Do you provide scaffolding for rendering in Faversham?",
+      "a": "Yes. We provide scaffolding for rendering contractors across Faversham and the surrounding villages."
+    },
+    {
+      "id": "faq17",
+      "q": "Do you work with heritage contractors in Faversham?",
+      "a": "Yes. We work with heritage contractors and conservation specialists on listed buildings and heritage properties across Faversham. We understand the requirements of working in conservation areas and with historic fabric."
+    },
+    {
+      "id": "faq18",
+      "q": "Do you provide temporary roof systems in Faversham?",
+      "a": "Yes. We provide temporary roof systems across Faversham and north Kent for properties requiring a weathertight cover during roof replacement or repair."
+    },
+    {
+      "id": "faq19",
+      "q": "How do I get a scaffolding quote for a project in Faversham?",
+      "a": "Call us on 07956 491594 or use the contact form on this page. We will discuss your requirements and provide a free, no-obligation quote."
+    },
+    {
+      "id": "faq20",
+      "q": "Do you provide scaffolding for new build projects in Faversham?",
+      "a": "Yes. We provide scaffolding for new build projects and developers across Faversham and north Kent. We work with builders and developers to provide scaffolding that supports the full build programme."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding searches we cover in Faversham and north Kent",
+  "geoSearchBody": [
+    "We cover the full range of scaffolding searches across Faversham and the surrounding north Kent area. Whether you are searching for scaffolding in Faversham, scaffolders near ME13, scaffolding contractors Faversham, or scaffolding in Ospringe or Boughton, we cover all of these areas.",
+    "For roofing-related searches — roof scaffolding Faversham, scaffolding for roof repairs ME13, chimney scaffolding Faversham — we provide scaffolding for all types of roofing and chimney work.",
+    "For heritage searches — listed building scaffolding Faversham, heritage scaffolding ME13, conservation area scaffolding Faversham — we are experienced in working on listed buildings and heritage properties.",
+    "For loft and extension searches — loft conversion scaffolding Faversham, rear extension scaffolding ME13 — we provide scaffolding for all types of loft conversion and extension work.",
+    "For trade searches — scaffolding for roofers Faversham, scaffold for bricklayers ME13, repointing scaffolding Faversham — we work with all trades across the area.",
+    "For renewables searches — solar panel scaffolding Faversham, heat pump scaffolding ME13, EWI scaffolding Faversham — we provide scaffolding for all types of energy efficiency work.",
+    "For emergency searches — emergency scaffolding Faversham, urgent scaffolding ME13 — we provide emergency scaffolding across the area.",
+    "For hire searches — scaffolding hire Faversham, scaffold hire ME13 — we provide scaffolding hire across Faversham and north Kent."
+  ],
+  "renewablesHeading": "Renewables and energy efficiency scaffolding in Faversham",
+  "renewablesBody1": "We provide scaffolding for solar panel installations, air source heat pump installations and external wall insulation (EWI) projects across Faversham and the wider north Kent area. These projects are increasingly common as homeowners across ME13 invest in energy efficiency improvements."
+}

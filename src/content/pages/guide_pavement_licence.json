@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Scaffolding Pavement Licences and Highway Permits | All Scaffolding",
+    "description": "Scaffolding pavement licences in England: legal basis, application process, fees, lead times, local authority differences and contractor responsibilities explained."
+  },
+  "hero": {
+    "eyebrow": "National Resource Guide",
+    "heading": "Scaffolding Pavement Licences and Highway Permits in England",
+    "intro": "A practical guide to the licences and permits required when scaffolding is erected over or adjacent to a public footpath or highway in England — covering the application process, fees, lead times, and the responsibilities of contractors and property owners.",
+    "disclaimer": "Pavement licence requirements and fees vary between local authorities. This guide provides general information about the process in England. Always check the specific requirements of the relevant local authority for your project. References to legislation are current as of November 2026."
+  },
+  "whatIs": {
+    "heading": "What is a scaffolding pavement licence?",
+    "body1": "A scaffolding pavement licence — also referred to as a scaffolding licence, hoarding licence, or temporary highway licence — is a formal permission granted by the local highway authority allowing scaffolding to be erected over or adjacent to a public footpath or highway.",
+    "body2": "Without a licence, erecting scaffolding over a public footpath or highway is an obstruction of the highway and is unlawful. The licence sets out the conditions under which the scaffolding may be erected, including requirements for pedestrian access, lighting, and the duration of the licence.",
+    "body3": "Pavement licences are distinct from planning permission (which relates to the works being carried out, not the scaffolding itself) and from building regulations approval. They are a highway matter, not a planning matter."
+  },
+  "legalBasis": {
+    "heading": "Legal basis for pavement licences",
+    "body1": "The legal basis for scaffolding pavement licences in England is primarily the Highways Act 1980. Section 169 of the Act gives highway authorities the power to grant licences for the erection of scaffolding on or over a highway, subject to conditions.",
+    "quote": "A person who desires to erect or retain on or over a highway any scaffolding or other structure which obstructs the highway shall apply to the highway authority for a licence to do so.",
+    "quoteSource": "Highways Act 1980, Section 169(1)",
+    "body2": "The highway authority may grant the licence subject to such conditions as it thinks fit, including conditions relating to the duration of the licence, the provision of a footway for pedestrians, and the lighting and guarding of the scaffolding.",
+    "body3": "Local authorities may also have their own byelaws and policies relating to scaffolding on the highway, which may impose additional requirements beyond those set out in the Highways Act 1980."
+  },
+  "whenRequired": {
+    "heading": "When is a licence required?",
+    "intro": "A pavement licence is required whenever scaffolding is erected over or adjacent to a public highway. This includes:",
+    "scenarios": [
+      {
+        "id": "wr1",
+        "text": "Scaffolding erected on the footpath in front of a property"
+      },
+      {
+        "id": "wr2",
+        "text": "Scaffolding that overhangs a public footpath or highway"
+      },
+      {
+        "id": "wr3",
+        "text": "Scaffolding that requires the temporary closure or narrowing of a footpath"
+      },
+      {
+        "id": "wr4",
+        "text": "Hoardings erected on the footpath to protect pedestrians from construction works"
+      },
+      {
+        "id": "wr5",
+        "text": "Gantries and covered walkways erected over a footpath"
+      }
+    ],
+    "privateNote": "A licence is not required where the scaffolding is entirely within the property boundary and does not encroach on the public highway. However, in practice, most scaffolding erected on the front elevation of a terraced or semi-detached property in an urban area will require a licence because the footpath runs immediately in front of the property.",
+    "boundaryNote": "The boundary between private land and the public highway is not always obvious. In many cases, the footpath in front of a property is public highway even though it appears to be within the property curtilage. If in doubt, the highway authority can confirm whether a particular area is public highway. Erecting scaffolding on public highway without a licence is an offence under the Highways Act 1980."
+  },
+  "applicationProcess": {
+    "heading": "The application process",
+    "intro": "The application process for a scaffolding pavement licence varies between local authorities, but typically involves the following steps:",
+    "steps": [
+      {
+        "id": "ap1",
+        "step": "1",
+        "title": "Identify the relevant highway authority",
+        "body": "Confirm which highway authority is responsible for the road or footpath where the scaffolding will be erected. For most projects in Kent and South East London, this will be the district or borough council."
+      },
+      {
+        "id": "ap2",
+        "step": "2",
+        "title": "Obtain the application form",
+        "body": "Most local authorities have an online application form or a downloadable form on their website. Some authorities require the application to be submitted in person or by post."
+      },
+      {
+        "id": "ap3",
+        "step": "3",
+        "title": "Prepare the application",
+        "body": "The application will typically require: the address of the property, a description of the works, a plan showing the extent of the scaffolding on the highway, the proposed start and end dates, evidence of public liability insurance, and the application fee."
+      },
+      {
+        "id": "ap4",
+        "step": "4",
+        "title": "Submit the application",
+        "body": "Submit the application to the highway authority well in advance of the planned start date. Allow for the authority's processing time, which can range from a few days to several weeks."
+      },
+      {
+        "id": "ap5",
+        "step": "5",
+        "title": "Await approval",
+        "body": "The highway authority will review the application and may request additional information or impose conditions. Once approved, the licence will be issued with the conditions attached."
+      },
+      {
+        "id": "ap6",
+        "step": "6",
+        "title": "Display the licence",
+        "body": "The licence must be displayed on the scaffolding for the duration of the works. The scaffolding must be erected in accordance with the conditions of the licence."
+      }
+    ]
+  },
+  "fees": {
+    "heading": "Fees and costs",
+    "intro": "Pavement licence fees vary significantly between local authorities. There is no nationally standardised fee structure. Fees may be charged as:",
+    "feeTypes": [
+      {
+        "id": "ft1",
+        "text": "A flat application fee"
+      },
+      {
+        "id": "ft2",
+        "text": "A fee per linear metre of footpath affected"
+      },
+      {
+        "id": "ft3",
+        "text": "A weekly or monthly hire charge for the use of the highway"
+      },
+      {
+        "id": "ft4",
+        "text": "A combination of the above"
+      }
+    ],
+    "variationNote": "Fees can vary considerably between neighbouring authorities. In London, some boroughs charge significantly more than others for the same footprint of scaffolding. In Kent, fees also vary between district councils.",
+    "noPublishNote": "We do not publish fee schedules for individual authorities because these change regularly. Always check the current fee schedule with the relevant authority before budgeting for a project.",
+    "additionalCosts": "In addition to the licence fee, there may be costs associated with traffic management, pedestrian diversion signage, and any required lighting or guarding of the scaffolding on the highway. These costs should be included in the project budget."
+  },
+  "leadTimes": {
+    "heading": "Lead times",
+    "intro": "Lead times for pavement licence approval vary between local authorities and can be affected by the complexity of the application, the workload of the authority, and whether additional consultation is required.",
+    "tiers": [
+      {
+        "id": "lt1",
+        "label": "Straightforward applications",
+        "time": "3–10 working days",
+        "note": "Simple domestic scaffolding on a quiet residential street with no traffic management requirements"
+      },
+      {
+        "id": "lt2",
+        "label": "Standard applications",
+        "time": "2–4 weeks",
+        "note": "Typical urban domestic or commercial scaffolding requiring standard conditions"
+      },
+      {
+        "id": "lt3",
+        "label": "Complex applications",
+        "time": "4–8 weeks or more",
+        "note": "Applications requiring traffic management, road closures, or consultation with other parties"
+      }
+    ],
+    "caveat": "These are indicative ranges only. Always confirm the expected lead time with the relevant authority when submitting the application. Applying well in advance of the planned start date is strongly recommended — delays in obtaining a licence can delay the start of the works and increase costs."
+  },
+  "conditions": {
+    "heading": "Licence conditions and requirements",
+    "intro": "Pavement licences are typically granted subject to conditions. Common conditions include:",
+    "items": [
+      {
+        "id": "lc1",
+        "title": "Pedestrian footway",
+        "body": "A clear pedestrian footway of a minimum width (typically 1.2 metres or 1.5 metres) must be maintained for the duration of the works."
+      },
+      {
+        "id": "lc2",
+        "title": "Lighting",
+        "body": "The scaffolding must be lit during the hours of darkness. Lighting requirements are specified in the licence conditions."
+      },
+      {
+        "id": "lc3",
+        "title": "Guarding",
+        "body": "The scaffolding must be guarded to prevent pedestrians from walking into it. Guarding requirements are specified in the licence conditions."
+      },
+      {
+        "id": "lc4",
+        "title": "Duration",
+        "body": "The licence is granted for a specific period. If the works are not completed within the licence period, an extension must be applied for before the licence expires."
+      },
+      {
+        "id": "lc5",
+        "title": "Insurance",
+        "body": "The licence holder must maintain public liability insurance for the duration of the works. Evidence of insurance must be provided with the application."
+      },
+      {
+        "id": "lc6",
+        "title": "Indemnity",
+        "body": "The licence holder must indemnify the highway authority against any claims arising from the scaffolding on the highway."
+      }
+    ]
+  },
+  "pedestrianAccess": {
+    "heading": "Pedestrian access and public safety",
+    "body1": "Maintaining safe pedestrian access is a fundamental requirement of any scaffolding pavement licence. The highway authority will specify the minimum clear width of the pedestrian footway that must be maintained, and the scaffolding must be designed and erected to comply with this requirement.",
+    "body2": "Where the available footway width is insufficient to maintain the required pedestrian clearance, a covered walkway or gantry may be required to route pedestrians through or around the scaffolding. Covered walkways must be adequately lit and must provide a clear height of at least 2.1 metres for pedestrians.",
+    "intro": "The scaffolding contractor is responsible for ensuring that the scaffolding on the highway is safe for pedestrians at all times. This includes:",
+    "responsibilities": [
+      {
+        "id": "pa1",
+        "text": "Ensuring the scaffolding is adequately guarded and lit"
+      },
+      {
+        "id": "pa2",
+        "text": "Removing any materials or equipment that obstruct the pedestrian footway"
+      },
+      {
+        "id": "pa3",
+        "text": "Repairing any damage to the footway caused by the scaffolding works"
+      },
+      {
+        "id": "pa4",
+        "text": "Ensuring that the scaffolding does not create a hazard for pedestrians, including those with disabilities"
+      }
+    ]
+  },
+  "trafficManagement": {
+    "heading": "Traffic management",
+    "body1": "Where scaffolding on the highway affects traffic — for example, where it requires the temporary closure of a lane or the narrowing of the carriageway — traffic management measures will be required.",
+    "measures": [
+      {
+        "id": "tm1",
+        "text": "Temporary traffic signals"
+      },
+      {
+        "id": "tm2",
+        "text": "Lane closures with traffic management operatives"
+      },
+      {
+        "id": "tm3",
+        "text": "Temporary road closures (requiring a Temporary Traffic Regulation Order)"
+      },
+      {
+        "id": "tm4",
+        "text": "Signage and barriers to guide traffic around the works"
+      }
+    ],
+    "body2": "Traffic management on the public highway must be carried out in accordance with the Traffic Signs Regulations and General Directions 2016 and the Chapter 8 guidance on traffic management at roadworks. Traffic management operatives must hold the relevant LANTRA or NHSS 12D qualification.",
+    "body3": "Temporary Traffic Regulation Orders (TTROs) are required for road closures and must be applied for from the highway authority. TTROs require a minimum notice period — typically 21 days for a temporary closure — and must be advertised in the local press. The cost of a TTRO and the associated traffic management can be significant and should be included in the project budget."
+  },
+  "responsibilities": {
+    "heading": "Contractor and property-owner responsibilities",
+    "contractor": {
+      "title": "Scaffolding contractor",
+      "items": [
+        {
+          "id": "cr1",
+          "text": "Apply for the pavement licence (in practice, usually on behalf of the client)"
+        },
+        {
+          "id": "cr2",
+          "text": "Erect the scaffolding in accordance with the licence conditions"
+        },
+        {
+          "id": "cr3",
+          "text": "Maintain the scaffolding on the highway safely for the duration of the licence"
+        },
+        {
+          "id": "cr4",
+          "text": "Ensure the scaffolding is adequately lit and guarded"
+        },
+        {
+          "id": "cr5",
+          "text": "Remove the scaffolding promptly when the works are complete"
+        },
+        {
+          "id": "cr6",
+          "text": "Repair any damage to the highway caused by the scaffolding works"
+        }
+      ]
+    },
+    "owner": {
+      "title": "Property owner / client",
+      "items": [
+        {
+          "id": "or1",
+          "text": "Ensure a pavement licence is obtained before scaffolding is erected on the highway"
+        },
+        {
+          "id": "or2",
+          "text": "Pay the licence fee (unless agreed otherwise with the contractor)"
+        },
+        {
+          "id": "or3",
+          "text": "Ensure the scaffolding is removed promptly when the works are complete"
+        },
+        {
+          "id": "or4",
+          "text": "Notify the highway authority if the licence period needs to be extended"
+        },
+        {
+          "id": "or5",
+          "text": "Maintain public liability insurance for the duration of the works"
+        }
+      ]
+    },
+    "legalNote": "Under the Highways Act 1980, the legal responsibility for obtaining a pavement licence rests with the person erecting the scaffolding. In practice, the scaffolding contractor usually applies for the licence on behalf of the client, but the client should confirm this arrangement before work commences and should not assume that the licence has been obtained without checking."
+  },
+  "kentSeLondon": {
+    "heading": "Pavement licences in Kent and South East London",
+    "intro": "All Scaffolding Services Kent Ltd operates across Kent and South East London, where pavement licence requirements are managed by a range of local authorities:",
+    "areas": [
+      {
+        "id": "ksl1",
+        "area": "Kent districts",
+        "authorities": "Dartford Borough Council, Gravesham Borough Council, Sevenoaks District Council, Tonbridge and Malling Borough Council, Maidstone Borough Council, Swale Borough Council, and others. Kent County Council is the highway authority for classified roads."
+      },
+      {
+        "id": "ksl2",
+        "area": "South East London boroughs",
+        "authorities": "London Borough of Bromley, London Borough of Bexley, London Borough of Greenwich, London Borough of Lewisham, and others. Transport for London is the highway authority for TfL roads (red routes)."
+      }
+    ],
+    "body": "We have extensive experience of managing pavement licence applications across Kent and South East London and can advise on the requirements of specific local authorities. We typically manage the licence application on behalf of our clients as part of the scaffolding contract."
+  },
+  "faq": {
+    "heading": "Common questions",
+    "items": [
+      {
+        "id": "faq1",
+        "q": "Do I need a licence to erect scaffolding over a pavement?",
+        "a": "Yes. In England, a licence from the relevant local highway authority is required before scaffolding can be erected over or adjacent to a public footpath or highway. This applies to both domestic and commercial projects. The licence is typically applied for by the scaffolding contractor on behalf of the client."
+      },
+      {
+        "id": "faq2",
+        "q": "How long does a pavement licence take to obtain?",
+        "a": "Lead times vary significantly between local authorities. Some councils process applications within a few working days; others require several weeks. In busy urban areas or where traffic management is required, lead times can be longer. It is important to apply for the licence well in advance of the planned start date."
+      },
+      {
+        "id": "faq3",
+        "q": "Who is responsible for applying for a pavement licence?",
+        "a": "In practice, the scaffolding contractor usually applies for the pavement licence on behalf of the property owner or client. However, the legal responsibility for obtaining the licence rests with the person erecting the scaffolding. It is important to confirm who will apply for the licence and who will pay the fees before work commences."
+      },
+      {
+        "id": "faq4",
+        "q": "What happens if scaffolding is erected without a licence?",
+        "a": "Erecting scaffolding on a public highway without a licence is an offence under the Highways Act 1980. The highway authority can require the scaffolding to be removed immediately and may prosecute the person responsible. In addition, the scaffolding contractor's public liability insurance may not cover claims arising from unlicensed scaffolding on the highway."
+      },
+      {
+        "id": "faq5",
+        "q": "Can a pavement licence be extended?",
+        "a": "Yes. If the works are not completed within the licence period, an extension can usually be applied for from the highway authority. Extension fees apply. It is important to apply for an extension before the original licence expires — erecting scaffolding on the highway after the licence has expired is unlawful."
+      },
+      {
+        "id": "faq6",
+        "q": "Does scaffolding on private land require a licence?",
+        "a": "No. A pavement licence is only required where the scaffolding is erected on or over a public highway. Scaffolding entirely within the property boundary does not require a licence. However, the boundary between private land and the public highway is not always obvious, and it is advisable to check with the highway authority if there is any doubt."
+      }
+    ]
+  },
+  "externalRefs": [
+    {
+      "id": "er1",
+      "href": "https://www.legislation.gov.uk/ukpga/1980/66/section/169",
+      "label": "Highways Act 1980, Section 169",
+      "note": "Legislation.gov.uk — scaffolding licences on the highway"
+    },
+    {
+      "id": "er2",
+      "href": "https://www.kent.gov.uk/roads-and-travel/roadworks-and-events/scaffolding-and-hoardings",
+      "label": "Kent County Council: Scaffolding and hoardings",
+      "note": "Licence information for classified roads in Kent"
+    },
+    {
+      "id": "er3",
+      "href": "https://www.bromley.gov.uk/licences/temporary-highway-licences/5",
+      "label": "London Borough of Bromley: Temporary highway licences",
+      "note": "Scaffolding licence information for Bromley"
+    },
+    {
+      "id": "er4",
+      "href": "https://tfl.gov.uk/info-for/urban-planning-and-construction/",
+      "label": "Transport for London: Urban planning and construction",
+      "note": "TfL highway and licence information for TfL roads in London"
+    }
+  ],
+  "cta": {
+    "heading": "Scaffolding with pavement licence management in Kent and South East London",
+    "body": "All Scaffolding Services Kent Ltd manages pavement licence applications as part of our scaffolding service across Kent and South East London. Constructionline Gold accredited. Over 34 years of scaffolding industry experience."
+  },
+  "relatedGuides": [
+    {
+      "id": "rg1",
+      "href": "/guides/scaffolding-hire-cost-uk",
+      "label": "UK Scaffolding Hire Costs"
+    },
+    {
+      "id": "rg2",
+      "href": "/guides/temporary-roof-scaffolding-guide",
+      "label": "Temporary Roof Systems"
+    },
+    {
+      "id": "rg3",
+      "href": "/guides/tg20-21-cdm-scaffolding-compliance",
+      "label": "TG20:21 and CDM Compliance"
+    }
+  ]
+}

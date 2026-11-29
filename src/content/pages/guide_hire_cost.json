@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "title": "Scaffolding Hire Costs UK 2026/2027 | All Scaffolding",
+    "description": "What drives UK scaffolding hire costs? Domestic and commercial pricing factors, hire periods, temporary roof systems and pavement licence fees explained."
+  },
+  "hero": {
+    "eyebrow": "Pricing Guide — Updated November 2026",
+    "heading": "UK Scaffolding Hire Costs and Pricing Guide 2026/2027",
+    "intro": "A practical guide to the factors that determine scaffolding hire costs in the UK — covering domestic and commercial projects, hire periods, temporary roof systems, and pavement licence fees. We do not publish fixed price lists because every project is different, but this guide explains what drives the cost and what to look for when comparing quotes.",
+    "disclaimer": "This guide provides general information about scaffolding pricing factors in the UK. Actual costs vary significantly between projects, locations, and contractors. All figures mentioned are indicative ranges only and should not be used as a basis for budgeting without obtaining quotes from qualified scaffolding contractors."
+  },
+  "intro": {
+    "heading": "Why scaffolding costs vary",
+    "body1": "Scaffolding hire costs in the UK are not standardised. There is no published price list that applies across all contractors, regions, or project types. The cost of scaffolding for a given project depends on a large number of variables, and two apparently similar projects can have significantly different costs.",
+    "body2": "Understanding the factors that drive scaffolding costs helps property owners and contractors budget more accurately, compare quotes more effectively, and avoid being misled by unusually low quotes that may not include all necessary elements.",
+    "body3": "This guide covers the main factors that determine scaffolding hire costs for domestic and commercial projects in the UK, with particular reference to Kent and South East London where All Scaffolding Services Kent Ltd operates."
+  },
+  "ourRates": {
+    "heading": "Our historical working rates",
+    "body1": "To give a practical sense of scale: our own historical working rates for scaffolding in Kent and South East London have ranged from approximately £22 to £33 per square metre of scaffold face area, depending on the nature of the project. These figures reflect our own experience across a range of domestic and commercial projects and are provided as context only — they are not national average prices, not guaranteed quotations, and not a substitute for a site-specific assessment.",
+    "body2": "The rate for any given project depends on the factors set out below. A straightforward single-elevation domestic scaffold on a level site with easy access and a short hire period will sit towards the lower end of that range. A complex multi-elevation scaffold on a tall building with restricted access, a long hire period, ground conditions requiring base plates and sole boards, or a loading requirement that demands bespoke design will sit towards the higher end — or beyond it.",
+    "factors": [
+      { "id": "rf1", "title": "Scaffold size and dimensions", "body": "The overall footprint and height of the scaffold — the number of lifts, the number of elevations, and the total face area — is the primary driver of material and labour cost." },
+      { "id": "rf2", "title": "Height and access", "body": "Greater height means more materials, more time to erect and dismantle, and more complex logistics. Restricted access — narrow passages, low overhead cables, or sites with no direct vehicle access — adds further to the cost." },
+      { "id": "rf3", "title": "Hire duration", "body": "The longer the scaffold is in place, the higher the total hire charge. Delays caused by weather, material supply, or other trades can significantly increase the final cost." },
+      { "id": "rf4", "title": "Ground conditions", "body": "Soft, uneven, or sloping ground may require additional base plates, sole boards, or adjustable base jacks to provide a stable foundation. In some cases, temporary ground protection or a structural assessment of the ground bearing capacity is required." },
+      { "id": "rf5", "title": "Design and loading requirements", "body": "Where the scaffold must carry heavy loads — for example, for brick or block deliveries, or where a loading bay is required — the design must account for those loads. Scaffolds that fall outside the scope of TG20:21 require a bespoke structural design, which adds to the cost and lead time." },
+      { "id": "rf6", "title": "Temporary roof requirements", "body": "Adding a temporary roof system to a scaffold package substantially increases the cost. The span, height, and duration of the temporary roof, and whether bespoke design is required, all affect the final figure." },
+      { "id": "rf7", "title": "Location and site complexity", "body": "Urban sites, busy roads, and sites in areas with high footfall may require traffic management, pavement licences, or additional pedestrian protection measures. Sites in Kent and South East London vary considerably in their highway and access requirements." }
+    ],
+    "assessmentNote": "Every quotation we provide is based on the specific requirements of the project. Depending on the scope and complexity, a site assessment may be needed to establish access, ground conditions, loading requirements, and any highway or licence requirements that will affect the cost."
+  },
+  "domesticFactors": {
+    "heading": "Domestic scaffolding pricing factors",
+    "intro": "For domestic projects — houses, bungalows, flats, and other residential properties — the main factors that determine scaffolding cost are:",
+    "factors": [
+      {
+        "id": "df1",
+        "title": "Building height and number of storeys",
+        "body": "The height of the building is one of the most significant cost drivers. A single-storey bungalow requires significantly less scaffolding than a three-storey townhouse. Each additional storey adds to the quantity of materials required and the time needed to erect and dismantle the scaffold."
+      },
+      {
+        "id": "df2",
+        "title": "Footprint and perimeter",
+        "body": "The area of the building that needs to be scaffolded determines the quantity of materials required. A full perimeter scaffold for a large detached house costs significantly more than a single-elevation scaffold for a terraced house."
+      },
+      {
+        "id": "df3",
+        "title": "Access and site conditions",
+        "body": "Difficult access — narrow passages, restricted parking, steep slopes, or proximity to overhead cables — increases the time and complexity of erecting and dismantling the scaffold, which increases the cost."
+      },
+      {
+        "id": "df4",
+        "title": "Hire period",
+        "body": "Scaffolding is typically hired for a minimum period, after which a weekly or monthly hire charge applies. Longer projects cost more in hire charges. Delays to the works — caused by weather, material supply, or other factors — can significantly increase the total hire cost."
+      },
+      {
+        "id": "df5",
+        "title": "Pavement licence",
+        "body": "Where the scaffolding needs to be erected on or over a public footpath, a pavement licence is required from the local highway authority. The cost of the licence varies between authorities and is an additional cost on top of the scaffolding hire charge."
+      },
+      {
+        "id": "df6",
+        "title": "Temporary roof or weather protection",
+        "body": "Where the works require the roof to be open to the weather — for example, during a full roof replacement — a temporary roof system may be required. Temporary roofs add significantly to the cost of the scaffolding package."
+      }
+    ]
+  },
+  "commercialFactors": {
+    "heading": "Commercial scaffolding pricing factors",
+    "intro": "Commercial scaffolding projects have additional cost drivers beyond those that apply to domestic projects:",
+    "factors": [
+      {
+        "id": "cf1",
+        "title": "Scale and complexity",
+        "body": "Commercial projects are typically larger and more complex than domestic projects. Multi-storey buildings, large footprints, and complex geometries all increase the cost of the scaffolding package."
+      },
+      {
+        "id": "cf2",
+        "title": "Traffic management",
+        "body": "Commercial projects in urban areas often require traffic management — lane closures, temporary traffic signals, or road closures — which adds significantly to the cost. Traffic management must be carried out by qualified operatives and may require a Temporary Traffic Regulation Order."
+      },
+      {
+        "id": "cf3",
+        "title": "Working at height regulations",
+        "body": "Commercial projects must comply with the Work at Height Regulations 2005 and may require bespoke scaffold design by a structural engineer. Bespoke design adds to the cost but is required where the scaffold cannot be erected in accordance with a standard TG20:21 compliance sheet."
+      },
+      {
+        "id": "cf4",
+        "title": "CDM 2015 requirements",
+        "body": "Commercial projects above a certain threshold are notifiable under the Construction (Design and Management) Regulations 2015. CDM compliance requirements — including the appointment of a Principal Designer and Principal Contractor — add to the administrative cost of the project."
+      },
+      {
+        "id": "cf5",
+        "title": "Pedestrian protection",
+        "body": "Commercial projects in public areas may require covered walkways, gantries, or other pedestrian protection measures. These add to the cost of the scaffolding package."
+      }
+    ]
+  },
+  "hirePeriods": {
+    "heading": "Hire periods and weekly charges",
+    "body1": "Scaffolding is typically quoted as an erect-and-dismantle cost plus a hire charge. The erect-and-dismantle cost covers the labour and transport for putting the scaffold up and taking it down. The hire charge covers the use of the materials for the duration of the works.",
+    "body2": "Most scaffolding contractors include a minimum hire period in their quote — typically two to four weeks. After the minimum hire period, a weekly or monthly hire charge applies. It is important to understand the hire charge structure when comparing quotes, as a low erect-and-dismantle cost combined with a high weekly hire charge can result in a higher total cost for a longer project.",
+    "body3": "Delays to the works — caused by weather, material supply, or contractor availability — can significantly increase the total hire cost. It is worth discussing the hire charge structure with the scaffolding contractor before the works commence and agreeing a process for extending the hire period if needed."
+  },
+  "tempRoof": {
+    "heading": "Temporary roof systems",
+    "body1": "A temporary roof system — also called a temporary roof scaffold or weather protection system — is a structure erected over a building to protect it from the weather during works that require the roof to be open. Temporary roofs are required for full roof replacements, major structural works, and other projects where the building cannot be left exposed to the weather.",
+    "body2": "Temporary roof systems are significantly more expensive than standard scaffolding. The cost depends on the span of the roof, the height of the building, the duration of the hire, and whether the system needs to be designed by a structural engineer. For a typical domestic property, a temporary roof system can add substantially to the overall scaffolding cost.",
+    "body3": "See our separate guide to temporary roof scaffolding systems for more detail on design, spans, and costs."
+  },
+  "pavementLicence": {
+    "heading": "Pavement licence costs",
+    "body1": "Where scaffolding needs to be erected on or over a public footpath, a pavement licence is required from the local highway authority. The cost of the licence varies significantly between authorities.",
+    "body2": "In addition to the licence fee, there may be costs associated with traffic management, pedestrian diversion signage, and any required lighting or guarding of the scaffolding on the highway. These costs should be included in the project budget.",
+    "body3": "See our separate guide to scaffolding pavement licences and highway permits for more detail on the application process and requirements."
+  },
+  "comparingQuotes": {
+    "heading": "Comparing scaffolding quotes",
+    "intro": "When comparing scaffolding quotes, it is important to ensure that you are comparing like for like. Key questions to ask include:",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Does the quote include the cost of the pavement licence, if required?"
+      },
+      {
+        "id": "q2",
+        "text": "What is the minimum hire period included in the quote?"
+      },
+      {
+        "id": "q3",
+        "text": "What is the weekly hire charge after the minimum period?"
+      },
+      {
+        "id": "q4",
+        "text": "Does the quote include traffic management, if required?"
+      },
+      {
+        "id": "q5",
+        "text": "Is the scaffolding contractor CISRS-trained and accredited?"
+      },
+      {
+        "id": "q6",
+        "text": "Does the contractor carry adequate public liability insurance?"
+      },
+      {
+        "id": "q7",
+        "text": "Is the quote based on a TG20:21 compliance sheet or bespoke design?"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Scaffolding quotes in Kent and South East London",
+    "body": "All Scaffolding Services Kent Ltd provides scaffolding for domestic and commercial projects across Kent and South East London. Constructionline Gold accredited. Over 34 years of scaffolding industry experience."
+  },
+  "relatedGuides": [
+    {
+      "id": "rg1",
+      "href": "/guides/temporary-roof-scaffolding-guide",
+      "label": "Temporary Roof Systems"
+    },
+    {
+      "id": "rg2",
+      "href": "/guides/tg20-21-cdm-scaffolding-compliance",
+      "label": "TG20:21 and CDM Compliance"
+    },
+    {
+      "id": "rg3",
+      "href": "/guides/scaffolding-pavement-licence-uk",
+      "label": "Pavement Licences and Highway Permits"
+    }
+  ]
+}

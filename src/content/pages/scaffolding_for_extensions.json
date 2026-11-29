@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Extensions Kent | All Scaffolding",
+    "description": "Safe scaffold access for single and double-storey extensions in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Extensions",
+    "intro": "Adding an extension is one of the most popular home improvements in Kent and South East London. Whether you are building a single-storey kitchen extension or a two-storey side extension, safe working-at-height access is essential for the bricklayers, roofers, and other trades involved. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for extension projects of every size."
+  },
+  "whySection": {
+    "heading": "Why You Need Scaffold for an Extension",
+    "body": "Extension work involves multiple trades working at height — bricklayers building the walls, roofers laying the roof structure, and joiners fitting windows and fascias. A properly erected scaffold provides a safe, stable working platform for all trades, protects the existing structure and garden below, and ensures compliance with the Work at Height Regulations 2005 and CDM 2015."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Independent tied scaffold",
+      "desc": "A freestanding scaffold tied to the main structure — the standard solution for two-storey extensions."
+    },
+    {
+      "id": "a2",
+      "title": "Single-lift scaffold",
+      "desc": "A single working platform at eaves height — suitable for single-storey extensions and flat-roof builds."
+    },
+    {
+      "id": "a3",
+      "title": "Roof scaffold",
+      "desc": "A scaffold covering the roof area for felt, batten, and tile work on pitched extension roofs."
+    },
+    {
+      "id": "a4",
+      "title": "Birdcage scaffold",
+      "desc": "A full-volume working platform for large flat-roof extensions requiring access across the entire deck."
+    },
+    {
+      "id": "a5",
+      "title": "Temporary roof",
+      "desc": "A weatherproof enclosure for extensions where the roof structure must remain dry during construction."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for a single-storey extension?",
+      "a": "Yes — even a single-storey extension requires scaffold for the roof work, fascia fitting, and any brickwork above head height. A single-lift scaffold is usually sufficient."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical single-storey extension, the scaffold is usually in place for four to eight weeks. A two-storey extension may require the scaffold for eight to sixteen weeks depending on the build programme."
+    },
+    {
+      "id": "f3",
+      "q": "Will the scaffold block my driveway?",
+      "a": "We design the scaffold to minimise disruption to access. Where a driveway must remain clear, we can use a cantilever or bridging scaffold to span the opening."
+    },
+    {
+      "id": "f4",
+      "q": "Do I need a highway licence for an extension scaffold?",
+      "a": "If the scaffold encroaches on the public footpath or highway, a Section 169 licence from the local council is required. We handle all licence applications on your behalf."
+    },
+    {
+      "id": "f5",
+      "q": "How much does scaffold for an extension cost?",
+      "a": "Cost depends on the size of the extension, the number of lifts required, and the hire duration. Call us on 01322 800333 or use the contact form below for a free quotation."
+    }
+  ]
+}

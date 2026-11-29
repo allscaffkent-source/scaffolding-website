@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "title": "Compliance & Accreditations | All Scaffolding Services Kent Ltd",
+    "description": "Constructionline Gold, Achilles SSIP, £10m public liability insurance, RAMS, CDM 2015 and TG20 compliance. Verified credentials for commercial contractors and principal contractors."
+  },
+  "hero": {
+    "eyebrow": "Verified Credentials",
+    "headline": "Compliance & Accreditations",
+    "subheadline": "All Scaffolding Services Kent Ltd holds independently verified accreditations and carries £10 million public liability insurance. Our compliance documentation is available to principal contractors, facilities managers and commercial clients on request."
+  },
+  "accreditations": {
+    "heading": "Independent Accreditations",
+    "intro": "Our accreditations are independently assessed and renewed annually. They are not self-declared — each requires third-party audit of our safety management systems, financial standing and operational procedures.",
+    "items": [
+      {
+        "id": "constructionline-gold",
+        "name": "Constructionline Gold",
+        "body": "Constructionline Gold is the UK's leading procurement and supply chain management service. Gold membership requires enhanced assessment of health and safety, financial standing, equality and diversity, environmental management and anti-bribery policies. Our registration number is 1394354, issued 1 October 2026.",
+        "registrationRef": "Registration No. 1394354 — Issued 1 October 2026",
+        "hasCertificate": true,
+        "certificateType": "constructionline"
+      },
+      {
+        "id": "achilles-ssip",
+        "name": "Achilles SSIP",
+        "body": "SSIP (Safety Schemes in Procurement) is the UK's recognised framework for health and safety pre-qualification. Achilles SSIP certification confirms that our health and safety management systems have been independently assessed and meet the requirements of the SSIP Core Criteria.",
+        "registrationRef": "Achilles SSIP — Verified Supplier",
+        "hasCertificate": true,
+        "certificateType": "achilles-ssip"
+      },
+      {
+        "id": "achilles-network-silver",
+        "name": "Achilles Network Silver",
+        "body": "Achilles Network Silver membership demonstrates verified compliance with Achilles' enhanced supplier assessment criteria, covering health and safety, quality management, environmental management and business ethics. Silver membership is awarded following successful independent audit.",
+        "registrationRef": "Achilles Network Silver — Verified Supplier",
+        "hasCertificate": true,
+        "certificateType": "achilles-network-silver"
+      }
+    ]
+  },
+  "insurance": {
+    "heading": "Insurance",
+    "intro": "We carry comprehensive insurance appropriate for scaffolding contractors working on domestic, commercial and public highway projects.",
+    "items": [
+      {
+        "id": "public-liability",
+        "name": "Public Liability Insurance",
+        "detail": "£10,000,000",
+        "note": "Covers third-party injury and property damage arising from our scaffolding operations."
+      },
+      {
+        "id": "employers-liability",
+        "name": "Employers' Liability Insurance",
+        "detail": "Statutory minimum and above",
+        "note": "Covers our employees in the event of injury or illness arising from their work."
+      },
+      {
+        "id": "contractors-all-risk",
+        "name": "Contractors' All Risk",
+        "detail": "Included",
+        "note": "Covers loss or damage to scaffolding materials and equipment on site."
+      }
+    ],
+    "requestNote": "Insurance certificates are available to principal contractors and commercial clients on request. Contact us to receive a copy."
+  },
+  "health_safety": {
+    "heading": "Health & Safety",
+    "intro": "We operate a documented health and safety management system. Our approach is proportionate, practical and compliant with current legislation and industry guidance.",
+    "items": [
+      {
+        "id": "rams",
+        "name": "RAMS — Risk Assessments and Method Statements",
+        "body": "We produce project-specific Risk Assessments and Method Statements (RAMS) for all scaffolding operations. RAMS are prepared before work commences and are available to principal contractors and site managers on request. Our RAMS cover erection, alteration, dismantling, loading, edge protection and working at height."
+      },
+      {
+        "id": "working-at-height",
+        "name": "Working at Height Regulations 2005",
+        "body": "All scaffolding operations are carried out in compliance with the Working at Height Regulations 2005. Our operatives are trained and competent in the safe erection and dismantling of scaffolding systems."
+      },
+      {
+        "id": "ppe",
+        "name": "PPE and Site Safety",
+        "body": "All operatives wear appropriate personal protective equipment on site. We enforce hard hat, hi-vis and safety footwear requirements on all projects. Site-specific PPE requirements are incorporated into our RAMS."
+      }
+    ]
+  },
+  "cdm": {
+    "heading": "CDM 2015 Compliance",
+    "body1": "The Construction (Design and Management) Regulations 2015 (CDM 2015) apply to the majority of construction projects in the UK, including scaffolding operations. As a scaffolding contractor, we operate as a specialist contractor under CDM 2015 and understand our duties within the project team.",
+    "body2": "We work with principal contractors, principal designers and clients to ensure that scaffolding design, erection and dismantling are properly planned, managed and monitored. We can provide pre-construction information, contribute to the construction phase plan and maintain the health and safety file as required.",
+    "linkText": "Read our CDM 2015 guide",
+    "linkUrl": "/guides/tg20-21-cdm-scaffolding-compliance"
+  },
+  "tg20": {
+    "heading": "TG20 Scaffolding Compliance",
+    "body1": "TG20 is the industry guidance document produced by the National Access and Scaffolding Confederation (NASC) for the design and erection of tube and fitting scaffolding. TG20:21 is the current edition and provides a compliance sheet system that allows scaffolding to be designed and erected without the need for individual structural calculations in most standard situations.",
+    "body2": "We apply TG20:21 guidance to our scaffolding designs and erection procedures. Where a project falls outside the standard TG20 parameters — for example, heavily loaded scaffolds, complex geometry or unusual ground conditions — we commission independent structural calculations.",
+    "linkText": "Read our TG20 and CDM guide",
+    "linkUrl": "/guides/tg20-21-cdm-scaffolding-compliance"
+  },
+  "documentation": {
+    "heading": "Request Compliance Documentation",
+    "body": "Principal contractors, facilities managers and commercial clients can request copies of our compliance documentation. We can provide insurance certificates, RAMS templates, method statements, accreditation certificates and health and safety policies on request.",
+    "items": [
+      "Public liability insurance certificate",
+      "Employers' liability insurance certificate",
+      "Constructionline Gold certificate",
+      "Achilles SSIP certificate",
+      "Achilles Network Silver certificate",
+      "Health and safety policy",
+      "RAMS templates",
+      "CDM 2015 pre-construction information"
+    ]
+  },
+  "resources": {
+    "heading": "Compliance Resources",
+    "items": [
+      {
+        "id": "tg20-guide",
+        "title": "TG20:21 and CDM 2015 Guide",
+        "description": "Our guide to scaffolding compliance under TG20:21 and the Construction (Design and Management) Regulations 2015.",
+        "url": "/guides/tg20-21-cdm-scaffolding-compliance"
+      },
+      {
+        "id": "pavement-licences",
+        "title": "Council Pavement Licences",
+        "description": "Guidance on highway authority permits for scaffolding on or over the public highway, with a postcode lookup tool.",
+        "url": "/council-pavement-licences"
+      },
+      {
+        "id": "design-compliance",
+        "title": "Scaffolding Design Compliance",
+        "description": "Information on scaffolding design requirements, structural calculations and compliance with British Standards.",
+        "url": "/scaffolding-design-compliance"
+      }
+    ]
+  }
+}

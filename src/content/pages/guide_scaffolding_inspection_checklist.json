@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding Inspection Checklist | All Scaffolding Kent",
+    "description": "A practical scaffolding inspection checklist for homeowners and contractors in Kent and South East London. What to check at handover and during weekly inspections."
+  },
+  "hero": {
+    "eyebrow": "Inspection Guide",
+    "heading": "Scaffolding Inspection Checklist",
+    "intro": "Regular scaffolding inspections are a legal requirement under the Work at Height Regulations 2005. This checklist covers what to check at handover and during the mandatory 7-day inspection cycle."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "When Must Scaffolding Be Inspected?",
+      "body": "Under the Work at Height Regulations 2005, scaffolding must be inspected before first use, after any event that may have affected its stability (such as high winds or impact), and at intervals not exceeding 7 days. A written inspection record must be kept for each inspection."
+    },
+    {
+      "id": "s2",
+      "heading": "Handover Inspection Checklist",
+      "body": "At handover, check that the scaffold has been erected in accordance with TG20:21 or a bespoke design, that a handover certificate has been issued, that all working platforms are fully boarded with no gaps, that toe boards and guardrails are in place, and that all ties and braces are correctly positioned."
+    },
+    {
+      "id": "s3",
+      "heading": "Weekly Inspection Checklist",
+      "body": "During the weekly inspection, check that no components have been removed or damaged, that ties remain secure, that boards have not been displaced, that access ladders are secure, and that the scaffold has not been overloaded with materials."
+    },
+    {
+      "id": "s4",
+      "heading": "Who Can Carry Out Inspections?",
+      "body": "Inspections must be carried out by a competent person — typically a CISRS-carded scaffolder or a trained scaffold inspector. All Scaffolding Services Kent Ltd provides inspection services and can issue written inspection records for your project."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "How often must scaffolding be inspected?",
+      "a": "Scaffolding must be inspected at least every 7 days and after any event that may have affected its stability, such as high winds or impact damage."
+    },
+    {
+      "id": "f2",
+      "q": "What is a handover certificate?",
+      "a": "A handover certificate is a written record confirming that the scaffold has been erected correctly and is safe for use. It should be issued by the scaffolding contractor before work begins."
+    },
+    {
+      "id": "f3",
+      "q": "Can I carry out my own scaffold inspection?",
+      "a": "Inspections must be carried out by a competent person. If you are not a trained scaffolder, you should arrange for your scaffolding contractor to carry out the inspection."
+    },
+    {
+      "id": "f4",
+      "q": "Do you provide inspection services in Kent?",
+      "a": "Yes. We provide scaffolding inspection services across Kent and South East London. Call 07956 491594 for more information."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Scaffolding Safety Guide | All Scaffolding Kent",
+    "description": "A practical scaffolding safety guide for homeowners and contractors in Kent and South East London. What to check before work begins and during the hire period."
+  },
+  "hero": {
+    "eyebrow": "Safety Guide",
+    "heading": "Scaffolding Safety — What You Need to Know",
+    "intro": "Scaffolding safety is a legal requirement under the Work at Height Regulations 2005. This guide covers what homeowners and contractors should check before work begins and during the hire period."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Legal Requirements",
+      "body": "All scaffolding must comply with the Work at Height Regulations 2005 and BS EN 12811. Scaffolding must be erected, altered, and dismantled by competent persons holding a valid CISRS card. All Scaffolding Services Kent Ltd employs CISRS-carded scaffolders on every project."
+    },
+    {
+      "id": "s2",
+      "heading": "What to Check Before Work Begins",
+      "body": "Before work begins, check that the scaffolding contractor holds NASC membership or equivalent accreditation, that operatives hold valid CISRS cards, and that the scaffold has been inspected and a handover certificate issued."
+    },
+    {
+      "id": "s3",
+      "heading": "During the Hire Period",
+      "body": "Scaffolding must be inspected at least every 7 days and after any event that may have affected its stability (e.g. high winds). Do not alter or remove any part of the scaffold without consulting us first."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "How often must scaffolding be inspected?",
+      "a": "Under the Work at Height Regulations 2005, scaffolding must be inspected at least every 7 days and after any event that may have affected its stability."
+    },
+    {
+      "id": "f2",
+      "q": "What is a CISRS card?",
+      "a": "A CISRS (Construction Industry Scaffolders Record Scheme) card is the industry-standard competency card for scaffolders in the UK. All our operatives hold valid CISRS cards."
+    },
+    {
+      "id": "f3",
+      "q": "Can I use the scaffold myself?",
+      "a": "Only authorised persons should use the scaffold. Do not allow children or unauthorised persons onto the scaffold at any time."
+    },
+    {
+      "id": "f4",
+      "q": "What should I do if I notice a problem with the scaffold?",
+      "a": "Contact us immediately on 01322 800 333. Do not attempt to alter or repair the scaffold yourself."
+    }
+  ]
+}

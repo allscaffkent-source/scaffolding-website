@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Chimney Removal & Demolition | Kent & SE London",
+    "description": "Safe scaffolding for chimney removal and demolition across Kent and South East London. Compliant access for chimney stack removal, breast removal and associated works. Free quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Chimney Removal & Demolition",
+    "intro": "Chimney removal — whether removing a redundant stack above the roofline or taking down a full chimney breast — requires carefully designed scaffolding that provides safe access and protects the property and public during demolition. All Scaffolding Services Kent Ltd provides specialist scaffolding for chimney removal across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Chimney Removal Requires Specialist Scaffolding",
+    "body": "Chimney removal is a demolition activity carried out at height. The scaffold must provide a working platform around the stack, contain debris during demolition, and protect the roof covering from damage. Where the chimney breast is being removed internally, the scaffold must also provide safe access to the roof opening for weatherproofing works. The scaffold design must account for the changing load as the stack is progressively demolished."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Stack removal scaffold",
+      "desc": "A scaffold providing a working platform around the chimney stack above the roofline, with debris containment netting to protect the roof and surrounding area."
+    },
+    {
+      "id": "a2",
+      "title": "Roof-level access",
+      "desc": "Access to the roof opening left after stack removal for weatherproofing, lead flashing and tile reinstatement work."
+    },
+    {
+      "id": "a3",
+      "title": "Debris chute and skip access",
+      "desc": "Where large quantities of masonry are being removed, a debris chute from the scaffold to a skip at ground level reduces manual handling and protects the property."
+    },
+    {
+      "id": "a4",
+      "title": "Combined scaffold for associated works",
+      "desc": "Chimney removal is often combined with roof repairs, re-tiling or loft conversion works. We can design a scaffold to serve all trades simultaneously."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for chimney removal?",
+      "a": "Yes. Chimney removal is demolition work carried out at height and requires a safe working platform. The Working at Height Regulations 2005 and CDM Regulations 2015 both apply to chimney removal projects."
+    },
+    {
+      "id": "f2",
+      "q": "Does chimney removal require planning permission?",
+      "a": "Removing a chimney stack above the roofline may require planning permission, particularly on listed buildings or in conservation areas. You should check with your local planning authority before proceeding. We can advise on the scaffolding requirements once planning is confirmed."
+    },
+    {
+      "id": "f3",
+      "q": "Can I combine chimney removal scaffolding with a loft conversion?",
+      "a": "Yes. Chimney removal is often carried out as part of a loft conversion project. We can design a scaffold that serves both the chimney removal and the loft conversion works simultaneously."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Scaffolding for Insurance Works | All Scaffolding Kent",
+    "description": "Scaffolding for insurance-funded repairs across Kent and South East London. Storm damage, fire damage, subsidence and escape of water claims. Loss adjuster documentation and rapid mobilisation."
+  },
+  "hero": {
+    "eyebrow": "Insurance Works Scaffolding",
+    "headline": "Scaffolding for Insurance Works & Storm Damage",
+    "subheadline": "Rapid mobilisation for insurance-funded repairs including storm damage, fire damage, subsidence and escape of water claims across Kent and South East London. Loss adjuster documentation provided."
+  },
+  "service": {
+    "name": "Scaffolding for Insurance Works",
+    "description": "Rapid mobilisation scaffolding for insurance-funded repairs with loss adjuster documentation, storm damage access and emergency make-safe capability."
+  },
+  "breadcrumb_label": "Insurance Works",
+  "why_items": [
+    "Rapid mobilisation for insurance claims",
+    "Loss adjuster documentation package",
+    "Storm, fire and subsidence damage experience",
+    "Emergency make-safe scaffold capability",
+    "Constructionline Gold accreditation",
+    "Achilles SSIP accreditation",
+    "£10 million Public Liability Insurance",
+    "Over 34 years of scaffolding industry experience"
+  ],
+  "sectors": [
+    "Storm damage roof repairs",
+    "Fire damage restoration",
+    "Subsidence and structural repairs",
+    "Escape of water damage",
+    "Accidental damage claims",
+    "Unoccupied property insurance works"
+  ],
+  "related": [
+    {
+      "label": "Scaffolding Insurance & Security",
+      "url": "/scaffolding-insurance-and-security"
+    },
+    {
+      "label": "Roofing Scaffolding",
+      "url": "/roofing-scaffolding"
+    },
+    {
+      "label": "Temporary Roof Systems",
+      "url": "/temporary-roof-systems"
+    },
+    {
+      "label": "Project Centre",
+      "url": "/project-centre"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "q": "Can you mobilise quickly for storm damage?",
+        "a": "Yes. We understand the urgency of storm damage claims. Contact us via the Project Centre or WhatsApp with details of the damage and we will advise on mobilisation timescales."
+      },
+      {
+        "q": "Do you provide documentation for loss adjusters?",
+        "a": "Yes. We provide our Constructionline Gold certificate, Achilles SSIP accreditation, £10 million PLI certificate and site-specific RAMS as standard documentation for insurance and loss adjuster purposes."
+      },
+      {
+        "q": "Can you provide emergency make-safe scaffold?",
+        "a": "Yes. Where a property has been damaged and requires immediate make-safe access, we can discuss emergency mobilisation. Contact us directly via phone or WhatsApp."
+      },
+      {
+        "q": "Do you work with insurance companies directly?",
+        "a": "We work with homeowners, loss adjusters and principal contractors on insurance repair projects. We provide the documentation required by the insurer and loss adjuster as part of our standard service."
+      },
+      {
+        "q": "What types of insurance damage do you cover?",
+        "a": "We provide scaffold access for storm damage (roof, chimney, gable), fire damage, subsidence repairs, escape of water damage and accidental damage claims across Kent and South East London."
+      }
+    ]
+  }
+}

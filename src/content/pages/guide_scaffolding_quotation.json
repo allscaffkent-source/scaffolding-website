@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "How to Read a Scaffolding Quotation | All Scaffolding Guide",
+    "description": "A plain-English guide to reading and comparing scaffolding quotations. What the line items mean, what to check, and how to compare quotes from different contractors."
+  },
+  "hero": {
+    "heading": "How to Read a Scaffolding Quotation",
+    "intro": "Receiving a scaffolding quotation can be confusing if you are not familiar with the terminology. This guide explains what the main line items mean, what to check before accepting a quote, and how to compare quotations from different contractors."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Should a Scaffolding Quotation Include?",
+      "body": "A complete scaffolding quotation should include: the erection cost (the cost of putting the scaffold up); the hire period (how long the scaffold will be in place); the dismantling cost (the cost of taking it down); any permit or licence costs; and any additional costs for alterations, extensions or out-of-hours working. Some contractors quote erection and dismantling as a single figure; others quote them separately. Make sure you understand what is included before comparing quotes."
+    },
+    {
+      "id": "s2",
+      "heading": "Understanding the Hire Period",
+      "body": "The hire period is the length of time the scaffold will be in place. Most quotations include a standard hire period — typically four to eight weeks for domestic work. If the scaffold is needed for longer, additional hire charges will apply. Check the hire period carefully and make sure it is realistic for your project. If the work overruns, you may face additional charges."
+    },
+    {
+      "id": "s3",
+      "heading": "What Are Permit Costs?",
+      "body": "If the scaffold is on or adjacent to the public highway, a licence from the local authority or TfL is required. The cost of this licence should be included in the quotation. Some contractors include permit costs in their overall price; others quote them separately. Make sure you know whether permit costs are included before comparing quotes."
+    },
+    {
+      "id": "s4",
+      "heading": "What to Check Before Accepting a Quote",
+      "body": "Before accepting a scaffolding quotation, check: that the contractor holds current public liability insurance (minimum £5 million); that their operatives hold current CISRS cards; that the quote includes a handover certificate and inspection records; that the hire period is realistic for your project; and that any permit costs are included or clearly identified as additional."
+    }
+  ],
+  "checklist": [
+    {
+      "id": "c1",
+      "item": "Erection cost clearly stated"
+    },
+    {
+      "id": "c2",
+      "item": "Hire period specified (and realistic for the project)"
+    },
+    {
+      "id": "c3",
+      "item": "Dismantling cost included or clearly stated"
+    },
+    {
+      "id": "c4",
+      "item": "Permit/licence costs included or identified as additional"
+    },
+    {
+      "id": "c5",
+      "item": "Public liability insurance confirmed (minimum £5 million)"
+    },
+    {
+      "id": "c6",
+      "item": "CISRS-qualified operatives confirmed"
+    },
+    {
+      "id": "c7",
+      "item": "Handover certificate and inspection records included"
+    },
+    {
+      "id": "c8",
+      "item": "Additional hire charges clearly stated"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Why do scaffolding quotes vary so much?",
+      "a": "Scaffolding quotes vary because of differences in the scope of work, the hire period, the complexity of the scaffold, permit costs, and the contractor's overheads and profit margin. Always make sure you are comparing like for like — a cheaper quote may not include all the elements of a more expensive one."
+    },
+    {
+      "id": "f2",
+      "q": "Should I always choose the cheapest scaffolding quote?",
+      "a": "Not necessarily. The cheapest quote may not include all the elements you need — such as permit costs, a realistic hire period, or full compliance documentation. Always check what is included before making a decision."
+    },
+    {
+      "id": "f3",
+      "q": "What is a handover certificate?",
+      "a": "A handover certificate is a document issued by the scaffolding contractor when the scaffold is erected and ready for use. It confirms that the scaffold has been erected in accordance with the design and is safe to use. It is a requirement under the Working at Height Regulations 2005."
+    },
+    {
+      "id": "f4",
+      "q": "How do I get a quote from All Scaffolding?",
+      "a": "Contact us by phone on 01322 800 333 or use our online enquiry form. We will arrange a free site survey and provide a detailed written quotation."
+    }
+  ]
+}

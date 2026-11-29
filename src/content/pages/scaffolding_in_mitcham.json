@@ -1,0 +1,246 @@
+{
+  "metaTitle": "Scaffolding in Mitcham, South London | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Mitcham, South London. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained.",
+  "h1": "Scaffolding in Mitcham",
+  "eyebrow": "South London Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Mitcham",
+  "tagline": "Reliable scaffolding across Mitcham and the surrounding South London area.",
+  "coreAreaBody1": "All Scaffolding Services Kent Ltd provides professional scaffolding throughout Mitcham, in the London Borough of Merton. From the historic Cricket Green conservation area to the residential streets of Figge's Marsh, Pollards Hill and Lavender Fields, our CISRS-trained operatives deliver safe, compliant access solutions for domestic and commercial projects of all sizes.",
+  "coreAreaBody2": "We cover all CR4 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "We hold Constructionline Gold membership and Achilles SSIP accreditation, carry £10m public liability insurance, and our scaffolders hold CISRS cards, giving Mitcham homeowners and contractors confidence in our safety standards.",
+  "domesticBody1": "Mitcham's housing stock is varied, including Victorian and Edwardian terraces around the town centre and Cricket Green, inter-war semis in Pollards Hill and Figge's Marsh, and post-war residential estates. The London Borough of Merton has a large stock of properties requiring periodic maintenance scaffolding.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works across Mitcham.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Mitcham."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Mitcham."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Mitcham properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Mitcham homes, including temporary roof protection."
+    },
+    {
+      "id": "ds5",
+      "heading": "Painting and rendering",
+      "body": "Facade access scaffolding for external painting, rendering and insulation work across Mitcham."
+    }
+  ],
+  "commercialBody1": "Mitcham has a significant commercial base along the London Road and Mitcham town centre, with retail, light industrial and public sector buildings. We provide scaffolding for all commercial property types in the area.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Mitcham and the CR4 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers",
+      "body": "Working platforms for brickwork, blockwork and masonry repairs on Mitcham properties."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Mitcham."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Mitcham homes and commercial buildings."
+    }
+  ],
+  "highwaysBody1": "Scaffolding on Mitcham's public highways requires a licence from the London Borough of Merton. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "We include highway licence costs in our quotations so there are no unexpected charges on your Mitcham project.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Mitcham property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Mitcham town centre",
+      "body": "CR4 — the commercial heart of Mitcham, including the historic Cricket Green."
+    },
+    {
+      "id": "la2",
+      "name": "Pollards Hill",
+      "body": "North Mitcham, CR4 — residential area with inter-war semis."
+    },
+    {
+      "id": "la3",
+      "name": "Figge's Marsh",
+      "body": "North Mitcham, CR4 — residential area."
+    },
+    {
+      "id": "la4",
+      "name": "Lavender Fields",
+      "body": "South Mitcham, CR4 — residential area."
+    },
+    {
+      "id": "la5",
+      "name": "Mitcham Common",
+      "body": "East Mitcham, CR4 — residential area bordering the common."
+    },
+    {
+      "id": "la6",
+      "name": "Beddington",
+      "body": "South Mitcham, CR0 — residential and industrial area."
+    }
+  ],
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Morden",
+      "href": "/scaffolding-in-morden"
+    },
+    {
+      "id": "nl2",
+      "label": "Croydon",
+      "href": "/scaffolding-in-croydon"
+    },
+    {
+      "id": "nl3",
+      "label": "Tooting",
+      "href": "/scaffolding-in-tooting"
+    },
+    {
+      "id": "nl4",
+      "label": "Streatham",
+      "href": "/scaffolding-in-streatham"
+    },
+    {
+      "id": "nl5",
+      "label": "South East London hub",
+      "href": "/scaffolding-south-east-london"
+    }
+  ],
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all CR4 postcodes and surrounding areas.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Mitcham?",
+      "a": "Yes. We cover all Mitcham CR4 postcodes, as well as surrounding areas including Pollards Hill, Figge's Marsh and Beddington."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Mitcham?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Do I need a licence for scaffolding on the pavement in Mitcham?",
+      "a": "Yes. Scaffolding on Mitcham's public highways requires a licence from the London Borough of Merton. We manage this process on your behalf."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Mitcham?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Mitcham?",
+      "a": "Yes. We provide scaffolding for offices, retail units, industrial buildings and public sector projects throughout Mitcham."
+    },
+    {
+      "id": "faq6-affolding_in_mitcham",
+      "q": "What types of scaffolding work do you carry out in Mitcham?",
+      "a": "We carry out all types of scaffolding work in Mitcham, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Mitcham is a residential area in the London Borough of Merton with a mix of Victorian terraces and post-war housing. The area is close to Croydon and Wimbledon. We provide a free quotation for any scaffolding project in Mitcham — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-affolding_in_mitcham",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Mitcham?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Mitcham. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-affolding_in_mitcham",
+      "q": "Do you need a highway licence for scaffolding in Mitcham?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Mitcham with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from the London Borough of Merton. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-affolding_in_mitcham",
+      "q": "How long does scaffolding typically stay up in Mitcham?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Mitcham, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-affolding_in_mitcham",
+      "q": "How far is Mitcham from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Mitcham is within our coverage area, and we serve Croydon, Wimbledon, Tooting and the Merton/Croydon border as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchBody": [
+    "Homeowners and contractors across Mitcham search for scaffolding services covering the CR4 postcode area. All Scaffolding Services Kent Ltd covers the full Mitcham area and surrounding South London towns.",
+    "Whether you are searching for scaffolding in Pollards Hill, Figge's Marsh, Lavender Fields or Beddington, our team can reach you quickly and provide a free written quotation."
+  ]
+}

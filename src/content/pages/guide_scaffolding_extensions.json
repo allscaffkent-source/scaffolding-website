@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding for Extensions Guide | All Scaffolding Kent",
+    "description": "A guide to scaffolding for house extensions in Kent and South East London. What scaffolding is needed, how long it takes and how much it costs."
+  },
+  "hero": {
+    "eyebrow": "Extension Guide",
+    "heading": "Scaffolding for House Extensions — What You Need to Know",
+    "intro": "House extensions require scaffolding for safe access to the roof and upper walls. This guide covers what scaffolding is needed for a typical extension project in Kent and South East London, how long it takes to erect, and what to expect."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Scaffolding Is Needed for an Extension?",
+      "body": "The scaffolding required for a house extension depends on the size and type of extension. A single-storey rear extension typically requires a scaffold to the rear elevation to allow the roofer and bricklayer to work safely. A two-storey extension may require scaffolding to multiple elevations."
+    },
+    {
+      "id": "s2",
+      "heading": "Working with Your Builder",
+      "body": "We work closely with builders and main contractors to ensure the scaffold is available when needed and adapted as the build progresses. We can coordinate directly with your builder to ensure the scaffold programme fits the construction programme."
+    },
+    {
+      "id": "s3",
+      "heading": "Party Wall Considerations",
+      "body": "If your extension is close to the boundary with a neighbouring property, party wall considerations may affect the scaffold design. In some cases, a licence to place scaffold on the neighbour's land may be required. We can advise on this at the time of quotation."
+    },
+    {
+      "id": "s4",
+      "heading": "Extension Scaffolding in Kent",
+      "body": "We provide extension scaffolding across Kent and South East London. With over 34 years of scaffolding industry experience, we have worked on hundreds of extension projects of all sizes. Call 07956 491594 for a free site survey and written quotation."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for a house extension?",
+      "a": "In most cases, yes. Scaffolding is required to provide safe access for the bricklayer, roofer and other trades working on the extension."
+    },
+    {
+      "id": "f2",
+      "q": "How long does extension scaffolding take to erect?",
+      "a": "A standard single-storey extension scaffold typically takes half a day to a full day to erect. We will confirm the programme at the time of quotation."
+    },
+    {
+      "id": "f3",
+      "q": "Can you work with my builder?",
+      "a": "Yes. We work closely with builders and main contractors to ensure the scaffold programme fits the construction programme."
+    },
+    {
+      "id": "f4",
+      "q": "Do you provide extension scaffolding across Kent?",
+      "a": "Yes. We provide extension scaffolding across Kent and South East London. Call 07956 491594 for a free site survey."
+    }
+  ]
+}

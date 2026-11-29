@@ -1,0 +1,204 @@
+{
+  "areaLinks": [
+    {
+      "label": "Dartford",
+      "href": "/scaffolding-dartford",
+      "id": "WXjbRHhHJfGvN0ZSRfs7-"
+    },
+    {
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend",
+      "id": "O_TkuPcPgYmrObsnK7DWH"
+    },
+    {
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley",
+      "id": "bTJRSNmyyur4lm7B-ZWAW"
+    },
+    {
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks",
+      "id": "iwcYY55ldYCardU219tfL"
+    },
+    {
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone",
+      "id": "SDYn6PkrFniMR0KSs6Yui"
+    },
+    {
+      "label": "Medway",
+      "href": "/scaffolding-in-medway",
+      "id": "hy0qUKuV06af7X_-JIwQ3"
+    },
+    {
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley",
+      "id": "GW9n5fgKq2fjg9w8e-3LF"
+    },
+    {
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley",
+      "id": "iX2l-0GfyRNKbbo-rXeUF"
+    },
+    {
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup",
+      "id": "5bcjCCxp9lbWZYUZLu2nY"
+    },
+    {
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington",
+      "id": "OKaV6-AojC-AOThT23iVV"
+    },
+    {
+      "label": "Welling",
+      "href": "/scaffolding-in-welling",
+      "id": "WEvZYEBBorPyy8F4W5s9d"
+    },
+    {
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford",
+      "id": "B60DSdSae0Tqv1CnVPKHy"
+    },
+    {
+      "label": "Erith",
+      "href": "/scaffolding-in-erith",
+      "id": "VECS5-BoYxe4Ggy9UyCxZ"
+    },
+    {
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst",
+      "id": "bGujS3qpKqHj07_Cycwqx"
+    },
+    {
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london",
+      "id": "62Bmws1YbBKtLtntn6AYp"
+    },
+    {
+      "label": "Kent",
+      "href": "/scaffolding-kent",
+      "id": "91CUGw5MbQzVkukVNhZK9"
+    },
+    {
+      "id": "448cf249",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "c65c261a",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "92d2bf5e",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "db918f09",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "02c20db4",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "cac64480",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "a5f604ce",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "49636bb1",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "label": "Scaffolding for Rendering",
+      "href": "/rendering-scaffolding",
+      "desc": "Extensions and new builds that need rendering after the brickwork is complete",
+      "id": "HI_6BxMi5JhCFbibn-tuF"
+    },
+    {
+      "label": "Scaffolding for Loft Conversions",
+      "href": "/scaffolding-for-loft-conversions",
+      "desc": "Dormer cheeks and structural brickwork on loft conversion projects",
+      "id": "wsKSM-mlrY-7XUuRrt2uf"
+    },
+    {
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers",
+      "desc": "Roofing contractors working alongside bricklayers on the same project",
+      "id": "axY4ovBxnQaFTBA7bw-VK"
+    },
+    {
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding",
+      "desc": "House extensions, loft conversions and residential new builds",
+      "id": "r2_7XxYhuv4FrmeZ6-iOV"
+    },
+    {
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "Commercial builds, apartment blocks and development sites",
+      "id": "G8ebK6M6WqmUHeVaPjh-4"
+    },
+    {
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "Flat roofs, open floors and exposed perimeters on new build sites",
+      "id": "XcGYtId7zPt16q2VdedsC"
+    },
+    {
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Scaffold erected and left for your own team to work from",
+      "id": "o89zdRqMC3DEb7B2Xdjdx"
+    },
+    {
+      "label": "All Services",
+      "href": "/core-services",
+      "desc": "View the full range of scaffolding services we provide",
+      "id": "X-Vjlx2vpUprkdbGr3D4o"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "Extension Scaffolding Welling | All Scaffolding Services",
+    "description": "Extension scaffolding in Welling (DA16). Constructionline Gold accredited. Free site surveys, written quotes. Call 07956 491594."
+  },
+  "hero": {
+    "heading": "Extension Scaffolding in Welling",
+    "intro": "All Scaffolding Services Kent Ltd provides safe, compliant extension scaffolding across Welling and the surrounding DA16 area. Constructionline Gold and Achilles SSIP accredited, with over 34 years of scaffolding industry experience."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Extensions in Welling",
+    "body": "House extensions in Welling require scaffold that provides safe access to the new structure at every stage — from foundations and blockwork to roof installation and external finishes. A properly designed extension scaffold includes working platforms at wall-plate and ridge level, edge protection, and loading bays for materials. CDM 2015 applies to most extension projects in London Borough of Bexley."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Brickwork platform",
+      "desc": "A working platform at the correct height for bricklayers to build the extension walls safely and efficiently."
+    },
+    {
+      "id": "a2",
+      "title": "Roof-level access",
+      "desc": "Scaffold providing safe access for roof installation, including rafters, tiles, and weatherproofing."
+    },
+    {
+      "id": "a3",
+      "title": "Loading bay",
+      "desc": "An integral loading bay providing a safe platform for delivering materials to upper working levels."
+    },
+    {
+      "id": "a4",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all open edges during construction, as required by SG4:22."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the garden, driveway, and adjacent properties from falling materials."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide extension scaffolding in Welling?",
+      "a": "Yes. We provide extension scaffolding across Welling, DA16 and the surrounding area. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "How quickly can you mobilise in Welling?",
+      "a": "We are based in Hextable, Swanley. For standard extension projects we typically mobilise within 48-72 hours of quotation acceptance."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with builders and contractors?",
+      "a": "Yes. We regularly work alongside builders and contractors in Welling, providing scaffolding that meets their programme requirements. We can coordinate directly with your builder."
+    },
+    {
+      "id": "f4",
+      "q": "Are you accredited and insured?",
+      "a": "Yes. We hold Constructionline Gold and Achilles SSIP accreditation. All operatives hold current CISRS cards. We carry £10 million Public Liability Insurance."
+    },
+    {
+      "id": "f5",
+      "q": "What does extension scaffolding cost?",
+      "a": "Cost depends on the extension size, number of lifts required, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation in Welling."
+    }
+  ],
+  "serviceHubUrl": "/scaffolding-for-extensions",
+  "serviceHubLabel": "Extension Scaffolding",
+  "locationHubUrl": "/scaffolding-in-welling",
+  "locationHubLabel": "Scaffolding in Welling",
+  "datePublished": "2026-11-23"
+}

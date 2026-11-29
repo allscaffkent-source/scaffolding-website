@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Birdcage Scaffolding | Kent & South East London",
+    "description": "Birdcage scaffolding for internal ceiling access, large-span overhead work and maintenance across Kent and South East London. Designed and erected by CISRS-qualified scaffolders."
+  },
+  "hero": {
+    "heading": "Birdcage Scaffolding",
+    "intro": "Birdcage scaffolding is a specialist scaffold system used to provide access to large ceiling areas, high-level internal spaces and overhead structures. All Scaffolding Services Kent Ltd designs and erects birdcage scaffolds across Kent and South East London, with over 34 years of scaffolding industry experience."
+  },
+  "whatIsIt": {
+    "heading": "What Is Birdcage Scaffolding?",
+    "body": "A birdcage scaffold is a free-standing scaffold structure that fills the interior of a space, providing a continuous working platform at the required height. Unlike a standard scaffold that is erected against a wall, a birdcage scaffold is supported on a grid of standards (vertical tubes) across the floor area, with ledgers and transoms forming a platform at the working height. The name comes from the cage-like appearance of the structure. Birdcage scaffolds are used where access is required to the full ceiling area — for example, for ceiling repairs, painting, decorating, mechanical and electrical installations, or structural work to roof trusses."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "Church and hall ceilings",
+      "desc": "Birdcage scaffolds are commonly used in churches, village halls and community buildings for ceiling repairs, painting and decorating."
+    },
+    {
+      "id": "a2",
+      "title": "Industrial and warehouse ceilings",
+      "desc": "For maintenance, painting or mechanical and electrical work to high-level industrial and warehouse ceilings."
+    },
+    {
+      "id": "a3",
+      "title": "Roof truss and structure access",
+      "desc": "Where access is required to roof trusses, purlins or other structural elements at high level."
+    },
+    {
+      "id": "a4",
+      "title": "Heritage and listed buildings",
+      "desc": "Birdcage scaffolds are used in listed buildings and heritage properties where access to ornate ceilings or historic roof structures is required."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What is birdcage scaffolding used for?",
+      "a": "Birdcage scaffolding is used to provide access to large ceiling areas and high-level internal spaces. Common applications include church and hall ceiling repairs, industrial ceiling maintenance, roof truss access, and heritage building works."
+    },
+    {
+      "id": "f2",
+      "q": "How is birdcage scaffolding different from standard scaffolding?",
+      "a": "Standard scaffolding is erected against a wall to provide access to the facade. Birdcage scaffolding fills the interior of a space, providing a continuous working platform across the full floor area at the required height."
+    },
+    {
+      "id": "f3",
+      "q": "Does birdcage scaffolding require a design?",
+      "a": "Yes. Birdcage scaffolds are typically designed by a qualified scaffolding designer, as the loading and structural requirements are more complex than standard scaffolding. We provide full design and documentation as part of our service."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

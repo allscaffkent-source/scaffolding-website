@@ -1,0 +1,393 @@
+{
+  "metaTitle": "Scaffolding for Landlords Kent & SE London | All Scaffolding",
+  "metaDesc": "Scaffolding for landlords across Kent and South East London. Tenanted properties, Section 20 compliance, insurance work. Call 07956 491594.",
+  "breadcrumb": "Scaffolding for Landlords",
+  "h1": "Scaffolding for Landlords in Kent & South East London",
+  "eyebrow": "Landlord Scaffolding Services",
+  "tagline": "Reliable, insured scaffolding for landlords managing tenanted and vacant properties across Kent and South East London.",
+  "introHeading": "Scaffolding services for landlords",
+  "introParagraphs": [
+    "Landlords across Kent and South East London regularly need scaffolding for maintenance, repair and improvement works on their rental properties. Whether you manage a single buy-to-let or a portfolio of properties, we provide scaffolding that is erected safely, complies with the Work at Height Regulations 2005, and causes minimal disruption to tenants.",
+    "We understand the particular pressures landlords face: tenants in occupation, insurance requirements, Section 20 consultation obligations for leaseholders, and the need to keep works on programme so rental income is not interrupted. Our team is experienced in working around occupied properties and communicating clearly with tenants on site.",
+    "We cover the full area from our base in Hextable, including Dartford, Gravesend, Medway, Maidstone, Sevenoaks, Tonbridge, Bromley, Bexley, Greenwich, Lewisham and all surrounding areas."
+  ],
+  "workTypesHeading": "Common scaffolding works for landlords",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Roof repairs and reroofing",
+      "body": "Pitched roof repairs, tile replacement, felt replacement and full reroofing are among the most common reasons landlords need scaffolding. We provide roof-level access scaffolding for all roof types across the property types common in Kent and South East London."
+    },
+    {
+      "id": "wt2",
+      "heading": "Chimney repairs and repointing",
+      "body": "Chimney stacks on Victorian, Edwardian and inter-war properties require periodic repointing, flaunching replacement and pot repairs. We provide chimney scaffolding that gives access to all four faces of the stack."
+    },
+    {
+      "id": "wt3",
+      "heading": "Fascia, soffit and gutter replacement",
+      "body": "Replacing fascias, soffits and gutters requires safe working access at eaves level. We provide a scaffold that allows the full run of fascia and soffit to be replaced in a single visit."
+    },
+    {
+      "id": "wt4",
+      "heading": "External wall rendering and repointing",
+      "body": "Render repairs, full re-renders and external repointing all require multi-elevation scaffolding. We provide access to all elevations as required."
+    },
+    {
+      "id": "wt5",
+      "heading": "Loft conversions and extensions",
+      "body": "Landlords adding value through loft conversions or extensions need scaffolding that supports multiple trades. We provide scaffolding that can be adapted as the build progresses."
+    },
+    {
+      "id": "wt6",
+      "heading": "Insurance and storm damage repairs",
+      "body": "Storm damage, subsidence and fire damage repairs often require urgent scaffolding. We can respond quickly to urgent requirements and provide documentation for insurance purposes."
+    }
+  ],
+  "tenantedHeading": "Working on tenanted properties",
+  "tenantedBody1": "Working on occupied rental properties requires care and communication. We are experienced in erecting scaffolding on tenanted properties and understand the importance of minimising disruption to residents.",
+  "tenantedBody2": "We will communicate directly with tenants where required, ensure access to doors and windows is maintained where possible, and keep the scaffold footprint as small as the work allows.",
+  "tenantedBody3": "We carry full public liability insurance and employers liability insurance, and can provide copies of our insurance certificates on request.",
+  "tenantedItems": [
+    {
+      "id": "ti1",
+      "text": "Minimal disruption to tenants during erection and striking"
+    },
+    {
+      "id": "ti2",
+      "text": "Access to doors, windows and bin stores maintained where possible"
+    },
+    {
+      "id": "ti3",
+      "text": "Clear communication with tenants on site"
+    },
+    {
+      "id": "ti4",
+      "text": "Out-of-hours erection available for urgent works"
+    },
+    {
+      "id": "ti5",
+      "text": "Full public liability and employers liability insurance"
+    }
+  ],
+  "section20Heading": "Section 20 and leaseholder obligations",
+  "section20Body1": "Landlords of leasehold properties must comply with Section 20 of the Landlord and Tenant Act 1985 when carrying out qualifying works above a certain cost threshold. We can provide detailed quotations and supporting documentation to assist with the Section 20 consultation process.",
+  "section20Body2": "We are experienced in working with managing agents and freeholders on multi-unit blocks and can provide scaffolding that gives access to all units as required.",
+  "section20Items": [
+    {
+      "id": "s1",
+      "text": "Detailed written quotations for Section 20 consultation"
+    },
+    {
+      "id": "s2",
+      "text": "Method statements and RAMS available on request"
+    },
+    {
+      "id": "s3",
+      "text": "Experience working with managing agents and freeholders"
+    },
+    {
+      "id": "s4",
+      "text": "Multi-unit block scaffolding across all elevations"
+    }
+  ],
+  "insuranceHeading": "Insurance work and documentation",
+  "insuranceBody1": "Insurance-related scaffolding work \u2014 storm damage, fire damage, subsidence \u2014 often requires specific documentation. We can provide a detailed quotation, method statement and photographic record of the scaffold for insurance purposes.",
+  "insuranceBody2": "We work with loss adjusters and insurance companies across Kent and South East London and understand the documentation requirements for insurance claims.",
+  "portfolioHeading": "Portfolio landlords and repeat work",
+  "portfolioBody1": "If you manage a portfolio of properties, we can provide a consistent, reliable scaffolding service across your portfolio. We offer trade accounts for landlords with regular scaffolding requirements.",
+  "portfolioBody2": "We cover the full area from Dartford and Gravesend in the north to Maidstone and Tonbridge in the south, and across South East London including Bromley, Bexley, Greenwich, Lewisham and Southwark.",
+  "pricingHeading": "Scaffolding costs for landlords",
+  "pricingBody": "The cost of scaffolding for landlord works depends on the size and type of property, the nature of the work, the duration of the hire, and any special access requirements such as highway licences for pavement scaffolding. We provide free, no-obligation quotations.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Property size and number of elevations"
+    },
+    {
+      "id": "pf2",
+      "text": "Height of the building"
+    },
+    {
+      "id": "pf3",
+      "text": "Duration of the scaffolding hire"
+    },
+    {
+      "id": "pf4",
+      "text": "Highway licence requirements for pavement scaffolding"
+    },
+    {
+      "id": "pf5",
+      "text": "Access constraints on tenanted properties"
+    }
+  ],
+  "pricingCta": "Call us on 07956 491594 or use the contact form below for a free, no-obligation quote.",
+  "areasHeading": "Landlord scaffolding across Kent and South East London",
+  "areasBody": "We provide scaffolding for landlords across the full coverage area including Dartford, Gravesend, Maidstone, Medway, Rochester, Chatham, Gillingham, Sittingbourne, Sevenoaks, Swanley, Swanscombe, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Beckenham, Brockley, Greenwich, Eltham, Thamesmead, Strood, Faversham and Tonbridge.",
+  "areaLinks": [
+    {
+      "id": "8ae52394",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "349b4d4b",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "dd0b259a",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "61880b00",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "44854e21",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "e17026c9",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "0b4c4e4e",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "fe89aa00",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "f69d1de0",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "74372664",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "a42e6a80",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "d6436e45",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "dcbc9636",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "1a9433be",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "f51c9584",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "e22f008d",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "d0c7fee9",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "f9245f70",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "7d736c50",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "6dbcf282",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "e35eb8d1",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "09ea1c4e",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Roof Repair Scaffolding",
+      "href": "/roof-repair-scaffolding"
+    },
+    {
+      "id": "rs4",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "rs5",
+      "label": "Fascia, Soffit & Gutter Scaffolding",
+      "href": "/fascia-soffit-gutter-scaffolding"
+    },
+    {
+      "id": "rs6",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "rs7",
+      "label": "Extension Scaffolding",
+      "href": "/extension-scaffolding"
+    },
+    {
+      "id": "rs8",
+      "label": "Scaffolding for Housing Associations",
+      "href": "/scaffolding-for-housing-associations"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you provide scaffolding for tenanted properties?",
+      "a": "Yes. We regularly erect scaffolding on occupied rental properties across Kent and South East London. We are experienced in working around tenants and will communicate clearly with residents to minimise disruption. We maintain access to doors and windows where possible and keep the scaffold footprint as small as the work allows."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you provide documentation for insurance claims?",
+      "a": "Yes. We can provide a detailed written quotation, method statement, RAMS and photographic record of the scaffold for insurance purposes. We work with loss adjusters and insurance companies across Kent and South East London."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide scaffolding for Section 20 works?",
+      "a": "Yes. We can provide detailed quotations and supporting documentation to assist with the Section 20 consultation process for qualifying works on leasehold properties. We are experienced in working with managing agents and freeholders on multi-unit blocks."
+    },
+    {
+      "id": "faq4",
+      "q": "How quickly can you erect scaffolding for urgent repairs?",
+      "a": "For urgent works such as storm damage, we can often erect scaffolding within 24 to 48 hours. Call us on 07956 491594 to discuss your requirements."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you offer trade accounts for portfolio landlords?",
+      "a": "Yes. If you manage a portfolio of properties with regular scaffolding requirements, we can set up a trade account. Contact us to discuss your requirements."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you require a deposit?",
+      "a": "We do not typically require a deposit for standard domestic and landlord scaffolding work. We will provide a written quotation before any work begins."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you provide scaffolding for a flat or maisonette?",
+      "a": "Yes. We provide scaffolding for flats, maisonettes and converted properties across Kent and South East London. For leasehold properties, we can assist with the Section 20 consultation process if required."
+    },
+    {
+      "id": "faq8",
+      "q": "Do you need a highway licence for pavement scaffolding?",
+      "a": "If the scaffold extends over the public pavement or highway, a licence from the relevant local authority is required. We can advise on whether a licence is needed and assist with the application. Licences typically take one to two weeks to obtain."
+    },
+    {
+      "id": "faq9",
+      "q": "Are you insured to work on rental properties?",
+      "a": "Yes. We carry full public liability insurance and employers liability insurance. Copies of our insurance certificates are available on request."
+    },
+    {
+      "id": "faq10",
+      "q": "Can you work around tenants' schedules?",
+      "a": "Yes. We can discuss erection and striking times with you and your tenants to minimise disruption. Out-of-hours erection is available for urgent works."
+    },
+    {
+      "id": "faq11",
+      "q": "Do you cover South East London as well as Kent?",
+      "a": "Yes. We cover the full area from our base in Hextable, including Bromley, Bexley, Greenwich, Lewisham, Southwark, Bermondsey, Peckham, Camberwell, Deptford, Brockley and all surrounding South East London areas."
+    },
+    {
+      "id": "faq12",
+      "q": "Can you provide scaffolding for a HMO?",
+      "a": "Yes. We provide scaffolding for houses in multiple occupation (HMOs) across Kent and South East London. We are experienced in working on properties with multiple tenants and will communicate clearly with all residents."
+    },
+    {
+      "id": "faq13",
+      "q": "What accreditations do you hold?",
+      "a": "We are Constructionline Gold accredited, Achilles SSIP accredited, and all our scaffolders hold CISRS cards. We carry full public liability and employers liability insurance."
+    },
+    {
+      "id": "faq14",
+      "q": "Can you provide scaffolding for a block of flats?",
+      "a": "Yes. We provide scaffolding for blocks of flats and apartment buildings across Kent and South East London. We can scaffold all elevations simultaneously or in phases to suit the works programme."
+    }
+  ]
+}

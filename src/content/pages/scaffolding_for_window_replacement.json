@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for Window Replacement | All Scaffolding",
+    "description": "Safe scaffold access for window replacement in Kent and South East London. Constructionline Gold accredited. Free site surveys and written quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Window Replacement",
+    "intro": "Window replacement projects — including sash windows, casement windows, bay windows, and commercial glazing — require scaffold that provides safe access to the window openings at every floor level. All Scaffolding Services Kent has over 34 years of scaffolding industry experience supporting window fitters, property managers, and homeowners across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Window Replacement Needs Scaffold Access",
+    "body": "Replacing windows above ground floor level requires safe access to the window opening for removal of the old frame, installation of the new unit, and making good the surrounding masonry. A properly designed scaffold provides a stable working platform at the correct height, protects the public below, and allows the window fitter to work safely and efficiently."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Single-lift scaffold",
+      "desc": "A single-lift scaffold providing access to first-floor windows on a standard two-storey property."
+    },
+    {
+      "id": "a2",
+      "title": "Multi-lift scaffold",
+      "desc": "A multi-lift scaffold providing access to windows at every floor level on a three or four-storey property."
+    },
+    {
+      "id": "a3",
+      "title": "Bay window scaffold",
+      "desc": "A purpose-designed scaffold providing access to bay window openings, including the angled cheeks and roof."
+    },
+    {
+      "id": "a4",
+      "title": "Sash window scaffold",
+      "desc": "A scaffold providing safe access for sash window removal and installation, including the box frame and weights."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the public and adjacent properties from falling materials during window removal."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for window replacement?",
+      "a": "Yes. We provide scaffolding for window replacement across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with window fitters?",
+      "a": "Yes. We regularly work alongside window fitters and glazing contractors, providing scaffolding that meets their programme requirements."
+    },
+    {
+      "id": "f3",
+      "q": "How quickly can you mobilise?",
+      "a": "We are based in Hextable, Swanley. For standard window replacement projects we typically mobilise within 48-72 hours of quotation acceptance."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for window replacement cost?",
+      "a": "Cost depends on the number of windows, building height, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/scaffolding-for-window-fitters",
+    "/scaffolding-for-bay-window-repairs",
+    "/scaffolding-for-fascia-soffit",
+    "/domestic-scaffolding"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding Handover Certificate Guide | All Scaffolding Kent",
+    "description": "What is a scaffolding handover certificate and why do you need one? A guide for homeowners and contractors in Kent and South East London."
+  },
+  "hero": {
+    "eyebrow": "Compliance Guide",
+    "heading": "Scaffolding Handover Certificates — A Complete Guide",
+    "intro": "A scaffolding handover certificate is a legal document confirming that a scaffold has been erected correctly and is safe for use. This guide explains what it is, what it should contain, and why you need one."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Is a Scaffolding Handover Certificate?",
+      "body": "A handover certificate (sometimes called a scaffold tag or handover record) is a written document issued by the scaffolding contractor at the point of handover. It confirms that the scaffold has been erected in accordance with TG20:21 or a bespoke design, that it has been inspected by a competent person, and that it is safe for use by the principal contractor or client."
+    },
+    {
+      "id": "s2",
+      "heading": "What Should a Handover Certificate Contain?",
+      "body": "A compliant handover certificate should include the scaffold reference number, the site address, the date of erection, the name of the erecting company, the name of the competent person who carried out the inspection, a description of the scaffold, the design standard used (TG20:21 or bespoke), and any restrictions on use."
+    },
+    {
+      "id": "s3",
+      "heading": "Legal Requirements",
+      "body": "Under the Work at Height Regulations 2005 and the Construction (Design and Management) Regulations 2015, scaffolding must be inspected before first use and a written record kept. The handover certificate forms part of this record. Failure to obtain a handover certificate may invalidate your insurance and expose you to enforcement action."
+    },
+    {
+      "id": "s4",
+      "heading": "All Scaffolding Services Kent Ltd",
+      "body": "We issue a written handover certificate on every project. Our certificates are compliant with TG20:21 and include all required information. We also provide 7-day inspection records throughout the hire period."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Is a handover certificate a legal requirement?",
+      "a": "Yes. Under the Work at Height Regulations 2005, scaffolding must be inspected before first use and a written record kept. The handover certificate is the standard document used to record this inspection."
+    },
+    {
+      "id": "f2",
+      "q": "Who issues the handover certificate?",
+      "a": "The handover certificate is issued by the scaffolding contractor. It should be signed by a competent person — typically a CISRS-carded scaffolder or supervisor."
+    },
+    {
+      "id": "f3",
+      "q": "What happens if I do not have a handover certificate?",
+      "a": "Without a handover certificate, you cannot demonstrate that the scaffold was inspected before use. This may invalidate your insurance and expose you to enforcement action from the Health and Safety Executive."
+    },
+    {
+      "id": "f4",
+      "q": "Do you provide handover certificates in Kent?",
+      "a": "Yes. We issue a written handover certificate on every project across Kent and South East London. Call 07956 491594 for more information."
+    }
+  ]
+}

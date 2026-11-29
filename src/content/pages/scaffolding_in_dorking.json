@@ -1,0 +1,312 @@
+{
+  "metaTitle": "Scaffolding in Dorking, Surrey | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Dorking, Surrey. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained operatives.",
+  "h1": "Scaffolding in Dorking",
+  "eyebrow": "Surrey Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Dorking",
+  "tagline": "Reliable scaffolding across Dorking and the surrounding Surrey Hills area.",
+  "coreAreaHeading": "Scaffolding services across Dorking",
+  "coreAreaBody1": "All Scaffold Services provides professional scaffolding throughout Dorking, Surrey. From the historic town centre to the surrounding villages of Brockham, Betchworth and Westcott, our CISRS-trained operatives deliver safe, compliant access solutions for domestic and commercial projects of all sizes.",
+  "coreAreaBody2": "We cover all RH4 and RH5 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "Our team holds Constructionline Gold membership and Achilles SSIP accreditation, giving Dorking homeowners and contractors confidence in our safety standards.",
+  "domesticHeading": "Domestic scaffolding in Dorking",
+  "domesticBody1": "Dorking's housing stock is particularly varied, with a significant number of period properties in the town centre and surrounding villages, including listed buildings within the Surrey Hills Area of Outstanding Natural Beauty. The hilly terrain means many properties require careful scaffold design to accommodate sloping ground.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Dorking."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Dorking."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Dorking properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Listed building scaffolding",
+      "body": "Specialist scaffold approaches for listed and heritage properties within Dorking's conservation areas and the Surrey Hills AONB."
+    },
+    {
+      "id": "ds5",
+      "heading": "Painting and rendering",
+      "body": "Facade access scaffolding for external painting, rendering and insulation work across Dorking."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Dorking",
+  "roofingBody1": "We provide roof-level access scaffolding for all roofing trades operating in Dorking and the surrounding Surrey Hills area.",
+  "roofingBody2": "Our roofing scaffolds include edge protection, toe boards and debris netting as standard, meeting all HSE requirements for work at height.",
+  "roofingBody3": "We work alongside Dorking's roofing contractors, providing erected and struck scaffolding to fit their project timelines.",
+  "loftExtensionHeading": "Loft conversion scaffolding in Dorking",
+  "loftExtensionBody1": "Loft conversions are a popular way to add space to Dorking's semi-detached and terraced properties. We provide the full scaffold package for dormer and Velux conversions.",
+  "loftExtensionBody2": "Our loft conversion scaffolds include temporary roof protection where required, protecting the interior during structural works.",
+  "loftExtensionBody3": "We coordinate directly with your builder to ensure the scaffold is in place when needed and struck promptly on completion.",
+  "commercialHeading": "Commercial scaffolding in Dorking",
+  "commercialBody1": "Dorking has a busy market town centre with retail, hospitality and office buildings, as well as commercial premises along the A24 corridor. We provide scaffolding for all commercial property types.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "commercialBody3": "We hold the accreditations required by most principal contractors, including Constructionline Gold membership and Achilles SSIP accreditation.",
+  "tradeHeading": "Trade scaffolding in Dorking",
+  "tradeBody1": "We provide scaffolding to the full range of building trades operating in Dorking, from sole-trader roofers to multi-trade contractors.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Dorking and the RH4/RH5 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers and stonemasons",
+      "body": "Working platforms for brickwork, stonework and masonry repairs on Dorking properties, including listed buildings."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Dorking."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Dorking homes and commercial buildings."
+    }
+  ],
+  "tradeBody2": "We offer competitive trade rates and reliable erection and striking schedules to keep your Dorking projects on programme.",
+  "tempRoofHeading": "Temporary roof scaffolding in Dorking",
+  "tempRoofBody1": "Temporary roof structures protect Dorking properties during major roofing works, allowing work to continue in all weather conditions.",
+  "tempRoofBody2": "We design and erect temporary roofs for full re-roofing projects, fire-damaged properties and buildings undergoing structural repairs.",
+  "tempRoofBody3": "Our temporary roof systems comply with BS EN 12811 and are designed to suit each project's specific requirements.",
+  "chimneyHeading": "Chimney scaffolding in Dorking",
+  "chimneyBody1": "We provide specialist chimney scaffolding for all types of chimney work across Dorking and the surrounding Surrey Hills area.",
+  "chimneyBody2": "Our chimney scaffolds include independent tied scaffolds, birdcage structures and hanging scaffolds depending on the chimney type.",
+  "chimneyBody3": "We cover repointing, flaunching, pot replacement, lead flashing repairs and full chimney rebuilds across Dorking.",
+  "hireHeading": "Scaffolding hire in Dorking",
+  "hireBody1": "We offer scaffolding hire packages for Dorking homeowners and contractors who need access equipment for extended periods.",
+  "hireBody2": "Our hire packages include erection, weekly hire and striking, with all equipment inspected and certified before delivery.",
+  "hireBody3": "Contact us to discuss your Dorking scaffolding hire requirements and we will provide a competitive written quotation.",
+  "emergencyHeading": "Emergency scaffolding in Dorking",
+  "emergencyBody1": "We provide emergency scaffolding in Dorking for storm damage, structural failures and other urgent situations requiring immediate access.",
+  "emergencyBody2": "Our emergency response team is available around the clock. Call 07956 491594 at any time for urgent scaffolding in Dorking.",
+  "propertyTypesHeading": "Scaffolding for all Dorking property types",
+  "propertyTypesBody1": "Dorking's housing stock ranges from listed town-centre buildings to period cottages in the surrounding Surrey Hills villages.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Listed and heritage buildings",
+      "body": "Dorking has a significant stock of listed buildings in its conservation areas and the surrounding Surrey Hills AONB."
+    },
+    {
+      "id": "pt2",
+      "heading": "Victorian and Edwardian properties",
+      "body": "Town-centre terraces and semis requiring periodic maintenance scaffolding."
+    },
+    {
+      "id": "pt3",
+      "heading": "Period cottages in surrounding villages",
+      "body": "Properties in Brockham, Betchworth, Westcott and other villages, often requiring specialist scaffold approaches."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial and market town premises",
+      "body": "Market town retail and commercial buildings requiring scaffolding with minimal disruption to trading."
+    }
+  ],
+  "highwaysHeading": "Highway licences for Dorking scaffolding",
+  "highwaysBody1": "Scaffolding on Dorking's public highways requires a licence from Mole Valley District Council. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "Our team has experience working on Dorking's town centre streets and residential roads, ensuring all highway scaffolding meets council requirements.",
+  "highwaysBody3": "We include highway licence costs in our quotations so there are no unexpected charges on your Dorking project.",
+  "highwayLinkText": "Learn about our highway licence service",
+  "highwayLinkUrl": "/highway-scaffolding-licences",
+  "howItWorksHeading": "How to get scaffolding in Dorking",
+  "howItWorksIntro": "Getting scaffolding erected in Dorking is straightforward with All Scaffold Services.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Dorking property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffold Services in Dorking?",
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Dorking",
+  "localAreasIntro": "We cover the full Dorking area and surrounding Surrey Hills towns and villages.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Dorking town centre",
+      "body": "RH4 — the historic market town heart of Dorking."
+    },
+    {
+      "id": "la2",
+      "name": "Brockham",
+      "body": "East Dorking, RH3 — village with period properties."
+    },
+    {
+      "id": "la3",
+      "name": "Betchworth",
+      "body": "East Dorking, RH3 — rural village."
+    },
+    {
+      "id": "la4",
+      "name": "Westcott",
+      "body": "West Dorking, RH4 — village residential area."
+    },
+    {
+      "id": "la5",
+      "name": "Holmwood",
+      "body": "South Dorking, RH5 — rural residential area."
+    },
+    {
+      "id": "la6",
+      "name": "Ockley",
+      "body": "South Dorking, RH5 — village with period properties."
+    }
+  ],
+  "localAreasBody": "We also cover Reigate, Leatherhead, Guildford and other nearby Surrey towns.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Reigate",
+      "href": "/scaffolding-in-reigate"
+    },
+    {
+      "id": "nl2",
+      "label": "Leatherhead",
+      "href": "/scaffolding-in-leatherhead"
+    },
+    {
+      "id": "nl3",
+      "label": "Guildford",
+      "href": "/scaffolding-in-guildford"
+    },
+    {
+      "id": "nl4",
+      "label": "Redhill",
+      "href": "/scaffolding-in-redhill"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding services in Dorking",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Dorking",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all RH4 and RH5 postcodes and surrounding areas.",
+  "faqHeading": "Frequently asked questions — scaffolding in Dorking",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Dorking?",
+      "a": "Yes. We cover all Dorking RH4 and RH5 postcodes, as well as surrounding Surrey Hills areas including Brockham, Betchworth and Westcott."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Dorking?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you scaffold listed buildings in Dorking?",
+      "a": "Yes. We have experience working on listed and heritage buildings within Dorking's conservation areas and the Surrey Hills AONB."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Dorking?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Dorking?",
+      "a": "Yes. We provide scaffolding for offices, retail units, industrial buildings and public sector projects throughout Dorking."
+    },
+    {
+      "id": "faq6-affolding_in_dorking",
+      "q": "What types of scaffolding work do you carry out in Dorking?",
+      "a": "We carry out all types of scaffolding work in Dorking, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Dorking is a market town in Surrey within our extended coverage area. The town has a mix of Victorian terraces and period properties in the Surrey Hills. We provide a free quotation for any scaffolding project in Dorking — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-affolding_in_dorking",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Dorking?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Dorking. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-affolding_in_dorking",
+      "q": "Do you need a highway licence for scaffolding in Dorking?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Dorking with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Surrey County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-affolding_in_dorking",
+      "q": "How long does scaffolding typically stay up in Dorking?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Dorking, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-affolding_in_dorking",
+      "q": "How far is Dorking from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Dorking is within our coverage area, and we serve Reigate, Leatherhead, Guildford and the Surrey Hills as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding searches near Dorking",
+  "geoSearchBody": [
+    "Homeowners and contractors across Dorking search for scaffolding services covering the RH4 and RH5 postcode areas. All Scaffold Services covers the full Dorking area and surrounding Surrey Hills towns.",
+    "Whether you are searching for scaffolding in Brockham, Betchworth, Westcott or Holmwood, our team can reach you quickly and provide a free written quotation."
+  ],
+  "renewablesHeading": "Solar panel and renewable energy scaffolding in Dorking",
+  "renewablesBody1": "Dorking homeowners are increasingly installing solar panels and heat pumps. We provide roof-level scaffolding for solar PV installations and air source heat pump installations across the town and surrounding Surrey Hills villages."
+}

@@ -1,0 +1,667 @@
+{
+  "metaTitle": "CCTV, Security & Lighting Access Scaffolding Kent",
+  "metaDesc": "Scaffolding and access for CCTV installers, security contractors, lighting contractors and sign installers across Kent and South East London. Call 07956 491594.",
+  "h1": "CCTV, Security, Lighting & High-Level Access Scaffolding in Kent & South East London",
+  "eyebrow": "CCTV, Security, Lighting & High-Level Installation Access",
+  "tagline": "CCTV cameras, security equipment, external lighting and commercial signage are often positioned at high level and may require safe temporary access for installation, replacement, repair, inspection or maintenance. Scaffolding can provide suitable working access where a scaffold solution is appropriate.",
+  "intro": "All Scaffolding Services Kent Ltd provides scaffolding and access for CCTV installers, security contractors, lighting contractors, signage contractors and building-services teams working at height across Kent and South East London. We provide the temporary access \u2014 the specialist contractor carries out their own installation, maintenance or repair work. With 34 years of experience, CISRS card-holding scaffolders and Achilles accreditation, we work on commercial, industrial and residential buildings where high-level external access is required.",
+  "introCredentials": [
+    "Over 34 years of scaffolding industry experience",
+    "CISRS card-holding scaffolders",
+    "Constructionline Gold registered",
+    "Achilles accreditation",
+    "\u00a310m public liability insurance",
+    "RAMS provided where required",
+    "Project-specific planning where required"
+  ],
+  "cctvHeading": "CCTV Access Scaffolding",
+  "cctvBody": "CCTV cameras are frequently mounted at height on building elevations, above entrances, on rooflines and at high level on commercial and industrial buildings. Where a specialist CCTV contractor needs to install, replace, maintain or inspect cameras that cannot be safely reached by other means, scaffolding can provide a safe working platform.",
+  "cctvItems": [
+    {
+      "id": "cc1",
+      "heading": "New CCTV Installation",
+      "body": "Access for specialist CCTV contractors installing new cameras and equipment at height on commercial, industrial and residential buildings."
+    },
+    {
+      "id": "cc2",
+      "heading": "Camera Replacement",
+      "body": "Access where existing high-level cameras need to be removed and replaced, including where the camera position is on a building elevation or above an entrance."
+    },
+    {
+      "id": "cc3",
+      "heading": "CCTV Maintenance",
+      "body": "Access for planned maintenance of high-level CCTV cameras and associated equipment that cannot be safely reached from ground level."
+    },
+    {
+      "id": "cc4",
+      "heading": "Commercial & Industrial CCTV",
+      "body": "Access for CCTV contractors working on warehouses, factories, retail premises, apartment blocks and commercial buildings."
+    },
+    {
+      "id": "cc5",
+      "heading": "School & Public Building CCTV",
+      "body": "Access for CCTV contractors working on schools, colleges, care facilities, healthcare premises and public buildings where high-level cameras require a working platform."
+    }
+  ],
+  "securityHeading": "Security Equipment Access Scaffolding",
+  "securityBody": "External security equipment \u2014 including cameras, building-mounted devices and perimeter security installations \u2014 can be positioned at height on commercial and industrial buildings. Where a specialist security contractor needs to install, replace or maintain high-level security equipment, scaffolding can provide the required access.",
+  "securityItems": [
+    {
+      "id": "se1",
+      "heading": "Building-Mounted Security Equipment",
+      "body": "Access for security contractors working on cameras and external security devices mounted on building elevations at height."
+    },
+    {
+      "id": "se2",
+      "heading": "Commercial Security Installations",
+      "body": "Access for security contractors working on commercial premises, including retail units, offices, warehouses and industrial buildings."
+    },
+    {
+      "id": "se3",
+      "heading": "Perimeter Security",
+      "body": "Access where high-level perimeter security equipment requires a working platform for installation or maintenance."
+    }
+  ],
+  "lightingHeading": "Security Lighting & External Lighting Scaffolding",
+  "lightingBody": "Security lights, external building lights and commercial lighting are often mounted at height on building elevations, above entrances and around commercial premises. Where a lighting contractor needs to install, replace or maintain high-level external lighting, scaffolding can provide a safe working platform.",
+  "lightingItems": [
+    {
+      "id": "li1",
+      "heading": "Security Lighting",
+      "body": "Access for lighting contractors installing or replacing security lights on commercial, industrial and residential buildings."
+    },
+    {
+      "id": "li2",
+      "heading": "External Building Lights",
+      "body": "Access for contractors working on external building lights mounted at height on building elevations and above entrances."
+    },
+    {
+      "id": "li3",
+      "heading": "Commercial Lighting",
+      "body": "Access for lighting contractors working on commercial premises, including retail units, offices, warehouses and industrial buildings."
+    },
+    {
+      "id": "li4",
+      "heading": "Lighting Maintenance & Replacement",
+      "body": "Access for planned maintenance and replacement of high-level external lighting that cannot be safely reached from ground level."
+    }
+  ],
+  "signageHeading": "Commercial Signage & High-Level Sign Scaffolding",
+  "signageBody": "Commercial signs, shopfront fascia signs and high-level building signs may require scaffolding access for installation, replacement or maintenance. The specialist signage contractor remains responsible for the sign installation \u2014 All Scaffolding Services Kent Ltd provides the access.",
+  "signageItems": [
+    {
+      "id": "si1",
+      "heading": "Shopfront Signs",
+      "body": "Access for signage contractors installing or replacing shopfront fascia signs and commercial signs above ground-floor level."
+    },
+    {
+      "id": "si2",
+      "heading": "High-Level Building Signs",
+      "body": "Access for contractors working on high-level building signs, including signs mounted on upper floors and above entrances."
+    },
+    {
+      "id": "si3",
+      "heading": "Illuminated Signs",
+      "body": "Access for contractors installing or replacing illuminated signs at height on commercial buildings."
+    },
+    {
+      "id": "si4",
+      "heading": "Sign Maintenance",
+      "body": "Access for planned maintenance of high-level commercial signs that cannot be safely reached from ground level."
+    }
+  ],
+  "retailHeading": "Retail & High-Street Premises",
+  "retailBody": "Shops, retail units, restaurants, pubs, hotels and high-street premises often have CCTV cameras, security lighting and commercial signage positioned at height on building frontages. Where a specialist contractor needs access to work on this equipment, scaffolding can provide a suitable working platform.",
+  "retailPremises": [
+    "Shops and retail units",
+    "Restaurants and caf\u00e9s",
+    "Pubs and bars",
+    "Hotels and hospitality premises",
+    "Offices and commercial buildings",
+    "Mixed-use buildings",
+    "Shopping areas and high-street premises"
+  ],
+  "retailPedestrianNote": "Where the scaffold is positioned on a pavement or affects public access, pedestrian protection may be required. See our Pedestrian Protection & Gantry Scaffolding page.",
+  "industrialHeading": "Industrial & Commercial Premises",
+  "industrialBody": "Warehouses, factories, industrial units, distribution centres and business parks can have high-level CCTV, security equipment, external lighting and signage that requires scaffolding access for specialist contractors.",
+  "industrialItems": [
+    "Warehouses and distribution centres",
+    "Factories and manufacturing premises",
+    "Industrial units and business parks",
+    "Workshops and light industrial premises",
+    "Logistics buildings and commercial developments"
+  ],
+  "publicBuildingsHeading": "Schools, Public & Occupied Buildings",
+  "publicBuildingsBody": "Schools, colleges, care facilities, healthcare premises, offices, apartment blocks and public buildings can require scaffolding access for CCTV, security equipment and lighting contractors. Where the building is occupied during the works, the scaffold programme needs to be planned around occupants, visitors, staff and public access.",
+  "highLevelHeading": "High-Level External Installations",
+  "highLevelBody": "Where specialist contractors need to work on high-level external equipment \u2014 including CCTV, security devices, lighting and signage \u2014 scaffolding can provide a suitable working platform on building elevations, above entrances and at roof level. The scaffold arrangement is planned around the specific equipment position and the work to be carried out.",
+  "highLevelItems": [
+    {
+      "id": "hl1",
+      "heading": "Building Elevation Access",
+      "body": "Access to CCTV, security equipment, lighting and signage on building elevations at height."
+    },
+    {
+      "id": "hl2",
+      "heading": "Above Entrances",
+      "body": "Access to equipment positioned above building entrances, where the scaffold arrangement must maintain access to the building."
+    },
+    {
+      "id": "hl3",
+      "heading": "Rooftop & High-Level Equipment",
+      "body": "Access to equipment positioned at roof level or at the top of building elevations."
+    },
+    {
+      "id": "hl4",
+      "heading": "Building-Mounted Equipment",
+      "body": "Access to a range of building-mounted external equipment where a working platform is required."
+    }
+  ],
+  "restrictedHeading": "Difficult & Restricted Access",
+  "restrictedBody": "Some CCTV, lighting and signage access situations involve equipment above entrances, narrow side access, restricted commercial sites or difficult building elevations. Every project is assessed individually \u2014 scaffolding is not automatically suitable for every site.",
+  "restrictedItems": [
+    {
+      "id": "ri1",
+      "heading": "Equipment Above Entrances",
+      "body": "Where cameras, lights or signs are positioned above building entrances, the scaffold arrangement must maintain safe access to the building."
+    },
+    {
+      "id": "ri2",
+      "heading": "Narrow Side Access",
+      "body": "Where access to the building elevation is restricted, the scaffold erection programme is planned around the available access."
+    },
+    {
+      "id": "ri3",
+      "heading": "Occupied Commercial Buildings",
+      "body": "Where the building is occupied or open to customers during the works, the scaffold arrangement needs to maintain access and minimise disruption."
+    },
+    {
+      "id": "ri4",
+      "heading": "Equipment Over Public Areas",
+      "body": "Where equipment is positioned above pavements or public routes, additional protection measures may be required."
+    },
+    {
+      "id": "ri5",
+      "heading": "Rooftop Equipment",
+      "body": "Where equipment is positioned at roof level, the scaffold arrangement needs to provide safe access to the roof-level section."
+    }
+  ],
+  "workTypesHeading": "Installation, Replacement, Maintenance, Repair & Inspection",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Installation",
+      "body": "Scaffolding access for specialist contractors installing new CCTV cameras, security equipment, external lighting or commercial signage at height."
+    },
+    {
+      "id": "wt2",
+      "heading": "Replacement",
+      "body": "Scaffolding access where existing high-level equipment needs to be removed and replaced. The scaffold arrangement accommodates both the removal and the installation."
+    },
+    {
+      "id": "wt3",
+      "heading": "Planned Maintenance",
+      "body": "Scaffolding access for planned maintenance of high-level CCTV, security equipment, lighting and signage. Where maintenance is carried out regularly, the scaffold programme can be planned accordingly."
+    },
+    {
+      "id": "wt4",
+      "heading": "Repair",
+      "body": "Scaffolding access for repair work on high-level external equipment that cannot be safely reached by other means."
+    },
+    {
+      "id": "wt5",
+      "heading": "Inspection",
+      "body": "Scaffolding access for inspection and condition assessment of high-level external equipment."
+    }
+  ],
+  "contractorsHeading": "Working with Specialist Contractors",
+  "contractorsBody": "All Scaffolding Services Kent Ltd provides the scaffolding and temporary access. The specialist contractor carries out their own CCTV, security, lighting or signage work. We can work directly with CCTV installers, security contractors, lighting contractors and signage teams to plan and provide the access they need.",
+  "contractors": [
+    "CCTV installers and security contractors",
+    "Lighting contractors",
+    "Electrical contractors",
+    "Signage contractors",
+    "Facilities-management contractors",
+    "Property maintenance contractors",
+    "Main contractors",
+    "Commercial and industrial contractors",
+    "Developers",
+    "Property managers"
+  ],
+  "pedestrianHeading": "Public Protection & Occupied Premises",
+  "pedestrianBody": "External CCTV, lighting and signage work can sometimes take place above pavements, entrances, shopfronts, public routes and customer or staff access areas. Where applicable, additional public protection may be required. Requirements depend on the location and the relevant authority.",
+  "pedestrianNote": "For pedestrian protection and gantry scaffolding on commercial premises, see our Pedestrian Protection & Gantry Scaffolding page.",
+  "safetyHeading": "Safety, Compliance & Accreditation",
+  "safetyBody": "All scaffolding is erected by CISRS card-holding scaffolders. We carry \u00a310m public liability insurance and hold Achilles accreditation and Constructionline Gold registration. RAMS are provided where required. The scaffold must be suitable for its intended use \u2014 unusual or non-standard arrangements may require competent design.",
+  "safetyItems": [
+    "CISRS card-holding scaffolders on every job",
+    "Site-specific risk assessment and method statement (RAMS) where required",
+    "Scaffold inspected and certified on handover",
+    "\u00a310m public liability insurance",
+    "Achilles accreditation",
+    "Constructionline Gold registered",
+    "Scaffold designed for intended use where applicable",
+    "Coordination with the specialist contractor and other trades",
+    "Public protection where required",
+    "Safe erection, alteration and dismantling procedures"
+  ],
+  "designHeading": "Temporary Works & Design",
+  "designBody": "Scaffolding is a temporary access solution. Where the proposed scaffold falls outside a recognised standard configuration, has unusual requirements, or where the intended use, dimensions, loads, access requirements or site conditions require it, project-specific design may be required. All Scaffolding Services Kent Ltd provides scaffolding and access \u2014 we do not provide electrical, security or signage design services.",
+  "pricingHeading": "What Affects the Cost?",
+  "pricingBody": "Every CCTV, security, lighting and signage access project is different. The cost depends on the specific requirements of the equipment position, the building and the work. We provide a clear quotation after assessing the requirements.",
+  "pricingFactors": [
+    "Building height and the height of the equipment above ground level",
+    "Scaffold length and the number of elevations required",
+    "Equipment position \u2014 wall-mounted, above entrance, roof level",
+    "Number of working levels required",
+    "Access restrictions and site logistics",
+    "Public access and pedestrian protection requirements",
+    "Occupied premises and commercial operating hours",
+    "Hire duration",
+    "Adaptations required during the hire period",
+    "Working hours \u2014 commercial premises may require out-of-hours erection",
+    "Complexity of the scaffold arrangement",
+    "Project-specific design requirements",
+    "Erection and dismantling requirements"
+  ],
+  "whoWeWorkWithHeading": "Who We Work With",
+  "whoWeWorkWithBody": "We work with a wide range of clients on CCTV, security, lighting and signage access projects across Kent and South East London.",
+  "whoWeWorkWith": [
+    "CCTV contractors",
+    "Security contractors",
+    "Lighting contractors",
+    "Electrical contractors",
+    "Signage contractors",
+    "Facilities managers",
+    "Property managers",
+    "Landlords",
+    "Retailers",
+    "Developers",
+    "Main contractors",
+    "Commercial and industrial contractors",
+    "Maintenance companies"
+  ],
+  "processHeading": "How We Approach a CCTV, Security, Lighting or Signage Access Project",
+  "processSteps": [
+    {
+      "id": "ps1",
+      "num": "1",
+      "step": "Enquiry",
+      "body": "Contact us with details of the equipment, the building and the work to be carried out. Photos of the building elevation and the equipment position are helpful."
+    },
+    {
+      "id": "ps2",
+      "num": "2",
+      "step": "Understand the equipment and work",
+      "body": "We discuss the equipment type, position, the nature of the work and the access requirements with the client or the specialist contractor."
+    },
+    {
+      "id": "ps3",
+      "num": "3",
+      "step": "Review photographs or drawings where available",
+      "body": "Where photographs or drawings of the building and the equipment position are available, we review these to help plan the scaffold arrangement."
+    },
+    {
+      "id": "ps4",
+      "num": "4",
+      "step": "Site assessment where required",
+      "body": "For complex or unusual access situations, a site visit is the most reliable way to understand the constraints and plan the scaffold arrangement."
+    },
+    {
+      "id": "ps5",
+      "num": "5",
+      "step": "Identify access requirements",
+      "body": "We identify the access requirements for the specialist contractor, including the working platform size, height and any special requirements."
+    },
+    {
+      "id": "ps6",
+      "num": "6",
+      "step": "Determine scaffold requirements",
+      "body": "We determine the scaffold arrangement required to provide safe access for the specialist contractor."
+    },
+    {
+      "id": "ps7",
+      "num": "7",
+      "step": "Quotation",
+      "body": "We provide a clear quotation covering erection, hire and dismantling."
+    },
+    {
+      "id": "ps8",
+      "num": "8",
+      "step": "Schedule erection",
+      "body": "We schedule the scaffold erection to align with the specialist contractor's programme."
+    },
+    {
+      "id": "ps9",
+      "num": "9",
+      "step": "Erect and hand over scaffold",
+      "body": "The scaffold is erected safely by our CISRS-qualified team and handed over to the specialist contractor."
+    },
+    {
+      "id": "ps10",
+      "num": "10",
+      "step": "Adapt and dismantle when required",
+      "body": "Where the programme requires it, the scaffold can be adapted. Once the specialist contractor confirms the scaffold is no longer needed, we dismantle and remove it."
+    }
+  ],
+  "areasHeading": "Areas Covered",
+  "areasBody": "We provide CCTV, security, lighting and signage access scaffolding across Kent and South East London, including commercial and industrial areas throughout the region. Contact us to discuss your project.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you provide scaffolding for CCTV installation?",
+      "a": "Yes. We provide scaffolding and access for specialist CCTV contractors working at height across Kent and South East London. We provide the access \u2014 the CCTV contractor carries out their own installation work."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you scaffold for security camera installers?",
+      "a": "Yes. Where a security camera installer needs to work at height on a building elevation, above an entrance or at roof level, we can provide scaffolding access for the installation team."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you provide access to high-level CCTV cameras?",
+      "a": "Yes. Where CCTV cameras are positioned at height and cannot be safely reached from ground level, we can provide scaffolding access for the specialist contractor."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide scaffolding for CCTV maintenance?",
+      "a": "Yes. Where planned maintenance of high-level CCTV cameras requires a working platform, we can provide scaffolding access for the maintenance contractor."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for security lighting?",
+      "a": "Yes. We can provide scaffolding access for lighting contractors installing or replacing security lights at height on commercial, industrial and residential buildings."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide access for external lighting replacement?",
+      "a": "Yes. Where existing high-level external lighting needs to be replaced, we can provide scaffolding access for the lighting contractor."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you scaffold for commercial sign installation?",
+      "a": "Yes. We can provide scaffolding access for signage contractors installing commercial signs at height. The signage contractor remains responsible for the sign installation \u2014 we provide the access."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you provide access for shopfront signs?",
+      "a": "Yes. Where shopfront fascia signs or commercial signs are positioned above ground-floor level, we can provide scaffolding access for the signage contractor."
+    },
+    {
+      "id": "faq9",
+      "q": "Can you scaffold for illuminated signs?",
+      "a": "Yes. We can provide scaffolding access for contractors installing or replacing illuminated signs at height on commercial buildings."
+    },
+    {
+      "id": "faq10",
+      "q": "Can you work on high-street premises?",
+      "a": "Yes. We regularly work on high-street premises, including shops, restaurants, pubs and commercial buildings. Where the scaffold is positioned on a pavement or affects public access, pedestrian protection may be required."
+    },
+    {
+      "id": "faq11",
+      "q": "Can you work around occupied shops?",
+      "a": "Yes. We regularly work on occupied commercial premises. Where the building remains open during the works, the scaffold arrangement needs to maintain access and minimise disruption to customers and staff."
+    },
+    {
+      "id": "faq12",
+      "q": "Can you provide pedestrian protection for high-level installations?",
+      "a": "Yes. Where the scaffold is positioned above a pavement or public area, pedestrian protection may be required. We can provide this as part of the scaffold arrangement. See our Pedestrian Protection & Gantry Scaffolding page for more information."
+    },
+    {
+      "id": "faq13",
+      "q": "Can you provide scaffolding for warehouses and factories?",
+      "a": "Yes. We can provide scaffolding access for CCTV, security equipment, lighting and signage contractors working on warehouses, factories, industrial units and commercial buildings."
+    },
+    {
+      "id": "faq14",
+      "q": "Can you work with an electrical contractor?",
+      "a": "Yes. We can work directly with electrical contractors and lighting contractors. We provide the scaffolding and access \u2014 the electrical contractor carries out their own work."
+    },
+    {
+      "id": "faq15",
+      "q": "Can you work directly with a CCTV or security contractor?",
+      "a": "Yes. We regularly work directly with CCTV installers and security contractors. We can coordinate the scaffold programme with the specialist contractor's programme and adapt the scaffold as required."
+    },
+    {
+      "id": "faq16",
+      "q": "What information do you need to quote?",
+      "a": "The most useful information is the location and height of the equipment, the nature of the work to be carried out, the building type and any access restrictions. Photos of the building elevation and the equipment position are helpful. For complex situations, a site visit may be required."
+    },
+    {
+      "id": "faq17",
+      "q": "How much does CCTV access scaffolding cost?",
+      "a": "There is no fixed price. The cost depends on the height and position of the equipment, the scaffold arrangement required, the hire duration and any special requirements such as pedestrian protection or out-of-hours working. We provide a clear quotation after assessing the requirements."
+    },
+    {
+      "id": "faq18",
+      "q": "Can scaffolding be used for high-level maintenance?",
+      "a": "Yes. Scaffolding can provide a safe working platform for planned maintenance of high-level CCTV cameras, security equipment, external lighting and commercial signage."
+    },
+    {
+      "id": "faq19",
+      "q": "Can you provide scaffolding where access is restricted?",
+      "a": "We assess every project individually. Where access is restricted \u2014 for example, narrow side access, equipment above entrances or occupied commercial buildings \u2014 we plan the scaffold arrangement around the specific constraints. We will advise if scaffolding is not the most suitable solution."
+    },
+    {
+      "id": "faq20",
+      "q": "Do unusual access requirements need scaffold design?",
+      "a": "Where the scaffold falls outside a recognised standard configuration, has unusual requirements, or where the intended use, dimensions or site conditions require it, project-specific design may be required. We will advise on this as part of the quotation process."
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "HVAC, Plant & High-Level Equipment Access Scaffolding",
+      "href": "/hvac-plant-access-scaffolding",
+      "desc": "Scaffolding for HVAC contractors, air conditioning and mechanical plant access."
+    },
+    {
+      "id": "rs2",
+      "label": "External Flue, Extraction & Ductwork Access Scaffolding",
+      "href": "/external-flue-extraction-ductwork-scaffolding",
+      "desc": "Scaffolding for flue contractors, extraction ductwork and ventilation access."
+    },
+    {
+      "id": "rs3",
+      "label": "Pedestrian Protection & Gantry Scaffolding",
+      "href": "/pedestrian-protection-gantry-scaffolding",
+      "desc": "Scaffolding with pedestrian protection for occupied commercial premises."
+    },
+    {
+      "id": "rs4",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "Scaffolding for commercial buildings, offices and larger construction projects."
+    },
+    {
+      "id": "rs5",
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding",
+      "desc": "Scaffolding for industrial buildings, warehouses and manufacturing facilities."
+    },
+    {
+      "id": "rs6",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Short and long-term scaffold hire with full erection and dismantling."
+    },
+    {
+      "id": "rs7",
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "Edge protection systems for roofs and working at height."
+    },
+    {
+      "id": "rs8",
+      "label": "Design & Compliance",
+      "href": "/scaffolding-design-compliance",
+      "desc": "Pre-construction scaffolding design and compliance for complex projects."
+    },
+    {
+      "id": "rs9",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding",
+      "desc": "24/7 emergency scaffolding for urgent public protection and structural safety."
+    },
+    {
+      "id": "rs10",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "desc": "Temporary roof protection for properties exposed to the elements."
+    },
+    {
+      "id": "rs11",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "desc": "Specialist scaffolding for chimney stacks, pots, cowls and chimney repairs."
+    },
+    {
+      "id": "rs12",
+      "label": "Heritage & Restoration Scaffolding",
+      "href": "/heritage-restoration-scaffolding",
+      "desc": "Scaffolding for listed buildings, conservation areas and heritage restoration projects."
+    }
+  ],
+  "areaLinks": [
+    {
+      "id": "6923a7a0",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "21dedd3e",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "d528c270",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "cc841ec8",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "5db02fa9",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "8f2733ba",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "9f69dc27",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "a9ee0c85",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "f16fd396",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "92587bc8",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "1bb4bf5b",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "eeb04361",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "48c088ca",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "ba2f3d46",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "8c40932b",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "969ec814",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "30f04a33",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "f26c8e42",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "66e62a13",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "5c2fa113",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "dbd43f20",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "b7441e26",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

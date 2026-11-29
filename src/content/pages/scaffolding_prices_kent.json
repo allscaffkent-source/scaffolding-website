@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "title": "Scaffolding Prices Kent & South East London 2026 | All Scaffolding",
+    "description": "Realistic scaffolding costs for Kent and South East London. Domestic, commercial and chimney scaffolding price ranges, hire rates and what affects your quote."
+  },
+  "hero": {
+    "eyebrow": "Scaffolding Cost Guide — Kent & South East London",
+    "headline": "Scaffolding Prices in Kent & South East London",
+    "subheadline": "Realistic cost ranges for domestic, commercial and specialist scaffolding. Updated November 2026. All prices are indicative — contact us for a free written quotation."
+  },
+  "intro": {
+    "heading": "What Does Scaffolding Cost in Kent?",
+    "body1": "Scaffolding costs in Kent and South East London vary considerably depending on the type of work, the height and complexity of the structure, access constraints, and how long the scaffold needs to remain in place. A straightforward domestic scaffold for a rear extension or chimney repair will cost significantly less than a full perimeter scaffold on a commercial building or a temporary roof system.",
+    "body2": "The figures on this page are based on real projects completed by All Scaffolding Services Kent Ltd across Dartford, Bexley, Bromley, Medway, Sevenoaks and South East London. They are indicative ranges — not fixed prices. Every site is different, and the only way to get an accurate cost is a free site survey."
+  },
+  "priceTable": {
+    "heading": "Indicative Scaffolding Cost Ranges — Kent & South East London",
+    "disclaimer": "All prices are indicative and exclude VAT. Actual costs depend on site access, scaffold height, duration, council licence requirements and specific project conditions. Contact us for a free written quotation.",
+    "rows": [
+      {
+        "id": "pt1",
+        "type": "Chimney scaffold (domestic)",
+        "typical": "£350 – £650",
+        "notes": "Single stack, standard access. Includes erect, hire (2 weeks) and dismantle."
+      },
+      {
+        "id": "pt2",
+        "type": "Rear extension scaffold",
+        "typical": "£600 – £1,200",
+        "notes": "Two-storey rear. Price varies with width and access."
+      },
+      {
+        "id": "pt3",
+        "type": "Full house perimeter scaffold",
+        "typical": "£1,400 – £3,500",
+        "notes": "Detached or semi-detached. Includes all elevations."
+      },
+      {
+        "id": "pt4",
+        "type": "Loft conversion scaffold",
+        "typical": "£800 – £1,800",
+        "notes": "Dormer or hip-to-gable. Depends on roof pitch and access."
+      },
+      {
+        "id": "pt5",
+        "type": "Flat roof access scaffold",
+        "typical": "£500 – £1,000",
+        "notes": "Single-storey flat roof. Birdcage or independent."
+      },
+      {
+        "id": "pt6",
+        "type": "Temporary roof system",
+        "typical": "£2,500 – £8,000+",
+        "notes": "Full weather protection. Depends on roof area and pitch."
+      },
+      {
+        "id": "pt7",
+        "type": "Commercial building scaffold",
+        "typical": "£3,000 – £25,000+",
+        "notes": "Highly variable. Depends on height, footprint, duration and traffic management."
+      },
+      {
+        "id": "pt8",
+        "type": "Scaffolding hire (weekly, domestic)",
+        "typical": "£60 – £150/week",
+        "notes": "After initial hire period. Charged per week the scaffold remains on site."
+      },
+      {
+        "id": "pt9",
+        "type": "Pavement licence (council fee)",
+        "typical": "£75 – £350",
+        "notes": "Required when scaffold overhangs a public footway. Council fee varies by authority."
+      }
+    ]
+  },
+  "factors": {
+    "heading": "What Affects the Cost of Scaffolding?",
+    "items": [
+      {
+        "id": "f1",
+        "title": "Height and complexity",
+        "body": "Taller structures require more tube, fittings and boards. Complex roof shapes, hipped roofs or irregular elevations add time and materials."
+      },
+      {
+        "id": "f2",
+        "title": "Access constraints",
+        "body": "Narrow side passages, restricted driveways or scaffolding over a public footway all add cost. A pavement licence from the local council is required when scaffold overhangs a public footway — this adds both time and a council fee."
+      },
+      {
+        "id": "f3",
+        "title": "Duration on hire",
+        "body": "Most domestic scaffolds are quoted with a standard hire period (typically 2–4 weeks). If the scaffold needs to remain longer — for example while waiting for materials or during a phased project — weekly hire charges apply."
+      },
+      {
+        "id": "f4",
+        "title": "Type of scaffold",
+        "body": "A simple independent scaffold costs less than a birdcage, a temporary roof system or a system scaffold with loading bays. Specialist designs require more engineering time."
+      },
+      {
+        "id": "f5",
+        "title": "Location within Kent or South East London",
+        "body": "Projects in central London boroughs (Westminster, Southwark, Lambeth) typically carry higher costs due to traffic management requirements, CLOCS compliance and congestion charges. Projects in outer Kent are generally lower cost."
+      },
+      {
+        "id": "f6",
+        "title": "Number of lifts",
+        "body": "A single-storey scaffold has one working platform. A three-storey scaffold has multiple lifts, each requiring additional materials and erection time."
+      }
+    ]
+  },
+  "hire": {
+    "heading": "Scaffolding Hire Rates — What You Are Paying For",
+    "body": "Scaffolding hire is not simply renting metal tubes. The hire rate covers the ongoing cost of having certified scaffolders available to adapt the structure if required, the insurance liability while the scaffold is on your property, and the eventual safe dismantling and collection of all materials. All Scaffolding Services Kent Ltd includes erection, a standard hire period, and dismantling in our quotations. Extended hire is charged weekly."
+  },
+  "faq": {
+    "heading": "Scaffolding Cost FAQs",
+    "items": [
+      {
+        "id": "fq1",
+        "q": "Do you charge for a site survey?",
+        "a": "No. We provide free site surveys and written quotations across Kent and South East London. There is no obligation to proceed."
+      },
+      {
+        "id": "fq2",
+        "q": "Are your prices fixed or subject to change?",
+        "a": "Written quotations are fixed for the scope of work described. If the scope changes — for example if additional lifts are required or the hire period extends — we will advise you in advance."
+      },
+      {
+        "id": "fq3",
+        "q": "Do I need to pay for a pavement licence separately?",
+        "a": "Yes. Council pavement licence fees are charged directly by the local authority and are not included in our scaffolding quotation. We can advise on the application process and typical fees for your council."
+      },
+      {
+        "id": "fq4",
+        "q": "How long does a domestic scaffold typically stay up?",
+        "a": "Most domestic scaffolds are on site for 2–6 weeks depending on the project. Roofing works, chimney repairs and loft conversions are typically at the shorter end. Larger renovation projects may require the scaffold for longer."
+      },
+      {
+        "id": "fq5",
+        "q": "Can you give me a price over the phone?",
+        "a": "We can give you a rough indication over the phone, but we always recommend a free site survey before providing a written quotation. This ensures the price is accurate and there are no surprises."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Get a Free Scaffolding Quotation",
+    "body": "Call 07956 491594 or complete the form below. We cover Dartford, Bexley, Bromley, Sevenoaks, Medway, Gravesend, Greenwich, Lewisham and all surrounding areas. Free site surveys, written quotations, same-day response on most enquiries."
+  }
+}

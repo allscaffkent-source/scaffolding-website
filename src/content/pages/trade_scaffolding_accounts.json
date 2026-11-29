@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "Trade Scaffolding Accounts — Kent & South East London | All Scaffolding",
+    "description": "Dedicated trade scaffolding accounts for roofing contractors, builders and main contractors across Kent and South East London. Priority booking, competitive rates, single point of contact."
+  },
+  "hero": {
+    "eyebrow": "Trade & Contractor Accounts — Kent & South East London",
+    "headline": "Trade Scaffolding Accounts for Contractors in Kent & South East London",
+    "subheadline": "Reliable scaffolding for roofing contractors, builders, main contractors and property managers. Priority booking, competitive rates and a single point of contact on every project."
+  },
+  "intro": {
+    "heading": "Why Contractors Choose All Scaffolding Services Kent Ltd",
+    "body": "We work with roofing contractors, builders, main contractors, housing associations and property management companies across Kent and South East London. Our trade clients need scaffolding that turns up on time, is erected correctly first time, and comes down when the job is done. That is what we deliver — on every project, regardless of size."
+  },
+  "benefits": {
+    "heading": "What a Trade Account Includes",
+    "items": [
+      {
+        "id": "b1",
+        "title": "Priority booking",
+        "body": "Trade account holders receive priority scheduling. We plan around your programme, not the other way around."
+      },
+      {
+        "id": "b2",
+        "title": "Competitive trade rates",
+        "body": "Agreed rates for regular work. The more you use us, the better the arrangement. We do not inflate prices for repeat clients."
+      },
+      {
+        "id": "b3",
+        "title": "Single point of contact",
+        "body": "You deal with the same person on every job. No call centres, no being passed around. Direct mobile number, direct communication."
+      },
+      {
+        "id": "b4",
+        "title": "Rapid mobilisation",
+        "body": "We can mobilise quickly for urgent projects. Emergency call-out is available for existing trade clients."
+      },
+      {
+        "id": "b5",
+        "title": "Full compliance documentation",
+        "body": "RAMS, method statements, insurance certificates and CISRS card copies provided on request. Constructionline Gold and Achilles SSIP accredited."
+      },
+      {
+        "id": "b6",
+        "title": "Flexible invoicing",
+        "body": "Monthly invoicing available for established trade accounts. We work with your accounts process, not against it."
+      }
+    ]
+  },
+  "trades": {
+    "heading": "Trades We Work With",
+    "items": [
+      {
+        "id": "t1",
+        "title": "Roofing contractors",
+        "body": "We are the preferred scaffolding contractor for numerous roofing companies across Kent and South East London. We understand roofing programmes and erect scaffolds that work for your operatives."
+      },
+      {
+        "id": "t2",
+        "title": "Builders and main contractors",
+        "body": "New build, refurbishment, extension and conversion projects. We work to your programme and adapt as the project develops."
+      },
+      {
+        "id": "t3",
+        "title": "Property management companies",
+        "body": "Planned maintenance programmes, reactive works and insurance repairs. We can manage multiple properties simultaneously."
+      },
+      {
+        "id": "t4",
+        "title": "Housing associations and local authorities",
+        "body": "We hold Constructionline Gold and Achilles SSIP accreditations, meeting the procurement requirements of most housing associations and local authorities."
+      },
+      {
+        "id": "t5",
+        "title": "Bricklayers and rendering contractors",
+        "body": "Access scaffolds, working platforms and edge protection for brickwork and rendering projects of all sizes."
+      },
+      {
+        "id": "t6",
+        "title": "Solar and energy contractors",
+        "body": "Scaffolding for solar panel installation across residential and commercial properties. We work with solar installers throughout Kent."
+      }
+    ]
+  },
+  "compliance": {
+    "heading": "Compliance and Documentation",
+    "body": "All Scaffolding Services Kent Ltd holds Constructionline Gold and Achilles SSIP accreditations. All operatives hold current CISRS cards. We carry £10 million Public Liability Insurance. Risk assessments and method statements are available for every project. We erect all scaffolding in accordance with TG20:21, SG4:22 and the Work at Height Regulations 2005."
+  },
+  "faq": {
+    "heading": "Trade Account FAQs",
+    "items": [
+      {
+        "id": "fq1",
+        "q": "How do I set up a trade account?",
+        "a": "Call us on 07956 491594 or complete the enquiry form below. We will arrange a brief conversation to understand your typical requirements and agree terms."
+      },
+      {
+        "id": "fq2",
+        "q": "Is there a minimum volume requirement?",
+        "a": "No. We work with contractors of all sizes, from sole traders to main contractors with multiple simultaneous projects."
+      },
+      {
+        "id": "fq3",
+        "q": "Can you provide RAMS and insurance documentation?",
+        "a": "Yes. Risk assessments, method statements, insurance certificates and CISRS card copies are available on request for every project."
+      },
+      {
+        "id": "fq4",
+        "q": "Do you work outside Kent?",
+        "a": "Yes. We cover South East London including Bromley, Lewisham, Greenwich, Bexley and surrounding boroughs, as well as the full Kent area."
+      },
+      {
+        "id": "fq5",
+        "q": "What is your typical lead time for trade bookings?",
+        "a": "We aim to accommodate trade bookings within 48–72 hours for standard projects. Emergency works can often be mobilised same day or next day for existing trade clients."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Set Up a Trade Account",
+    "body": "Call Stewart on 07956 491594 or complete the form below. We cover the full Kent and South East London area. Most trade enquiries are responded to the same working day."
+  }
+}

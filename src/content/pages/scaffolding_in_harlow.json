@@ -1,0 +1,246 @@
+{
+  "metaTitle": "Scaffolding in Harlow, Essex | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Harlow, Essex. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained operatives.",
+  "h1": "Scaffolding in Harlow",
+  "eyebrow": "Essex Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Harlow",
+  "tagline": "Reliable scaffolding across Harlow and the surrounding Essex area.",
+  "coreAreaBody1": "All Scaffolding Services Kent Ltd provides professional scaffolding throughout Harlow, Essex. Harlow is a post-war New Town with a large residential population and significant commercial and industrial base. We cover Old Harlow, Netteswell, Staple Tye, Latton Bush, Pinnacles and the surrounding areas.",
+  "coreAreaBody2": "We cover all CM17, CM18, CM19 and CM20 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "We hold Constructionline Gold membership and Achilles SSIP accreditation, carry £10m public liability insurance, and our scaffolders hold CISRS cards.",
+  "domesticBody1": "Harlow's housing stock is predominantly post-war, with a large number of 1950s and 1960s New Town properties including terraces, semis and low-rise flats across the residential neighbourhoods. Old Harlow has a stock of older period properties. Many New Town properties are now reaching an age where significant maintenance and improvement works are required.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works across Harlow.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Harlow."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Harlow."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Harlow properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Harlow homes, including temporary roof protection."
+    },
+    {
+      "id": "ds5",
+      "heading": "Flat roof scaffolding",
+      "body": "Access scaffolding for flat roof replacement and repair on Harlow's New Town housing stock."
+    }
+  ],
+  "commercialBody1": "Harlow has a significant commercial and industrial base, including the Pinnacles and Templefields industrial estates, and a town centre with retail and office buildings. We provide scaffolding for all commercial property types in the Harlow District.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial and industrial environments with full method statements and risk assessments provided.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Harlow and the CM17–CM20 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers",
+      "body": "Working platforms for brickwork, blockwork and masonry repairs on Harlow properties."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Harlow."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Harlow homes and commercial buildings."
+    }
+  ],
+  "highwaysBody1": "Scaffolding on Harlow's public highways requires a licence from Harlow District Council. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "We include highway licence costs in our quotations so there are no unexpected charges on your Harlow project.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Harlow property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Harlow town centre",
+      "body": "CM20 — the commercial heart of Harlow."
+    },
+    {
+      "id": "la2",
+      "name": "Old Harlow",
+      "body": "CM17 — the historic village core with period properties."
+    },
+    {
+      "id": "la3",
+      "name": "Netteswell",
+      "body": "CM18 — residential New Town neighbourhood."
+    },
+    {
+      "id": "la4",
+      "name": "Staple Tye",
+      "body": "CM18 — residential New Town neighbourhood."
+    },
+    {
+      "id": "la5",
+      "name": "Latton Bush",
+      "body": "CM18 — residential and commercial area."
+    },
+    {
+      "id": "la6",
+      "name": "Pinnacles",
+      "body": "CM19 — major industrial and commercial estate."
+    }
+  ],
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Chelmsford",
+      "href": "/scaffolding-in-chelmsford"
+    },
+    {
+      "id": "nl2",
+      "label": "Brentwood",
+      "href": "/scaffolding-in-brentwood"
+    },
+    {
+      "id": "nl3",
+      "label": "Romford",
+      "href": "/scaffolding-in-romford"
+    },
+    {
+      "id": "nl4",
+      "label": "Basildon",
+      "href": "/scaffolding-in-basildon"
+    },
+    {
+      "id": "nl5",
+      "label": "Essex scaffolding hub",
+      "href": "/scaffolding-essex"
+    }
+  ],
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all CM17–CM20 postcodes and surrounding areas.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Harlow?",
+      "a": "Yes. We cover all Harlow CM17, CM18, CM19 and CM20 postcodes, as well as surrounding areas including Old Harlow, Netteswell, Staple Tye and Latton Bush."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Harlow?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you scaffold New Town properties in Harlow?",
+      "a": "Yes. We regularly scaffold Harlow's post-war New Town housing stock, including terraces, semis and low-rise flats requiring roof, chimney and facade access."
+    },
+    {
+      "id": "faq4",
+      "q": "Do I need a licence for scaffolding on the pavement in Harlow?",
+      "a": "Yes. Scaffolding on Harlow's public highways requires a licence from Harlow District Council. We manage this process on your behalf."
+    },
+    {
+      "id": "faq5",
+      "q": "Are you insured to work in Harlow?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq6-caffolding_in_harlow",
+      "q": "What types of scaffolding work do you carry out in Harlow?",
+      "a": "We carry out all types of scaffolding work in Harlow, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Harlow is a new town in Essex within our extended coverage area. The town has a mix of post-war housing and modern commercial development. We provide a free quotation for any scaffolding project in Harlow — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-caffolding_in_harlow",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Harlow?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Harlow. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-caffolding_in_harlow",
+      "q": "Do you need a highway licence for scaffolding in Harlow?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Harlow with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Essex County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-caffolding_in_harlow",
+      "q": "How long does scaffolding typically stay up in Harlow?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Harlow, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-caffolding_in_harlow",
+      "q": "How far is Harlow from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Harlow is within our coverage area, and we serve Chelmsford, Brentwood, Bishop's Stortford and the Essex towns as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchBody": [
+    "Homeowners and contractors across Harlow search for scaffolding services covering the CM17–CM20 postcode areas. All Scaffolding Services Kent Ltd covers the full Harlow area and surrounding Essex towns.",
+    "Whether you are searching for scaffolding in Old Harlow, Netteswell, Staple Tye, Latton Bush or the Pinnacles area, our team can reach you quickly and provide a free written quotation."
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "metaTitle": "Scaffolding in Broadstairs | All Scaffolding Services Kent",
+  "metaDesc": "Scaffolding company serving Broadstairs CT10. Constructionline Gold, Achilles accreditation, fully insured. Domestic, commercial and trade. Free quotes.",
+  "h1": "Scaffolding in Broadstairs",
+  "eyebrow": "Broadstairs — CT10",
+  "breadcrumb": "Scaffolding in Broadstairs",
+  "tagline": "Professional scaffolding for homeowners, builders, roofers and contractors in Broadstairs — fully insured, Achilles accreditation, Constructionline Gold.",
+  "coreAreaHeading": "Scaffolding across Broadstairs",
+  "coreAreaBody1": "Broadstairs is a village in Thanet, covering the CT10 postcode. It is within our regular working area for domestic, commercial and trade scaffolding.",
+  "coreAreaBody2": "Broadstairs's housing stock includes a mix of property types requiring scaffold access for roof repairs, chimney work, loft conversions and extensions.",
+  "coreAreaBody3": "We hold Constructionline Gold accreditation and Achilles accreditation. We carry £10m public liability insurance and our scaffolders hold CISRS cards.",
+  "domesticHeading": "Domestic scaffolding in Broadstairs",
+  "domesticBody1": "Broadstairs's properties require proper scaffold access for roof repairs, chimney work and maintenance.",
+  "domesticBody2": "",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Broadstairs."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Chimney repointing, pot replacement and lead flashing repairs on Broadstairs's properties."
+    },
+    {
+      "id": "ds3",
+      "heading": "Loft conversion scaffolding",
+      "body": "Scaffolding for loft conversions and dormer construction across Broadstairs."
+    },
+    {
+      "id": "ds4",
+      "heading": "Extension scaffolding",
+      "body": "Single and two-storey extensions across Broadstairs's residential properties."
+    },
+    {
+      "id": "ds5",
+      "heading": "Rendering and painting scaffolding",
+      "body": "Full elevation access for renderers and painters working on Broadstairs properties."
+    },
+    {
+      "id": "ds6",
+      "heading": "Repointing scaffolding",
+      "body": "Brickwork repointing and repairs on Broadstairs's housing stock."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Broadstairs",
+  "roofingBody1": "Broadstairs's properties have pitched roofs requiring proper scaffold access.",
+  "roofingBody2": "We design scaffolds that work within the access constraints of Broadstairs's properties.",
+  "roofingBody3": "We work regularly with roofing contractors in Broadstairs. Call us on 07956 491594.",
+  "loftExtensionHeading": "Loft conversions and extensions in Broadstairs",
+  "loftExtensionBody1": "Loft conversions and extensions are common in Broadstairs. We provide scaffolding for all stages of the build.",
+  "loftExtensionBody2": "Our scaffolders are experienced in working on Broadstairs's residential properties.",
+  "loftExtensionBody3": "Call us on 07956 491594 to discuss your loft conversion or extension project in Broadstairs.",
+  "commercialHeading": "Commercial scaffolding in Broadstairs",
+  "commercialBody1": "We provide commercial scaffolding in Broadstairs for shops, offices, industrial premises and public buildings.",
+  "commercialBody2": "All commercial scaffolding in Broadstairs is designed to TG20 or bespoke design standards.",
+  "commercialBody3": "We hold Constructionline Gold accreditation — the standard required by most commercial clients.",
+  "tradeHeading": "Trade scaffolding accounts in Broadstairs",
+  "tradeBody1": "We work with trade contractors in Broadstairs including roofers, builders, bricklayers and painters.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "trade": "Roofers",
+      "desc": "We work with roofing contractors in Broadstairs for re-roofing, repairs and flat roof replacement."
+    },
+    {
+      "id": "ti2",
+      "trade": "Builders",
+      "desc": "Scaffolding for builders in Broadstairs for extensions, new builds and refurbishment projects."
+    },
+    {
+      "id": "ti3",
+      "trade": "Bricklayers",
+      "desc": "Brickwork scaffolding in Broadstairs for repointing, repairs and new brickwork."
+    },
+    {
+      "id": "ti4",
+      "trade": "Painters and decorators",
+      "desc": "Full elevation access scaffolding for painters and decorators working in Broadstairs."
+    }
+  ],
+  "tradeBody2": "Call us on 07956 491594 to discuss a trade account for your work in Broadstairs.",
+  "tempRoofHeading": "Temporary roof systems in Broadstairs",
+  "tempRoofBody1": "We design and erect temporary roof systems in Broadstairs for re-roofing and storm damage repairs.",
+  "tempRoofBody2": "Temporary roofs protect the building and allow work to continue in all weather conditions.",
+  "tempRoofBody3": "Call us on 07956 491594 for temporary roof scaffolding in Broadstairs.",
+  "chimneyHeading": "Chimney scaffolding in Broadstairs",
+  "chimneyBody1": "Chimney repointing, pot replacement and lead flashing repairs in Broadstairs.",
+  "chimneyBody2": "We provide safe chimney scaffolding for all chimney work in Broadstairs.",
+  "chimneyBody3": "Call us on 07956 491594 for chimney scaffolding in Broadstairs.",
+  "hireHeading": "Scaffolding hire in Broadstairs",
+  "hireBody1": "We provide scaffolding hire in Broadstairs for self-build and DIY projects.",
+  "hireBody2": "",
+  "hireBody3": "Call us on 07956 491594 for scaffolding hire in Broadstairs.",
+  "emergencyHeading": "Emergency scaffolding in Broadstairs",
+  "emergencyBody1": "We provide emergency scaffolding in Broadstairs for storm damage, structural failures and urgent access requirements.",
+  "emergencyBody2": "Call us on 07956 491594 for emergency scaffolding in Broadstairs.",
+  "propertyTypesHeading": "Property types we cover in Broadstairs",
+  "propertyTypesBody1": "We cover all property types in Broadstairs for domestic and commercial scaffolding.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "type": "Terraced houses",
+      "desc": "Scaffolding for terraced properties in Broadstairs for roof repairs, chimney work and loft conversions."
+    },
+    {
+      "id": "pt2",
+      "type": "Semi-detached houses",
+      "desc": "Semi-detached properties across Broadstairs for extensions, re-roofing and rendering."
+    },
+    {
+      "id": "pt3",
+      "type": "Detached houses",
+      "desc": "Detached properties in Broadstairs for full elevation access and complex roof work."
+    },
+    {
+      "id": "pt4",
+      "type": "Commercial buildings",
+      "desc": "Commercial scaffolding for shops, offices and industrial premises in Broadstairs."
+    }
+  ],
+  "highwaysHeading": "Highway licences for scaffolding in Broadstairs",
+  "highwaysBody1": "If scaffolding in Broadstairs overhangs or obstructs the public highway, a licence from Thanet is required.",
+  "highwaysBody2": "",
+  "highwaysBody3": "We handle all highway licence applications as part of our service.",
+  "highwayLinkText": "Apply for a scaffolding licence in Thanet",
+  "highwayLinkUrl": "https://www.thanet.gov.uk/info/20000062/roads_and_transport/1065/licences_and_permits",
+  "howItWorksHeading": "How it works",
+  "howItWorksIntro": "Getting scaffolding erected in Broadstairs is straightforward.",
+  "howItWorksSteps": [
+    {
+      "id": "s1",
+      "heading": "Contact us",
+      "body": "Call 07956 491594 or use our contact form to enquire about scaffolding in Broadstairs."
+    },
+    {
+      "id": "s2",
+      "heading": "Site survey",
+      "body": "We visit the site to assess access requirements and design the scaffold."
+    },
+    {
+      "id": "s3",
+      "heading": "Quote",
+      "body": "We provide a written quote covering erection, hire period, dismantling and any highway licence fees."
+    },
+    {
+      "id": "s4",
+      "heading": "Erection",
+      "body": "Our CISRS-qualified scaffolders erect the scaffold in Broadstairs to TG20 or bespoke design standards."
+    },
+    {
+      "id": "s5",
+      "heading": "Inspection and handover",
+      "body": "We inspect the scaffold and provide a handover certificate before your contractor begins work."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffolding Services for Broadstairs?",
+  "whyItems": [
+    {
+      "id": "w1",
+      "heading": "Constructionline Gold",
+      "text": "We hold Constructionline Gold accreditation — the standard required by most local authorities and main contractors."
+    },
+    {
+      "id": "w2",
+      "heading": "Achilles accreditation",
+      "text": "Achilles SSIP accreditation confirms our health and safety management meets the highest standards."
+    },
+    {
+      "id": "w3",
+      "heading": "Over 34 years of scaffolding industry experience",
+      "text": "All Scaffolding Services Kent Ltd has over 34 years of scaffolding industry experience across Kent and South East London."
+    },
+    {
+      "id": "w4",
+      "heading": "£10m public liability insurance",
+      "text": "We carry £10m public liability insurance on every project."
+    },
+    {
+      "id": "w5",
+      "heading": "CISRS-qualified scaffolders",
+      "text": "All our scaffolders hold CISRS cards — the industry-standard qualification for scaffolding operatives."
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Broadstairs",
+  "localAreasIntro": "We cover Broadstairs and the surrounding area.",
+  "localAreaItems": [
+    {
+      "id": "lai1",
+      "name": "Broadstairs residential streets",
+      "body": "The residential streets of Broadstairs form the core of our domestic scaffolding work in the area, covering roof repairs, chimney work, loft conversions and extensions."
+    },
+    {
+      "id": "lai2",
+      "name": "Broadstairs and Ramsgate",
+      "body": "Broadstairs sits close to Ramsgate, and we regularly cover both areas for domestic and commercial scaffolding projects."
+    },
+    {
+      "id": "lai3",
+      "name": "Broadstairs surrounding area",
+      "body": "The villages and residential areas surrounding Broadstairs are within our regular working area across Thanet."
+    }
+  ],
+  "localAreasBody": "Call us on 07956 491594 for scaffolding in Broadstairs.",
+  "nearbyHeading": "Nearby areas we cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Ramsgate",
+      "href": "/scaffolding-in-ramsgate"
+    },
+    {
+      "id": "nl2",
+      "label": "Margate",
+      "href": "/scaffolding-in-margate"
+    },
+    {
+      "id": "nl3",
+      "label": "Cliftonville",
+      "href": "/scaffolding-in-cliftonville"
+    },
+    {
+      "id": "nl4",
+      "label": "Herne Bay",
+      "href": "/scaffolding-in-herne-bay"
+    },
+    {
+      "id": "nl5",
+      "label": "Scaffolding across Kent",
+      "href": "/scaffolding-kent"
+    }
+  ],
+  "serviceLinksHeading": "Our scaffolding services",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Roofing Scaffolding",
+      "href": "/roofing-scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Loft Conversion Scaffolding",
+      "href": "/loft-conversion-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl7",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl8",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Broadstairs",
+  "ctaBody": "Call us on 07956 491594 or use the form below to get a free, no-obligation quote for scaffolding in Broadstairs.",
+  "faqHeading": "Frequently asked questions about scaffolding in Broadstairs",
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding in Broadstairs?",
+      "a": "Yes. All Scaffolding Services Kent Ltd covers Broadstairs (CT10) for domestic, commercial and trade scaffolding. We have over 34 years of scaffolding industry experience and hold Constructionline Gold and Achilles accreditation."
+    },
+    {
+      "id": "f2",
+      "q": "How quickly can you erect scaffolding in Broadstairs?",
+      "a": "For standard domestic projects in Broadstairs we typically erect within 2–5 working days of booking. Emergency scaffolding can be arranged at short notice — call us on 07956 491594."
+    },
+    {
+      "id": "f3",
+      "q": "Do you need a pavement licence for scaffolding in Broadstairs?",
+      "a": "If scaffolding in Broadstairs overhangs or obstructs the public highway, a licence from Thanet is required. We handle all licence applications as part of our service."
+    },
+    {
+      "id": "f4",
+      "q": "Are you insured?",
+      "a": "Yes. We carry £10m public liability insurance and all our scaffolders hold CISRS cards. We are Constructionline Gold accredited and Achilles accredited."
+    },
+    {
+      "id": "f5",
+      "q": "What types of scaffolding do you provide in Broadstairs?",
+      "a": "We provide domestic scaffolding, commercial scaffolding, roofing scaffolding, chimney scaffolding, loft conversion scaffolding, temporary roof systems, and emergency scaffolding in Broadstairs and the surrounding area."
+    },
+    {
+      "id": "f6",
+      "q": "How do I get a quote?",
+      "a": "Call us on 07956 491594 or use the contact form on this page. We provide free, no-obligation quotes for all scaffolding work in Broadstairs."
+    },
+    {
+      "id": "f7",
+      "q": "Do you work with trade contractors?",
+      "a": "Yes. We work with roofers, builders, bricklayers, painters and other trade contractors in Broadstairs. We offer trade accounts and competitive rates for regular work."
+    },
+    {
+      "id": "f8",
+      "q": "How long does scaffolding take to erect?",
+      "a": "A standard domestic scaffold for a two-storey house typically takes half a day to erect. Larger commercial projects may take longer. We will confirm timescales when we quote."
+    },
+    {
+      "id": "f9",
+      "q": "Do you provide temporary roof systems?",
+      "a": "Yes. We design and erect temporary roof systems in Broadstairs for re-roofing projects, storm damage repairs and heritage works where weather protection is required."
+    },
+    {
+      "id": "f10",
+      "q": "What areas do you cover near Broadstairs?",
+      "a": "We cover Broadstairs and the surrounding areas including Ramsgate, Margate, Cliftonville. We also cover the wider Thanet area."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding companies near Broadstairs",
+  "geoSearchBody": [
+    "All Scaffolding Services Kent Ltd is a local scaffolding company serving Broadstairs (CT10) and the surrounding area. We have over 34 years of scaffolding industry experience and hold Constructionline Gold and Achilles accreditation.",
+    "We cover Broadstairs for all types of scaffolding including domestic, commercial, roofing, chimney, loft conversion and emergency scaffolding. Call us on 07956 491594 for a free quote."
+  ],
+  "renewablesHeading": "Renewable energy scaffolding in Broadstairs",
+  "renewablesBody1": "We provide scaffolding for solar panel installations, heat pump access and external wall insulation projects in Broadstairs."
+}

@@ -1,0 +1,347 @@
+{
+  "metaTitle": "Scaffolding in Addiscombe | All Scaffolding Services Kent",
+  "metaDesc": "Scaffolding company serving Addiscombe CR0. Constructionline Gold, Achilles accreditation, fully insured. Domestic, commercial and trade. Free quotes.",
+  "h1": "Scaffolding in Addiscombe",
+  "eyebrow": "Addiscombe — CR0",
+  "breadcrumb": "Scaffolding in Addiscombe",
+  "tagline": "Professional scaffolding for homeowners, builders, roofers and contractors in Addiscombe — fully insured, Achilles accreditation, Constructionline Gold.",
+  "coreAreaHeading": "Scaffolding across Addiscombe",
+  "coreAreaBody1": "Addiscombe is a residential district in the London Borough of Croydon, covering the CR0 postcode. It borders Croydon town centre to the west, Shirley to the east, Beckenham to the north and South Croydon to the south. The area has a predominantly Victorian and Edwardian character.",
+  "coreAreaBody2": "Addiscombe's housing stock is predominantly Victorian and Edwardian terraced and semi-detached housing. The area has pitched roofs and chimney stacks requiring regular maintenance.",
+  "coreAreaBody3": "We hold Constructionline Gold accreditation and Achilles accreditation. We carry £10m public liability insurance and our scaffolders hold CISRS cards.",
+  "domesticHeading": "Domestic scaffolding in Addiscombe",
+  "domesticBody1": "Addiscombe's properties require proper scaffold access for roof repairs, chimney work and maintenance.",
+  "domesticBody2": "",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Addiscombe."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Chimney repointing, pot replacement and lead flashing repairs on Addiscombe's properties."
+    },
+    {
+      "id": "ds3",
+      "heading": "Loft conversion scaffolding",
+      "body": "Scaffolding for loft conversions and dormer construction across Addiscombe."
+    },
+    {
+      "id": "ds4",
+      "heading": "Extension scaffolding",
+      "body": "Single and two-storey extensions across Addiscombe's semi-detached and terraced properties."
+    },
+    {
+      "id": "ds5",
+      "heading": "Rendering and painting scaffolding",
+      "body": "Full elevation access for renderers and painters working on Addiscombe properties."
+    },
+    {
+      "id": "ds6",
+      "heading": "Repointing scaffolding",
+      "body": "Brickwork repointing and repairs on Addiscombe's housing stock."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Addiscombe",
+  "roofingBody1": "Addiscombe's properties have pitched roofs requiring proper scaffold access.",
+  "roofingBody2": "We design scaffolds that work within the access constraints of Addiscombe's properties.",
+  "roofingBody3": "We work regularly with roofing contractors in Addiscombe. Call us on 07956 491594.",
+  "loftExtensionHeading": "Loft conversions and extensions in Addiscombe",
+  "loftExtensionBody1": "Loft conversions are popular in Addiscombe's semi-detached and terraced houses. We provide scaffolding for the full duration of the conversion.",
+  "loftExtensionBody2": "We plan around access constraints from the outset and agree the erection sequence with the contractor before work begins.",
+  "loftExtensionBody3": "Contact us to discuss your loft conversion or extension project in Addiscombe.",
+  "commercialHeading": "Commercial scaffolding in Addiscombe",
+  "commercialBody1": "Addiscombe has commercial activity along Lower Addiscombe Road and the surrounding streets. We provide access scaffolding for commercial premises and mixed-use buildings across the area.",
+  "commercialBody2": "We hold Constructionline Gold and Achilles accreditation.",
+  "commercialBody3": "For commercial scaffolding in Addiscombe, call us on 07956 491594.",
+  "tradeHeading": "Scaffolding for trade contractors in Addiscombe",
+  "tradeBody1": "We work regularly with roofing contractors, builders and bricklayers in Addiscombe.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Addiscombe."
+    },
+    {
+      "id": "ti2",
+      "heading": "Builders and main contractors",
+      "body": "Scaffolding for domestic and commercial builds across Addiscombe."
+    },
+    {
+      "id": "ti3",
+      "heading": "Bricklayers",
+      "body": "Scaffolding for brickwork repairs and repointing on Addiscombe's properties."
+    },
+    {
+      "id": "ti4",
+      "heading": "Renderers and plasterers",
+      "body": "Full elevation access for renderers working across Addiscombe."
+    }
+  ],
+  "tradeBody2": "Call us on 07956 491594 to discuss your trade requirements in Addiscombe.",
+  "tempRoofHeading": "Temporary roof systems in Addiscombe",
+  "tempRoofBody1": "We provide temporary roof systems for storm-damaged properties across Addiscombe.",
+  "tempRoofBody2": "Temporary roof systems are also used during planned re-roofing projects.",
+  "tempRoofBody3": "For emergency temporary roof systems in Addiscombe, call us on 07956 491594.",
+  "chimneyHeading": "Chimney scaffolding in Addiscombe",
+  "chimneyBody1": "Addiscombe's properties have chimney stacks requiring regular maintenance.",
+  "chimneyBody2": "We provide chimney scaffolding across Addiscombe, designed around each specific property.",
+  "chimneyBody3": "For chimney scaffolding in Addiscombe, call us on 07956 491594.",
+  "hireHeading": "Scaffolding hire in Addiscombe",
+  "hireBody1": "We provide scaffolding hire across Addiscombe for domestic and commercial projects.",
+  "hireBody2": "",
+  "hireBody3": "For scaffolding hire in Addiscombe, call us on 07956 491594.",
+  "emergencyHeading": "Emergency scaffolding in Addiscombe",
+  "emergencyBody1": "We provide emergency scaffolding across Addiscombe for storm damage and structural emergencies.",
+  "emergencyBody2": "Call us on 07956 491594 for emergency scaffolding in Addiscombe.",
+  "propertyTypesHeading": "Property types we work on in Addiscombe",
+  "propertyTypesBody1": "Addiscombe is predominantly Victorian and Edwardian terraced and semi-detached housing.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Semi-detached houses",
+      "body": "Semi-detached properties across Addiscombe's residential streets."
+    },
+    {
+      "id": "pt2",
+      "heading": "Terraced houses",
+      "body": "Terraced properties across Addiscombe's residential streets."
+    },
+    {
+      "id": "pt3",
+      "heading": "Converted flats",
+      "body": "Properties converted to flats requiring external maintenance scaffolding."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial premises",
+      "body": "Retail and mixed-use buildings along Lower Addiscombe Road."
+    }
+  ],
+  "highwaysHeading": "Highways and pavement licences in Addiscombe",
+  "highwaysBody1": "Scaffolding over a public pavement in Addiscombe requires a licence from the London Borough of Croydon.",
+  "highwaysBody2": "",
+  "highwaysBody3": "Contact us to discuss highway licence requirements for your Addiscombe project.",
+  "highwayLinkText": "the London Borough of Croydon highways",
+  "highwayLinkUrl": "https://www.croydon.gov.uk",
+  "howItWorksHeading": "How we work in Addiscombe",
+  "howItWorksIntro": "Our process is straightforward from first contact to scaffold removal.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Addiscombe property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Design and planning",
+      "body": "We design the scaffold around your specific property and project."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Safe erection by CISRS-carded scaffolders with written inspection record."
+    },
+    {
+      "id": "hw4",
+      "step": "Inspection and adaptation",
+      "body": "Regular inspections throughout the hire period."
+    },
+    {
+      "id": "hw5",
+      "step": "Dismantling and clearance",
+      "body": "Prompt dismantling and site clearance on completion."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffolding Services for Addiscombe?",
+  "whyItems": [
+    {
+      "id": "w5",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Experience across all property types"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Addiscombe",
+  "localAreasIntro": "We cover Addiscombe and the surrounding areas.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Addiscombe",
+      "body": "CR0 — the main residential area."
+    },
+    {
+      "id": "la2",
+      "name": "Croydon",
+      "body": "CR0 — to the west."
+    },
+    {
+      "id": "la3",
+      "name": "Shirley",
+      "body": "CR0 — to the east."
+    },
+    {
+      "id": "la4",
+      "name": "Beckenham",
+      "body": "BR3 — to the north."
+    },
+    {
+      "id": "la5",
+      "name": "South Croydon",
+      "body": "CR2 — to the south."
+    }
+  ],
+  "localAreasBody": "We cover CR0 and the surrounding postcodes.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Croydon",
+      "href": "/scaffolding-in-croydon"
+    },
+    {
+      "id": "nl2",
+      "label": "Shirley",
+      "href": "/scaffolding-in-shirley"
+    },
+    {
+      "id": "nl3",
+      "label": "Beckenham",
+      "href": "/scaffolding-in-beckenham"
+    },
+    {
+      "id": "nl4",
+      "label": "South Croydon",
+      "href": "/scaffolding-in-south-croydon"
+    },
+    {
+      "id": "nl5",
+      "label": "Crystal Palace",
+      "href": "/scaffolding-in-crystal-palace"
+    },
+    {
+      "id": "nl6",
+      "label": "Addington",
+      "href": "/scaffolding-in-addington"
+    },
+    {
+      "id": "nl7",
+      "label": "West Wickham",
+      "href": "/scaffolding-in-west-wickham"
+    },
+    {
+      "id": "nl8",
+      "label": "Norbury",
+      "href": "/scaffolding-in-norbury"
+    }
+  ],
+  "serviceLinksHeading": "Our scaffolding services",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Roof repair scaffolding",
+      "href": "/roof-repair-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl6",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl7",
+      "label": "Loft conversion scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl8",
+      "label": "Extension scaffolding",
+      "href": "/extension-scaffolding"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Addiscombe",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. Free site visits and written quotations across Addiscombe.",
+  "faqHeading": "Frequently asked questions — scaffolding in Addiscombe",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Addiscombe?",
+      "a": "Yes. We cover Addiscombe CR0 and the surrounding areas."
+    },
+    {
+      "id": "faq2",
+      "q": "Do you provide roof scaffolding in Addiscombe?",
+      "a": "Yes. We provide roof scaffolding for re-roofing, repairs and maintenance across Addiscombe."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide chimney scaffolding in Addiscombe?",
+      "a": "Yes. We provide chimney scaffolding for repointing, pot replacement and lead flashing repairs across Addiscombe."
+    },
+    {
+      "id": "faq4",
+      "q": "How quickly can you respond to an emergency in Addiscombe?",
+      "a": "We aim to respond to emergency scaffolding calls as quickly as possible. Call us on 07956 491594."
+    },
+    {
+      "id": "faq5",
+      "q": "Are you insured to work in Addiscombe?",
+      "a": "Yes. We carry £10m public liability insurance and our scaffolders hold CISRS cards."
+    },
+    {
+      "id": "faq6-olding_in_addiscombe",
+      "q": "What types of scaffolding work do you carry out in Addiscombe?",
+      "a": "We carry out all types of scaffolding work in Addiscombe, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Addiscombe is a residential area in the London Borough of Croydon with a mix of Victorian terraces and Edwardian villas. The area has a significant stock of period properties requiring regular maintenance. We provide a free quotation for any scaffolding project in Addiscombe — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-olding_in_addiscombe",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Addiscombe?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Addiscombe. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-olding_in_addiscombe",
+      "q": "Do you need a highway licence for scaffolding in Addiscombe?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Addiscombe with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from the London Borough of Croydon. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-olding_in_addiscombe",
+      "q": "How long does scaffolding typically stay up in Addiscombe?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Addiscombe, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-olding_in_addiscombe",
+      "q": "How far is Addiscombe from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Addiscombe is within our coverage area, and we serve Croydon, Shirley, Woodside and the Croydon borough as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Finding scaffolding contractors in Addiscombe",
+  "geoSearchBody": [
+    "Addiscombe's Victorian and Edwardian terraced and semi-detached housing require scaffolding contractors who understand the specific challenges of this property type.",
+    "All Scaffolding Services Kent Ltd holds Constructionline Gold and Achilles accreditation and is experienced across all property types in Addiscombe and the wider Croydon area."
+  ],
+  "renewablesHeading": "Scaffolding for renewable energy in Addiscombe",
+  "renewablesBody1": "We provide scaffolding for solar panel installations, heat pump installations and external wall insulation projects across Addiscombe."
+}

@@ -1,0 +1,340 @@
+{
+  "metaTitle": "Scaffolding for Roofers Kent | Roofing Access",
+  "metaDesc": "Reliable scaffolding for roofing contractors in Kent and South East London. Fast installation, safe platforms, temporary roofs, trade pricing. CISRS-qualified.",
+  "h1": "Scaffolding for Roofers in Kent & South East London",
+  "eyebrow": "Trade Scaffolding Partner",
+  "breadcrumb": "Scaffolding for Roofers",
+  "tagline": "Fast, Reliable Scaffolding Partner for Roofing Contractors Across Kent and South East London",
+  "intro": "Roofing contractors need a scaffolding partner who understands the pace of roofing work and can keep up with it. A scaffold that is not ready when you arrive on site, or that is not designed correctly for the roof you are working on, costs you time and money. At All Scaffolding Services Kent Ltd we work with roofing contractors of all sizes across Kent and South East London, providing fast installations, correctly designed working platforms and a responsive service when you need changes made.",
+  "roofTypesHeading": "Scaffolding for Every Roof Type",
+  "roofTypes": [
+    {
+      "id": "rt1",
+      "heading": "Pitched Roof Replacement & Re-Roofing",
+      "body": "Full roof replacements on domestic and commercial properties. We provide scaffolding that covers the full roof perimeter with eaves-level working platforms and ridge access where required. Platforms are positioned to give the roofer safe access to the full slope without overreaching."
+    },
+    {
+      "id": "rt2",
+      "heading": "Flat Roof Replacement",
+      "body": "Flat roof replacements on extensions, garages and commercial buildings. We provide edge protection and working platforms at parapet level, with access to the roof surface for the roofing contractor and the membrane or felt installer."
+    },
+    {
+      "id": "rt3",
+      "heading": "Chimney Repairs & Repointing",
+      "body": "Chimney stacks require specialist access scaffolding. We provide chimney scaffolds that give the roofer safe access to the stack for repointing, flashing replacement, lead work and chimney pot repairs."
+    },
+    {
+      "id": "rt4",
+      "heading": "Dormer Roof Construction",
+      "body": "Dormer roofs on loft conversions require scaffolding that covers the dormer roof and the surrounding slopes. We often provide this as part of a loft conversion scaffold, designed to support the roofer, bricklayer and renderer from a single erection."
+    },
+    {
+      "id": "rt5",
+      "heading": "New Build Roofing",
+      "body": "New build roofing on domestic and commercial properties. We work with roofing contractors and main contractors to provide scaffolding that supports the full roofing programme, from felt and batten to ridge and hip tiles."
+    },
+    {
+      "id": "rt6",
+      "heading": "Roof Repairs & Maintenance",
+      "body": "Smaller repair jobs — replacing broken tiles, repointing ridges, repairing flashings. We provide compact, efficient scaffolding that gives safe access for the repair without unnecessary cost or disruption."
+    }
+  ],
+  "tempRoofHeading": "Temporary Roof Scaffolding",
+  "tempRoofBody": "When a roof needs to be stripped and replaced in stages, or when the weather is unpredictable, a temporary roof scaffold provides weather protection for the building and the operatives below. We provide temporary roof scaffolding for domestic and commercial projects across Kent and South East London.",
+  "tempRoofItems": [
+    "Full temporary roof structures for complete re-roofing",
+    "Partial temporary roofs for phased replacements",
+    "Sheeted scaffolds for weather protection during stripping",
+    "Designed to allow the roofer to work underneath in all weather",
+    "Suitable for occupied properties where internal protection is required",
+    "Available for domestic, commercial and industrial buildings"
+  ],
+  "platformsHeading": "Working Platforms Designed for Roofing",
+  "platformsBody": "A roofing scaffold needs to give the roofer safe access to the full roof slope from a stable platform at eaves level, with additional access to the ridge where required. We design our roofing scaffolds to the specific roof geometry, not to a standard template.",
+  "platformItems": [
+    "Eaves-level working platforms as standard",
+    "Ridge access where required by the roof geometry",
+    "Platforms positioned to suit the roof pitch and overhang",
+    "Brick guards and toe boards on all working lifts",
+    "Debris netting to protect the property and public below",
+    "Scaffold boards inspected and replaced as required",
+    "Ladder access to all working levels",
+    "Hoist points available for material delivery to the platform"
+  ],
+  "safetyHeading": "Safety, Compliance & Accreditation",
+  "safetyBody": "All our roofing scaffolds are erected to TG20 compliance or bespoke design as required. We carry full public liability and employers liability insurance, and our scaffolders hold current CISRS cards.",
+  "safetyItems": [
+    "TG20 compliant erection as standard",
+    "CISRS-qualified scaffolders on every job",
+    "Scaffold inspected and certified on handover",
+    "Weekly inspections available for longer hire periods",
+    "RAMS provided for all jobs on request",
+    "Full public liability and employers liability insurance"
+  ],
+  "whyHeading": "Why Roofers Choose All Scaffolding Services Kent Ltd",
+  "whyItems": [
+    "Fast installation — we understand roofing programme pressure",
+    "Platforms designed for the specific roof geometry",
+    "Temporary roof scaffolding available",
+    "Trade accounts available for regular contractors",
+    "TG20 compliant — no pre-qualification issues",
+    "Competitive trade pricing across Kent and South East London",
+    "Handover certificates and RAMS provided",
+    "Mon–Sun 06:30–20:00 availability"
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "How quickly can you erect scaffolding for a roofing job?",
+      "a": "For most domestic roofing jobs we can erect the scaffold within two to five working days of receiving the order. For urgent jobs we will always try to accommodate you as quickly as possible. Contact us to discuss your programme and we will give you a realistic erection date."
+    },
+    {
+      "id": "faq2",
+      "q": "Do you provide temporary roof scaffolding?",
+      "a": "Yes. We provide temporary roof scaffolding for domestic and commercial projects across Kent and South East London. Temporary roofs are used when a roof needs to be stripped and replaced in stages, or when the weather is unpredictable and the building needs to be protected during the work. Contact us to discuss your requirements."
+    },
+    {
+      "id": "faq3",
+      "q": "What is the difference between a standard roofing scaffold and a bespoke design?",
+      "a": "A standard roofing scaffold is erected to TG20 guidance, which covers the majority of domestic and straightforward commercial roofing jobs. A bespoke design is required when the structure falls outside TG20 parameters — for example, on a very tall building, a complex roof geometry or a site with unusual ground conditions. We assess the requirement at the quotation stage and advise you on which applies."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide scaffolding for chimney repairs alongside a full roof replacement?",
+      "a": "Yes. We regularly provide scaffolding that covers both the roof and the chimney stack in a single erection. This is more cost-effective than two separate scaffolds and avoids the disruption of a second erection. We discuss the full scope of the job at the quotation stage."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you offer trade accounts for roofing contractors?",
+      "a": "Yes. If you are a roofing contractor with regular scaffolding requirements across multiple sites we can set up a trade account with agreed pricing and priority scheduling. Contact us to discuss your requirements."
+    },
+    {
+      "id": "faq6",
+      "q": "Are you accredited to work on principal contractor sites?",
+      "a": "Yes. We are Constructionline Gold registered and SSIP accredited through Achilles. These accreditations are accepted by most principal contractors and developers as evidence of our health and safety management, insurance and financial standing. We can also provide RAMS, method statements and handover certificates as required."
+    },
+    {
+      "id": "faq-r7",
+      "q": "What scaffolding do you provide for a full roof replacement?",
+      "a": "For a full roof replacement we provide a complete perimeter scaffold with eaves-level working platforms and, where required, ridge access. The scaffold is designed to give your team safe, stable access to the full roof slope without overreaching. We position platforms at the correct height for the specific roof pitch and design, and we include edge protection at eaves level as standard. Where debris netting or containment is needed, we include that in the design."
+    },
+    {
+      "id": "faq-r8",
+      "q": "Can you scaffold a flat roof replacement?",
+      "a": "Yes — we provide scaffolding for flat roof replacements on extensions, garages, commercial buildings and residential properties. For flat roof work we provide edge protection at parapet level and working platforms that give the roofing contractor safe access to the roof surface. Where the flat roof is at a height that requires a full scaffold structure rather than just edge protection, we design the scaffold accordingly."
+    },
+    {
+      "id": "faq-r9",
+      "q": "Do you provide scaffolding for fascia, soffit and gutter replacement?",
+      "a": "Yes — fascia, soffit and gutter replacement is one of the most common roofing-related scaffolding jobs we do. We provide eaves-level access scaffolding that gives your team safe, stable access to the full roofline without ladders. The scaffold is designed to allow the installer to work along the full length of the eaves without repositioning, which is more efficient and safer than working from a ladder."
+    },
+    {
+      "id": "faq-r10",
+      "q": "Can you provide scaffolding for a re-roofing job with restricted rear access?",
+      "a": "Yes — restricted rear access is one of the most common challenges we deal with on roofing jobs across Kent and South East London. On terraced properties where the only rear access is through a narrow side passage, we design the scaffold to work within those constraints — whether that means erecting from the front only, using a stair tower, or planning a phased erection sequence. Tell us about the access situation when you enquire and we will advise on the best approach."
+    },
+    {
+      "id": "faq-r11",
+      "q": "Do you cover the whole of Kent and South East London for roofing scaffolding?",
+      "a": "Yes — we cover the whole of Kent and South East London for roofing scaffolding, including Dartford, Gravesend, Swanley, Sevenoaks, Maidstone, Medway, Rochester, Chatham, Gillingham, Sittingbourne, Bromley, Bexley, Sidcup, Orpington, Chislehurst, Beckenham, Welling, Crayford, Erith and Swanscombe. Our base in Hextable, Swanley is well positioned for the whole area."
+    },
+    {
+      "id": "faq-r12",
+      "q": "What information do you need to quote for roofing scaffolding?",
+      "a": "The most useful information is the property address, the type of roofing work being carried out, the approximate height of the property, the roof pitch and design, whether there is restricted rear access, and the expected duration of the hire. Photographs of the property and the access routes are always helpful and often allow us to give a useful initial estimate before we visit. You can send photographs via WhatsApp to 07956 491594."
+    },
+    {
+      "id": "faq-r13",
+      "q": "Can you provide scaffolding for a roofer working on a flat roof?",
+      "a": "Yes. Flat roof work requires edge protection at the roof perimeter to comply with the Work at Height Regulations 2005, even though the working surface itself is flat. The edge protection typically consists of guardrails and toe boards around the perimeter of the flat roof, supported by a scaffold structure at the eaves level. Where the flat roof is accessible from inside the building, we can provide a scaffold that gives the roofer safe access to the perimeter without the need for a full scaffold around the building. We can also provide temporary roof systems for flat roof replacement projects where the building needs to remain weathertight during the works."
+    },
+    {
+      "id": "faq-r14",
+      "q": "What documentation do you provide for roofers hiring scaffolding?",
+      "a": "We provide a scaffold handover certificate on completion of erection, confirming the scaffold is safe to use and specifying the maximum load it is designed to carry. We also provide a method statement and risk assessment before work begins. We carry out regular inspections throughout the hire period and provide updated inspection records. For roofers working on CDM-notifiable projects, we can provide TG20 compliance sheets or structural calculations as required. All documentation is available on request and can be provided in the format required by the principal contractor or site manager."
+    },
+    {
+      "id": "faq-r15",
+      "q": "Can you provide scaffolding for a roofer working on a hipped roof?",
+      "a": "Yes. Hipped roofs — where all four sides slope down to the eaves — present specific access challenges because there is no gable end to tie the scaffold to. The scaffold for a hipped roof typically needs to be designed as an independent structure tied back to the building through the roof structure or through purpose-made ties. We are experienced in scaffolding hipped roofs of all sizes and will design the scaffold to give the roofer safe access to all four slopes. Contact us with the roof dimensions and we will provide a quotation."
+    }
+  ],
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al4",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al5",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al6",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al7",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al8",
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley"
+    },
+    {
+      "id": "al9",
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "al10",
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington"
+    },
+    {
+      "id": "al11",
+      "label": "Welling",
+      "href": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al12",
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al13",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al14",
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al15",
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london"
+    },
+    {
+      "id": "al16",
+      "label": "Kent",
+      "href": "/scaffolding-kent"
+    },
+    {
+      "id": "a5936aa0",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "756e822b",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "7bf4c1e4",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "d2a41da3",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "e6fadec2",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "0a81dd5f",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "a6498d2d",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "c579fcdb",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Scaffolding for Rendering",
+      "href": "/rendering-scaffolding",
+      "desc": "Roofers and renderers often work on the same project — re-roofing and re-rendering together"
+    },
+    {
+      "id": "rs2",
+      "label": "Scaffolding for Bricklayers",
+      "href": "/scaffolding-for-bricklayers",
+      "desc": "Brickwork and blockwork on extensions and new builds alongside roofing work"
+    },
+    {
+      "id": "rs3",
+      "label": "Loft Conversion Scaffolding",
+      "href": "/loft-conversion-scaffolding",
+      "desc": "Roofing contractors working on loft conversion roof structures and coverings"
+    },
+    {
+      "id": "rs4",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "desc": "Specialist chimney access for repointing, flashing and stack repairs"
+    },
+    {
+      "id": "rs5",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "desc": "Full weather protection for long-duration roofing projects"
+    },
+    {
+      "id": "rs6",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding",
+      "desc": "General domestic scaffolding for homeowners across Kent and South East London"
+    }
+  ],
+  "pricingHeading": "Scaffolding for Roofers — Pricing Factors",
+  "pricingFactors": [
+    "Roof size and perimeter — the number of elevations and the total roof area determine the scaffold quantity",
+    "Building height — taller buildings require more materials and longer erection and dismantling times",
+    "Roof pitch and geometry — complex pitches, dormers and valleys add to the scaffold design scope",
+    "Edge protection requirements — BS EN 13374 compliant edge protection adds to the scope for roof-level work",
+    "Temporary roof requirements — where a weatherproof roof is needed during re-roofing",
+    "Duration of the hire — the hire period is a significant factor in the overall cost",
+    "Access to the site — restricted access or confined working space increases erection time",
+    "Highway licence requirements — where the scaffold needs to go over a pavement or road",
+    "Chimney access — where chimney scaffolding is required alongside the main roof scaffold",
+    "Location within Kent or South East London — travel and logistics are factored into the quotation"
+  ]
+}

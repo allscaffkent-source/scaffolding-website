@@ -1,0 +1,112 @@
+{
+  "metaTitle": "Scaffolding Services Kent & South East London",
+  "metaDesc": "Professional scaffolding services across Kent and South East London. Emergency, commercial, domestic, industrial, temporary roof, chimney and hire. Free quotes.",
+  "h1": "Scaffolding Services in Kent & South East London",
+  "eyebrow": "Professional Scaffolding Contractor",
+  "breadcrumb": "Scaffolding Services",
+  "intro": "All Scaffolding Services Kent Ltd provides a full range of scaffolding services across Kent and South East London. From emergency scaffolding for storm-damaged properties to long-term industrial maintenance scaffolds, we design, erect, inspect and dismantle every scaffold ourselves using CISRS-qualified scaffolders. We hold Constructionline Gold accreditation and carry public liability insurance to \u00a310 million. Whether you are a homeowner arranging a roof repair, a roofing contractor looking for a reliable trade partner, or a principal contractor managing a large commercial project, we have the experience, accreditations and equipment to deliver the right scaffold on time and on budget.",
+  "services": [
+    {
+      "id": "emergency",
+      "heading": "Emergency Scaffolding",
+      "body": "Rapid-response scaffolding for storm damage, fire damage, structural movement, unsafe chimney stacks and loose masonry. When a building is damaged or unsafe, we respond quickly to erect the access structure needed to make it safe and protect people from harm."
+    },
+    {
+      "id": "commercial",
+      "heading": "Commercial Scaffolding",
+      "body": "Accredited commercial scaffolding for contractors, developers, facilities managers, local authorities and commercial property owners across Kent and South East London. Constructionline Gold, SSIP accredited. Full RAMS, weekly inspections, handover certificates."
+    },
+    {
+      "id": "domestic",
+      "heading": "Domestic Scaffolding",
+      "body": "Domestic scaffolding for homeowners and residential contractors. Roof repairs, re-roofing, loft conversions, house extensions, chimney work, rendering, painting and general maintenance. We supply, erect, inspect and dismantle everything."
+    },
+    {
+      "id": "industrial",
+      "heading": "Industrial Scaffolding",
+      "body": "Industrial scaffolding for factories, warehouses, plant rooms, utilities infrastructure and large-scale industrial buildings. Full method statements and risk assessments. Experienced in working within client safety management systems and permit-to-work procedures."
+    },
+    {
+      "id": "temporary-roof",
+      "heading": "Temporary Roof Systems",
+      "body": "Temporary roof systems for re-roofing, storm damage, flat roof replacement and major roof works. Aluminium truss systems and scaffold-supported sheeting. Allows the building to remain weathertight while the permanent roof is stripped, repaired or replaced."
+    },
+    {
+      "id": "scaffolding-hire",
+      "heading": "Scaffolding Hire",
+      "body": "Professional scaffolding hire across Kent and South East London. Every hire includes a free site survey, full erection by CISRS-trained scaffolders, statutory inspection records and complete dismantling on completion. Domestic and commercial scaffold hire."
+    },
+    {
+      "id": "chimney",
+      "heading": "Chimney Scaffolding",
+      "body": "Specialist chimney scaffolding for repointing, rebuilds, pot replacement, flashing repairs and chimney removal. Conservatory access, steep roofs, terraced properties. We assess every chimney access situation individually."
+    }
+  ],
+  "whyItems": [
+    "Constructionline Gold accredited \u2014 pre-qualified for principal contractor supply chains",
+    "CISRS-qualified scaffolders \u2014 competency cards available on request",
+    "Over 34 years of scaffolding industry experience",
+    "Public liability insurance to \u00a310 million",
+    "Free site surveys and detailed written quotations",
+    "Scaffold handover certificates and inspection records as standard",
+    "TG20 compliance sheets and structural calculations where required",
+    "Highway licence management included where required",
+    "Emergency response available \u2014 same-day call-outs where possible",
+    "Mon\u2013Sun, 06:30\u201320:00 \u2014 available when you need us"
+  ],
+  "closingStatement": "All Scaffolding Services Kent Ltd is a family-run scaffolding contractor with over 34 years of scaffolding industry experience. We cover the whole of Kent and South East London, from Dartford and Gravesend in the north to Maidstone and Sevenoaks in the south, and across South East London including Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith and Chislehurst. Contact us for a free site survey and no-obligation quotation.",
+  "ctaHeading": "Get a Free Scaffolding Quote",
+  "supportingServicesHeading": "Supporting Services",
+  "supportingServices": [
+    {
+      "id": "ep",
+      "heading": "Edge Protection",
+      "href": "/edge-protection",
+      "body": "BS EN 13374 compliant edge protection systems for domestic, commercial and industrial roofs. Standalone or scaffold-integrated."
+    },
+    {
+      "id": "roofers",
+      "heading": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers",
+      "body": "Trade scaffolding for roofing contractors. Roof-level access, edge protection, temporary roofs and chimney access."
+    },
+    {
+      "id": "bricklayers",
+      "heading": "Scaffolding for Bricklayers",
+      "href": "/scaffold-for-bricklayers",
+      "body": "Scaffolding for bricklaying contractors on new builds, extensions and refurbishment projects across Kent and South East London."
+    },
+    {
+      "id": "loft",
+      "heading": "Scaffolding for Loft Conversions",
+      "href": "/scaffolding-for-loft-conversions",
+      "body": "Scaffolding for dormer, hip-to-gable, mansard and roof-light loft conversions. Supporting all trades throughout the project."
+    },
+    {
+      "id": "rendering",
+      "heading": "Scaffolding for Rendering",
+      "href": "/rendering-scaffolding",
+      "body": "Full-elevation scaffolding for rendering contractors. Suitable for monocouche, EWI, lime render and spray render systems."
+    },
+    {
+      "id": "builders",
+      "heading": "Scaffolding for Builders",
+      "href": "/builders-scaffold-kent",
+      "body": "Trade scaffolding for builders across Kent and South East London. New builds, extensions, renovations and refurbishments."
+    }
+  ],
+  "serviceLinks": [
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent",
+      "subtitle": "Our full Kent coverage area"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London",
+      "subtitle": "Our full South East London coverage area"
+    }
+  ]
+}

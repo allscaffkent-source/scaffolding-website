@@ -1,0 +1,208 @@
+{
+  "metaTitle": "Scaffolding for Universities | All Scaffold Services Kent",
+  "metaDesc": "Specialist scaffolding for universities and higher education campuses across Kent, South East London and the South East. Accredited, insured, CISRS-trained.",
+  "breadcrumb": "Scaffolding for Universities",
+  "eyebrow": "Higher Education Sector",
+  "h1": "Scaffolding for Universities",
+  "tagline": "Accredited scaffolding for university campuses, lecture buildings, student residences and research facilities across Kent, South East London and the South East.",
+  "introHeading": "University scaffolding specialists",
+  "introParagraphs": [
+    "Universities present some of the most demanding scaffolding environments in the construction sector. Large, complex campuses with a mix of historic and modern buildings, high footfall from students and staff, and strict health and safety requirements all demand a scaffolding contractor with the right accreditations, experience and approach.",
+    "All Scaffold Services provides scaffolding for universities and higher education institutions across Kent, South East London and the wider South East. We hold Constructionline Gold membership and Achilles SSIP accreditation, and our operatives are CISRS-trained and hold valid CSCS cards.",
+    "We understand the operational pressures of university environments. We work around academic timetables, minimise disruption to teaching and research, and provide full method statements, risk assessments and site-specific induction documentation as standard."
+  ],
+  "constraintsHeading": "Scaffolding challenges on university campuses",
+  "constraintsBody1": "University campuses present unique scaffolding challenges that require careful planning and experienced operatives.",
+  "constraintsBody2": "We address these challenges through detailed pre-construction planning, close liaison with university estates teams, and experienced site management.",
+  "constraintsItems": [
+    {
+      "id": "ci1",
+      "text": "High pedestrian footfall requiring covered walkways and protected access routes"
+    },
+    {
+      "id": "ci2",
+      "text": "Mix of listed and heritage buildings requiring specialist scaffold design"
+    },
+    {
+      "id": "ci3",
+      "text": "Restricted working hours around lectures, examinations and events"
+    },
+    {
+      "id": "ci4",
+      "text": "Complex building geometries including atriums, courtyards and multi-storey facades"
+    },
+    {
+      "id": "ci5",
+      "text": "Strict contractor management requirements including inductions and permit-to-work systems"
+    },
+    {
+      "id": "ci6",
+      "text": "Coordination with other trades and principal contractors on large campus projects"
+    }
+  ],
+  "workTypesHeading": "University scaffolding work types",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Facade and cladding works",
+      "body": "Scaffolding for external facade repairs, cladding replacement, window replacement and external insulation on university buildings."
+    },
+    {
+      "id": "wt2",
+      "heading": "Roofing and roof repairs",
+      "body": "Roof-level access scaffolding for re-roofing, flat roof replacement, roof light replacement and roof maintenance on university buildings."
+    },
+    {
+      "id": "wt3",
+      "heading": "Student residence refurbishment",
+      "body": "Scaffolding for the refurbishment and maintenance of student accommodation blocks, including during vacation periods."
+    },
+    {
+      "id": "wt4",
+      "heading": "New build construction",
+      "body": "Scaffolding for new university buildings, lecture theatres, research facilities and student union buildings."
+    },
+    {
+      "id": "wt5",
+      "heading": "Listed and heritage buildings",
+      "body": "Specialist scaffolding for listed university buildings, including historic chapels, libraries and administrative buildings."
+    },
+    {
+      "id": "wt6",
+      "heading": "Temporary roof systems",
+      "body": "Temporary roof structures to protect university buildings during major roofing works, allowing work to continue in all weather conditions."
+    }
+  ],
+  "pricingHeading": "University scaffolding pricing",
+  "pricingBody": "University scaffolding costs depend on the scale and complexity of the project, the duration of hire, and any specific requirements such as covered walkways or temporary roofs.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Building height and facade complexity"
+    },
+    {
+      "id": "pf2",
+      "text": "Duration of scaffold hire"
+    },
+    {
+      "id": "pf3",
+      "text": "Covered walkway and pedestrian protection requirements"
+    },
+    {
+      "id": "pf4",
+      "text": "Listed building or heritage constraints"
+    },
+    {
+      "id": "pf5",
+      "text": "Working hours restrictions and out-of-hours requirements"
+    },
+    {
+      "id": "pf6",
+      "text": "Temporary roof requirements"
+    }
+  ],
+  "pricingCta": "Contact us for a free site visit and written quotation for your university scaffolding project.",
+  "areasHeading": "Universities we serve across Kent and South East London",
+  "areasBody": "We provide scaffolding for universities and higher education institutions across our service area, including Kent, South East London, Essex and Surrey.",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Kent",
+      "href": "/scaffolding-kent"
+    },
+    {
+      "id": "al2",
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london"
+    },
+    {
+      "id": "al3",
+      "label": "Essex",
+      "href": "/scaffolding-essex"
+    },
+    {
+      "id": "al5",
+      "label": "Central London",
+      "href": "/scaffolding-central-london"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffolding for student accommodation",
+      "href": "/scaffolding-for-student-accommodation"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding for hospitals",
+      "href": "/scaffolding-for-hospitals"
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffolding for offices",
+      "href": "/scaffolding-for-offices"
+    },
+    {
+      "id": "rs6",
+      "label": "Sector clients overview",
+      "href": "/sector-clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you hold the accreditations required to work on university campuses?",
+      "a": "Yes. We hold Constructionline Gold membership and Achilles SSIP accreditation. Our operatives are CISRS-trained and hold valid CSCS cards. We can provide full documentation packages for university contractor management systems."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you work around university timetables and examination periods?",
+      "a": "Yes. We are experienced in working around academic timetables and can schedule erection, striking and noisy operations outside examination and teaching periods."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide covered walkways for pedestrian protection on university campuses?",
+      "a": "Yes. We design and erect covered walkways and pedestrian protection systems as part of our university scaffolding packages."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you scaffold listed buildings on university campuses?",
+      "a": "Yes. We have extensive experience scaffolding listed and heritage buildings, including historic university buildings such as chapels, libraries and administrative buildings."
+    },
+    {
+      "id": "faq5",
+      "q": "What areas do you cover for university scaffolding?",
+      "a": "We cover Kent, South East London, Essex, Surrey and the wider South East. Contact us to discuss your university's location and requirements."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for a university campus building that must remain in use during the works?",
+      "a": "Yes. Maintaining access to university buildings for students and staff is a key consideration, and we design the scaffold to preserve safe pedestrian access throughout the works. This typically involves a covered walkway or gantry over the main entrance, with clearly signed alternative access routes where necessary. We work with the estates team to agree the scaffold layout before erection and to communicate any access restrictions to building users in advance."
+    },
+    {
+      "id": "faq7",
+      "q": "What accreditations do you hold for working on university campuses?",
+      "a": "We hold Constructionline Gold membership and SSIP accreditation through Achilles, which are the standard pre-qualification requirements for most university contractor frameworks. We also hold £10 million public liability insurance and £10 million employers' liability insurance. We can provide certificates and pre-qualification documentation on request and are familiar with the procurement requirements of university estates teams and their principal contractors."
+    },
+    {
+      "id": "faq8",
+      "q": "Do you have experience scaffolding listed university buildings?",
+      "a": "Yes. Many university campuses include listed or heritage buildings, and we are experienced in scaffolding historic academic buildings. We use protective pads and boards at all contact points to prevent damage to historic fabric, and we design the scaffold to avoid loading on vulnerable features. If your university building is listed, we can advise on any scaffold-related considerations and work with your conservation officer where required."
+    }
+  ]
+}

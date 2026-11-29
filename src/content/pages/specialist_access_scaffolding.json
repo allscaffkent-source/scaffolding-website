@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "Specialist & Access Scaffolding Kent & South East London | All Scaffolding",
+    "description": "Specialist scaffolding and bespoke access solutions across Kent and South East London. Birdcage scaffolds, cantilever systems, HVAC access, bridge scaffolding and complex structures."
+  },
+  "hero": {
+    "eyebrow": "Specialist Scaffolding — Kent & South East London",
+    "headline": "Specialist & Access Scaffolding in Kent & South East London",
+    "subheadline": "Bespoke scaffolding solutions for complex access requirements. Birdcage scaffolds, cantilever systems, suspended scaffolds, HVAC and plant access, bridge and infrastructure scaffolding."
+  },
+  "intro": {
+    "heading": "When Standard Scaffolding Is Not Enough",
+    "body": "Most scaffolding projects are straightforward — an independent scaffold around a house, a chimney scaffold, a temporary roof. But some projects require a different approach. Restricted access, unusual structures, working over live roads or railways, or access to plant and equipment at height all require specialist design and experienced operatives. All Scaffolding Services Kent Ltd has over 34 years of experience delivering bespoke access solutions across Kent and South East London."
+  },
+  "services": {
+    "heading": "Specialist Scaffolding Services",
+    "items": [
+      {
+        "id": "ss1",
+        "title": "Birdcage Scaffolding",
+        "body": "A birdcage scaffold provides a working platform across the full area of a ceiling or roof space. Used for internal refurbishment, church and hall ceiling works, and large-span access requirements. We design and erect birdcage scaffolds to suit any span and loading requirement.",
+        "uses": [
+          "Church and hall ceiling works",
+          "Internal refurbishment",
+          "Large-span access",
+          "Warehouse and industrial ceiling access"
+        ]
+      },
+      {
+        "id": "ss2",
+        "title": "Cantilever Scaffolding",
+        "body": "Where ground conditions or obstructions prevent a standard independent scaffold, a cantilever system extends the working platform out from the building without ground support. Used over basement areas, loading bays, and where the footway cannot be obstructed.",
+        "uses": [
+          "Over basement areas",
+          "Loading bay access",
+          "Restricted ground conditions",
+          "Conservation area works"
+        ]
+      },
+      {
+        "id": "ss3",
+        "title": "HVAC and Plant Access Scaffolding",
+        "body": "Safe access to rooftop plant, HVAC systems, cooling towers and mechanical equipment. We work with facilities managers and M&E contractors to provide compliant access scaffolding for planned maintenance and emergency repairs.",
+        "uses": [
+          "Rooftop plant maintenance",
+          "HVAC installation and servicing",
+          "Cooling tower access",
+          "Mechanical and electrical works"
+        ]
+      },
+      {
+        "id": "ss4",
+        "title": "Bridge and Infrastructure Scaffolding",
+        "body": "Scaffolding for bridge inspection, repair and maintenance. We have experience of working on highway bridges, railway bridges and pedestrian structures across Kent and South East London, including works requiring traffic management and Network Rail possession.",
+        "uses": [
+          "Bridge inspection and repair",
+          "Highway structures",
+          "Pedestrian bridges",
+          "Infrastructure maintenance"
+        ]
+      },
+      {
+        "id": "ss5",
+        "title": "Suspended and Hung Scaffolding",
+        "body": "Where a scaffold cannot be built from the ground, a suspended or hung scaffold is supported from the structure above. Used for bridge soffits, underside of elevated structures, and where ground access is not possible.",
+        "uses": [
+          "Bridge soffits",
+          "Elevated structure undersides",
+          "Restricted ground access",
+          "Structural repair works"
+        ]
+      },
+      {
+        "id": "ss6",
+        "title": "Bespoke Access Solutions",
+        "body": "If your project does not fit a standard scaffold type, we will design a solution that does. We work with structural engineers and project managers to develop access solutions for unusual structures, heritage buildings and complex sites.",
+        "uses": [
+          "Heritage and listed buildings",
+          "Unusual structures",
+          "Complex site constraints",
+          "Multi-level access requirements"
+        ]
+      }
+    ]
+  },
+  "credentials": {
+    "heading": "Compliance and Accreditation",
+    "body": "All specialist scaffolding is designed and erected in accordance with TG20:21, SG4:22 and the Work at Height Regulations 2005. Where required, we work with TG20-compliant design software and provide full scaffold design drawings. All operatives hold current CISRS cards. We hold Constructionline Gold and Achilles SSIP accreditations and carry £10 million Public Liability Insurance."
+  },
+  "faq": {
+    "heading": "Specialist Scaffolding FAQs",
+    "items": [
+      {
+        "id": "fq1",
+        "q": "Do you provide scaffold design drawings?",
+        "a": "Yes. For complex or non-standard scaffolds, we can provide TG20-compliant scaffold design drawings. We work with structural engineers where required."
+      },
+      {
+        "id": "fq2",
+        "q": "Can you work on live sites?",
+        "a": "Yes. We have experience of working on live commercial sites, occupied buildings and alongside live traffic. All works are planned with appropriate risk assessments and method statements."
+      },
+      {
+        "id": "fq3",
+        "q": "Do you work with heritage and listed buildings?",
+        "a": "Yes. We have experience of working on listed buildings and in conservation areas across Kent and South East London. We understand the additional care required and can advise on appropriate scaffold types."
+      },
+      {
+        "id": "fq4",
+        "q": "Can you provide access for HVAC and M&E works?",
+        "a": "Yes. We work regularly with facilities managers and M&E contractors to provide planned maintenance access scaffolding for rooftop plant and HVAC systems."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Discuss Your Access Requirements",
+    "body": "Call 07956 491594 or complete the form below. We cover Kent and South East London. Free site surveys and written quotations on all specialist projects."
+  }
+}

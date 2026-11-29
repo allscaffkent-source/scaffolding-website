@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Fascia & Soffit Replacement Kent | All Scaffolding",
+    "description": "Scaffold access for fascia, soffit and gutter replacement in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Fascia & Soffit Replacement",
+    "intro": "Replacing fascias, soffits, and gutters is one of the most common domestic maintenance jobs in Kent and South East London — and one that almost always requires scaffold. Working at eaves level for extended periods is unsafe from a ladder, and the right scaffold allows the installer to work efficiently across the full run of the roofline. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing scaffold for fascia and soffit replacement projects."
+  },
+  "whySection": {
+    "heading": "Why Fascia & Soffit Work Needs Scaffold",
+    "body": "Fascia and soffit replacement requires operatives to work at eaves level for several hours, often carrying long lengths of UPVC board and guttering. A ladder is unsafe for this type of work — the operative needs both hands free and a stable platform to cut, fix, and seal the boards. A scaffold provides a safe working platform at the correct height, allows materials to be stored at working level, and protects the public below from falling tools and offcuts."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Eaves-level working scaffold",
+      "desc": "A scaffold with a working platform at eaves level — the standard solution for fascia, soffit, and gutter replacement on a typical house."
+    },
+    {
+      "id": "a2",
+      "title": "Full perimeter scaffold",
+      "desc": "A scaffold covering all four elevations — cost-effective when all fascias and soffits are being replaced at the same time."
+    },
+    {
+      "id": "a3",
+      "title": "Single elevation scaffold",
+      "desc": "A scaffold covering one elevation only — suitable when only one side of the property needs attention."
+    },
+    {
+      "id": "a4",
+      "title": "Scaffold with roof access",
+      "desc": "A scaffold providing both eaves-level access and access to the roof slope — useful when ridge tiles or roof repairs are also needed."
+    },
+    {
+      "id": "a5",
+      "title": "Bungalow eaves scaffold",
+      "desc": "A low-level scaffold for bungalows and single-storey extensions where the eaves are at a lower height."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for fascia and soffit replacement?",
+      "a": "For most two-storey properties, yes. Working at eaves level for extended periods from a ladder is unsafe and impractical. A scaffold provides a safe, stable platform and is required under the Work at Height Regulations 2005 for any work where a fall could cause injury."
+    },
+    {
+      "id": "f2",
+      "q": "How long does scaffold for fascia replacement stay up?",
+      "a": "For a typical semi-detached house, fascia and soffit replacement takes one to two days. The scaffold is usually hired for one week."
+    },
+    {
+      "id": "f3",
+      "q": "Can I use the scaffold for other work at the same time?",
+      "a": "Yes — while the scaffold is up, it is a good opportunity to address other maintenance tasks such as repointing, painting, or window repairs. This spreads the cost of the scaffold across multiple jobs."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for fascia replacement cost?",
+      "a": "Cost depends on the size of the property and the number of elevations. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you work with fascia and soffit installers?",
+      "a": "Yes — we work with UPVC and timber fascia installers across Kent and South East London. We understand the specific scaffold requirements for this type of work and can design the scaffold to suit the installer's working method."
+    }
+  ]
+}

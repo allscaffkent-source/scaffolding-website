@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Scaffolding for Industrial Buildings & Warehouses | All Scaffolding Kent",
+    "description": "Scaffolding for industrial buildings, warehouses, distribution centres and logistics facilities across Kent and South East London. High-bay access, cladding, mezzanines and roof works."
+  },
+  "hero": {
+    "eyebrow": "Industrial & Warehouse Scaffolding",
+    "headline": "Scaffolding for Industrial Buildings & Warehouses",
+    "subheadline": "High-bay access, cladding replacement, mezzanine works and roof repairs for industrial buildings, warehouses and distribution centres across Kent and South East London."
+  },
+  "service": {
+    "name": "Scaffolding for Industrial Buildings",
+    "description": "Industrial scaffolding for high-bay access, cladding, mezzanines and roof works with Constructionline Gold and Achilles SSIP procurement documentation."
+  },
+  "breadcrumb_label": "Industrial & Warehouses",
+  "why_items": [
+    "High-bay internal and external scaffold design",
+    "Live industrial site working protocols",
+    "Cladding replacement and roof access experience",
+    "Constructionline Gold procurement documentation",
+    "Achilles SSIP accreditation",
+    "Site-specific RAMS for industrial environments",
+    "£10 million Public Liability Insurance",
+    "Over 34 years of scaffolding industry experience"
+  ],
+  "sectors": [
+    "Warehouses and distribution centres",
+    "Manufacturing facilities",
+    "Industrial estates",
+    "Logistics and fulfilment centres",
+    "Cold storage facilities",
+    "Data centres"
+  ],
+  "related": [
+    {
+      "label": "Scaffolding for Facilities Management",
+      "url": "/scaffolding-for-facilities-management"
+    },
+    {
+      "label": "CDM 2015 Scaffolding",
+      "url": "/cdm-2015-scaffolding"
+    },
+    {
+      "label": "Commercial Tender Centre",
+      "url": "/commercial-tender-centre"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "q": "Can you scaffold inside a warehouse?",
+        "a": "Yes. We design internal scaffold systems for high-bay warehouses, including birdcage scaffold, independent tied systems and mobile towers where appropriate. We work around operational requirements to minimise disruption."
+      },
+      {
+        "q": "Can you work on industrial roofs?",
+        "a": "Yes. We provide scaffold access for industrial roof repairs, cladding replacement and roof-mounted plant. We assess the roof structure and loading before erection."
+      },
+      {
+        "q": "Do you work on live industrial sites?",
+        "a": "Yes. We are experienced in working on live industrial and logistics sites. We produce site-specific RAMS addressing operational risks, vehicle movements and working hours."
+      },
+      {
+        "q": "What accreditations do you hold for industrial procurement?",
+        "a": "We hold Constructionline Gold (Registration 1394354) and Achilles SSIP accreditation. Full pre-qualification documentation is available on request."
+      },
+      {
+        "q": "Can you scaffold mezzanine installations?",
+        "a": "Yes. We provide scaffold access for mezzanine floor installations and modifications within warehouse and industrial buildings."
+      }
+    ]
+  }
+}

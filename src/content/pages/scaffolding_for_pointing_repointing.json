@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Pointing & Repointing Kent | All Scaffolding",
+    "description": "Safe scaffold access for brick pointing and repointing in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Pointing & Repointing",
+    "intro": "Repointing is one of the most common reasons homeowners and bricklayers need scaffolding in Kent and South East London. Whether you are repointing a chimney stack, a full house elevation, or a garden wall, safe working-at-height access is essential. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for pointing and repointing projects of every size."
+  },
+  "whySection": {
+    "heading": "Why You Need Scaffold for Repointing",
+    "body": "Repointing requires operatives to work close to the masonry surface for extended periods, often at heights where a ladder is unsafe and impractical. A properly erected scaffold provides a stable working platform at the correct height, allows the bricklayer to work efficiently across the full elevation, and protects both the operative and the public below. Under the Work at Height Regulations 2005, a scaffold is required for any repointing work that cannot be done safely from the ground or a ladder."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full elevation scaffold",
+      "desc": "A full independent scaffold covering the entire elevation — the standard solution for whole-house repointing."
+    },
+    {
+      "id": "a2",
+      "title": "Chimney scaffold",
+      "desc": "A purpose-designed chimney scaffold providing safe access to the stack for repointing, flaunching, and lead flashing work."
+    },
+    {
+      "id": "a3",
+      "title": "Gable end scaffold",
+      "desc": "Access to the gable end of a property for repointing the verge, barge boards, and upper masonry."
+    },
+    {
+      "id": "a4",
+      "title": "Partial elevation scaffold",
+      "desc": "A scaffold covering only the affected section of elevation — cost-effective for localised repointing repairs."
+    },
+    {
+      "id": "a5",
+      "title": "Garden wall scaffold",
+      "desc": "Low-level scaffold for repointing boundary walls, garden walls, and outbuildings."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for repointing?",
+      "a": "For any repointing above first-floor level, scaffold is almost always required. Below first-floor level, a ladder may be acceptable for very short-duration tasks, but a scaffold provides a safer and more productive working platform. Your bricklayer will advise on what access is needed."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffold be up for repointing?",
+      "a": "For a typical semi-detached house, repointing a single elevation takes one to three days. The scaffold is usually hired for one to two weeks to allow for weather delays and any additional work identified once the scaffold is up."
+    },
+    {
+      "id": "f3",
+      "q": "Can the scaffold be used for other work at the same time?",
+      "a": "Yes — many homeowners use the scaffold for additional work such as painting, gutter replacement, or window repairs while it is in place. This is a cost-effective way to address multiple maintenance tasks in one visit."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for repointing cost?",
+      "a": "Cost depends on the height, length of elevation, and duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you work with bricklayers?",
+      "a": "Yes — we have established working relationships with repointing and bricklaying contractors across Kent and South East London. If you need a recommendation, we are happy to help."
+    }
+  ]
+}

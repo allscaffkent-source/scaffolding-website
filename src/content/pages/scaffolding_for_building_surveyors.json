@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Scaffolding for Building Surveyors | Kent & South East London",
+    "description": "Scaffolding services for building surveyors across Kent and South East London. Access for inspections, defect surveys, specification and compliance documentation. Free quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Building Surveyors",
+    "intro": "Building surveyors require safe, reliable access to inspect, survey and specify works to buildings of all types and ages. All Scaffolding Services Kent Ltd provides scaffolding for building surveyors across Kent and South East London — whether for a defect inspection, a specification survey or access for remedial works."
+  },
+  "whySection": {
+    "heading": "Scaffolding Access for Surveying and Specification",
+    "body": "Building surveyors often need access to parts of a building that cannot be reached from the ground — high-level facades, roofs, chimney stacks, parapets and gutters. A properly designed scaffold provides safe, stable access for close inspection, allows the surveyor to take measurements and samples, and can remain in place for the remedial works that follow. We work with building surveyors at both the inspection and works stages, providing continuity of access throughout the project."
+  },
+  "services": [
+    {
+      "id": "s1",
+      "title": "Inspection access scaffolding",
+      "desc": "A scaffold designed specifically to provide close access to the areas the surveyor needs to inspect, with working platforms at the correct heights."
+    },
+    {
+      "id": "s2",
+      "title": "Defect survey access",
+      "desc": "For defect surveys, we provide access to all areas of the building envelope, including high-level facades, roofs, parapets and gutters."
+    },
+    {
+      "id": "s3",
+      "title": "Specification and works access', 'desc': 'Where the scaffold is required for both the specification survey and the subsequent remedial works, we can design a scaffold that serves both purposes."
+    },
+    {
+      "id": "s4",
+      "title": "Compliance documentation",
+      "desc": "We provide full compliance documentation including handover certificates, inspection records and method statements."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you provide scaffolding for a building inspection?",
+      "a": "Yes. We provide scaffolding specifically designed to give building surveyors safe, close access to the areas they need to inspect. We can erect and dismantle quickly to minimise disruption."
+    },
+    {
+      "id": "f2",
+      "q": "Can the same scaffold be used for the inspection and the subsequent works?",
+      "a": "Yes. Where the scaffold is required for both the inspection and the remedial works, we can design a scaffold that serves both purposes, avoiding the cost of two separate mobilisations."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with party wall surveyors?",
+      "a": "Yes. We have experience of working on party wall projects and can liaise with party wall surveyors and adjoining owners to manage access arrangements."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my project area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

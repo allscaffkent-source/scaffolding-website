@@ -1,0 +1,204 @@
+{
+  "metaTitle": "Scaffolding for Breweries & Food Production",
+  "metaDesc": "Specialist scaffolding for breweries, distilleries, and food production facilities in Kent and South East London. Food-safe, low-disruption. Free quotes.",
+  "breadcrumb": "Breweries",
+  "eyebrow": "Sector Specialists",
+  "h1": "Scaffolding for Breweries & Distilleries",
+  "tagline": "Food-safe, low-disruption scaffolding for breweries, distilleries, and craft production facilities across Kent and South East London.",
+  "introHeading": "Breweries and distilleries need a food-safe approach",
+  "introParagraphs": [
+    "Breweries, distilleries, and craft production facilities present a unique combination of industrial and food-safety constraints. Scaffolding contractors working in or around production areas must understand the risk of contamination, the importance of clean working practices, and the need to maintain production continuity wherever possible.",
+    "All Scaffolding Services Kent Ltd has experience working on brewery and distillery buildings across Kent and South East London. We understand the importance of food-safe working practices — using clean materials, avoiding lubricants near production areas, and maintaining rigorous debris management throughout the works.",
+    "We work closely with brewery managers and production teams to schedule works around production cycles, minimise downtime, and ensure that the scaffold does not compromise the quality or safety of the product."
+  ],
+  "constraintsHeading": "Constraints specific to brewery environments",
+  "constraintsBody1": "Breweries and distilleries impose strict constraints on scaffolding contractors. Food safety, production continuity, and the management of flammable materials all require careful planning.",
+  "constraintsBody2": "We carry out detailed pre-construction surveys to identify production areas, fermentation vessels, and flammable material storage before producing our scaffold design.",
+  "constraintsItems": [
+    {
+      "id": "c1",
+      "text": "Food-safe working practices — clean materials, no lubricants near production"
+    },
+    {
+      "id": "c2",
+      "text": "Rigorous debris management to prevent contamination"
+    },
+    {
+      "id": "c3",
+      "text": "Works scheduled around production cycles to minimise downtime"
+    },
+    {
+      "id": "c4",
+      "text": "Flammable material management — hot works permits and fire safety"
+    },
+    {
+      "id": "c5",
+      "text": "Coordination with production and facilities teams"
+    },
+    {
+      "id": "c6",
+      "text": "Clean-down and inspection before production resumes"
+    }
+  ],
+  "workTypesHeading": "Scaffolding work types for breweries",
+  "workTypes": [
+    {
+      "id": "w1",
+      "heading": "Roof access and maintenance",
+      "body": "Brewery and distillery roofs require regular maintenance. We provide safe scaffold access for roof inspection, repair, and replacement, designed to minimise disruption to production below."
+    },
+    {
+      "id": "w2",
+      "heading": "Vessel and tank access",
+      "body": "Fermentation vessels, conditioning tanks, and stills sometimes require external scaffold access for inspection, repair, and insulation replacement."
+    },
+    {
+      "id": "w3",
+      "heading": "External building access",
+      "body": "Cladding repairs, brickwork repointing, and external decoration on brewery buildings require independent tied scaffolding designed to the specific loading of the structure."
+    },
+    {
+      "id": "w4",
+      "heading": "Chimney and flue access",
+      "body": "Brewery and distillery chimneys and flues require regular inspection and repair. We provide chimney scaffold systems that provide safe working platforms at stack level."
+    },
+    {
+      "id": "w5",
+      "heading": "New-build and expansion",
+      "body": "We support brewery and distillery new-build and expansion programmes with phased scaffold packages that keep pace with the construction programme."
+    },
+    {
+      "id": "w6",
+      "heading": "Emergency access",
+      "body": "Storm damage or sudden structural failure at a brewery may require rapid scaffold deployment. Our emergency team can mobilise quickly to protect the building and production equipment."
+    }
+  ],
+  "pricingHeading": "Pricing for brewery scaffolding",
+  "pricingBody": "Brewery scaffolding is priced following a detailed site survey. Food-safety requirements, production constraints, and scaffold complexity all influence the cost.",
+  "pricingFactors": [
+    {
+      "id": "p1",
+      "text": "Food-safe working practices and clean material requirements"
+    },
+    {
+      "id": "p2",
+      "text": "Production schedule constraints and planned downtime"
+    },
+    {
+      "id": "p3",
+      "text": "Scaffold system complexity and duration of hire"
+    },
+    {
+      "id": "p4",
+      "text": "Hot works and flammable material management requirements"
+    },
+    {
+      "id": "p5",
+      "text": "Emergency or out-of-hours working requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free, no-obligation quote for your brewery or distillery project.",
+  "areasHeading": "Areas we cover for brewery scaffolding",
+  "areasBody": "We serve breweries, distilleries, and craft production facilities across Kent, South East London, Croydon, Surrey, and Essex. Kent has a thriving craft brewing scene and we are well placed to serve it.",
+  "areaLinks": [
+    {
+      "id": "a1",
+      "href": "/scaffolding-kent",
+      "label": "Kent"
+    },
+    {
+      "id": "a2",
+      "href": "/scaffolding-south-east-london",
+      "label": "South East London"
+    },
+    {
+      "id": "a3",
+      "href": "/scaffolding-in-faversham",
+      "label": "Faversham"
+    },
+    {
+      "id": "a4",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "a5",
+      "href": "/scaffolding-in-tunbridge-wells",
+      "label": "Tunbridge Wells"
+    },
+    {
+      "id": "a7",
+      "href": "/scaffolding-essex",
+      "label": "Essex"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "r1",
+      "href": "/scaffolding-for-food-processing",
+      "label": "Scaffolding for food processing"
+    },
+    {
+      "id": "r2",
+      "href": "/industrial-scaffolding",
+      "label": "Industrial scaffolding"
+    },
+    {
+      "id": "r3",
+      "href": "/commercial-scaffolding",
+      "label": "Commercial scaffolding"
+    },
+    {
+      "id": "r4",
+      "href": "/chimney-scaffolding",
+      "label": "Chimney scaffolding"
+    },
+    {
+      "id": "r5",
+      "href": "/scaffolding-for-warehouses",
+      "label": "Scaffolding for warehouses"
+    },
+    {
+      "id": "r6",
+      "href": "/sector-clients",
+      "label": "All sector clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you work in a live brewery without contaminating production?",
+      "a": "Yes. We use clean materials, avoid lubricants near production areas, and maintain rigorous debris management throughout the works. We brief all operatives on food-safe working practices before starting."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work around our production schedule?",
+      "a": "Yes. We plan all scaffold erection and striking around your production cycles to minimise downtime."
+    },
+    {
+      "id": "f3",
+      "q": "What areas do you cover?",
+      "a": "We cover Kent, South East London, Croydon, Surrey, and Essex. Call us to confirm coverage for your facility."
+    },
+    {
+      "id": "faq4",
+      "q": "What access challenges are common on brewery sites?",
+      "a": "Brewery sites present a range of access challenges: large fermentation vessels and conditioning tanks that require scaffolding around curved surfaces; roof structures that may need temporary weatherproofing during maintenance; external pipework and ductwork that requires access for inspection and repair; and the need to maintain production continuity during the works. We are experienced in working on occupied industrial sites and will plan the scaffold erection to minimise disruption to the brewing operation. We work within the site's permit-to-work system and can provide the documentation required by the site manager."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you have experience working on listed or heritage brewery buildings?",
+      "a": "Yes. Many of the older brewery buildings in Kent and South East London are listed or in conservation areas, and we are experienced in scaffolding heritage industrial buildings. We use protective pads and boards at all contact points to prevent damage to historic fabric, and we design the scaffold to avoid loading on vulnerable features such as decorative brickwork, cast-iron columns and timber roof structures. If your brewery building is listed, we can advise on any scaffold-related considerations and work with your conservation officer where required."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for a brewery roof replacement or repair?",
+      "a": "Yes. Roof replacement and repair is one of the most common reasons brewery operators commission scaffolding. We can provide a full scaffold for roof access, including a temporary roof system where the building needs to remain weathertight during the works. For large brewery roofs, we can design the scaffold to allow the roofing contractor to work in sections, maintaining weathertightness over the completed sections while the remaining sections are stripped and replaced. Contact us with the roof dimensions and we will provide a quotation."
+    }
+  ]
+}

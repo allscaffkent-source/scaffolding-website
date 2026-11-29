@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "How Long Does Scaffolding Take? | All Scaffolding Kent",
+    "description": "How long does scaffolding take to erect and dismantle? Typical timescales for domestic and commercial scaffolding projects in Kent and South East London."
+  },
+  "hero": {
+    "eyebrow": "Scaffolding Guide",
+    "heading": "How Long Does Scaffolding Take?",
+    "intro": "Scaffolding erection and dismantling times depend on the size and complexity of the project. This guide sets out typical timescales for domestic and commercial scaffolding in Kent and South East London."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Domestic Scaffolding Timescales",
+      "body": "A standard eaves-level scaffold for a semi-detached house typically takes 2–4 hours to erect and the same to dismantle. Full house scaffolding for a detached property may take 4–8 hours depending on height and access."
+    },
+    {
+      "id": "s2",
+      "heading": "Commercial Scaffolding Timescales",
+      "body": "Commercial scaffolding erection times vary significantly by project. A simple single-lift commercial scaffold may take half a day; a multi-lift system for a large commercial building may take several days."
+    },
+    {
+      "id": "s3",
+      "heading": "How Long Will Scaffolding Stay Up?",
+      "body": "Hire periods are agreed at the time of booking. Standard domestic hire is typically 2–4 weeks. Extended hire is available and charged at a weekly rate. We work around your contractor's programme."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "How long does it take to put up scaffolding on a house?",
+      "a": "A standard eaves-level scaffold on a semi-detached house typically takes 2–4 hours to erect. Full house scaffolding may take 4–8 hours."
+    },
+    {
+      "id": "f2",
+      "q": "How long does scaffolding stay up?",
+      "a": "Standard domestic hire is typically 2–4 weeks. We can extend the hire period if your project takes longer."
+    },
+    {
+      "id": "f3",
+      "q": "Can you erect scaffolding at short notice?",
+      "a": "Yes. We aim to accommodate urgent requests wherever possible. Call us on 01322 800 333 to discuss your requirements."
+    },
+    {
+      "id": "f4",
+      "q": "How long does it take to take scaffolding down?",
+      "a": "Dismantling typically takes the same time as erection — 2–4 hours for a standard domestic scaffold."
+    }
+  ]
+}

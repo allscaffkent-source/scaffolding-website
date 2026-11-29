@@ -1,0 +1,411 @@
+{
+  "processHeading": "How We Work With Bricklaying Contractors",
+  "processSteps": [
+    {
+      "id": "ps1",
+      "step": "1",
+      "heading": "Site Assessment & Design",
+      "body": "We visit the site before erection to assess the structure, ground conditions, access constraints and the build programme. For new builds and extensions we discuss lift heights, loading bay positions and any temporary roof or weather protection requirements at this stage."
+    },
+    {
+      "id": "ps2",
+      "step": "2",
+      "heading": "Quotation",
+      "body": "We provide a clear, itemised quotation covering erection, the hire period, any planned adaptations and dismantling. Trade accounts are available for contractors with regular requirements across multiple sites."
+    },
+    {
+      "id": "ps3",
+      "step": "3",
+      "heading": "Erection",
+      "body": "Our CISRS-qualified scaffolders erect to TG20 or bespoke design as required. We work around your programme and aim to be on site when you need us, not when it suits us."
+    },
+    {
+      "id": "ps4",
+      "step": "4",
+      "heading": "Adaptation During the Build",
+      "body": "As the brickwork rises we adapt the scaffold — raising platforms, repositioning loading bays, adding or removing lifts. You call us when you need a change; we turn it around quickly."
+    },
+    {
+      "id": "ps5",
+      "step": "5",
+      "heading": "Dismantling & Clearance",
+      "body": "Once the brickwork is complete and signed off we dismantle and remove the scaffold cleanly, leaving the site clear for the next trade."
+    }
+  ],
+  "platformsHeading": "Working Platforms Designed for Bricklaying",
+  "platformsBody": "A bricklaying platform needs to be wide enough to hold materials, tools and the operative without crowding, and positioned at the right height so the bricklayer is not stooping or overreaching. We use five-board platforms as standard on bricklaying scaffolds and position the first lift to suit the course height rather than a fixed measurement. Loading bays are positioned to allow direct hoist or crane access where required. Brickwork and blockwork generate significant material weight at height — our scaffolds are designed and loaded to handle the concentrated loads that come with stacked bricks, block packs and mortar.",
+  "platformItems": [
+    "Five-board working platforms as standard",
+    "Lift heights set to suit the build programme",
+    "Loading bays positioned for hoist or crane access",
+    "Brick guards and toe boards on all working lifts",
+    "Heavy material load support — stacked bricks and block packs",
+    "Debris netting where required by the site or client",
+    "Scaffold boards inspected and replaced as required",
+    "Full HSE compliance — TG20 & SG4 standards"
+  ],
+  "repointing_heading": "Scaffolding for Repointing Contractors",
+  "repointing_body1": "Repointing is one of the most common reasons homeowners and property managers contact us. Brick repointing, masonry repointing, chimney repointing and stonework repointing all require safe, stable access at height — and the scaffold requirements for a repointing job are different from those for new brickwork. The operative needs to be positioned close to the wall face, at the right height to work on individual mortar joints without overreaching, and with a stable platform that does not flex or move under foot.",
+  "repointing_body2": "We provide scaffolding for repointing contractors across Kent and South East London, covering all types of repointing work: brick repointing on Victorian and Edwardian terraced houses, masonry repointing on stone buildings and period properties, chimney repointing on domestic and commercial stacks, and stonework repointing on heritage and listed buildings. The scaffold is designed around the specific building and the scope of the repointing work — not a generic arrangement.",
+  "repointing_items": [
+    {
+      "id": "rp1",
+      "heading": "Brick repointing",
+      "body": "Brick repointing on domestic and commercial properties across Kent and South East London. We provide scaffolding that gives the repointing contractor safe, stable access to all affected elevations, with platforms positioned at the correct height for the work."
+    },
+    {
+      "id": "rp2",
+      "heading": "Masonry repointing",
+      "body": "Masonry repointing on stone buildings, period properties and heritage structures. We are experienced in working on older buildings where the scaffold must be positioned carefully to avoid damage to historic fabric."
+    },
+    {
+      "id": "rp3",
+      "heading": "Chimney repointing",
+      "body": "Chimney repointing requires specialist access at height. We provide chimney scaffolding for repointing contractors across Kent and South East London, including birdcage scaffolds and independent chimney access structures where the chimney sits above a conservatory or extension."
+    },
+    {
+      "id": "rp4",
+      "heading": "Stonework repointing",
+      "body": "Stonework repointing on churches, listed buildings and heritage properties. We are experienced in working on conservation area properties and in coordinating with conservation officers where required."
+    },
+    {
+      "id": "rp5",
+      "heading": "Tuckpointing",
+      "body": "Tuckpointing on period brickwork requires precise, close access to individual joints. We provide scaffolding that positions the operative at the correct height and distance from the wall face for accurate, controlled work."
+    },
+    {
+      "id": "rp6",
+      "heading": "Parapet walls and gable ends",
+      "body": "Repointing on parapet walls, gable ends and other elevated brickwork that cannot be reached from a standard working platform. We design the scaffold to give safe access to these specific areas."
+    }
+  ],
+  "safetyHeading": "Safety, Compliance & Accreditation",
+  "safetyBody": "All our scaffolding is erected to TG20 compliance or bespoke design where required. We carry full public liability and employers liability insurance, and our scaffolders hold current CISRS cards. We are Constructionline Gold registered and SSIP accredited through Achilles, which means we meet the pre-qualification requirements of most principal contractors and developers without additional paperwork.",
+  "safetyItems": [
+    "TG20 compliance or bespoke SG4 design",
+    "CISRS-qualified scaffolders on every erection",
+    "SSIP accredited",
+    "Constructionline Gold registered",
+    "Full public liability and employers liability — £10m",
+    "Handover certificates provided on completion",
+    "Weekly scaffold inspections available",
+    "RAMS provided for all commercial and multi-trade sites"
+  ],
+  "projectTypesHeading": "Types of Bricklaying Projects We Support",
+  "projectTypes": [
+    {
+      "id": "pt1",
+      "heading": "House Extensions",
+      "body": "Single and double-storey extensions across Kent and South East London. We provide scaffolding that covers the full elevation being built, with loading bays positioned to suit the site layout and access constraints."
+    },
+    {
+      "id": "pt2",
+      "heading": "New Build Residential",
+      "body": "Detached, semi-detached and terraced new builds. We work with developers and main contractors to provide scaffolding that supports the full build programme, from foundation level to ridge."
+    },
+    {
+      "id": "pt3",
+      "heading": "Apartment Blocks & Multi-Unit Developments",
+      "body": "Larger residential developments requiring independent scaffolds, system scaffolding or birdcage structures. We have the capacity and accreditation to work on principal contractor sites."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial & Industrial Builds",
+      "body": "Warehouses, commercial units, schools and public buildings. We provide scaffolding designed to the structural drawings and adapted to the build sequence."
+    },
+    {
+      "id": "pt5",
+      "heading": "Garage Conversions & Garden Rooms",
+      "body": "Smaller brickwork projects where access is tight. We provide compact, efficient scaffolding solutions that give safe working access without blocking the site."
+    },
+    {
+      "id": "pt6",
+      "heading": "Chimney Rebuilds & Brickwork Repairs",
+      "body": "Chimney stacks, parapet walls and isolated brickwork repairs. We provide specialist access scaffolding for elevated brickwork that cannot be reached from a standard working platform."
+    }
+  ],
+  "whyItems": [
+    "Platforms designed for bricklaying, not just access",
+    "Fast response — we understand programme pressure",
+    "Trade accounts available for regular contractors",
+    "TG20 compliant — no pre-qualification issues",
+    "We adapt the scaffold as the build rises",
+    "Competitive trade pricing across Kent and South East London",
+    "Handover certificates and RAMS provided",
+    "Mon–Sun 06:30–20:00 availability"
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "How far in advance do I need to book scaffolding for a bricklaying job?",
+      "a": "For planned bricklaying projects we recommend contacting us two to four weeks before the planned start date. This allows time for site survey, design and programme agreement. For urgent requirements we will always try to accommodate shorter lead times."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you adapt the scaffold as the brickwork rises?",
+      "a": "Yes. We can raise the scaffold in stages as the brickwork progresses, ensuring the working platform is always at the correct height. We agree the adaptation programme with you before the job starts and carry out the lifts at times that minimise disruption to the bricklaying programme."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide loading bays for brick deliveries?",
+      "a": "Yes. We can incorporate loading bays into the scaffold design to allow bricks, blocks, mortar and other materials to be delivered directly to the working platform. Loading bays are particularly useful on taller structures where carrying materials up by hand would be impractical."
+    },
+    {
+      "id": "faq4",
+      "q": "What is TG20 compliance and why does it matter?",
+      "a": "TG20 is the industry guidance document for tube-and-fitting scaffolding published by the National Access and Scaffolding Confederation (NASC). TG20 compliance means the scaffold has been designed and erected in accordance with this guidance, which sets out the requirements for safe scaffold design, materials and erection. We provide TG20 compliance sheets for all standard scaffold designs."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you offer trade accounts for bricklaying contractors?",
+      "a": "Yes. We work with bricklaying contractors across Kent and South East London on a regular basis. If you are a bricklaying contractor looking for a reliable scaffolding partner, contact us to discuss trade pricing and availability."
+    },
+    {
+      "id": "faq6",
+      "q": "Are you accredited to work on principal contractor sites?",
+      "a": "Yes. We hold Constructionline Gold accreditation and are pre-qualified for principal contractor supply chains. We can provide method statements, risk assessments and scaffold handover certificates as required."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you provide scaffolding for a new-build house?",
+      "a": "Yes. We provide scaffolding for new-build houses and residential developments across Kent and South East London. New-build scaffolding typically requires a full perimeter scaffold with loading bays and multiple lifts as the structure rises. We work with builders, developers and principal contractors on new-build projects of all sizes."
+    },
+    {
+      "id": "faq8",
+      "q": "Do you provide scaffolding for extension brickwork?",
+      "a": "Yes. Single-storey and two-storey extensions are one of the most common bricklaying jobs we scaffold. We design the scaffold to give the bricklayer safe, unrestricted access to all faces of the extension, including the junction with the existing building."
+    },
+    {
+      "id": "faq9",
+      "q": "How much does scaffolding for bricklaying cost?",
+      "a": "The cost depends on the height of the brickwork, the number of elevations, the duration of the hire and the access requirements. We provide free site surveys and detailed written quotations. Contact us to discuss your project."
+    },
+    {
+      "id": "faq10",
+      "q": "What areas do you cover for bricklaying scaffolding?",
+      "a": "We cover the whole of Kent and South East London for bricklaying scaffolding, including Dartford, Gravesend, Medway, Maidstone, Sevenoaks, Swanley, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Chatham, Rochester, Gillingham, Sittingbourne, Swanscombe and Swanley."
+    },
+    {
+      "id": "faq11",
+      "q": "Do you provide scaffolding for repointing?",
+      "a": "Yes. Repointing is one of the most common reasons homeowners and property managers contact us. We provide scaffolding for brick repointing, masonry repointing, chimney repointing and stonework repointing across Kent and South East London. The scaffold is designed to give the repointing contractor safe, stable access at the correct height and distance from the wall face."
+    },
+    {
+      "id": "faq12",
+      "q": "What is the difference between scaffolding for bricklaying and scaffolding for repointing?",
+      "a": "Bricklaying scaffolding is designed to support the weight of bricks, blocks and mortar at height, with loading bays and wide platforms for material delivery. Repointing scaffolding is typically lighter and positioned closer to the wall face, with platforms at the correct height for the operative to work on individual mortar joints without overreaching. We design the scaffold to suit the specific work being carried out."
+    },
+    {
+      "id": "faq13",
+      "q": "Can you provide scaffolding for chimney repointing?",
+      "a": "Yes. Chimney repointing requires specialist access at height. We provide chimney scaffolding for repointing contractors across Kent and South East London, including birdcage scaffolds and independent chimney access structures where the chimney sits above a conservatory or extension."
+    },
+    {
+      "id": "faq14",
+      "q": "Do you provide scaffolding for repointing on listed buildings or conservation area properties?",
+      "a": "Yes. We are experienced in working on listed buildings and conservation area properties across Kent and South East London. On these properties, the scaffold must be positioned carefully to avoid damage to historic fabric, and we coordinate with conservation officers where required. We use soft ties and protective padding at all contact points."
+    }
+  ],
+  "pricingHeading": "Scaffolding for Bricklayers — Pricing Factors",
+  "pricingFactors": [
+    "Height of the brickwork — taller structures require more scaffold lifts and more materials",
+    "Number of elevations — the number of faces of the building that need to be scaffolded",
+    "Duration of the hire — bricklaying projects often require the scaffold for several weeks or months",
+    "Loading bay requirements — where bricks, blocks and mortar need to be delivered to height",
+    "Adaptation as the brickwork rises — scaffolds that need to be raised in stages as the work progresses",
+    "Access to the site — restricted access or confined working space increases erection time",
+    "Highway licence requirements — where the scaffold needs to go over a pavement or road",
+    "New-build vs refurbishment — new-build scaffolds are typically larger and more complex",
+    "Repointing vs new brickwork — repointing scaffolds are typically lighter but still require full-elevation access",
+    "Location within Kent or South East London — travel and logistics are factored into the quotation"
+  ],
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al4",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al5",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al6",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al7",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al8",
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley"
+    },
+    {
+      "id": "al9",
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "al10",
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington"
+    },
+    {
+      "id": "al11",
+      "label": "Welling",
+      "href": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al12",
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al13",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al14",
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al15",
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london"
+    },
+    {
+      "id": "0441c6d7",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "54598d80",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "054bf4a5",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "ffe280af",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "0692fd94",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "cc706adb",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "d744b855",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "223afb6f",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffolding for Builders",
+      "href": "/builders-scaffold-kent"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding for Rendering",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    },
+    {
+      "id": "rs6",
+      "label": "Edge Protection",
+      "href": "/edge-protection"
+    },
+    {
+      "id": "rs7",
+      "label": "All Services",
+      "href": "/core-services"
+    },
+    {
+      "id": "rs8",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    }
+  ]
+}

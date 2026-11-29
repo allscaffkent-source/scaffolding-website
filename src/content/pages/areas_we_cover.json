@@ -1,0 +1,32 @@
+{
+  "regions": [
+    {
+      "name": "Kent",
+      "description": "Dartford, Gravesend, Maidstone, Sevenoaks, Medway, Tonbridge and surrounding areas.",
+      "href": "/scaffolding-kent",
+      "postcodes": "DA · ME · TN · CT",
+      "id": "_RWhRBq3M9vrr1IuPUohO"
+    },
+    {
+      "name": "South East London",
+      "description": "Bromley, Bexley, Greenwich, Lewisham, Croydon, Eltham and surrounding areas.",
+      "href": "/scaffolding-south-east-london",
+      "postcodes": "BR · DA · SE · CR · SW",
+      "id": "3bNP_xgSzyHoule9ydnVO"
+    },
+    {
+      "name": "Central London",
+      "description": "Westminster, Kensington, Camden, Islington, Waterloo and surrounding areas.",
+      "href": "/scaffolding-central-london",
+      "postcodes": "W · SW · NW · WC · EC · N",
+      "id": "wK8MmucFsBO92xGmxqc-e"
+    },
+    {
+      "name": "Essex & Thurrock",
+      "description": "Thurrock, Grays, Romford, Brentwood, Basildon, Chelmsford and surrounding areas.",
+      "href": "/scaffolding-essex",
+      "postcodes": "RM · CM · SS · CO",
+      "id": "rZH8Lxl8uYswdONxyInHg"
+    }
+  ]
+}

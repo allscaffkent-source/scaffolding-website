@@ -1,0 +1,246 @@
+{
+  "metaTitle": "Scaffolding in Colchester, Essex | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Colchester, Essex. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained operatives.",
+  "h1": "Scaffolding in Colchester",
+  "eyebrow": "Essex Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Colchester",
+  "tagline": "Reliable scaffolding across Colchester and the surrounding Essex area.",
+  "coreAreaBody1": "All Scaffolding Services Kent Ltd provides professional scaffolding throughout Colchester, Essex. Colchester is Britain's oldest recorded town, with a rich stock of historic and period buildings alongside a large modern residential and commercial base. We cover Colchester town centre, Lexden, Wivenhoe, Stanway, Tiptree and the surrounding areas.",
+  "coreAreaBody2": "We cover all CO1, CO2, CO3, CO4 and CO7 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "We hold Constructionline Gold membership and Achilles SSIP accreditation, carry £10m public liability insurance, and our scaffolders hold CISRS cards.",
+  "domesticBody1": "Colchester's housing stock is exceptionally varied, reflecting its long history. The town centre and Lexden have a significant number of listed and period buildings, including Georgian and Victorian properties. The wider borough has large stocks of inter-war semis, post-war estates and modern residential developments. The historic core requires specialist scaffold approaches for listed and conservation area properties.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works across Colchester.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Colchester."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Colchester."
+    },
+    {
+      "id": "ds3",
+      "heading": "Listed building scaffolding",
+      "body": "Specialist scaffold approaches for listed and heritage properties within Colchester's conservation areas and historic town centre."
+    },
+    {
+      "id": "ds4",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Colchester properties."
+    },
+    {
+      "id": "ds5",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Colchester homes, including temporary roof protection."
+    }
+  ],
+  "commercialBody1": "Colchester has a significant commercial base including the town centre retail and office buildings, the University of Essex campus, Colchester Hospital and major industrial estates at Stanway and Severalls. We provide scaffolding for all commercial property types in the Colchester Borough.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial, educational and healthcare environments with full method statements and risk assessments provided.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Colchester and the CO1–CO7 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers and stonemasons",
+      "body": "Working platforms for brickwork, stonework and masonry repairs on Colchester properties, including listed buildings."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Colchester."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Colchester homes and commercial buildings."
+    }
+  ],
+  "highwaysBody1": "Scaffolding on Colchester's public highways requires a licence from Colchester City Council. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "We include highway licence costs in our quotations so there are no unexpected charges on your Colchester project.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Colchester property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Colchester town centre",
+      "body": "CO1 — the historic heart of Britain's oldest recorded town."
+    },
+    {
+      "id": "la2",
+      "name": "Lexden",
+      "body": "CO3 — residential area west of Colchester with period properties."
+    },
+    {
+      "id": "la3",
+      "name": "Stanway",
+      "body": "CO3 — residential and commercial area west of Colchester."
+    },
+    {
+      "id": "la4",
+      "name": "Wivenhoe",
+      "body": "CO7 — riverside village south-east of Colchester."
+    },
+    {
+      "id": "la5",
+      "name": "Tiptree",
+      "body": "CO5 — village south of Colchester."
+    },
+    {
+      "id": "la6",
+      "name": "West Bergholt",
+      "body": "CO6 — village north-west of Colchester."
+    }
+  ],
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Chelmsford",
+      "href": "/scaffolding-in-chelmsford"
+    },
+    {
+      "id": "nl2",
+      "label": "Brentwood",
+      "href": "/scaffolding-in-brentwood"
+    },
+    {
+      "id": "nl3",
+      "label": "Harlow",
+      "href": "/scaffolding-in-harlow"
+    },
+    {
+      "id": "nl4",
+      "label": "Basildon",
+      "href": "/scaffolding-in-basildon"
+    },
+    {
+      "id": "nl5",
+      "label": "Essex scaffolding hub",
+      "href": "/scaffolding-essex"
+    }
+  ],
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all CO1–CO7 postcodes and surrounding areas.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Colchester?",
+      "a": "Yes. We cover all Colchester CO1, CO2, CO3, CO4 and CO7 postcodes, as well as surrounding areas including Lexden, Stanway, Wivenhoe and Tiptree."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Colchester?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you scaffold listed buildings in Colchester?",
+      "a": "Yes. We have experience working on listed and heritage properties within Colchester's conservation areas and historic town centre, including Georgian and Victorian buildings."
+    },
+    {
+      "id": "faq4",
+      "q": "Do I need a licence for scaffolding on the pavement in Colchester?",
+      "a": "Yes. Scaffolding on Colchester's public highways requires a licence from Colchester City Council. We manage this process on your behalf."
+    },
+    {
+      "id": "faq5",
+      "q": "Are you insured to work in Colchester?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq6-olding_in_colchester",
+      "q": "What types of scaffolding work do you carry out in Colchester?",
+      "a": "We carry out all types of scaffolding work in Colchester, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Colchester is a historic city in Essex within our extended coverage area. The city has a significant stock of listed and heritage buildings. We provide a free quotation for any scaffolding project in Colchester — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-olding_in_colchester",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Colchester?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Colchester. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-olding_in_colchester",
+      "q": "Do you need a highway licence for scaffolding in Colchester?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Colchester with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Essex County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-olding_in_colchester",
+      "q": "How long does scaffolding typically stay up in Colchester?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Colchester, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-olding_in_colchester",
+      "q": "How far is Colchester from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Colchester is within our coverage area, and we serve Chelmsford, Ipswich, Braintree and the Essex towns as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchBody": [
+    "Homeowners and contractors across Colchester search for scaffolding services covering the CO1–CO7 postcode areas. All Scaffolding Services Kent Ltd covers the full Colchester area and surrounding Essex towns.",
+    "Whether you are searching for scaffolding in Lexden, Stanway, Wivenhoe, Tiptree or the historic town centre, our team can reach you quickly and provide a free written quotation."
+  ]
+}

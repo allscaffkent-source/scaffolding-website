@@ -1,0 +1,199 @@
+{
+  "metaTitle": "Scaffolding for Swimming Pools & Aquatic Centres",
+  "metaDesc": "Specialist scaffolding for swimming pools and aquatic centres in Kent and South East London. Safe access over water, minimal disruption. Free quotes.",
+  "breadcrumb": "Swimming Pools",
+  "eyebrow": "Sector Specialists",
+  "h1": "Scaffolding for Swimming Pools & Aquatic Centres",
+  "tagline": "Safe, specialist scaffolding for swimming pools, lidos, and aquatic centres across Kent and South East London.",
+  "introHeading": "Swimming pool scaffolding requires specialist expertise",
+  "introParagraphs": [
+    "Swimming pools and aquatic centres present a unique set of challenges for scaffolding contractors. Working over or adjacent to water requires specialist fall protection, non-slip surfaces, and careful management of tools and materials to prevent them entering the pool. The humid, chlorinated environment also demands materials and coatings that resist corrosion.",
+    "All Scaffolding Services Kent Ltd has experience working on indoor and outdoor swimming pools, lidos, and aquatic centres. We design scaffold systems that provide safe working platforms over water, with appropriate fall arrest systems, debris netting, and tool tethering to protect the pool environment.",
+    "We work closely with pool operators and facilities managers to schedule works around pool closures and minimise disruption to swimmers and other users. Our CISRS-trained operatives are briefed on pool environment safety requirements before starting work."
+  ],
+  "constraintsHeading": "Constraints specific to swimming pool environments",
+  "constraintsBody1": "Swimming pools impose strict constraints on scaffolding contractors. Working over water, managing the humid environment, and protecting pool users all require careful planning.",
+  "constraintsBody2": "We carry out detailed pre-construction surveys to identify pool dimensions, structural tie points, and access restrictions before producing our scaffold design.",
+  "constraintsItems": [
+    {
+      "id": "c1",
+      "text": "Fall protection designed for working over water"
+    },
+    {
+      "id": "c2",
+      "text": "Non-slip surfaces on all working platforms"
+    },
+    {
+      "id": "c3",
+      "text": "Tool tethering and debris netting to protect the pool"
+    },
+    {
+      "id": "c4",
+      "text": "Corrosion-resistant materials and coatings for humid environments"
+    },
+    {
+      "id": "c5",
+      "text": "Works scheduled around pool closures and user programmes"
+    },
+    {
+      "id": "c6",
+      "text": "Coordination with pool operators and facilities managers"
+    }
+  ],
+  "workTypesHeading": "Scaffolding work types for swimming pools",
+  "workTypes": [
+    {
+      "id": "w1",
+      "heading": "Pool hall ceiling and roof access",
+      "body": "Maintenance of pool hall ceilings, rooflights, and ventilation systems requires birdcage or suspended scaffold systems designed to work safely over water."
+    },
+    {
+      "id": "w2",
+      "heading": "Pool tank and surround access",
+      "body": "Pool tank repairs, tiling, and waterproofing require scaffold access within the pool tank. We design systems that provide safe working platforms at pool level."
+    },
+    {
+      "id": "w3",
+      "heading": "External building access",
+      "body": "External façade repairs, roof maintenance, and cladding replacement on aquatic centre buildings require independent tied scaffolding designed to the specific loading of the structure."
+    },
+    {
+      "id": "w4",
+      "heading": "Lido and outdoor pool access",
+      "body": "Outdoor lidos and pools require scaffold access for structural repairs, tiling, and waterproofing. We design systems appropriate to the outdoor environment."
+    },
+    {
+      "id": "w5",
+      "heading": "Temporary weatherproofing",
+      "body": "Temporary roof systems protect aquatic centre buildings during re-roofing or major repair works, maintaining the weathertight envelope throughout."
+    },
+    {
+      "id": "w6",
+      "heading": "New-build and refurbishment",
+      "body": "We support aquatic centre new-build and major refurbishment programmes with phased scaffold packages that keep pace with the construction programme."
+    }
+  ],
+  "pricingHeading": "Pricing for swimming pool scaffolding",
+  "pricingBody": "Swimming pool scaffolding is priced following a detailed site survey. The complexity of the access requirements, the pool environment, and programme constraints all influence the cost.",
+  "pricingFactors": [
+    {
+      "id": "p1",
+      "text": "Fall protection and safety requirements for working over water"
+    },
+    {
+      "id": "p2",
+      "text": "Corrosion-resistant materials for humid environments"
+    },
+    {
+      "id": "p3",
+      "text": "Programme constraints around pool closures"
+    },
+    {
+      "id": "p4",
+      "text": "Scaffold system complexity and duration of hire"
+    },
+    {
+      "id": "p5",
+      "text": "Debris netting and tool tethering requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free, no-obligation quote for your swimming pool or aquatic centre project.",
+  "areasHeading": "Areas we cover for swimming pool scaffolding",
+  "areasBody": "We serve swimming pools, lidos, and aquatic centres across Kent, South East London, Croydon, Surrey, and Essex.",
+  "areaLinks": [
+    {
+      "id": "a1",
+      "href": "/scaffolding-kent",
+      "label": "Kent"
+    },
+    {
+      "id": "a2",
+      "href": "/scaffolding-south-east-london",
+      "label": "South East London"
+    },
+    {
+      "id": "a3",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "a4",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "a5",
+      "href": "/scaffolding-in-croydon",
+      "label": "Croydon"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "r1",
+      "href": "/scaffolding-for-leisure-centres",
+      "label": "Scaffolding for leisure centres"
+    },
+    {
+      "id": "r2",
+      "href": "/scaffolding-for-sports-stadiums",
+      "label": "Scaffolding for sports stadiums"
+    },
+    {
+      "id": "r3",
+      "href": "/commercial-scaffolding",
+      "label": "Commercial scaffolding"
+    },
+    {
+      "id": "r4",
+      "href": "/temporary-roof-systems",
+      "label": "Temporary roof systems"
+    },
+    {
+      "id": "r5",
+      "href": "/scaffolding-for-community-centres",
+      "label": "Scaffolding for community centres"
+    },
+    {
+      "id": "r6",
+      "href": "/sector-clients",
+      "label": "All sector clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you erect scaffold over a swimming pool?",
+      "a": "Yes. We design birdcage and suspended scaffold systems for pool hall access. All systems include appropriate fall protection, non-slip surfaces, and debris netting to protect the pool."
+    },
+    {
+      "id": "f2",
+      "q": "Do you use corrosion-resistant materials in pool environments?",
+      "a": "Yes. We specify appropriate materials and coatings for humid, chlorinated environments to ensure the scaffold remains safe and structurally sound throughout the hire period."
+    },
+    {
+      "id": "f3",
+      "q": "What areas do you cover?",
+      "a": "We cover Kent, South East London, Croydon, Surrey, and Essex. Call us to confirm coverage for your facility."
+    },
+    {
+      "id": "faq4",
+      "q": "What precautions do you take when scaffolding near a swimming pool?",
+      "a": "When scaffolding near a swimming pool, we take additional precautions to prevent scaffold components, tools and debris from falling into the pool water. This typically involves the use of debris netting and containment sheeting over the pool area, careful planning of the erection sequence to minimise the risk of dropped objects, and coordination with the pool manager to agree safe working zones. We work within the facility's permit-to-work system and will communicate clearly with the pool management team throughout the contract."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you provide scaffolding for a swimming pool building that must remain open during the works?",
+      "a": "Yes. Maintaining access to the pool for users is a key consideration, and we design the scaffold to preserve safe pedestrian access throughout the works. We work with the building manager to agree the scaffold layout before erection and to communicate any access restrictions to users in advance. We are experienced in working on occupied leisure facilities."
+    },
+    {
+      "id": "faq6",
+      "q": "What accreditations do you hold for working on public swimming pool sites?",
+      "a": "We hold Constructionline Gold membership and SSIP accreditation through Achilles, which are the standard pre-qualification requirements for most publicly funded leisure facility projects. We also hold £10 million public liability insurance and £10 million employers' liability insurance. We can provide certificates and pre-qualification documentation on request."
+    }
+  ]
+}

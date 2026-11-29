@@ -1,0 +1,347 @@
+{
+  "metaTitle": "Scaffolding in Canterbury | All Scaffolding Services Kent",
+  "metaDesc": "Scaffolding company serving Canterbury CT1–CT4. Constructionline Gold, Achilles accreditation, fully insured. Domestic, commercial and trade. Free quotes.",
+  "h1": "Scaffolding in Canterbury",
+  "eyebrow": "Canterbury — CT1 to CT4",
+  "breadcrumb": "Scaffolding in Canterbury",
+  "tagline": "Professional scaffolding for homeowners, builders, roofers and contractors in Canterbury — fully insured, Achilles accreditation, Constructionline Gold.",
+  "coreAreaHeading": "Scaffolding across Canterbury",
+  "coreAreaBody1": "Canterbury is one of Kent's most significant cities, home to the UNESCO World Heritage cathedral and a dense mix of medieval, Georgian, Victorian and modern properties. Our base in Hextable, Swanley is approximately 45–55 minutes from Canterbury via the M2, giving us reliable access to the city and the surrounding villages.",
+  "coreAreaBody2": "Canterbury's historic building stock presents particular challenges for scaffolding — tight medieval street layouts, listed buildings, conservation area restrictions and the proximity of the cathedral precinct all require careful planning. We have experience working in sensitive historic environments and managing the necessary consents.",
+  "coreAreaBody3": "We hold Constructionline Gold accreditation and Achilles accreditation. We carry £10m public liability insurance and our scaffolders hold CISRS cards.",
+  "domesticHeading": "Domestic scaffolding in Canterbury",
+  "domesticBody1": "We provide domestic scaffolding across Canterbury for roof replacement, chimney work, loft conversions, extensions, rendering and repointing.",
+  "domesticBody2": "Canterbury's housing stock ranges from medieval timber-framed buildings in the city centre to Victorian terraces, Edwardian semis and modern estates on the outskirts.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Canterbury."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Chimney repointing, pot replacement and lead flashing repairs on Canterbury's period properties and listed buildings."
+    },
+    {
+      "id": "ds3",
+      "heading": "Loft conversion scaffolding",
+      "body": "Scaffolding for loft conversions and dormer construction across Canterbury."
+    },
+    {
+      "id": "ds4",
+      "heading": "Extension scaffolding",
+      "body": "Single and two-storey extensions across Canterbury's housing stock."
+    },
+    {
+      "id": "ds5",
+      "heading": "Rendering and painting scaffolding",
+      "body": "Full elevation access for renderers and painters working on Canterbury properties."
+    },
+    {
+      "id": "ds6",
+      "heading": "Repointing scaffolding",
+      "body": "Brickwork and stonework repointing on Canterbury's historic and period housing."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Canterbury",
+  "roofingBody1": "Canterbury has a large stock of period properties with pitched roofs requiring proper scaffold access for re-roofing and repair work.",
+  "roofingBody2": "We provide full roof-level access scaffolding for all types of roofing work in Canterbury.",
+  "roofingBody3": "We work regularly with roofing contractors in Canterbury. Call us on 07956 491594.",
+  "loftExtensionHeading": "Loft conversions and extensions in Canterbury",
+  "loftExtensionBody1": "Loft conversions and extensions are popular in Canterbury's Victorian and Edwardian properties.",
+  "loftExtensionBody2": "We provide scaffolding for loft conversions and extensions across Canterbury.",
+  "loftExtensionBody3": "Contact us to discuss your loft conversion or extension project in Canterbury.",
+  "commercialHeading": "Commercial scaffolding in Canterbury",
+  "commercialBody1": "Canterbury has significant commercial, retail, hospitality and educational premises requiring access scaffolding. The University of Kent and Canterbury Christ Church University both generate regular maintenance requirements.",
+  "commercialBody2": "We hold Constructionline Gold and Achilles accreditation, meeting the requirements of commercial clients and principal contractors.",
+  "commercialBody3": "For commercial scaffolding in Canterbury, call us on 07956 491594.",
+  "tradeHeading": "Scaffolding for trade contractors in Canterbury",
+  "tradeBody1": "We work regularly with roofing contractors, builders and bricklayers in Canterbury.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Canterbury."
+    },
+    {
+      "id": "ti2",
+      "heading": "Builders and main contractors",
+      "body": "Scaffolding for domestic and commercial builds across Canterbury. Constructionline Gold accredited."
+    },
+    {
+      "id": "ti3",
+      "heading": "Bricklayers and stonemasons",
+      "body": "Scaffolding for brickwork and stonework repairs on Canterbury's historic buildings."
+    },
+    {
+      "id": "ti4",
+      "heading": "Renderers and plasterers",
+      "body": "Full elevation access for renderers working across Canterbury."
+    }
+  ],
+  "tradeBody2": "Call us on 07956 491594 to discuss your trade requirements in Canterbury.",
+  "tempRoofHeading": "Temporary roof systems in Canterbury",
+  "tempRoofBody1": "We provide temporary roof systems for storm-damaged properties across Canterbury.",
+  "tempRoofBody2": "Temporary roof systems are also used during planned re-roofing projects on Canterbury's historic buildings.",
+  "tempRoofBody3": "For emergency temporary roof systems in Canterbury, call us on 07956 491594.",
+  "chimneyHeading": "Chimney scaffolding in Canterbury",
+  "chimneyBody1": "Canterbury's Victorian, Edwardian and older properties have chimney stacks requiring regular maintenance.",
+  "chimneyBody2": "We provide chimney scaffolding across Canterbury, designed around each specific property.",
+  "chimneyBody3": "For chimney scaffolding in Canterbury, call us on 07956 491594.",
+  "hireHeading": "Scaffolding hire in Canterbury",
+  "hireBody1": "We provide scaffolding hire across Canterbury for domestic and commercial projects.",
+  "hireBody2": "",
+  "hireBody3": "For scaffolding hire in Canterbury, call us on 07956 491594.",
+  "emergencyHeading": "Emergency scaffolding in Canterbury",
+  "emergencyBody1": "We provide emergency scaffolding across Canterbury for storm damage and structural emergencies.",
+  "emergencyBody2": "Call us on 07956 491594 for emergency scaffolding in Canterbury.",
+  "propertyTypesHeading": "Property types we work on in Canterbury",
+  "propertyTypesBody1": "Canterbury has one of the most varied building stocks in Kent, from medieval listed buildings to modern university accommodation.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Listed and historic buildings",
+      "body": "Medieval, Tudor and Georgian buildings in the city centre and conservation areas."
+    },
+    {
+      "id": "pt2",
+      "heading": "Victorian and Edwardian terraces",
+      "body": "Common across Canterbury's residential streets."
+    },
+    {
+      "id": "pt3",
+      "heading": "University buildings",
+      "body": "University of Kent and Canterbury Christ Church University campuses."
+    },
+    {
+      "id": "pt4",
+      "heading": "Modern residential",
+      "body": "Post-war and new-build estates on the outskirts of Canterbury."
+    }
+  ],
+  "highwaysHeading": "Highways and pavement licences in Canterbury",
+  "highwaysBody1": "Scaffolding over a public pavement in Canterbury requires a licence from Canterbury City Council.",
+  "highwaysBody2": "",
+  "highwaysBody3": "Contact us to discuss highway licence requirements for your Canterbury project.",
+  "highwayLinkText": "Canterbury City Council highways",
+  "highwayLinkUrl": "https://www.canterbury.gov.uk",
+  "howItWorksHeading": "How we work in Canterbury",
+  "howItWorksIntro": "Our process is straightforward from first contact to scaffold removal.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Canterbury property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Design and planning",
+      "body": "We design the scaffold around your specific property, including any conservation area or listed building requirements."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Safe erection by CISRS-carded scaffolders with written inspection record."
+    },
+    {
+      "id": "hw4",
+      "step": "Inspection and adaptation",
+      "body": "Regular inspections throughout the hire period."
+    },
+    {
+      "id": "hw5",
+      "step": "Dismantling and clearance",
+      "body": "Prompt dismantling and site clearance on completion."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffolding Services for Canterbury?",
+  "whyItems": [
+    {
+      "id": "w5",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Experience working in conservation areas and with listed buildings"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Canterbury",
+  "localAreasIntro": "We cover Canterbury city and the surrounding villages.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Canterbury city centre",
+      "body": "CT1 — the historic core including the cathedral precinct."
+    },
+    {
+      "id": "la2",
+      "name": "Sturry and Broad Oak",
+      "body": "CT2 — to the north-east of the city."
+    },
+    {
+      "id": "la3",
+      "name": "Chartham and Shalmsford Street",
+      "body": "CT4 — to the south-west."
+    },
+    {
+      "id": "la4",
+      "name": "Blean and Tyler Hill",
+      "body": "CT2 — to the north-west."
+    },
+    {
+      "id": "la5",
+      "name": "Bridge and Patrixbourne",
+      "body": "CT4 — to the south-east."
+    }
+  ],
+  "localAreasBody": "We cover CT1–CT4 and the surrounding postcodes.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Whitstable",
+      "href": "/scaffolding-in-whitstable"
+    },
+    {
+      "id": "nl2",
+      "label": "Herne Bay",
+      "href": "/scaffolding-in-herne-bay"
+    },
+    {
+      "id": "nl3",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "nl4",
+      "label": "Ashford",
+      "href": "/scaffolding-in-ashford"
+    },
+    {
+      "id": "nl5",
+      "label": "Deal",
+      "href": "/scaffolding-in-deal"
+    },
+    {
+      "id": "nl6",
+      "label": "Folkestone",
+      "href": "/scaffolding-in-folkestone"
+    },
+    {
+      "id": "nl7",
+      "label": "Sittingbourne",
+      "href": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "nl8",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    }
+  ],
+  "serviceLinksHeading": "Our scaffolding services",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Roof repair scaffolding",
+      "href": "/roof-repair-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl6",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl7",
+      "label": "Loft conversion scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl8",
+      "label": "Extension scaffolding",
+      "href": "/extension-scaffolding"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Canterbury",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. Free site visits and written quotations across Canterbury.",
+  "faqHeading": "Frequently asked questions — scaffolding in Canterbury",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Canterbury?",
+      "a": "Yes. We cover Canterbury city and the surrounding villages across CT1–CT4."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you work on listed buildings in Canterbury?",
+      "a": "Yes. We have experience working on listed buildings and in conservation areas. We can advise on any consents required."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide commercial scaffolding in Canterbury?",
+      "a": "Yes. We provide commercial scaffolding for retail, office, hospitality and educational premises across Canterbury. We hold Constructionline Gold and Achilles accreditation."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you provide emergency scaffolding in Canterbury?",
+      "a": "Yes. We provide emergency scaffolding in Canterbury for storm damage and structural emergencies. Call us on 07956 491594."
+    },
+    {
+      "id": "faq5",
+      "q": "Are you insured to work in Canterbury?",
+      "a": "Yes. We carry £10m public liability insurance and our scaffolders hold CISRS cards."
+    },
+    {
+      "id": "faq6-canterbury",
+      "q": "What types of scaffolding work do you carry out in Canterbury?",
+      "a": "We carry out all types of scaffolding work in Canterbury, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Canterbury is a historic cathedral city with a large stock of listed and heritage buildings, including medieval timber-framed properties, Georgian townhouses and Victorian terraces. The city centre has strict conservation area controls that affect external works. We provide a free quotation for any scaffolding project in Canterbury — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-canterbury",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Canterbury?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Canterbury. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-canterbury",
+      "q": "Do you need a highway licence for scaffolding in Canterbury?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Canterbury with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Kent County Council or the relevant highway authority. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-canterbury",
+      "q": "How long does scaffolding typically stay up in Canterbury?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Canterbury, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-canterbury",
+      "q": "How far is Canterbury from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the M25 and M20. Canterbury is within our regular working area, and we cover Whitstable, Herne Bay, Faversham and the East Kent villages as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Finding scaffolding contractors in Canterbury",
+  "geoSearchBody": [
+    "Canterbury has a number of scaffolding contractors, but not all have experience working in conservation areas or with listed buildings.",
+    "All Scaffolding Services Kent Ltd holds Constructionline Gold and Achilles accreditation. We are based in Hextable, Swanley, approximately 45–55 minutes from Canterbury via the M2."
+  ],
+  "renewablesHeading": "Scaffolding for renewable energy in Canterbury",
+  "renewablesBody1": "We provide scaffolding for solar panel installations, heat pump installations and external wall insulation projects across Canterbury."
+}

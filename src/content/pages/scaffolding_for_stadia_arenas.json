@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Stadia & Arenas Kent | All Scaffolding",
+    "description": "Large-span scaffold access for stadium and arena maintenance and construction in Kent and South East London. Over 34 years of experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Stadia & Arenas",
+    "intro": "Stadium and arena maintenance, refurbishment, and construction projects in Kent and South East London require large-span scaffold systems that can provide safe access to complex roof structures, stands, and facades. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for stadia and arena projects."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Stadia & Arenas",
+    "body": "Stadia and arenas present unique scaffolding challenges — large spans, complex roof geometries, restricted access, and the need to maintain partial operation during works. A properly designed stadium scaffold provides safe access for all trades, complies with CDM 2015 as a notifiable project, and is designed to the relevant British Standards for large-span temporary structures."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Large-span system scaffold",
+      "desc": "A modular system scaffold — Cuplok or Layher — providing a rigid, adaptable structure for large-span stadium and arena projects."
+    },
+    {
+      "id": "a2",
+      "title": "Roof scaffold",
+      "desc": "A scaffold providing safe access to complex stadium roof structures for maintenance, repair, and replacement."
+    },
+    {
+      "id": "a3",
+      "title": "Stand scaffold",
+      "desc": "A scaffold providing access to stadium stands for seating replacement, structural repair, and painting."
+    },
+    {
+      "id": "a4",
+      "title": "Facade scaffold",
+      "desc": "A scaffold covering the full facade of a stadium or arena for cladding, painting, or structural repair."
+    },
+    {
+      "id": "a5",
+      "title": "Temporary works scaffold",
+      "desc": "A scaffold supporting temporary works during stadium construction or major refurbishment."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you have experience with stadium scaffold?",
+      "a": "Yes — we have experience providing scaffold for stadium and arena maintenance, refurbishment, and construction projects across Kent and South East London."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work around live events?",
+      "a": "Yes — we can design scaffold that allows the stadium or arena to remain partially operational during works, minimising disruption to events."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with principal contractors?",
+      "a": "Yes — we work with principal contractors and main contractors on CDM-notifiable stadium and arena projects, providing method statements, risk assessments, and handover certificates."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for a stadium cost?",
+      "a": "Cost depends on the size of the project, the complexity of the scaffold, and the hire duration. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you provide temporary works design?",
+      "a": "Yes — we work with temporary works designers and structural engineers on complex stadium and arena scaffold projects."
+    }
+  ]
+}

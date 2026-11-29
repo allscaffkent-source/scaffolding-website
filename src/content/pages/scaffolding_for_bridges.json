@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Bridges Kent | All Scaffolding",
+    "description": "Safe scaffold access for bridge inspection, maintenance, and repair in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Bridges",
+    "intro": "Bridge inspection, maintenance, and repair projects in Kent and South East London require specialist scaffold that can provide safe access to the underside and sides of bridge structures, often over water or live traffic. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for bridge projects."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Bridge Work",
+    "body": "Bridge scaffolding is one of the most technically demanding applications in the industry. The scaffold must span over water or live traffic, resist dynamic loading from wind and traffic, and provide safe access to the full extent of the bridge structure. A properly designed bridge scaffold complies with the Work at Height Regulations 2005, the Traffic Management Act 2004, and the relevant British Standards for temporary works."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Suspended scaffold",
+      "desc": "A suspended working platform hung from the bridge deck, providing access to the underside of the structure."
+    },
+    {
+      "id": "a2",
+      "title": "Cantilever scaffold",
+      "desc": "A cantilever scaffold projecting from the bridge abutments to provide access to the sides and underside of the structure."
+    },
+    {
+      "id": "a3",
+      "title": "Bridging scaffold",
+      "desc": "A scaffold spanning between the bridge abutments to provide a working platform below the bridge deck."
+    },
+    {
+      "id": "a4",
+      "title": "Inspection scaffold",
+      "desc": "A minimal scaffold providing access for inspection and minor repairs without a full working platform."
+    },
+    {
+      "id": "a5",
+      "title": "Traffic management scaffold",
+      "desc": "A scaffold incorporating traffic management measures to protect the public during bridge works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you have experience with bridge scaffold?",
+      "a": "Yes — we have experience providing scaffold for bridge inspection, maintenance, and repair projects across Kent and South East London."
+    },
+    {
+      "id": "f2",
+      "q": "Can you scaffold over live traffic?",
+      "a": "Yes — we can design scaffold that spans over live traffic lanes, incorporating the necessary traffic management measures and complying with the Traffic Management Act 2004."
+    },
+    {
+      "id": "f3",
+      "q": "Do you need a licence to scaffold over a highway?",
+      "a": "Yes — a Section 169 licence from the local highway authority is required for any scaffold that encroaches on the public highway. We handle all licence applications on your behalf."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for a bridge cost?",
+      "a": "Cost depends on the span, height, and duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you provide temporary works design?",
+      "a": "Yes — we work with temporary works designers and structural engineers on complex bridge scaffold projects."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Scaffolding Case Studies | All Scaffolding Services Kent Ltd",
+  "metaDesc": "Scaffolding project case studies from All Scaffolding Services Kent Ltd — commercial, industrial, domestic and specialist projects across Kent and South East London.",
+  "h1": "Scaffolding Project Case Studies",
+  "eyebrow": "Project Case Studies",
+  "intro": "A selection of scaffolding projects completed by All Scaffolding Services Kent Ltd across Kent and South East London. Each case study describes the project brief, the access solution we designed, the compliance documentation provided, and the outcome. We have over 34 years of scaffolding industry experience and have completed thousands of projects across the region.",
+  "caseStudies": [
+    {
+      "id": "cs1",
+      "slug": "commercial-roof-replacement-dartford",
+      "category": "Commercial",
+      "title": "Commercial Roof Replacement — Dartford Industrial Estate",
+      "location": "Dartford, Kent",
+      "client": "Principal contractor (commercial)",
+      "scope": "Full perimeter scaffold with loading bay and temporary roof system",
+      "duration": "8 weeks",
+      "summary": "A principal contractor engaged us to provide scaffolding for a full roof replacement on a 1970s industrial unit on a Dartford industrial estate. The project required a perimeter scaffold with a loading bay for materials, a temporary roof system to allow roofing works to continue in wet weather, and a highway licence for the pavement section.",
+      "challenge": "The site had restricted vehicle access on two sides, with a live road on the third. The temporary roof system needed to span 18 metres without intermediate supports to allow the roofing contractor to work freely across the full roof area.",
+      "solution": "We designed a bespoke temporary roof system using a proprietary aluminium truss system, spanning 18 metres with no intermediate supports. The perimeter scaffold was tied to the existing structure at approved tie points. A loading bay was incorporated at the rear of the building. We obtained the highway licence from Dartford Borough Council and provided full TG20 compliance documentation and a scaffold handover certificate.",
+      "outcome": "The roofing contractor completed the works on programme. The temporary roof system performed without issue through two weeks of wet weather. The scaffold was dismantled and the highway licence returned within the agreed programme."
+    },
+    {
+      "id": "cs2",
+      "slug": "domestic-chimney-stack-repair-bromley",
+      "category": "Domestic",
+      "title": "Chimney Stack Repair and Repointing — Bromley",
+      "location": "Bromley, South East London",
+      "client": "Private homeowner",
+      "scope": "Independent chimney scaffold with debris netting",
+      "duration": "3 weeks",
+      "summary": "A homeowner in Bromley required scaffolding to allow a roofing contractor to carry out chimney stack repointing, lead flashing replacement and ridge tile repairs. The property was a 1930s semi-detached house with a shared driveway and a neighbour's conservatory adjacent to the working area.",
+      "challenge": "The chimney stack was at the rear of the property, requiring the scaffold to pass over the neighbour's conservatory. The shared driveway needed to remain accessible throughout the works. The homeowner required the scaffold to be erected and dismantled within a tight programme to coincide with the roofing contractor's availability.",
+      "solution": "We erected an independent chimney scaffold with a bridging section over the neighbour's conservatory, using protective padding on all contact points. Debris netting was fitted to protect the conservatory and garden below. The driveway remained accessible throughout. We coordinated with the homeowner and roofing contractor to ensure the scaffold was ready on the agreed date.",
+      "outcome": "The roofing contractor completed the chimney repairs within the hire period. The neighbour's conservatory was undamaged. The scaffold was dismantled on the agreed date."
+    },
+    {
+      "id": "cs3",
+      "slug": "school-refurbishment-medway",
+      "category": "Public sector",
+      "title": "School Refurbishment — Medway",
+      "location": "Medway, Kent",
+      "client": "Main contractor (public sector)",
+      "scope": "Full building perimeter scaffold with pedestrian protection gantry",
+      "duration": "14 weeks",
+      "summary": "A main contractor appointed us to provide scaffolding for a full external refurbishment of a primary school in Medway, including roof repairs, window replacement and external render. The school remained open throughout the works, requiring a pedestrian protection gantry over the main entrance and careful management of the scaffold erection programme.",
+      "challenge": "The school remained in operation throughout the 14-week programme, with pupils and staff using the main entrance daily. The scaffold needed to provide safe access for the refurbishment contractor while protecting pupils, staff and visitors from overhead working. The main contractor required full CDM 2015 documentation and a scaffold handover certificate before any work could begin.",
+      "solution": "We designed and erected a full perimeter scaffold with a pedestrian protection gantry over the main entrance, providing a covered walkway for pupils and staff. The scaffold was erected in phases to minimise disruption to the school. We provided full CDM 2015 documentation including method statements, risk assessments and a scaffold handover certificate before the refurbishment contractor began work. Weekly scaffold inspections were carried out throughout the hire period.",
+      "outcome": "The refurbishment was completed on programme. No incidents occurred during the scaffold hire period. The school remained open throughout without disruption to pupils or staff."
+    }
+  ]
+}

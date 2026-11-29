@@ -1,0 +1,41 @@
+{
+  "whenNeededItems": [
+    "Any scaffold standard, board or fitting placed on the pavement or carriageway",
+    "Scaffolding that overhangs the pavement, even if the base is on private land",
+    "Protective fans or gantries over the public footway",
+    "Hoarding or barriers that reduce the usable width of the pavement",
+    "Loading bays or skips placed on the highway alongside scaffolding works"
+  ],
+  "applicationSteps": [
+    {
+      "step": "1",
+      "title": "Site plan and scaffold drawing",
+      "desc": "A scaled plan showing the scaffold footprint, dimensions, and relationship to the carriageway and footway.",
+      "id": "step1-gravesham"
+    },
+    {
+      "step": "2",
+      "title": "Public liability insurance",
+      "desc": "Minimum £5m public liability insurance certificate.",
+      "id": "step2-gravesham"
+    },
+    {
+      "step": "3",
+      "title": "CISRS-qualified operatives",
+      "desc": "Evidence that erection and dismantling will be carried out by CISRS-carded scaffolders.",
+      "id": "step3-gravesham"
+    },
+    {
+      "step": "4",
+      "title": "Traffic management plan",
+      "desc": "Required for works affecting the carriageway or where pedestrian diversion is needed.",
+      "id": "step4-gravesham"
+    },
+    {
+      "step": "5",
+      "title": "Application fee",
+      "desc": "Fees are set by the highway authority and vary by duration and extent of highway occupation.",
+      "id": "step5-gravesham"
+    }
+  ]
+}

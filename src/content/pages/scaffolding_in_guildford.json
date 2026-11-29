@@ -1,0 +1,312 @@
+{
+  "metaTitle": "Scaffolding in Guildford, Surrey | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Guildford, Surrey. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained operatives.",
+  "h1": "Scaffolding in Guildford",
+  "eyebrow": "Surrey Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Guildford",
+  "tagline": "Reliable scaffolding across Guildford and the surrounding Surrey area.",
+  "coreAreaHeading": "Scaffolding services across Guildford",
+  "coreAreaBody1": "All Scaffold Services provides professional scaffolding throughout Guildford, Surrey. From the historic High Street to the residential areas of Merrow, Burpham and Shalford, our CISRS-trained operatives deliver safe, compliant access solutions for domestic and commercial projects of all sizes.",
+  "coreAreaBody2": "We cover all GU1, GU2, GU3 and GU4 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "Our team holds Constructionline Gold membership and Achilles SSIP accreditation, giving Guildford homeowners and contractors confidence in our safety standards.",
+  "domesticHeading": "Domestic scaffolding in Guildford",
+  "domesticBody1": "Guildford's housing stock is diverse, ranging from Victorian and Edwardian terraces in the town centre and Stoughton, to large detached properties in Merrow and Burpham, and period cottages in the surrounding villages. The North Downs setting means many properties are on sloping ground, requiring careful scaffold design.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Guildford."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Guildford."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Guildford properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Guildford homes, including temporary roof protection."
+    },
+    {
+      "id": "ds5",
+      "heading": "Listed building scaffolding",
+      "body": "Specialist scaffold approaches for listed and heritage properties within Guildford's conservation areas."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Guildford",
+  "roofingBody1": "We provide roof-level access scaffolding for all roofing trades operating in Guildford and the surrounding Surrey area.",
+  "roofingBody2": "Our roofing scaffolds include edge protection, toe boards and debris netting as standard, meeting all HSE requirements for work at height.",
+  "roofingBody3": "We work alongside Guildford's roofing contractors, providing erected and struck scaffolding to fit their project timelines.",
+  "loftExtensionHeading": "Loft conversion scaffolding in Guildford",
+  "loftExtensionBody1": "Loft conversions are a popular way to add space to Guildford's semi-detached and terraced properties. We provide the full scaffold package for dormer and Velux conversions.",
+  "loftExtensionBody2": "Our loft conversion scaffolds include temporary roof protection where required, protecting the interior during structural works.",
+  "loftExtensionBody3": "We coordinate directly with your builder to ensure the scaffold is in place when needed and struck promptly on completion.",
+  "commercialHeading": "Commercial scaffolding in Guildford",
+  "commercialBody1": "Guildford is a major Surrey commercial centre with a busy retail high street, office parks along the A3 corridor, the University of Surrey campus, and the Royal Surrey County Hospital. We provide scaffolding for all commercial property types.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "commercialBody3": "We hold the accreditations required by most principal contractors, including Constructionline Gold membership and Achilles SSIP accreditation.",
+  "tradeHeading": "Trade scaffolding in Guildford",
+  "tradeBody1": "We provide scaffolding to the full range of building trades operating in Guildford, from sole-trader roofers to multi-trade contractors.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Guildford and the GU1–GU4 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers and stonemasons",
+      "body": "Working platforms for brickwork, stonework and masonry repairs on Guildford properties."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Guildford."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Guildford homes and commercial buildings."
+    }
+  ],
+  "tradeBody2": "We offer competitive trade rates and reliable erection and striking schedules to keep your Guildford projects on programme.",
+  "tempRoofHeading": "Temporary roof scaffolding in Guildford",
+  "tempRoofBody1": "Temporary roof structures protect Guildford properties during major roofing works, allowing work to continue in all weather conditions.",
+  "tempRoofBody2": "We design and erect temporary roofs for full re-roofing projects, fire-damaged properties and buildings undergoing structural repairs.",
+  "tempRoofBody3": "Our temporary roof systems comply with BS EN 12811 and are designed to suit each project's specific requirements.",
+  "chimneyHeading": "Chimney scaffolding in Guildford",
+  "chimneyBody1": "We provide specialist chimney scaffolding for all types of chimney work across Guildford and the surrounding Surrey area.",
+  "chimneyBody2": "Our chimney scaffolds include independent tied scaffolds, birdcage structures and hanging scaffolds depending on the chimney type.",
+  "chimneyBody3": "We cover repointing, flaunching, pot replacement, lead flashing repairs and full chimney rebuilds across Guildford.",
+  "hireHeading": "Scaffolding hire in Guildford",
+  "hireBody1": "We offer scaffolding hire packages for Guildford homeowners and contractors who need access equipment for extended periods.",
+  "hireBody2": "Our hire packages include erection, weekly hire and striking, with all equipment inspected and certified before delivery.",
+  "hireBody3": "Contact us to discuss your Guildford scaffolding hire requirements and we will provide a competitive written quotation.",
+  "emergencyHeading": "Emergency scaffolding in Guildford",
+  "emergencyBody1": "We provide emergency scaffolding in Guildford for storm damage, structural failures and other urgent situations requiring immediate access.",
+  "emergencyBody2": "Our emergency response team is available around the clock. Call 07956 491594 at any time for urgent scaffolding in Guildford.",
+  "propertyTypesHeading": "Scaffolding for all Guildford property types",
+  "propertyTypesBody1": "Guildford's housing stock ranges from Victorian town-centre terraces to large detached properties on the North Downs.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Victorian and Edwardian terraces",
+      "body": "Town-centre and Stoughton terraces requiring periodic maintenance scaffolding."
+    },
+    {
+      "id": "pt2",
+      "heading": "Detached and semi-detached properties",
+      "body": "Larger properties in Merrow, Burpham and Shalford, often requiring full house wraps for major works."
+    },
+    {
+      "id": "pt3",
+      "heading": "Listed and heritage buildings",
+      "body": "Guildford has a significant stock of listed buildings in its conservation areas, requiring specialist scaffold approaches."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial and university buildings",
+      "body": "Office, retail and university buildings requiring scaffolding with minimal disruption to operations."
+    }
+  ],
+  "highwaysHeading": "Highway licences for Guildford scaffolding",
+  "highwaysBody1": "Scaffolding on Guildford's public highways requires a licence from Guildford Borough Council. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "Our team has experience working on Guildford's busy town centre streets and residential roads, ensuring all highway scaffolding meets council requirements.",
+  "highwaysBody3": "We include highway licence costs in our quotations so there are no unexpected charges on your Guildford project.",
+  "highwayLinkText": "Learn about our highway licence service",
+  "highwayLinkUrl": "/highway-scaffolding-licences",
+  "howItWorksHeading": "How to get scaffolding in Guildford",
+  "howItWorksIntro": "Getting scaffolding erected in Guildford is straightforward with All Scaffold Services.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Guildford property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffold Services in Guildford?",
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Guildford",
+  "localAreasIntro": "We cover the full Guildford area and surrounding Surrey towns and villages.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Guildford town centre",
+      "body": "GU1 — the commercial and historic heart of Guildford."
+    },
+    {
+      "id": "la2",
+      "name": "Merrow",
+      "body": "East Guildford, GU1 — residential area with larger detached properties."
+    },
+    {
+      "id": "la3",
+      "name": "Burpham",
+      "body": "North-east Guildford, GU4 — residential area."
+    },
+    {
+      "id": "la4",
+      "name": "Stoughton",
+      "body": "North Guildford, GU2 — residential area with Victorian terraces."
+    },
+    {
+      "id": "la5",
+      "name": "Shalford",
+      "body": "South Guildford, GU4 — village with period properties."
+    },
+    {
+      "id": "la6",
+      "name": "Godalming",
+      "body": "South of Guildford — historic market town."
+    }
+  ],
+  "localAreasBody": "We also cover Woking, Dorking, Farnham and other nearby Surrey towns.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Woking",
+      "href": "/scaffolding-in-woking"
+    },
+    {
+      "id": "nl2",
+      "label": "Dorking",
+      "href": "/scaffolding-in-dorking"
+    },
+    {
+      "id": "nl3",
+      "label": "Farnham",
+      "href": "/scaffolding-in-farnham"
+    },
+    {
+      "id": "nl4",
+      "label": "Leatherhead",
+      "href": "/scaffolding-in-leatherhead"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding services in Guildford",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Guildford",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all GU1–GU4 postcodes and surrounding areas.",
+  "faqHeading": "Frequently asked questions — scaffolding in Guildford",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Guildford?",
+      "a": "Yes. We cover all Guildford GU1, GU2, GU3 and GU4 postcodes, as well as surrounding Surrey areas."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Guildford?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Do I need a licence for scaffolding on the pavement in Guildford?",
+      "a": "Yes. Scaffolding on Guildford's public highways requires a licence from Guildford Borough Council. We manage this process on your behalf."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Guildford?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Guildford?",
+      "a": "Yes. We provide scaffolding for offices, retail units, university buildings and industrial premises throughout Guildford."
+    },
+    {
+      "id": "faq6-folding_in_guildford",
+      "q": "What types of scaffolding work do you carry out in Guildford?",
+      "a": "We carry out all types of scaffolding work in Guildford, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Guildford is the county town of Surrey within our extended coverage area. The town has a mix of Victorian terraces, period properties and modern development. We provide a free quotation for any scaffolding project in Guildford — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-folding_in_guildford",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Guildford?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Guildford. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-folding_in_guildford",
+      "q": "Do you need a highway licence for scaffolding in Guildford?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Guildford with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Surrey County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-folding_in_guildford",
+      "q": "How long does scaffolding typically stay up in Guildford?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Guildford, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-folding_in_guildford",
+      "q": "How far is Guildford from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Guildford is within our coverage area, and we serve Woking, Farnham, Leatherhead and the Surrey towns as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding searches near Guildford",
+  "geoSearchBody": [
+    "Homeowners and contractors across Guildford search for scaffolding services covering the GU1–GU4 postcode areas. All Scaffold Services covers the full Guildford area and surrounding Surrey towns.",
+    "Whether you are searching for scaffolding in Merrow, Burpham, Stoughton or Shalford, our team can reach you quickly and provide a free written quotation."
+  ],
+  "renewablesHeading": "Solar panel and renewable energy scaffolding in Guildford",
+  "renewablesBody1": "Guildford homeowners are increasingly installing solar panels and heat pumps. We provide roof-level scaffolding for solar PV installations and air source heat pump installations across the town and surrounding villages."
+}

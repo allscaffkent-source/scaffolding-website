@@ -1,0 +1,204 @@
+{
+  "metaTitle": "Scaffolding for Museums & Heritage Buildings",
+  "metaDesc": "Specialist scaffolding for museums, galleries, and heritage buildings in Kent and South East London. Listed building experience, free quotes.",
+  "breadcrumb": "Museums",
+  "eyebrow": "Sector Specialists",
+  "h1": "Scaffolding for Museums & Heritage Buildings",
+  "tagline": "Experienced, heritage-sensitive scaffolding for museums, galleries, and listed buildings across Kent and South East London.",
+  "introHeading": "Museums and galleries demand heritage expertise",
+  "introParagraphs": [
+    "Museums, galleries, and heritage buildings are among the most demanding environments for scaffolding contractors. Many are Grade I or Grade II listed, with fragile stonework, decorative ironwork, and historic fabric that must be protected throughout the works. Public access, collection security, and the requirements of heritage consultants add further layers of complexity.",
+    "All Scaffolding Services Kent Ltd has extensive experience working on period and listed buildings. We understand the requirements of Historic England, local conservation officers, and specialist heritage contractors. Our scaffold designs are developed with heritage sensitivity at their core — using soft protection, bespoke tie solutions, and careful erection sequences to avoid damage to historic fabric.",
+    "We work closely with museum facilities managers, principal contractors, and conservation specialists to deliver scaffold solutions that meet the technical requirements of the project while respecting the significance of the building."
+  ],
+  "constraintsHeading": "Constraints specific to museum environments",
+  "constraintsBody1": "Museums and heritage buildings impose strict constraints on scaffolding contractors. Protecting historic fabric, maintaining public access, and complying with listed building consent requirements all require careful planning.",
+  "constraintsBody2": "Our pre-construction surveys identify fragile architectural features, underground archaeology, and access restrictions. We liaise with conservation officers and heritage consultants before producing our scaffold design.",
+  "constraintsItems": [
+    {
+      "id": "c1",
+      "text": "Listed building consent compliance and heritage consultant liaison"
+    },
+    {
+      "id": "c2",
+      "text": "Soft protection on all contact points with historic fabric"
+    },
+    {
+      "id": "c3",
+      "text": "Bespoke tie solutions that avoid drilling into historic masonry where possible"
+    },
+    {
+      "id": "c4",
+      "text": "Public access maintained to museum entrances and galleries"
+    },
+    {
+      "id": "c5",
+      "text": "Collection security — no access to gallery spaces without authorised escort"
+    },
+    {
+      "id": "c6",
+      "text": "Coordination with conservation and specialist repair contractors"
+    }
+  ],
+  "workTypesHeading": "Scaffolding work types for museums",
+  "workTypes": [
+    {
+      "id": "w1",
+      "heading": "Façade and stonework repairs",
+      "body": "Historic museum façades — Portland stone, Bath stone, terracotta, and brick — require independent tied scaffolding with comprehensive soft protection to prevent damage during erection and use."
+    },
+    {
+      "id": "w2",
+      "heading": "Roof access and maintenance",
+      "body": "Museum roofs often incorporate glazed lanterns, lead valleys, and complex drainage systems. We design access systems that allow safe inspection and repair without disrupting the galleries below."
+    },
+    {
+      "id": "w3",
+      "heading": "Internal gallery access",
+      "body": "Ceiling repairs, conservation work, and services maintenance in gallery spaces require birdcage or suspended scaffold systems designed to protect collections and finishes."
+    },
+    {
+      "id": "w4",
+      "heading": "Temporary weatherproofing",
+      "body": "Temporary roof systems protect museum buildings during re-roofing or major repair works, maintaining the weathertight envelope and protecting collections from water ingress."
+    },
+    {
+      "id": "w5",
+      "heading": "New-build and extension",
+      "body": "We support museum new-build and extension programmes with phased scaffold packages that keep pace with the construction programme."
+    },
+    {
+      "id": "w6",
+      "heading": "Emergency access",
+      "body": "Storm damage or sudden structural failure at a museum or heritage building may require rapid scaffold deployment to protect the building and its contents. Our emergency team can mobilise quickly."
+    }
+  ],
+  "pricingHeading": "Pricing for museum scaffolding",
+  "pricingBody": "Museum and heritage building scaffolding is priced following a detailed site survey and heritage assessment. Listed building requirements, programme constraints, and scaffold complexity all influence the cost.",
+  "pricingFactors": [
+    {
+      "id": "p1",
+      "text": "Listed building and heritage consultant requirements"
+    },
+    {
+      "id": "p2",
+      "text": "Soft protection and bespoke tie solutions"
+    },
+    {
+      "id": "p3",
+      "text": "Programme constraints around public opening hours"
+    },
+    {
+      "id": "p4",
+      "text": "Complexity of the scaffold design"
+    },
+    {
+      "id": "p5",
+      "text": "Duration of hire and phasing requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free, no-obligation quote for your museum or heritage building project.",
+  "areasHeading": "Areas we cover for museum scaffolding",
+  "areasBody": "We serve museums, galleries, and heritage buildings across Kent, South East London, Croydon, Surrey, and Essex.",
+  "areaLinks": [
+    {
+      "id": "a1",
+      "href": "/scaffolding-kent",
+      "label": "Kent"
+    },
+    {
+      "id": "a2",
+      "href": "/scaffolding-south-east-london",
+      "label": "South East London"
+    },
+    {
+      "id": "a3",
+      "href": "/scaffolding-in-greenwich",
+      "label": "Greenwich"
+    },
+    {
+      "id": "a4",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "a5",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "r1",
+      "href": "/scaffolding-for-period-properties",
+      "label": "Period property scaffolding"
+    },
+    {
+      "id": "r2",
+      "href": "/scaffolding-for-theatres",
+      "label": "Scaffolding for theatres"
+    },
+    {
+      "id": "r3",
+      "href": "/scaffolding-for-listed-buildings",
+      "label": "Listed building scaffolding"
+    },
+    {
+      "id": "r4",
+      "href": "/temporary-roof-systems",
+      "label": "Temporary roof systems"
+    },
+    {
+      "id": "r5",
+      "href": "/commercial-scaffolding",
+      "label": "Commercial scaffolding"
+    },
+    {
+      "id": "r6",
+      "href": "/sector-clients",
+      "label": "All sector clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you have experience with listed buildings?",
+      "a": "Yes. We have extensive experience working on Grade I and Grade II listed buildings. We understand the requirements of Historic England, local conservation officers, and specialist heritage contractors."
+    },
+    {
+      "id": "f2",
+      "q": "How do you protect historic fabric during scaffold erection?",
+      "a": "We use soft protection — rubber feet, foam padding, and timber spreaders — on all contact points with historic fabric. We also develop bespoke tie solutions that avoid drilling into historic masonry where possible."
+    },
+    {
+      "id": "f3",
+      "q": "Can you maintain public access during works?",
+      "a": "Yes. We design scaffold systems that maintain public access to museum entrances and galleries throughout the works."
+    },
+    {
+      "id": "f4",
+      "q": "What areas do you cover?",
+      "a": "We cover Kent, South East London, Croydon, Surrey, and Essex. Call us to confirm coverage for your building."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you provide scaffolding for a museum that must remain open during the works?",
+      "a": "Yes. Maintaining access to the museum for visitors is a key consideration, and we design the scaffold to preserve safe pedestrian access throughout the works. This typically involves a covered walkway or gantry over the main entrance, with clearly signed alternative access routes where necessary. We work with the building manager to agree the scaffold layout before erection and to communicate any access restrictions to visitors in advance."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you have experience scaffolding listed or heritage museum buildings?",
+      "a": "Yes. Many of the museum buildings in Kent and South East London are listed or in conservation areas, and we are experienced in scaffolding heritage public buildings. We use protective pads and boards at all contact points to prevent damage to historic fabric, and we design the scaffold to avoid loading on vulnerable features. If your museum building is listed, we can advise on any scaffold-related considerations and work with your conservation officer where required."
+    },
+    {
+      "id": "faq7",
+      "q": "What precautions do you take to protect museum collections during scaffolding works?",
+      "a": "Where scaffolding works are carried out near museum collections, we take additional precautions to prevent dust and debris from affecting the exhibits. This typically involves the use of dust screens and containment sheeting, careful planning of the erection sequence to minimise vibration near fragile exhibits, and coordination with the museum's collections team to agree safe working zones. We work within the museum's permit-to-work system and will communicate clearly with the collections team throughout the contract."
+    }
+  ]
+}

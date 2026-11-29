@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Schools Kent | All Scaffolding",
+    "description": "Scaffold for school building maintenance and refurbishment in Kent and South East London. Out-of-term working available. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Schools & Educational Buildings",
+    "intro": "School building maintenance and refurbishment requires a contractor who understands the unique demands of working in an educational environment. All Scaffolding provides scaffold for local authorities, academy trusts, and facilities managers across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why choose All Scaffolding for school projects?",
+    "body": "Working on a school site requires careful planning, strict safeguarding compliance, and the ability to work around the school timetable. We are experienced in working on occupied school sites, coordinating with facilities managers to minimise disruption to pupils and staff. Where possible, we schedule erection and dismantling during school holidays or out-of-hours to avoid disruption. All our operatives hold current DBS checks and are fully briefed on safeguarding requirements before working on school sites."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Roof maintenance scaffold",
+      "desc": "Scaffold for school roof maintenance, replacement, and repair."
+    },
+    {
+      "id": "a2",
+      "title": "Facade refurbishment scaffold",
+      "desc": "Scaffold for school facade refurbishment, render, and cladding replacement."
+    },
+    {
+      "id": "a3",
+      "title": "Window replacement scaffold",
+      "desc": "Scaffold for school window replacement programmes."
+    },
+    {
+      "id": "a4",
+      "title": "Out-of-term scaffold",
+      "desc": "Scaffold erected and dismantled during school holidays to minimise disruption."
+    },
+    {
+      "id": "a5",
+      "title": "Temporary roof scaffold",
+      "desc": "Scaffold supporting a temporary weatherproof roof during school roof replacement."
+    },
+    {
+      "id": "a6",
+      "title": "Safeguarded site scaffold",
+      "desc": "Scaffold with full hoarding and site security for occupied school sites."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do your operatives have DBS checks?",
+      "a": "Yes. All our operatives working on school sites hold current DBS checks and are fully briefed on safeguarding requirements before starting work."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work during school holidays?",
+      "a": "Yes. We regularly schedule erection and dismantling during school holidays to minimise disruption to pupils and staff."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with local authorities and academy trusts?",
+      "a": "Yes. We work with local authorities, academy trusts, and facilities managers on school building maintenance and refurbishment programmes across Kent and South East London."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover Kent and South East London?",
+      "a": "Yes. We cover the whole of Kent and South East London, including Dartford, Gravesend, Bromley, Bexley, Lewisham, and all surrounding areas."
+    }
+  ]
+}

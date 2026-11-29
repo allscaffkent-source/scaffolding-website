@@ -1,0 +1,313 @@
+{
+  "pricingHeading": "What Affects the Cost of Chimney Scaffolding?",
+  "pricingFactors": [
+    "Height of the chimney and the property — taller stacks require more scaffold",
+    "Roof pitch — steep roofs require more complex and time-consuming erection",
+    "Chimney position — front, rear, side or ridge affects access difficulty",
+    "Presence of a conservatory or extension beneath the chimney",
+    "Whether the scaffold affects a public pavement (highway licence required)",
+    "Side passage width and rear access availability",
+    "Size of working platform required for the type of work",
+    "Whether debris netting or catch protection is needed",
+    "Hire duration — longer programmes cost more",
+    "Property type — terraced, semi-detached or detached affects design complexity",
+    "Whether a stair tower is needed for safe access to the platform",
+    "Distance from our base in Hextable, Swanley"
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffold for Bricklayers",
+      "href": "/scaffold-for-bricklayers"
+    },
+    {
+      "id": "rs4",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    },
+    {
+      "id": "rs6",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "rs7",
+      "label": "Edge Protection",
+      "href": "/edge-protection"
+    },
+    {
+      "id": "rs8",
+      "label": "Scaffolding in Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "rs9",
+      "label": "Scaffolding in Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "rs10",
+      "label": "Scaffolding in Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-cost",
+      "q": "How much does chimney scaffolding cost?",
+      "a": "There is no single fixed price for chimney scaffolding. The cost depends on the height of the chimney and the property, the roof pitch, the chimney position, the access available around the property, whether a conservatory or extension is present, whether the scaffold affects a public pavement, the size of the working platform required, debris protection, hire duration and dismantling. Two houses that look similar from the street can require completely different scaffold arrangements — and therefore have different costs. Contact us with the property address and photographs and we will provide a free, accurate quotation."
+    },
+    {
+      "id": "faq-repoint",
+      "q": "Do I need scaffolding to repoint a chimney?",
+      "a": "For most chimney repointing work, yes. Repointing requires a bricklayer to work at close quarters on all four faces of the chimney stack, raking out old mortar and applying new. A ladder does not provide a stable working platform for this — the bricklayer needs to be able to work with both hands, apply consistent pressure and move around the stack safely. A proper working platform at the right height is the standard approach for chimney repointing."
+    },
+    {
+      "id": "faq-full-house",
+      "q": "Do I need full house scaffolding for chimney repairs?",
+      "a": "Not necessarily. Many chimney repairs require only a compact chimney scaffold — a working platform positioned at or around the base of the stack, accessed via a ladder or stair tower. In some cases a scaffold bridge across the ridge is sufficient. Whether full perimeter scaffolding is needed depends on the chimney location, the roof layout, the access requirements and the work being carried out. We assess each job individually and recommend the most appropriate arrangement."
+    },
+    {
+      "id": "faq-rear",
+      "q": "Can you scaffold a rear chimney?",
+      "a": "Yes, though rear chimneys often present access challenges that need to be assessed before we can quote. The key questions are: how do we get scaffold materials to the rear of the property, is there a conservatory or extension beneath the chimney, is there a side passage and how wide is it, and is there enough space in the garden to erect the scaffold safely? We deal with rear chimneys regularly and will design the access arrangement around what is actually there."
+    },
+    {
+      "id": "faq-conservatory",
+      "q": "Can you scaffold a chimney above a conservatory?",
+      "a": "Yes. A conservatory beneath a chimney is one of the most common access challenges we encounter. The scaffold must bridge over or work around the conservatory without loading it or causing damage. This typically requires a more substantial independent scaffold structure rather than a simple chimney scaffold, and the design must account for the conservatory's position, the chimney height and the roof pitch. It is more complex and usually costs more than a straightforward chimney scaffold, but it is a problem we solve regularly."
+    },
+    {
+      "id": "faq-steep",
+      "q": "Can you scaffold a chimney on a steep roof?",
+      "a": "Yes. Steep roofs — including Victorian and Edwardian properties with high pitches — require careful design to ensure the scaffold is stable and that the roof covering is protected. We use roof ladders, ridge boards and protective pads where the scaffold contacts the roof surface. The steeper the pitch, the more important it is that the scaffold is properly designed and tied rather than simply leaned against the building."
+    },
+    {
+      "id": "faq-passage",
+      "q": "Can you work around a narrow side passage?",
+      "a": "It depends on the width of the passage and what needs to pass through it. Scaffold tubes and boards can be manoeuvred through relatively narrow spaces, but there are practical limits. If the passage is the only route to the rear of a terraced property, we need to know its width and whether there are any obstructions. In some cases the scaffold can be erected from the front of the property and extended over the roof; in others a different approach is needed. Tell us about the passage when you enquire and we will advise."
+    },
+    {
+      "id": "faq-terraced",
+      "q": "Can chimney scaffolding be erected on a terraced property?",
+      "a": "Yes. Terraced properties are among the most common properties we scaffold for chimney work. The main considerations are rear access (usually through a side passage or the property itself), whether the chimney is front or rear, and whether the scaffold will affect the public pavement at the front. Front chimney scaffolding on a terraced property often requires a pavement licence from the local council. We handle this regularly and can advise on what is needed for your specific property."
+    },
+    {
+      "id": "faq-permit",
+      "q": "Do I need a council permit for chimney scaffolding?",
+      "a": "A licence from the local council (sometimes called a scaffold licence or highway licence) is required when scaffolding occupies or obstructs public pavement or highway space. This is common on terraced properties where the only way to erect a front scaffold is to position some of it on the pavement. Not every chimney scaffold job requires a permit — it depends on where the scaffold is positioned. If you think the scaffold may affect a public pavement, let us know when you enquire and we can advise on the requirements for your location."
+    },
+    {
+      "id": "faq-erect-time",
+      "q": "How long does chimney scaffolding take to erect?",
+      "a": "A straightforward chimney scaffold on a standard two-storey semi-detached or terraced property with good access can typically be erected in a few hours. More complex installations — involving restricted access, high stacks, conservatories, steep roofs or a larger working platform — will take longer. We will give you an indication of the expected erection time when we provide your quotation."
+    },
+    {
+      "id": "faq-hire-duration",
+      "q": "How long can chimney scaffolding stay up?",
+      "a": "The hire period is agreed at the time of booking and is based on the contractor's programme. Most chimney jobs are completed within a few days to a week, but the scaffold can remain in place for longer if the work requires it. Where the contractor needs additional time, the hire period can be extended. We agree the hire period upfront and can adjust it if circumstances change — just let us know as early as possible."
+    },
+    {
+      "id": "faq-roofers",
+      "q": "Can roofers hire chimney scaffolding?",
+      "a": "Yes. We work regularly with roofing contractors who need chimney access for their clients. You can arrange the scaffold directly with us, and we can liaise with the homeowner or property manager if needed. When you contact us, tell us the property address, the chimney location, the type of work, the access situation and your expected programme. Photographs of the chimney and the access route are always helpful."
+    },
+    {
+      "id": "faq-bricklayers",
+      "q": "Can bricklayers hire chimney scaffolding?",
+      "a": "Yes. Bricklayers carrying out repointing, rebuilding or rendering work on chimney stacks can arrange the scaffold directly with us. The key information we need is the property address, the chimney height and position, the type of work (repointing, rebuilding, rendering), the access situation and how long you expect to need the scaffold. If you are rebuilding rather than repointing, let us know — the working platform requirements are different and the scaffold needs to be designed to handle material handling at height."
+    },
+    {
+      "id": "faq-info-needed",
+      "q": "What information do you need to quote for chimney scaffolding?",
+      "a": "The most useful information is: the property address and postcode, the approximate height of the chimney and the property, the location of the chimney (front, rear, side), the type of work being carried out, the access situation (front only, rear via side passage, rear via garden), whether there is a conservatory or extension beneath or near the chimney, whether the scaffold is likely to affect a public pavement, and the expected duration of the hire. Photographs are extremely helpful and often allow us to give a more accurate initial estimate before we visit."
+    },
+    {
+      "id": "faq-photos",
+      "q": "Can I send photographs for a chimney scaffolding quotation?",
+      "a": "Yes, and we encourage it. Photographs of the chimney, the roof, the access routes and any conservatories or extensions help us understand the job before we visit. You can send photographs via WhatsApp to 07956 491594 or attach them to your enquiry through the contact form. The more we can see before we visit, the more useful our initial estimate will be."
+    },
+    {
+      "id": "faq-breast-removal",
+      "q": "Can you provide scaffolding for a chimney breast removal?",
+      "a": "Yes. Chimney breast removal is a structural operation that typically requires scaffolding both inside and outside the property. Externally, the chimney stack above the removed breast needs to be made safe and the roof opening made weathertight, which requires safe access to the roof and the stack. Internally, the work involves removing the breast from one or more floors and making good the walls and ceiling, which may require internal access scaffolding or a working platform. We can provide the external scaffold for the stack and roof work, and we can advise on the access requirements for the internal works. If you are having a chimney breast removed, your structural engineer or builder will be able to confirm the full access requirements before work begins."
+    },
+    {
+      "id": "faq-heritage-chimney",
+      "q": "Do you have experience scaffolding heritage or listed building chimneys?",
+      "a": "Yes. Many of the properties we work on across Kent and South East London are Victorian, Edwardian or older, and a significant number are listed or in conservation areas. Heritage chimneys often present specific challenges: ornate brickwork, decorative pots and terracotta features that must be protected, lime mortar pointing that requires careful handling, and in some cases restrictions on the type of scaffold that can be used. We use protective pads and boards at all contact points to prevent damage to historic fabric, and we design the scaffold to avoid loading on vulnerable features. If your property is listed, we can advise on any scaffold-related considerations and work with your conservation officer or heritage contractor where required."
+    },
+    {
+      "id": "faq-flat-roof-chimney",
+      "q": "Can you scaffold a chimney that rises above a flat roof?",
+      "a": "Yes. Chimneys on flat-roofed properties, extensions and outbuildings are a common access challenge. Where the chimney rises from a flat roof, the scaffold typically needs to provide access both to the flat roof level and to the chimney stack above it. The approach depends on the height of the stack, the condition of the flat roof, and whether the flat roof can safely support scaffold base plates. In some cases a freestanding or independent scaffold is more appropriate than one that loads the flat roof structure. We assess each situation on its merits and design the scaffold accordingly. If you have a chimney on a flat roof or flat-roofed extension, contact us with photographs and we will advise on the most appropriate access arrangement."
+    }
+  ],
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al4",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al5",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al6",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al7",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al8",
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley"
+    },
+    {
+      "id": "al9",
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al10",
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al11",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al12",
+      "label": "Welling",
+      "href": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al13",
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington"
+    },
+    {
+      "id": "al14",
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "f5729e55",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "604cff71",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "43238ec1",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "a79c4f71",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "7ea11a70",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "02a47c6f",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "717517da",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "006edb7f",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "2026 Scaffolding Costs & Council Permit Rules | Kent & SE London",
+    "description": "Transparent 2026 scaffolding guide prices for Kent and South East London, plus council permit rules for Bexley, Bromley, Medway, and Kent County Council."
+  },
+  "hero": {
+    "eyebrow": "Pricing & Permit Guide — 2026",
+    "heading": "2026 Scaffolding Costs & Council Permit Rules in Kent & South East London",
+    "intro": "Whether you are a homeowner planning a roof replacement or a builder scheduling an extension, two questions come up on almost every job: how much will the scaffolding cost, and do we need a council licence? Below is a transparent breakdown of typical 2026 scaffolding prices across Kent and South East London, alongside the permit rules for local councils."
+  },
+  "prices": {
+    "heading": "Typical 2026 Scaffolding Guide Prices (4–6 Weeks Hire)",
+    "intro": "Every property is different, and exact pricing depends on access, height, ground conditions, and London/ULEZ travel zones. For a standard 4-to-6-week hire, most residential jobs fall into these realistic ranges (all prices Ex. VAT):",
+    "items": [
+      {
+        "id": "p1",
+        "job": "Chimney Stack Access",
+        "range": "£550 – £850",
+        "detail": "Front or gable elevation tower up to roof ridge"
+      },
+      {
+        "id": "p2",
+        "job": "Single Elevation (Gutter / Fascia)",
+        "range": "£650 – £950",
+        "detail": "Straight 2-storey run, front or rear"
+      },
+      {
+        "id": "p3",
+        "job": "3-Bed Semi-Detached (3 Elevations)",
+        "range": "£1,150 – £1,650",
+        "detail": "Wrap for re-roofing, rendering, or solar"
+      },
+      {
+        "id": "p4",
+        "job": "4-Bed Detached House (Full Perimeter)",
+        "range": "£1,650 – £2,500+",
+        "detail": "All 4 elevations with multi-lift platforms"
+      },
+      {
+        "id": "p5",
+        "job": "Conservatory / Extension Bridge",
+        "range": "£850 – £1,350",
+        "detail": "Specialist lattice beam bridge over fragile roofs"
+      },
+      {
+        "id": "p6",
+        "job": "Temporary Tin Roof",
+        "range": "From £2,750+",
+        "detail": "Full weatherproof roof cover, priced by span and wind load"
+      }
+    ],
+    "included": "Delivery, 100% CISRS-qualified erection, statutory handover certificate, weekly safety inspections, £10m Public & Employers' Liability insurance, and dismantle. Clear weekly extension rates apply if your builder runs over schedule."
+  },
+  "permits": {
+    "heading": "When Do You Need a Council Scaffolding Licence?",
+    "privateProperty": {
+      "label": "On Your Own Private Property (No Licence Needed)",
+      "body": "If the entire scaffold stands within your own driveway, front garden, or side path without overhanging a public footpath or road, you do not need a council permit."
+    },
+    "publicHighway": {
+      "label": "On a Public Pavement or Road (Licence Required)",
+      "body": "Under the Highways Act 1980, if any part of the scaffold sits on — or overhangs — a public pavement, verge, or highway, a Scaffold Licence (Highway Permit) must be granted before erection begins."
+    }
+  },
+  "councils": {
+    "heading": "Local Council Permit Rules Across Our Coverage Area",
+    "items": [
+      {
+        "id": "c1",
+        "name": "Kent County Council (Dartford, Swanley, Sevenoaks, Gravesend, Maidstone)",
+        "body": "Requires proof of at least £5m–£10m Public Liability Insurance (we carry £10m), pedestrian walkway clearance (minimum 1.2m clear width), high-visibility hazard taping, and bulkhead warning lights after dark. Standard applications typically take 5 to 10 working days."
+      },
+      {
+        "id": "c2",
+        "name": "London Borough of Bexley & Bromley",
+        "body": "Strict rules around town centres, bus routes, and school zones. Double-boarded overhead protection fans and debris netting are routinely required where pedestrians pass underneath."
+      },
+      {
+        "id": "c3",
+        "name": "Medway Council",
+        "body": "Requires advance highway approval and clear pedestrian diversion signage if a narrow footway cannot maintain safe clearance."
+      }
+    ],
+    "cta": "Need us to handle the council permit application for your site? We arrange highway licences, pedestrian gantries, and safety lighting across Kent, SE London, and Essex."
+  },
+  "contact": {
+    "heading": "Get a Fixed Quote Today — Plus 24/7 Emergency Call-Outs",
+    "whatsapp": "Send a quick photo of your property and your postcode to 07956 491594 for a fixed price the same day.",
+    "email": "Send plans or tender enquiries to enquiries@allscaff.uk.",
+    "emergency": "Rapid make-safe, storm damage, and urgent structural access available 24 hours a day, 7 days a week."
+  }
+}

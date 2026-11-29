@@ -1,0 +1,436 @@
+{
+  "metaTitle": "Scaffolding in Peckham, SE15 | All Scaffolding Services",
+  "metaDesc": "Scaffolding contractors in Peckham, SE15. Domestic, commercial and trade scaffolding across Peckham and surrounding areas. Call 07956 491594.",
+  "h1": "Scaffolding in Peckham",
+  "eyebrow": "Scaffolding Contractors — Peckham, SE15",
+  "breadcrumb": "Scaffolding in Peckham",
+  "tagline": "Professional scaffolding services across Peckham and the surrounding Central London area.",
+  "coreAreaHeading": "Scaffolding contractors in Peckham",
+  "coreAreaBody1": "Peckham is a Central London area in Central London, covering the SE15 postcode. Peckham is a dense residential area in Central London with a mix of Victorian terraces, post-war housing and newer residential developments. The area has a high density of residential properties and is undergoing significant regeneration.",
+  "coreAreaBody2": "Peckham is bordered by Camberwell to the west, New Cross to the north-east, Brockley to the east, Forest Hill to the south-east and Dulwich to the south.",
+  "coreAreaBody3": "Our base in Hextable gives us good access to Peckham, and we regularly work across Central London including Peckham and surrounding areas.",
+  "domesticHeading": "Domestic scaffolding in Peckham",
+  "domesticBody1": "The housing stock in Peckham includes a mix of property types requiring regular maintenance and improvement works.",
+  "domesticBody2": "We work directly with homeowners across Peckham and can provide scaffolding for all types of domestic work. We are fully insured, CISRS-trained and Achilles SSIP accredited.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roofing and chimney scaffolding",
+      "body": "We provide scaffolding for all types of roof repair and chimney work across Peckham."
+    },
+    {
+      "id": "ds2",
+      "heading": "Loft conversion scaffolding",
+      "body": "Scaffolding for loft conversions across Peckham, including dormer windows and hip-to-gable conversions."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extensions across Peckham. We provide scaffolding for single and double-storey extensions."
+    },
+    {
+      "id": "ds4",
+      "heading": "Rendering and repointing",
+      "body": "External render repairs and brick repointing across Peckham. We provide multi-elevation scaffolding."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Peckham",
+  "roofingBody1": "Roofing work is one of the most common reasons for scaffolding in Peckham. We provide scaffolding for all types of roof repair and replacement.",
+  "roofingBody2": "We work with roofing contractors across Central London and can provide scaffolding at short notice for urgent roofing repairs.",
+  "roofingBody3": "For chimney work, we provide a chimney scaffold that gives access to all four faces of the stack.",
+  "loftExtensionHeading": "Loft conversion and extension scaffolding in Peckham",
+  "loftExtensionBody1": "Loft conversions and house extensions are popular across Peckham. We provide scaffolding for all types of loft conversion and extension.",
+  "loftExtensionBody2": "We work with homeowners, main contractors and individual trades across SE15.",
+  "loftExtensionBody3": "We can adapt the scaffold as the build progresses.",
+  "commercialHeading": "Commercial scaffolding in Peckham",
+  "commercialBody1": "Peckham has commercial premises and ongoing development. We provide scaffolding for commercial clients across SE15.",
+  "commercialBody2": "We are experienced in working on occupied commercial premises and can provide RAMS for all commercial projects.",
+  "commercialBody3": "For larger commercial projects, we can provide a scaffold design and method statement.",
+  "tradeHeading": "Trade scaffolding in Peckham",
+  "tradeBody1": "We work with trade contractors across Peckham and Central London, providing scaffolding for roofers, bricklayers, renderers and specialist contractors.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofers",
+      "body": "We provide scaffolding for roofing contractors across SE15, including roof-level access and chimney scaffolding."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers",
+      "body": "Scaffolding for bricklaying work on extensions, new builds and repair projects across Peckham."
+    },
+    {
+      "id": "ti3",
+      "heading": "Renderers",
+      "body": "Multi-elevation scaffolding for rendering contractors working across Peckham."
+    }
+  ],
+  "tradeBody2": "Contact us to discuss your scaffolding requirements in Peckham.",
+  "tempRoofHeading": "Temporary roof systems in Peckham",
+  "tempRoofBody1": "We provide temporary roof systems across Peckham and Central London for properties requiring a weathertight cover during roof replacement or repair.",
+  "tempRoofBody2": "We provide temporary roof systems for domestic and commercial properties.",
+  "tempRoofBody3": "Contact us to discuss your temporary roof requirements.",
+  "chimneyHeading": "Chimney scaffolding in Peckham",
+  "chimneyBody1": "Chimney scaffolding is one of our most common jobs in Peckham. We provide chimney scaffolding for repointing, flaunching replacement and pot repairs.",
+  "chimneyBody2": "We provide a chimney scaffold that gives access to all four faces of the stack.",
+  "chimneyBody3": "Contact us to discuss your chimney scaffolding requirements.",
+  "hireHeading": "Scaffolding hire in Peckham",
+  "hireBody1": "We provide scaffolding hire across Peckham and Central London for homeowners and contractors.",
+  "hireBody2": "",
+  "hireBody3": "Contact us to discuss your scaffolding hire requirements.",
+  "emergencyHeading": "Emergency scaffolding in Peckham",
+  "emergencyBody1": "We provide emergency scaffolding across Peckham and Central London for urgent situations.",
+  "emergencyBody2": "Call us on 07956 491594 for urgent scaffolding requirements.",
+  "propertyTypesHeading": "Property types we scaffold in Peckham",
+  "propertyTypesBody1": "Peckham has a mix of property types across the SE15 postcode area.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Residential properties",
+      "body": "The residential housing stock across Peckham includes a range of property types requiring regular maintenance."
+    },
+    {
+      "id": "pt2",
+      "heading": "Commercial premises",
+      "body": "Commercial buildings and retail premises across Peckham."
+    },
+    {
+      "id": "pt3",
+      "heading": "Mixed-use developments",
+      "body": "Mixed-use residential and commercial developments across Peckham."
+    }
+  ],
+  "highwaysHeading": "Highway licences and pavement scaffolding in Peckham",
+  "highwaysBody1": "For scaffolding on the public pavement or highway in Peckham, a licence from the London Borough of Southwark is required.",
+  "highwaysBody2": "",
+  "highwaysBody3": "Highway licences typically take one to two weeks to obtain.",
+  "highwayLinkText": "the London Borough of Southwark highways",
+  "highwayLinkUrl": "https://www.southwark.gov.uk",
+  "howItWorksHeading": "How we work in Peckham",
+  "howItWorksIntro": "Our process for Peckham scaffolding projects is straightforward.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "1. Contact us",
+      "body": "Call us on 07956 491594 or use the contact form."
+    },
+    {
+      "id": "hw2",
+      "step": "2. Quote",
+      "body": "We provide a free, no-obligation quote."
+    },
+    {
+      "id": "hw3",
+      "step": "3. Erection",
+      "body": "We erect the scaffold to the agreed specification."
+    },
+    {
+      "id": "hw4",
+      "step": "4. Inspection",
+      "body": "We inspect the scaffold regularly throughout the hire period."
+    },
+    {
+      "id": "hw5",
+      "step": "5. Striking",
+      "body": "We strike the scaffold promptly when the work is complete."
+    }
+  ],
+  "whyHeading": "Why customers in Peckham choose us",
+  "whyItems": [
+    {
+      "id": "wi1",
+      "text": "Coverage across Central London including Peckham and surrounding areas"
+    },
+    {
+      "id": "wi2",
+      "text": "Over 34 years of scaffolding industry experience"
+    },
+    {
+      "id": "wi3",
+      "text": "Constructionline Gold and Achilles SSIP accredited"
+    },
+    {
+      "id": "wi4",
+      "text": "CISRS-trained scaffolders"
+    },
+    {
+      "id": "wi5",
+      "text": "Full public liability and employers liability insurance"
+    },
+    {
+      "id": "wi6",
+      "text": "Free, no-obligation quotations"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Peckham",
+  "localAreasIntro": "We cover the full SE15 postcode area and the surrounding Central London districts.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Peckham town centre",
+      "body": "The town centre and the surrounding residential streets."
+    },
+    {
+      "id": "la2",
+      "name": "Peckham Rye",
+      "body": "The Peckham Rye area and the surrounding residential streets."
+    },
+    {
+      "id": "la3",
+      "name": "Nunhead",
+      "body": "The Nunhead area to the south-east."
+    },
+    {
+      "id": "la4",
+      "name": "Camberwell border",
+      "body": "The area bordering Camberwell to the west."
+    }
+  ],
+  "localAreasBody": "We cover the full SE15 postcode area including Peckham and the surrounding Central London area.",
+  "nearbyHeading": "Scaffolding in nearby areas",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Camberwell",
+      "href": "/scaffolding-in-camberwell"
+    },
+    {
+      "id": "nl2",
+      "label": "Brockley",
+      "href": "/scaffolding-in-brockley"
+    },
+    {
+      "id": "nl3",
+      "label": "Deptford",
+      "href": "/scaffolding-in-deptford"
+    },
+    {
+      "id": "nl4",
+      "label": "Elephant & Castle",
+      "href": "/scaffolding-in-elephant-and-castle"
+    },
+    {
+      "id": "nl5",
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london"
+    },
+    {
+      "id": "nl6",
+      "label": "All scaffolding areas",
+      "href": "/scaffolding-areas"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding services available in Peckham",
+  "serviceLinks": [
+    {
+      "id": "sl01",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl02",
+      "label": "Roofing Scaffolding",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl03",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl04",
+      "label": "Loft Conversion Scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl05",
+      "label": "Extension Scaffolding",
+      "href": "/extension-scaffolding"
+    },
+    {
+      "id": "sl06",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl07",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl08",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl09",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    },
+    {
+      "id": "sl10",
+      "label": "Edge Protection",
+      "href": "/edge-protection"
+    },
+    {
+      "id": "sl11",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "sl12",
+      "label": "Repointing Scaffolding",
+      "href": "/repointing-scaffolding"
+    },
+    {
+      "id": "sl13",
+      "label": "Fascia, Soffit & Gutter Scaffolding",
+      "href": "/fascia-soffit-gutter-scaffolding"
+    },
+    {
+      "id": "sl14",
+      "label": "Solar Panel Scaffolding",
+      "href": "/solar-panel-scaffolding"
+    },
+    {
+      "id": "sl15",
+      "label": "Heat Pump Scaffolding",
+      "href": "/heat-pump-scaffolding"
+    },
+    {
+      "id": "sl16",
+      "label": "Roof Repair Scaffolding",
+      "href": "/roof-repair-scaffolding"
+    },
+    {
+      "id": "sl17",
+      "label": "Flat Roof Scaffolding",
+      "href": "/flat-roof-scaffolding"
+    },
+    {
+      "id": "sl18",
+      "label": "Scaffolding for Landlords",
+      "href": "/scaffolding-for-landlords"
+    },
+    {
+      "id": "sl19",
+      "label": "Refurbishment Scaffolding",
+      "href": "/refurbishment-scaffolding"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Peckham",
+  "ctaBody": "Call us on 07956 491594 or use the contact form below. We cover SE15 and the surrounding Central London area.",
+  "faqHeading": "Frequently asked questions about scaffolding in Peckham",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you provide scaffolding in Peckham?",
+      "a": "Yes. We cover the full SE15 postcode area including Peckham and the surrounding Central London areas."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Peckham?",
+      "a": "For standard domestic scaffolding, we can usually erect within two to five working days of agreeing the quote. For urgent requirements, call us on 07956 491594 to discuss availability."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you need a licence for scaffolding on the pavement in Peckham?",
+      "a": "Yes. For scaffolding on the public pavement or highway in Peckham, a licence from the relevant local authority is required. We can advise on whether a licence is needed and assist with the application."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you provide scaffolding for loft conversions in Peckham?",
+      "a": "Yes. We provide scaffolding for all types of loft conversion across Peckham, including dormer windows and hip-to-gable conversions."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide commercial scaffolding in Peckham?",
+      "a": "Yes. We provide scaffolding for commercial clients across Peckham, including retail premises, offices and commercial buildings."
+    },
+    {
+      "id": "faq6",
+      "q": "Are you insured to work in Peckham?",
+      "a": "Yes. We carry full public liability insurance and employers liability insurance. Copies of our insurance certificates are available on request."
+    },
+    {
+      "id": "faq7",
+      "q": "Do you provide emergency scaffolding in Peckham?",
+      "a": "Yes. We provide emergency scaffolding across Peckham and Central London for urgent situations. Call us on 07956 491594."
+    },
+    {
+      "id": "faq8",
+      "q": "What accreditations do you hold?",
+      "a": "We are Constructionline Gold accredited and Achilles SSIP accredited. All our scaffolders hold current CISRS cards. We carry full public liability and employers liability insurance."
+    },
+    {
+      "id": "faq9",
+      "q": "Do you cover the whole of Peckham?",
+      "a": "Yes. We cover the full SE15 postcode area including Peckham and the surrounding areas."
+    },
+    {
+      "id": "faq10",
+      "q": "Can you provide scaffolding for a flat or maisonette in Peckham?",
+      "a": "Yes. We provide scaffolding for flats, maisonettes and converted properties across Peckham."
+    },
+    {
+      "id": "faq11",
+      "q": "Do you provide scaffolding for rendering in Peckham?",
+      "a": "Yes. We provide multi-elevation scaffolding for rendering contractors working across Peckham."
+    },
+    {
+      "id": "faq12",
+      "q": "How long will the scaffold be in place?",
+      "a": "The duration depends on the scope of the works. For a typical domestic roof repair, the scaffold will be in place for one to four weeks. We will agree a hire period with you before works commence."
+    },
+    {
+      "id": "faq13",
+      "q": "Do you provide scaffolding for solar panel installation in Peckham?",
+      "a": "Yes. We provide scaffolding for solar panel installations across Peckham and Central London."
+    },
+    {
+      "id": "faq14",
+      "q": "Can you provide scaffolding for a house extension in Peckham?",
+      "a": "Yes. We provide scaffolding for single and double-storey extensions across Peckham."
+    },
+    {
+      "id": "faq15",
+      "q": "Do you work with landlords in Peckham?",
+      "a": "Yes. We regularly work with landlords across Peckham and Central London. We are experienced in working on tenanted properties."
+    },
+    {
+      "id": "faq16",
+      "q": "Can you provide scaffolding for a refurbishment project in Peckham?",
+      "a": "Yes. We provide scaffolding for building refurbishment projects across Peckham, including occupied buildings and phased programmes."
+    },
+    {
+      "id": "faq17",
+      "q": "Do you provide scaffolding for fascia and gutter replacement in Peckham?",
+      "a": "Yes. We provide scaffolding for fascia, soffit and gutter replacement across Peckham."
+    },
+    {
+      "id": "faq18",
+      "q": "Can you provide scaffolding for a chimney repair in Peckham?",
+      "a": "Yes. We provide chimney scaffolding across Peckham for repointing, flaunching replacement and pot repairs."
+    },
+    {
+      "id": "faq19",
+      "q": "Do you cover nearby areas such as Camberwell and Brockley?",
+      "a": "Yes. We cover the full Central London area including Camberwell, Brockley, Deptford and all surrounding areas."
+    },
+    {
+      "id": "faq20",
+      "q": "Can you provide scaffolding for a care home or school in Peckham?",
+      "a": "Yes. We provide scaffolding for care homes, schools and other institutional buildings across Peckham. We are Constructionline Gold accredited and can provide DBS-checked workers where required."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding searches we cover in Peckham and Central London",
+  "geoSearchBody": [
+    "We cover the full range of scaffolding searches across Peckham and the surrounding Central London area. Whether you are searching for scaffolding in SE15, scaffolding in Peckham, or scaffolding contractors near Peckham, we can help.",
+    "We cover domestic scaffolding searches including scaffolding for roof repairs in Peckham, scaffolding for loft conversions in Peckham, scaffolding for house extensions in Peckham, and scaffolding for chimney repairs in Peckham.",
+    "We cover trade scaffolding searches including scaffolding for roofers in Peckham, scaffolding for bricklayers in Peckham, and scaffolding for painters and decorators in Peckham.",
+    "We cover commercial scaffolding searches including commercial scaffolding in Peckham, scaffolding for refurbishment in Peckham, and scaffolding for landlords in Peckham.",
+    "We also cover searches for scaffolding in nearby areas including Camberwell, Brockley, Deptford, Elephant & Castle, New Cross."
+  ],
+  "renewablesHeading": "Renewables and energy efficiency scaffolding in Peckham",
+  "renewablesBody1": "We provide scaffolding for solar panel installations, air source heat pump installations and external wall insulation (EWI) projects across Peckham and Central London."
+}

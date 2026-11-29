@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Scaffolding Permits Waltham Forest | All Scaffolding Kent",
+    "description": "How to get a scaffolding permit in Waltham Forest. Section 169 highway licence guidance for scaffolding projects in the Waltham Forest area."
+  },
+  "hero": {
+    "eyebrow": "Council Permit Guide",
+    "heading": "Scaffolding Permits in Waltham Forest",
+    "intro": "Any scaffolding placed on or over the public highway in Waltham Forest requires a Section 169 licence from Transport for London (TfL) as the highway authority. All Scaffolding Services Kent Ltd manages the full application process on your behalf."
+  },
+  "authoritySection": {
+    "heading": "Highway Authority for Waltham Forest",
+    "body": "TfL manages the strategic road network in Waltham Forest; local roads are managed by the London Borough of Waltham Forest. London Borough of Waltham Forest is the planning authority for the area."
+  },
+  "timescales": [
+    {
+      "id": "t1",
+      "label": "Notice required",
+      "value": "10 working days"
+    },
+    {
+      "id": "t2",
+      "label": "Typical licence duration",
+      "value": "Up to 4 weeks (extendable)"
+    },
+    {
+      "id": "t3",
+      "label": "Highway authority",
+      "value": "Transport for London (TfL)"
+    },
+    {
+      "id": "t4",
+      "label": "Insurance required",
+      "value": "Min. £5m public liability"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Who issues scaffolding licences in Waltham Forest?",
+      "a": "Transport for London (TfL) issues Section 169 licences for scaffolding on the public highway in Waltham Forest."
+    },
+    {
+      "id": "f2",
+      "q": "Do I need a licence for scaffolding on my driveway?",
+      "a": "If the scaffold is entirely on private land and does not overhang the public footway, no highway licence is required. If any part overhangs the pavement, a licence is needed."
+    },
+    {
+      "id": "f3",
+      "q": "How long does it take to get a scaffolding licence in Waltham Forest?",
+      "a": "Transport for London (TfL) typically requires 10 working days' notice. We factor this into our project planning."
+    },
+    {
+      "id": "f4",
+      "q": "Do you manage the licence application?",
+      "a": "Yes. We manage the full Section 169 licence application on your behalf as part of our service."
+    }
+  ]
+}

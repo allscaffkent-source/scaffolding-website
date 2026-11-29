@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Hospitals & Healthcare Buildings Kent | All Scaffolding",
+    "description": "Scaffold for hospital and healthcare building maintenance in Kent and South East London. Infection control compliant. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Hospitals & Healthcare Buildings",
+    "intro": "Hospital and healthcare building maintenance requires a contractor who understands the unique demands of working in a clinical environment. All Scaffolding provides scaffold for NHS estates teams and healthcare contractors across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why choose All Scaffolding for healthcare projects?",
+    "body": "Working on a hospital or healthcare site requires strict infection control compliance, careful coordination with estates teams, and the ability to work around clinical operations. We are experienced in working on occupied healthcare sites, coordinating with NHS estates managers to minimise disruption to clinical services. All our operatives are briefed on infection control requirements and site-specific health and safety protocols before working on healthcare sites."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Roof maintenance scaffold",
+      "desc": "Scaffold for hospital roof maintenance, replacement, and repair."
+    },
+    {
+      "id": "a2",
+      "title": "Facade refurbishment scaffold",
+      "desc": "Scaffold for hospital facade refurbishment, render, and cladding replacement."
+    },
+    {
+      "id": "a3",
+      "title": "Window replacement scaffold",
+      "desc": "Scaffold for hospital window replacement programmes."
+    },
+    {
+      "id": "a4",
+      "title": "Infection control scaffold",
+      "desc": "Scaffold with full hoarding and dust containment for infection-sensitive areas."
+    },
+    {
+      "id": "a5",
+      "title": "Out-of-hours scaffold",
+      "desc": "Scaffold erected and dismantled out of hours to minimise disruption to clinical services."
+    },
+    {
+      "id": "a6",
+      "title": "Emergency scaffold",
+      "desc": "Rapid-response scaffold for emergency repairs to healthcare buildings."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you work on an occupied hospital site?",
+      "a": "Yes. We are experienced in working on occupied hospital sites, coordinating with NHS estates managers to minimise disruption to clinical services."
+    },
+    {
+      "id": "f2",
+      "q": "Do you comply with infection control requirements?",
+      "a": "Yes. All our operatives are briefed on infection control requirements and site-specific health and safety protocols before working on healthcare sites."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with NHS estates teams?",
+      "a": "Yes. We work with NHS estates teams and healthcare contractors on building maintenance and refurbishment programmes across Kent and South East London."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover Kent and South East London?",
+      "a": "Yes. We cover the whole of Kent and South East London, including Dartford, Gravesend, Bromley, Bexley, Lewisham, and all surrounding areas."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Balconies Kent | All Scaffolding",
+    "description": "Safe scaffold access for balcony repair and installation in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Balconies",
+    "intro": "Balcony repair, waterproofing, and new balcony installation projects in Kent and South East London require scaffold that provides safe access to the balcony structure from above and below. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for balcony projects on residential and commercial buildings."
+  },
+  "whySection": {
+    "heading": "Why You Need Scaffold for Balcony Work",
+    "body": "Balcony work involves working at height on a structure that may be structurally compromised. A properly erected scaffold provides a safe working platform independent of the balcony structure, protects the area below from falling materials, and ensures compliance with the Work at Height Regulations 2005. For new balcony installation, the scaffold must also support the formwork and temporary works during construction."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Cantilever scaffold",
+      "desc": "A cantilever scaffold projecting from the main structure to provide access to the underside of the balcony without loading the balcony itself."
+    },
+    {
+      "id": "a2",
+      "title": "Independent tied scaffold",
+      "desc": "A freestanding scaffold tied to the main structure — used where the balcony is at a height that requires a full working platform."
+    },
+    {
+      "id": "a3",
+      "title": "Suspended scaffold",
+      "desc": "A suspended working platform for balcony work on tall buildings where ground-based scaffold is impractical."
+    },
+    {
+      "id": "a4",
+      "title": "Protection scaffold",
+      "desc": "A scaffold providing a protective deck below the balcony to catch falling materials and protect the public."
+    },
+    {
+      "id": "a5",
+      "title": "Temporary works scaffold",
+      "desc": "A scaffold supporting the formwork and temporary works for new balcony construction."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold to repair a balcony?",
+      "a": "Yes — balcony repair work requires scaffold that is independent of the balcony structure. A scaffold that loads the balcony could cause it to fail."
+    },
+    {
+      "id": "f2",
+      "q": "Can you protect the area below the balcony?",
+      "a": "Yes — we can provide a protective deck below the balcony to catch falling materials and protect the public during repair works."
+    },
+    {
+      "id": "f3",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical balcony repair, the scaffold is usually in place for one to three weeks. New balcony installation may require the scaffold for four to eight weeks."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for a balcony cost?",
+      "a": "Cost depends on the height, size of the balcony, and duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you work with structural engineers?",
+      "a": "Yes — we work with structural engineers and specialist balcony contractors on balcony repair and installation projects."
+    }
+  ]
+}

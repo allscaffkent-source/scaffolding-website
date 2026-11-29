@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Painting & Decorating Kent | All Scaffolding",
+    "description": "Safe scaffold access for exterior painting and decorating in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Painting & Decorating",
+    "intro": "Exterior painting and decorating is one of the most common reasons homeowners and decorating contractors need scaffolding in Kent and South East London. Whether you are painting a full house elevation, a gable end, or a commercial facade, safe working-at-height access is essential. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for painting and decorating projects of every size."
+  },
+  "whySection": {
+    "heading": "Why You Need Scaffold for Exterior Painting",
+    "body": "Exterior painting requires operatives to work close to the surface for extended periods, often at heights where a ladder is unsafe and impractical. A properly erected scaffold provides a stable working platform at the correct height, allows the decorator to work efficiently across the full elevation, and protects the public below. Under the Work at Height Regulations 2005, a scaffold is required for any painting work that cannot be done safely from the ground or a ladder."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full elevation scaffold",
+      "desc": "A full independent scaffold covering the entire elevation — the standard solution for whole-house exterior painting."
+    },
+    {
+      "id": "a2",
+      "title": "Single-lift scaffold",
+      "desc": "A single working platform at first-floor level — suitable for painting the lower elevation and ground-floor windows."
+    },
+    {
+      "id": "a3",
+      "title": "Gable end scaffold",
+      "desc": "Access to the gable end of a property for painting the verge, barge boards, and upper masonry."
+    },
+    {
+      "id": "a4",
+      "title": "Commercial facade scaffold",
+      "desc": "A scaffold covering the full facade of a commercial building for painting, rendering, or cladding."
+    },
+    {
+      "id": "a5",
+      "title": "Shrink-wrap enclosure",
+      "desc": "A weatherproof enclosure allowing painting to continue in wet or cold weather."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for exterior painting?",
+      "a": "For any painting above first-floor level, scaffold is almost always required. Below first-floor level, a ladder may be acceptable for very short-duration tasks, but a scaffold provides a safer and more productive working platform."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical semi-detached house, exterior painting takes three to seven days. The scaffold is usually hired for one to two weeks to allow for weather delays."
+    },
+    {
+      "id": "f3",
+      "q": "Can the scaffold be used for other work at the same time?",
+      "a": "Yes — many homeowners use the scaffold for additional work such as repointing, gutter replacement, or window repairs while it is in place."
+    },
+    {
+      "id": "f4",
+      "q": "Do you provide dust sheets or protection?",
+      "a": "We can provide debris netting and protection boards to protect windows, doors, and garden areas during painting works."
+    },
+    {
+      "id": "f5",
+      "q": "How much does scaffold for painting cost?",
+      "a": "Cost depends on the height, length of elevation, and duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    }
+  ]
+}

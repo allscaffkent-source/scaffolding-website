@@ -1,0 +1,312 @@
+{
+  "metaTitle": "Scaffolding in Leatherhead, Surrey | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Leatherhead, Surrey. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained operatives.",
+  "h1": "Scaffolding in Leatherhead",
+  "eyebrow": "Surrey Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Leatherhead",
+  "tagline": "Reliable scaffolding across Leatherhead and the surrounding Surrey towns — domestic and commercial projects covered.",
+  "coreAreaHeading": "Scaffolding services across Leatherhead",
+  "coreAreaBody1": "All Scaffold Services provides professional scaffolding throughout Leatherhead, Surrey. From the town centre to the surrounding residential areas and villages, our CISRS-trained operatives deliver safe, compliant access solutions for domestic and commercial projects.",
+  "coreAreaBody2": "We cover all KT22 and KT23 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "Our team holds Constructionline Gold membership and Achilles SSIP accreditation, giving Leatherhead homeowners and contractors confidence in our safety standards.",
+  "domesticHeading": "Domestic scaffolding in Leatherhead",
+  "domesticBody1": "Leatherhead's housing stock includes Victorian and Edwardian properties near the town centre, post-war semis and modern estates, and larger detached properties in the surrounding Surrey countryside.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works across Leatherhead.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Leatherhead."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Leatherhead."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Leatherhead properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Leatherhead homes, including temporary roof protection."
+    },
+    {
+      "id": "ds5",
+      "heading": "Painting and rendering",
+      "body": "Facade access scaffolding for external painting, rendering and insulation work across Leatherhead."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Leatherhead",
+  "roofingBody1": "We provide roof-level access scaffolding for all roofing trades operating in Leatherhead and the surrounding Surrey area.",
+  "roofingBody2": "Our roofing scaffolds include edge protection, toe boards and debris netting as standard, meeting all HSE requirements for work at height.",
+  "roofingBody3": "We work alongside Leatherhead's roofing contractors, providing erected and struck scaffolding to fit their project timelines.",
+  "loftExtensionHeading": "Loft conversion scaffolding in Leatherhead",
+  "loftExtensionBody1": "Loft conversions are popular across Leatherhead's semi-detached and terraced properties. We provide the full scaffold package for dormer and Velux conversions.",
+  "loftExtensionBody2": "Our loft conversion scaffolds include temporary roof protection where required, protecting the interior during structural works.",
+  "loftExtensionBody3": "We coordinate directly with your builder to ensure the scaffold is in place when needed and struck promptly on completion.",
+  "commercialHeading": "Commercial scaffolding in Leatherhead",
+  "commercialBody1": "Leatherhead has a busy town centre and surrounding business areas. We provide scaffolding for offices, retail units and public sector projects throughout the area.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "commercialBody3": "We hold the accreditations required by most principal contractors, including Constructionline Gold membership and Achilles SSIP accreditation.",
+  "tradeHeading": "Trade scaffolding in Leatherhead",
+  "tradeBody1": "We provide scaffolding to the full range of building trades operating in Leatherhead, from sole-trader roofers to multi-trade contractors.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Leatherhead and the KT22/KT23 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers",
+      "body": "Working platforms for brickwork, blockwork and masonry repairs on Leatherhead properties."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Leatherhead."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Leatherhead homes and commercial buildings."
+    }
+  ],
+  "tradeBody2": "We offer competitive trade rates and reliable erection and striking schedules to keep your Leatherhead projects on programme.",
+  "tempRoofHeading": "Temporary roof scaffolding in Leatherhead",
+  "tempRoofBody1": "Temporary roof structures protect Leatherhead properties during major roofing works, allowing work to continue in all weather conditions.",
+  "tempRoofBody2": "We design and erect temporary roofs for full re-roofing projects, fire-damaged properties and buildings undergoing structural repairs.",
+  "tempRoofBody3": "Our temporary roof systems comply with BS EN 12811 and are designed to suit each project's specific requirements.",
+  "chimneyHeading": "Chimney scaffolding in Leatherhead",
+  "chimneyBody1": "Leatherhead's older housing stock features many chimney stacks requiring periodic maintenance. We provide specialist chimney scaffolding for all types of chimney work.",
+  "chimneyBody2": "Our chimney scaffolds include independent tied scaffolds, birdcage structures and hanging scaffolds depending on the chimney type.",
+  "chimneyBody3": "We cover repointing, flaunching, pot replacement, lead flashing repairs and full chimney rebuilds across Leatherhead.",
+  "hireHeading": "Scaffolding hire in Leatherhead",
+  "hireBody1": "We offer scaffolding hire packages for Leatherhead homeowners and contractors who need access equipment for extended periods.",
+  "hireBody2": "Our hire packages include erection, weekly hire and striking, with all equipment inspected and certified before delivery.",
+  "hireBody3": "Contact us to discuss your Leatherhead scaffolding hire requirements and we will provide a competitive written quotation.",
+  "emergencyHeading": "Emergency scaffolding in Leatherhead",
+  "emergencyBody1": "We provide emergency scaffolding in Leatherhead for storm damage, structural failures and other urgent situations requiring immediate access.",
+  "emergencyBody2": "Our emergency response team is available around the clock. Call 07956 491594 at any time for urgent scaffolding in Leatherhead.",
+  "propertyTypesHeading": "Scaffolding for all Leatherhead property types",
+  "propertyTypesBody1": "Leatherhead's housing stock is diverse, from Victorian town centre properties to large detached houses and modern estates.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Victorian and Edwardian properties",
+      "body": "Historic properties near Leatherhead town centre requiring careful scaffold design."
+    },
+    {
+      "id": "pt2",
+      "heading": "Large detached houses",
+      "body": "Leatherhead's larger residential properties in the surrounding Surrey countryside."
+    },
+    {
+      "id": "pt3",
+      "heading": "Post-war semi-detached houses",
+      "body": "The dominant property type across Leatherhead's residential estates."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial and retail premises",
+      "body": "Leatherhead town centre and surrounding business areas."
+    }
+  ],
+  "highwaysHeading": "Highway licences for Leatherhead scaffolding",
+  "highwaysBody1": "Scaffolding on Leatherhead's public highways requires a licence from Mole Valley District Council. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "Our team has experience working on Leatherhead's town centre streets and residential roads, ensuring all highway scaffolding meets council requirements.",
+  "highwaysBody3": "We include highway licence costs in our quotations so there are no unexpected charges on your Leatherhead project.",
+  "highwayLinkText": "Learn about our highway licence service",
+  "highwayLinkUrl": "/highway-scaffolding-licences",
+  "howItWorksHeading": "How to get scaffolding in Leatherhead",
+  "howItWorksIntro": "Getting scaffolding erected in Leatherhead is straightforward with All Scaffold Services.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Leatherhead property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffold Services in Leatherhead?",
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Leatherhead",
+  "localAreasIntro": "We cover the full Leatherhead area and surrounding Surrey towns and villages.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Leatherhead town centre",
+      "body": "KT22 — the commercial and residential heart of Leatherhead."
+    },
+    {
+      "id": "la2",
+      "name": "Fetcham",
+      "body": "North of Leatherhead, KT22 — residential village."
+    },
+    {
+      "id": "la3",
+      "name": "Bookham",
+      "body": "West of Leatherhead, KT23 — residential village."
+    },
+    {
+      "id": "la4",
+      "name": "Ashtead",
+      "body": "North-east of Leatherhead, KT21 — residential village."
+    },
+    {
+      "id": "la5",
+      "name": "Oxshott",
+      "body": "North of Leatherhead, KT22 — residential area."
+    },
+    {
+      "id": "la6",
+      "name": "Mickleham",
+      "body": "South of Leatherhead, RH5 — village."
+    }
+  ],
+  "localAreasBody": "We also cover Epsom, Reigate, Dorking and other nearby Surrey towns.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Epsom",
+      "href": "/scaffolding-in-epsom"
+    },
+    {
+      "id": "nl2",
+      "label": "Reigate",
+      "href": "/scaffolding-in-reigate"
+    },
+    {
+      "id": "nl3",
+      "label": "Dorking",
+      "href": "/scaffolding-in-dorking"
+    },
+    {
+      "id": "nl4",
+      "label": "Redhill",
+      "href": "/scaffolding-in-redhill"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding services in Leatherhead",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Leatherhead",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all KT22 and KT23 postcodes and surrounding Surrey areas.",
+  "faqHeading": "Frequently asked questions — scaffolding in Leatherhead",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Leatherhead?",
+      "a": "Yes. We cover all Leatherhead KT22 and KT23 postcodes, as well as surrounding Surrey towns including Epsom, Reigate and Dorking."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Leatherhead?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Do I need a licence for scaffolding on the pavement in Leatherhead?",
+      "a": "Yes. Scaffolding on Leatherhead's public highways requires a licence from Mole Valley District Council. We manage this process on your behalf."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Leatherhead?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Leatherhead?",
+      "a": "Yes. We provide scaffolding for offices, retail units and other commercial premises throughout Leatherhead and the surrounding Surrey area."
+    },
+    {
+      "id": "faq6-lding_in_leatherhead",
+      "q": "What types of scaffolding work do you carry out in Leatherhead?",
+      "a": "We carry out all types of scaffolding work in Leatherhead, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Leatherhead is a town in Surrey within our extended coverage area. The town has a mix of Victorian terraces and period properties. We provide a free quotation for any scaffolding project in Leatherhead — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-lding_in_leatherhead",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Leatherhead?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Leatherhead. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-lding_in_leatherhead",
+      "q": "Do you need a highway licence for scaffolding in Leatherhead?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Leatherhead with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Surrey County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-lding_in_leatherhead",
+      "q": "How long does scaffolding typically stay up in Leatherhead?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Leatherhead, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-lding_in_leatherhead",
+      "q": "How far is Leatherhead from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Leatherhead is within our coverage area, and we serve Epsom, Dorking, Guildford and the Surrey towns as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding searches near Leatherhead",
+  "geoSearchBody": [
+    "Homeowners and contractors across Leatherhead search for scaffolding services covering the KT22 and KT23 postcode areas. All Scaffold Services covers the full Leatherhead area and surrounding Surrey towns.",
+    "Whether you are searching for scaffolding in Fetcham, Bookham, Ashtead or Oxshott, our team can reach you quickly and provide a free written quotation."
+  ],
+  "renewablesHeading": "Solar panel and renewable energy scaffolding in Leatherhead",
+  "renewablesBody1": "Leatherhead homeowners are increasingly installing solar panels and heat pumps. We provide roof-level scaffolding for solar PV installations and air source heat pump installations across the town and surrounding Surrey area."
+}

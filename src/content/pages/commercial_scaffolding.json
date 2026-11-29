@@ -1,0 +1,543 @@
+{
+  "pricingHeading": "What Affects the Cost of Commercial Scaffolding?",
+  "pricingFactors": [
+    "Project scale and number of scaffold lifts required",
+    "Building height and number of storeys",
+    "Scaffold type — independent tied, birdcage, cantilever, bridging",
+    "Whether a bespoke structural design is required",
+    "Access constraints — occupied building, live traffic, public footway",
+    "Loading bay and hoist requirements",
+    "Whether a temporary roof structure is included",
+    "Contract duration and hire period",
+    "Frequency of modifications during the contract",
+    "Highway licence requirements for scaffolding over public footways",
+    "RAMS complexity and pre-start documentation requirements",
+    "Distance from our base in Hextable, Swanley"
+  ],
+  "introHeading": "Commercial Scaffolding Across Kent & South East London",
+  "introBody1": "All Scaffolding Services Kent Ltd provides fully managed commercial scaffolding for contractors, developers, housing associations, local authorities and facilities managers throughout Kent and South East London. From a single-storey retail unit to a multi-storey apartment block, we design, erect and dismantle scaffolding systems that keep your project moving safely and on schedule.",
+  "introBody2": "Every commercial contract is handled by CISRS card-holding scaffolders working under a Constructionline Gold and SSIP-accredited company. We carry £10 million public liability insurance and produce full Risk Assessments and Method Statements (RAMS) for every project — so your principal contractor, CDM coordinator and site manager have everything they need before work begins.",
+  "introBody3": "We work directly with main contractors, specialist subcontractors, property management companies and public-sector clients across the region — including commercial scaffolding across Medway. Whether you need a straightforward access scaffold or a complex birdcage structure with loading bays and edge protection, our team will survey the site, produce a design and deliver a scaffold that meets your programme.",
+  "systemsHeading": "Commercial Scaffolding Systems We Provide",
+  "systemsBody1": "Commercial projects demand more than a standard tube-and-fitting scaffold. We design and erect a full range of access and support structures to suit the specific requirements of each contract — from independent tied scaffolds on occupied office buildings to birdcage scaffolds inside warehouse roofs.",
+  "systemsBody2": "All structural scaffolding is designed in accordance with BS EN 12811 and TG20:21 guidance. Where a project falls outside standard configurations — cantilever structures, bridging scaffolds, scaffolds over public footways — we commission a bespoke scaffold design from a qualified structural engineer and provide the drawings to your site team.",
+  "systems": [
+    {
+      "id": "sys1",
+      "heading": "Independent Tied Scaffolds",
+      "body": "The standard access solution for multi-storey commercial buildings. Tied to the structure at regular intervals, independent scaffolds provide safe working platforms at every level for cladding, brickwork, roofing and maintenance."
+    },
+    {
+      "id": "sys2",
+      "heading": "Birdcage Scaffolds",
+      "body": "Full-volume internal scaffolds for work on ceilings, roof structures and high-level internal surfaces. Used in warehouses, sports halls, churches and industrial units where overhead access is required across a wide area."
+    },
+    {
+      "id": "sys3",
+      "heading": "Temporary Roof Structures",
+      "body": "Fully weatherproof temporary roofs that allow roofing, cladding and structural work to continue in all weather conditions. Essential for occupied buildings and time-critical programmes. See our dedicated temporary roof systems page for full details."
+    },
+    {
+      "id": "sys4",
+      "heading": "Loading Bays & Hoists",
+      "body": "Integrated loading bays allow materials to be lifted directly to working levels, reducing crane dependency and improving programme efficiency. We design loading bays to the specified load ratings required by your structural engineer."
+    },
+    {
+      "id": "sys5",
+      "heading": "Cantilever & Bridging Scaffolds",
+      "body": "Where ground conditions or site boundaries prevent standard scaffold foundations, cantilever and bridging solutions allow safe access over obstacles, public footways and live traffic routes. All require a bespoke structural design."
+    },
+    {
+      "id": "sys6",
+      "heading": "Edge Protection Systems",
+      "body": "Permanent and temporary edge protection for flat roofs, mezzanine floors and open floor edges. Designed to comply with the Work at Height Regulations 2005 and suitable for ongoing maintenance access after the main contract is complete."
+    }
+  ],
+  "sectorsHeading": "Sectors We Work In",
+  "sectorsBody1": "Our commercial scaffolding team has experience across a wide range of sectors. We understand that each sector has its own programme pressures, access constraints and compliance requirements — and we plan our work accordingly.",
+  "sectorsBody2": "We are comfortable working on occupied sites, live retail environments and sensitive public buildings. We carry out site inductions, toolbox talks and permit-to-work procedures as standard, and our site supervisors maintain clear communication with your site management team throughout the contract.",
+  "sectors": [
+    {
+      "id": "sec1",
+      "heading": "Office & Commercial Buildings",
+      "body": "Refurbishment, cladding replacement, window installation and external maintenance on occupied office buildings. We plan erection and dismantling to minimise disruption to tenants and building users."
+    },
+    {
+      "id": "sec2",
+      "heading": "Residential Developments",
+      "body": "New-build apartment blocks, housing association refurbishments and large private residential schemes. We work with main contractors and developers to integrate scaffold programmes into the overall construction sequence."
+    },
+    {
+      "id": "sec3",
+      "heading": "Schools & Educational Buildings",
+      "body": "Scaffolding for roofing, cladding and maintenance on schools, colleges and universities. We are experienced in working within school hours restrictions and DBS-compliant site procedures."
+    },
+    {
+      "id": "sec4",
+      "heading": "Industrial & Warehouse",
+      "body": "Access scaffolding and birdcage structures for industrial buildings, warehouses and distribution centres. We work around live operations and can schedule out-of-hours erection where production continuity is critical."
+    },
+    {
+      "id": "sec5",
+      "heading": "Local Authority & Public Sector",
+      "body": "Scaffolding for councils, housing associations and NHS trusts. We are familiar with public-sector procurement requirements and can provide all documentation needed for framework compliance."
+    },
+    {
+      "id": "sec6",
+      "heading": "Retail & Hospitality",
+      "body": "Scaffolding on occupied retail parks, hotels and leisure facilities. We minimise the visual impact of scaffold structures and maintain safe pedestrian routes throughout the contract."
+    }
+  ],
+  "complianceHeading": "Compliance, Safety & Documentation",
+  "complianceBody1": "Commercial scaffolding contracts require a higher level of documentation and compliance management than domestic work. We provide a full compliance package as standard on every commercial contract — not as an add-on.",
+  "complianceBody2": "Our RAMS are produced specifically for each project, not adapted from generic templates. They address the specific hazards identified during our site survey and are submitted for approval before work begins. We also carry out formal scaffold inspections at handover and at least every seven days thereafter, in line with the Work at Height Regulations 2005, and provide written inspection records to the principal contractor.",
+  "complianceBody3": "We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means our health and safety management system, insurance and financial standing have been independently verified. This simplifies pre-qualification for main contractors and public-sector clients.",
+  "complianceItems": [
+    {
+      "id": "ci1",
+      "text": "Full RAMS produced for every contract"
+    },
+    {
+      "id": "ci2",
+      "text": "Scaffold inspections every 7 days (Work at Height Regs)"
+    },
+    {
+      "id": "ci3",
+      "text": "Written handover certificates provided"
+    },
+    {
+      "id": "ci4",
+      "text": "Site inductions and toolbox talks"
+    },
+    {
+      "id": "ci5",
+      "text": "Permit-to-work compliance"
+    },
+    {
+      "id": "ci6",
+      "text": "Constructionline Gold pre-qualification"
+    },
+    {
+      "id": "ci7",
+      "text": "SSIP accreditation via Achilles"
+    },
+    {
+      "id": "ci8",
+      "text": "£10m public liability insurance"
+    }
+  ],
+  "industrialHeading": "Industrial & Large-Scale Scaffolding",
+  "industrialBody1": "For large industrial contracts — power stations, manufacturing plants, petrochemical facilities and major infrastructure projects — we provide scaffolding designed to the specific load ratings, access requirements and safety standards of the site. All operatives working on industrial sites hold current CISRS cards and have completed the relevant site-specific inductions.",
+  "industrialBody2": "We work alongside industrial scaffolding specialists and can provide labour and materials to support larger contracts where additional resource is required. Our management team has experience of working within permit-to-work systems, hot-work environments and confined-space adjacent scaffolding.",
+  "tempRoofHeading": "Temporary Roofing for Commercial Projects",
+  "tempRoofBody1": "Temporary roof structures are increasingly specified on commercial refurbishment contracts where the programme cannot accommodate weather delays. We design and erect fully weatherproof temporary roofs over existing structures, allowing roofing, structural and internal fit-out work to proceed regardless of conditions.",
+  "tempRoofBody2": "Temporary roofs are particularly valuable on occupied buildings where water ingress would cause significant disruption — schools, hospitals, care homes and office buildings. We can integrate temporary roof structures with the access scaffold to minimise the overall footprint on site.",
+  "pavementProjectHeading": "Real Project: Scaffolding Alongside a Public Pavement",
+  "pavementProjectSubheading": "Why Was the Scaffolding Installed This Way?",
+  "pavementProjectIntro": "This project required scaffolding to be erected directly alongside a public pavement, with limited space between the building and the highway. The scaffold had to be carefully planned around the existing building, pavement and access requirements. It could not simply be installed as a standard straight scaffold to a flat elevation.",
+  "pavementProjectVideoCaption": "The video above shows the completed scaffold from street level. It demonstrates how the structure follows the shape of the building while working within the restricted space available.",
+  "pavementProjectSections": [
+    {
+      "id": "pps1",
+      "heading": "Working Within a Restricted Pavement Area",
+      "body": "When scaffolding is required directly alongside a pavement, the available working space can be more restricted than on a private site. The scaffold must provide suitable working platforms and safe access to the building while taking account of the pavement, kerb, pedestrian movement and surrounding highway environment. For projects of this type, the scaffold arrangement is planned around the building and the specific site conditions. This may include the position of the standards, working platforms, access arrangements, building line and available space at pavement level. Where scaffolding affects a public pavement or highway, any relevant local authority requirements and permissions must also be considered. These requirements can vary depending on the location and the extent to which the scaffold affects the highway."
+    },
+    {
+      "id": "pps2",
+      "heading": "Why the Scaffold Looks Different from a Standard House Scaffold",
+      "body": "The scaffold shown in this project is not simply a standard straight run. The shape and position of the building, the restricted pavement and the surrounding environment all influence how the scaffold needs to be configured. This is where practical scaffolding experience is important. The scaffold must provide suitable access for the work while being designed around the physical limitations of the site."
+    },
+    {
+      "id": "pps3",
+      "heading": "Real Work, Not a Stock Photograph",
+      "body": "The video shows an actual All Scaffolding Services Kent Ltd project. We use photographs and project footage to show customers the type of scaffolding work we undertake and, where appropriate, explain the practical considerations behind each scaffold arrangement. Every site is different. The final scaffold configuration depends on the building, the work being carried out, access requirements, ground conditions and the surrounding environment."
+    }
+  ],
+  "pavementProjectCta": "Need scaffolding for a project alongside a pavement or public highway? Contact All Scaffolding Services Kent Ltd to discuss your requirements.",
+  "occupiedSitesHeading": "Working on Occupied & Sensitive Sites",
+  "occupiedSitesIntro1": "Not every commercial project takes place on a vacant construction site. We regularly work around buildings that remain occupied and operational throughout a project — including schools, healthcare facilities, care homes and supported living accommodation.",
+  "occupiedSitesIntro2": "We operate on a clear principle: the people inside and around the building require just as much consideration as the structure itself.",
+  "occupiedSitesSubheading1": "Operational Awareness on Live Sites",
+  "occupiedSitesBody1": "Working around children, elderly residents, patients or people with limited mobility requires careful planning before the first piece of scaffold arrives. We coordinate with the relevant site managers, facilities teams or responsible personnel to understand how the building operates and identify the practical considerations that need to be built into the scaffolding arrangements.",
+  "occupiedSitesCards": [
+    {
+      "id": "osc1",
+      "heading": "Access & Route Planning",
+      "body": "Delivery times, vehicle movements and material handling can be planned around the operation of the facility wherever reasonably practicable, helping to minimise disruption around entrances, pedestrian routes, drop-off areas and other busy parts of the site."
+    },
+    {
+      "id": "osc2",
+      "heading": "Emergency & Accessible Routes",
+      "body": "Important access and escape routes are identified during planning and considered when determining where scaffolding, materials and equipment can be positioned. Where routes need to remain available throughout the works, this is agreed with the relevant site management and built into the scaffolding arrangement from the outset."
+    },
+    {
+      "id": "osc3",
+      "heading": "Noise & Disruption Planning",
+      "body": "Scaffolding erection and dismantling can be noisy. Where a building remains occupied, suitable working times can be discussed with the relevant site management and, where reasonably practicable, disruptive activities can be scheduled around the operation of the facility."
+    },
+    {
+      "id": "osc4",
+      "heading": "Site Tidiness & Housekeeping",
+      "body": "Occupied environments require particular attention to housekeeping. Tubes, boards and fittings are kept organised during the work, with pedestrian areas and access routes kept as clear as reasonably practicable."
+    },
+    {
+      "id": "osc5",
+      "heading": "Security & Unauthorised Access",
+      "body": "Where scaffolding is erected around occupied or publicly accessible buildings, the arrangements should also take account of unauthorised access to the scaffold, particularly outside working hours. Appropriate measures, such as controlled access and ladder protection, can be considered where required by the site arrangements."
+    },
+    {
+      "id": "osc6",
+      "heading": "Emergency Arrangements",
+      "body": "Scaffold planning takes account of the building's existing emergency and fire arrangements. Access and escape routes, fire exits and other critical routes are identified with the relevant site management before work begins, with the scaffold arrangement coordinated around those requirements."
+    }
+  ],
+  "occupiedSitesSubheading2": "Every Occupied Site Is Different",
+  "occupiedSitesClosing1": "A care home, hospital, school and supported living property will each have different operational requirements. We don't assume that one arrangement fits every building.",
+  "occupiedSitesClosing2": "The important thing is to understand how the building operates before the scaffold goes up and plan the work around the people who have to use it.",
+  "occupiedSitesClosing3": "Because scaffolding isn't always being erected around an empty building site. Sometimes it's being erected around someone's workplace, a school, or somewhere people are receiving care — and that deserves a different level of consideration.",
+  "howItWorksHeading": "How a Commercial Scaffolding Contract Works",
+  "howItWorksIntro": "Commercial scaffolding contracts require more planning and coordination than domestic work. Here is how we manage a typical commercial project from enquiry to completion.",
+  "howItWorksSteps": [
+    {
+      "id": "hiw1",
+      "step": "Enquiry & Initial Survey",
+      "body": "We visit the site to assess access requirements, ground conditions, tie points and any constraints — occupied building, public footway, overhead services. No charge for commercial surveys."
+    },
+    {
+      "id": "hiw2",
+      "step": "Design & Pricing",
+      "body": "We produce a detailed scaffold design and written quotation. For complex structures we commission a bespoke structural design. Prices are fixed for the contract duration unless scope changes."
+    },
+    {
+      "id": "hiw3",
+      "step": "RAMS & Pre-Start",
+      "body": "We submit full Risk Assessments and Method Statements for approval before work begins. We attend pre-start meetings and carry out site inductions for all operatives."
+    },
+    {
+      "id": "hiw4",
+      "step": "Erection & Handover",
+      "body": "Scaffold is erected by CISRS card-holding scaffolders to the approved design. On completion we carry out a formal inspection and issue a handover certificate to the principal contractor."
+    },
+    {
+      "id": "hiw5",
+      "step": "Ongoing Inspections",
+      "body": "We inspect all scaffolding at least every seven days and after any event that may have affected its integrity — high winds, impact, modification. Written inspection records are provided."
+    },
+    {
+      "id": "hiw6",
+      "step": "Modifications & Adaptations",
+      "body": "As the project progresses, scaffold configurations often need to change. We respond quickly to modification requests and update the design and RAMS as required."
+    },
+    {
+      "id": "hiw7",
+      "step": "Dismantling & Clearance",
+      "body": "On completion we dismantle and remove all scaffold materials, leaving the site clear. We coordinate with your site manager to agree a dismantling programme that fits the handover sequence."
+    },
+    {
+      "id": "hiw8",
+      "step": "Post-Contract Review",
+      "body": "For repeat clients and framework contracts we carry out a post-contract review to identify any lessons learned and agree improvements for future projects."
+    }
+  ],
+  "credentialsHeading": "Our Accreditations & Qualifications",
+  "credentialsBody": "Our accreditations are independently verified and kept current. They are not marketing badges — they represent a genuine commitment to safety, quality and professional standards that protects you, your client and the public.",
+  "credentials": [
+    {
+      "id": "cred1",
+      "heading": "Constructionline Gold",
+      "body": "Gold membership confirms our health and safety management, insurance, financial standing and equal opportunities policies have been independently assessed to the highest tier."
+    },
+    {
+      "id": "cred2",
+      "heading": "SSIP Accreditation (Achilles)",
+      "body": "Safety Schemes in Procurement accreditation through Achilles confirms our health and safety management system meets the requirements for working on commercial and public-sector sites."
+    },
+    {
+      "id": "cred3",
+      "heading": "CISRS Card-Holding Scaffolders",
+      "body": "All operatives hold current Construction Industry Scaffolders Record Scheme cards. CISRS is the recognised competency standard for scaffolders in the UK."
+    },
+    {
+      "id": "cred4",
+      "heading": "£10m Public Liability Insurance",
+      "body": "We carry £10 million public liability insurance — the level required by most main contractors and public-sector clients for commercial scaffolding contracts."
+    },
+    {
+      "id": "cred5",
+      "heading": "Work at Height Regulations Compliant",
+      "body": "All scaffolding is designed, erected and inspected in compliance with the Work at Height Regulations 2005 and associated guidance from the HSE and NASC."
+    },
+    {
+      "id": "cred6",
+      "heading": "Over 34 Years of Scaffolding Industry Experience",
+      "body": "Our management team has over 34 years of scaffolding industry experience delivering commercial scaffolding contracts across Kent and South East London, from small refurbishments to major development schemes."
+    }
+  ],
+  "whyHeading": "Why Commercial Clients Choose All Scaffolding Services",
+  "whyItems": [
+    {
+      "id": "w1",
+      "text": "Constructionline Gold — pre-qualified for most commercial frameworks"
+    },
+    {
+      "id": "w2",
+      "text": "SSIP accreditation via Achilles — independently verified safety management"
+    },
+    {
+      "id": "w3",
+      "text": "Full RAMS produced for every contract, not generic templates"
+    },
+    {
+      "id": "w4",
+      "text": "CISRS card-holding scaffolders on every site"
+    },
+    {
+      "id": "w5",
+      "text": "£10m public liability insurance as standard"
+    },
+    {
+      "id": "w6",
+      "text": "Scaffold inspections every 7 days with written records"
+    },
+    {
+      "id": "w7",
+      "text": "Experienced working on occupied buildings and live sites"
+    },
+    {
+      "id": "w8",
+      "text": "Bespoke structural designs for complex or non-standard scaffolds"
+    },
+    {
+      "id": "w9",
+      "text": "Rapid response to modification requests during the contract"
+    },
+    {
+      "id": "w10",
+      "text": "Based in Hextable — covering all of Kent and South East London"
+    }
+  ],
+  "faqHeading": "Commercial Scaffolding — Frequently Asked Questions",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you provide scaffolding design drawings for commercial projects?",
+      "a": "Yes — all commercial scaffolding structures are designed in accordance with BS EN 12811 and TG20:21 guidance. For complex or non-standard structures we commission a bespoke design from a qualified structural engineer and provide the drawings to your site team before work begins."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you work on occupied commercial buildings?",
+      "a": "Yes — we regularly work on occupied offices, schools, retail premises and public buildings. We plan erection and dismantling to minimise disruption, maintain safe pedestrian routes and can schedule out-of-hours work where required."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide RAMS and method statements?",
+      "a": "Yes — we produce full Risk Assessments and Method Statements for every commercial contract. These are project-specific, not generic templates, and are submitted for approval before work begins. They can be tailored to your principal contractor's requirements."
+    },
+    {
+      "id": "faq4",
+      "q": "How often do you inspect scaffolding on commercial sites?",
+      "a": "All scaffolding is formally inspected at handover and at least every seven days thereafter, in line with the Work at Height Regulations 2005. We also inspect after any event that may have affected integrity — high winds, impact or modification. Written inspection records are provided to the principal contractor."
+    },
+    {
+      "id": "faq5",
+      "q": "Are you Constructionline registered?",
+      "a": "Yes — we hold Constructionline Gold membership, which is the highest tier. This means our health and safety management, insurance, financial standing and equal opportunities policies have been independently assessed. Most main contractors and public-sector clients accept Constructionline Gold as pre-qualification."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you handle large-scale or multi-phase commercial contracts?",
+      "a": "Yes — we regularly undertake large commercial contracts and multi-phase projects. We work with your programme manager to integrate scaffold erection, modification and dismantling into the overall construction sequence, and respond quickly to programme changes."
+    },
+    {
+      "id": "faq7",
+      "q": "Do you provide temporary roofing on commercial projects?",
+      "a": "Yes — we design and erect fully weatherproof temporary roof structures for commercial refurbishment and roofing contracts. Temporary roofs allow work to continue in all weather conditions and are particularly valuable on occupied buildings where water ingress would cause significant disruption."
+    },
+    {
+      "id": "faq8",
+      "q": "What areas do you cover for commercial scaffolding?",
+      "a": "We cover all of Kent and South East London, including Dartford, Gravesend, Maidstone, Rochester, Chatham, Bromley, Bexley, Sidcup and surrounding areas. Contact us to discuss your project location."
+    },
+    {
+      "id": "faq9",
+      "q": "How do you price commercial scaffolding contracts?",
+      "a": "We provide fixed-price quotations based on a site survey and scaffold design. Pricing takes into account project scale, duration, scaffold complexity, access requirements and loading specifications. We do not charge for commercial surveys or quotations."
+    },
+    {
+      "id": "faq10",
+      "q": "Do your scaffolders hold CISRS cards?",
+      "a": "Yes — all operatives hold current Construction Industry Scaffolders Record Scheme (CISRS) cards. CISRS is the recognised competency standard for scaffolders in the UK and is required by most main contractors and public-sector clients."
+    },
+    {
+      "id": "faq-cdm",
+      "q": "What CDM documentation do you provide for commercial scaffolding projects?",
+      "a": "For CDM-notifiable projects we provide a full pre-construction information pack including method statements, risk assessments, TG20 compliance sheets and, where required, structural calculations from a qualified engineer. We produce scaffold handover certificates on completion of erection and provide updated inspection records throughout the hire period. Our documentation is structured to meet the requirements of principal contractors, CDM coordinators and site managers, and we can provide it in the format specified by your project team. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most principal contractor supply chains without the need for additional pre-qualification questionnaires."
+    },
+    {
+      "id": "faq-programme",
+      "q": "How do you manage the scaffold programme on a commercial project?",
+      "a": "We agree the scaffold programme with the principal contractor or site manager before mobilisation and integrate our erection and dismantling sequence into the overall construction programme. We attend pre-start meetings, provide programme information in the format required by the project team, and maintain direct communication with the site manager throughout the contract. Where the scaffold needs to be adapted or extended as the project progresses — for example, as different elevations are completed or as the scope of works changes — we respond promptly and carry out alterations to the agreed programme. We understand that delays to the scaffold programme can affect the whole project, and we treat programme reliability as a core part of our service."
+    },
+    {
+      "id": "faq-maintenance",
+      "q": "Can you provide scaffolding for a long-term commercial maintenance contract?",
+      "a": "Yes. We work with commercial property managers, facilities management companies and housing associations on long-term planned maintenance programmes. This may involve a rolling scaffold contract covering multiple properties, a framework arrangement for call-off scaffolding throughout the year, or a phased programme of works on a single large building. Long-term maintenance contracts are priced differently from one-off projects and are designed to give the client cost certainty and reliable access to scaffolding throughout the programme. Contact us to discuss your maintenance requirements and we will propose an arrangement that suits your programme and budget."
+    }
+  ],
+  "areaLinksHeading": "Commercial Scaffolding Across Kent & South East London",
+  "areaLinksIntro": "We provide commercial scaffolding services throughout the region. Click your area for local information.",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al4",
+      "label": "Rochester",
+      "href": "/scaffolding-in-rochester"
+    },
+    {
+      "id": "al5",
+      "label": "Chatham",
+      "href": "/scaffolding-in-chatham"
+    },
+    {
+      "id": "al6",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al7",
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley"
+    },
+    {
+      "id": "al8",
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "al9",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "3f2c423d",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "3ce46208",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "74d2553e",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "5d08125f",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "58abee90",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "b9174b04",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "al21",
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al22",
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al23",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al24",
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington"
+    },
+    {
+      "id": "al25",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al26",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al27",
+      "label": "Welling",
+      "href": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al28",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent",
+      "subtitle": "Our full Kent coverage area"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London",
+      "subtitle": "Our full South East London coverage area"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "TRACKS": [
+    {
+      "label": "Domestic Homeowner",
+      "description": "Six-step assessment for residential projects. Get a project reference and submit your enquiry.",
+      "id": "DQ901Y6ovjlaLuZHqaVbI"
+    },
+    {
+      "label": "Trade Subcontractor",
+      "description": "For roofers, builders and solar installers. Submit site details and scaffold requirements.",
+      "id": "hYLBiKK4esLtb-w-V533P"
+    },
+    {
+      "label": "Commercial / Tender",
+      "description": "For main contractors, QS and facilities managers. Submit project details and tender documents.",
+      "id": "xRdeicH3E7oK9Vcav-0EF"
+    }
+  ]
+}

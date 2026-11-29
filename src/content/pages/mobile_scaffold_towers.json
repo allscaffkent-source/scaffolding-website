@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Mobile Scaffold Towers Kent & SE London | All Scaffolding",
+    "description": "Aluminium mobile access towers for short-duration work in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Mobile Scaffold Towers — Kent & South East London",
+    "intro": "Mobile aluminium scaffold towers provide a quick, lightweight access solution for short-duration work at height. They are ideal for internal maintenance, painting, and inspection tasks where a full scaffold would be disproportionate. All Scaffolding Services Kent has over 34 years of scaffolding industry experience advising clients on the right access solution for every job."
+  },
+  "whatIsIt": {
+    "heading": "What Are Mobile Scaffold Towers?",
+    "body": "Mobile scaffold towers are free-standing aluminium access platforms mounted on castors. They can be assembled and repositioned quickly without the need for ground anchors or ties to the building. They are available in a range of heights and platform sizes, and must be erected and used in accordance with PASMA (Prefabricated Access Suppliers' and Manufacturers' Association) guidelines. For work requiring a permanent or semi-permanent structure, or where the height or load exceeds the tower's capacity, a full scaffold is the appropriate solution."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "Internal maintenance and decoration",
+      "desc": "Painting, plastering, and light maintenance work inside buildings where a full scaffold is not required."
+    },
+    {
+      "id": "a2",
+      "title": "Electrical and mechanical installation",
+      "desc": "Installing lighting, HVAC equipment, and services at height in commercial and industrial buildings."
+    },
+    {
+      "id": "a3",
+      "title": "Inspection and survey work",
+      "desc": "Close visual inspection of ceilings, roof structures, and high-level elements where a temporary platform is needed."
+    },
+    {
+      "id": "a4",
+      "title": "External short-duration tasks",
+      "desc": "Gutter cleaning, fascia painting, and minor external repairs where the work can be completed in a single session."
+    },
+    {
+      "id": "a5",
+      "title": "Event and exhibition fit-out",
+      "desc": "Rigging, lighting installation, and set construction for events and exhibitions."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need training to use a mobile scaffold tower?",
+      "a": "PASMA recommends that anyone erecting or using a mobile tower completes a PASMA-approved training course. This is a legal requirement under the Work at Height Regulations 2005 for employees, and strongly recommended for all users."
+    },
+    {
+      "id": "f2",
+      "q": "What is the maximum height for a mobile scaffold tower?",
+      "a": "The maximum working height depends on the tower's base dimensions and whether it is used indoors or outdoors. As a general rule, the height-to-base ratio should not exceed 3:1 outdoors or 3.5:1 indoors. We can advise on the correct tower specification for your task."
+    },
+    {
+      "id": "f3",
+      "q": "Can mobile towers be used on uneven ground?",
+      "a": "Mobile towers can be used on slightly uneven surfaces using adjustable leg levellers, but they must always be set up on a firm, level base. On significantly uneven ground, a full scaffold or alternative access method is required."
+    },
+    {
+      "id": "f4",
+      "q": "When should I use a full scaffold instead of a mobile tower?",
+      "a": "A full scaffold is required when the work duration is more than a few hours, when multiple operatives need to work simultaneously, when the height exceeds the tower's safe working limit, or when materials need to be stored at height."
+    },
+    {
+      "id": "f5",
+      "q": "Do you supply mobile towers?",
+      "a": "We can advise on mobile tower hire and supply for appropriate applications. For most domestic and commercial projects requiring access for more than a day, we recommend a full scaffold. Call us on 01322 800333 to discuss your requirements."
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "metaTitle": "Scaffolding in Margate | All Scaffolding Services Kent",
+  "metaDesc": "Scaffolding company serving Margate CT9. Constructionline Gold, Achilles accreditation, fully insured. Domestic, commercial and trade. Free quotes.",
+  "h1": "Scaffolding in Margate",
+  "eyebrow": "Margate — CT9",
+  "breadcrumb": "Scaffolding in Margate",
+  "tagline": "Professional scaffolding for homeowners, builders, roofers and contractors in Margate — fully insured, Achilles accreditation, Constructionline Gold.",
+  "coreAreaHeading": "Scaffolding across Margate",
+  "coreAreaBody1": "Margate is a coastal town on the Isle of Thanet with a mix of Georgian, Victorian and Edwardian properties alongside post-war housing. The Old Town has seen significant regeneration, with many period buildings being restored. Our base in Hextable, Swanley is approximately 60–70 minutes from Margate via the M2/A299.",
+  "coreAreaBody2": "Margate's housing stock includes Georgian and Regency properties in the Old Town, Victorian terraces across the main residential areas, and post-war council housing. The town has a significant number of properties requiring maintenance and renovation work.",
+  "coreAreaBody3": "We hold Constructionline Gold accreditation and Achilles accreditation. We carry £10m public liability insurance and our scaffolders hold CISRS cards.",
+  "domesticHeading": "Domestic scaffolding in Margate",
+  "domesticBody1": "We provide domestic scaffolding across Margate for roof replacement, chimney work, loft conversions, extensions, rendering and repointing.",
+  "domesticBody2": "Margate's Georgian and Victorian properties require careful scaffold design, particularly in the Old Town conservation area.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Margate."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Chimney repointing, pot replacement and lead flashing repairs on Margate's period properties."
+    },
+    {
+      "id": "ds3",
+      "heading": "Loft conversion scaffolding",
+      "body": "Scaffolding for loft conversions and dormer construction across Margate."
+    },
+    {
+      "id": "ds4",
+      "heading": "Extension scaffolding",
+      "body": "Single and two-storey extensions across Margate's housing stock."
+    },
+    {
+      "id": "ds5",
+      "heading": "Rendering and painting scaffolding",
+      "body": "Full elevation access for renderers and painters working on Margate properties."
+    },
+    {
+      "id": "ds6",
+      "heading": "Repointing scaffolding",
+      "body": "Brickwork repointing and repairs on Margate's period housing stock."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Margate",
+  "roofingBody1": "Margate has a large stock of period properties with pitched roofs requiring proper scaffold access for re-roofing and repair work.",
+  "roofingBody2": "We provide full roof-level access scaffolding for all types of roofing work in Margate.",
+  "roofingBody3": "We work regularly with roofing contractors in Margate. Call us on 07956 491594.",
+  "loftExtensionHeading": "Loft conversions and extensions in Margate",
+  "loftExtensionBody1": "Loft conversions and extensions are popular in Margate's Victorian and Edwardian properties.",
+  "loftExtensionBody2": "We provide scaffolding for loft conversions and extensions across Margate.",
+  "loftExtensionBody3": "Contact us to discuss your loft conversion or extension project in Margate.",
+  "commercialHeading": "Commercial scaffolding in Margate",
+  "commercialBody1": "Margate has significant commercial, retail and hospitality premises requiring access scaffolding. The town's regeneration has generated demand for scaffolding on both residential and commercial projects.",
+  "commercialBody2": "We hold Constructionline Gold and Achilles accreditation, meeting the requirements of commercial clients.",
+  "commercialBody3": "For commercial scaffolding in Margate, call us on 07956 491594.",
+  "tradeHeading": "Scaffolding for trade contractors in Margate",
+  "tradeBody1": "We work regularly with roofing contractors, builders and bricklayers in Margate.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Margate."
+    },
+    {
+      "id": "ti2",
+      "heading": "Builders and main contractors",
+      "body": "Scaffolding for domestic and commercial builds across Margate. Constructionline Gold accredited."
+    },
+    {
+      "id": "ti3",
+      "heading": "Bricklayers",
+      "body": "Scaffolding for brickwork repairs and repointing across Margate."
+    },
+    {
+      "id": "ti4",
+      "heading": "Renderers and plasterers",
+      "body": "Full elevation access for renderers working across Margate."
+    }
+  ],
+  "tradeBody2": "Call us on 07956 491594 to discuss your trade requirements in Margate.",
+  "tempRoofHeading": "Temporary roof systems in Margate",
+  "tempRoofBody1": "We provide temporary roof systems for storm-damaged properties across Margate.",
+  "tempRoofBody2": "Margate's coastal location means properties can be exposed to storm damage.",
+  "tempRoofBody3": "For emergency temporary roof systems in Margate, call us on 07956 491594.",
+  "chimneyHeading": "Chimney scaffolding in Margate",
+  "chimneyBody1": "Margate's Georgian, Victorian and Edwardian properties have chimney stacks requiring regular maintenance.",
+  "chimneyBody2": "We provide chimney scaffolding across Margate, designed around each specific property.",
+  "chimneyBody3": "For chimney scaffolding in Margate, call us on 07956 491594.",
+  "hireHeading": "Scaffolding hire in Margate",
+  "hireBody1": "We provide scaffolding hire across Margate for domestic and commercial projects.",
+  "hireBody2": "",
+  "hireBody3": "For scaffolding hire in Margate, call us on 07956 491594.",
+  "emergencyHeading": "Emergency scaffolding in Margate",
+  "emergencyBody1": "We provide emergency scaffolding across Margate for storm damage and structural emergencies.",
+  "emergencyBody2": "Call us on 07956 491594 for emergency scaffolding in Margate.",
+  "propertyTypesHeading": "Property types we work on in Margate",
+  "propertyTypesBody1": "Margate has a mix of Georgian, Victorian and post-war housing alongside commercial and hospitality buildings.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Georgian and Regency properties",
+      "body": "In the Old Town and conservation areas."
+    },
+    {
+      "id": "pt2",
+      "heading": "Victorian and Edwardian terraces",
+      "body": "Common across Margate's residential streets."
+    },
+    {
+      "id": "pt3",
+      "heading": "Post-war semi-detached houses",
+      "body": "Common across Margate's residential areas."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial and hospitality premises",
+      "body": "Town centre and seafront commercial buildings."
+    }
+  ],
+  "highwaysHeading": "Highways and pavement licences in Margate",
+  "highwaysBody1": "Scaffolding over a public pavement in Margate requires a licence from Thanet District Council.",
+  "highwaysBody2": "",
+  "highwaysBody3": "Contact us to discuss highway licence requirements for your Margate project.",
+  "highwayLinkText": "Thanet District Council highways",
+  "highwayLinkUrl": "https://www.thanet.gov.uk",
+  "howItWorksHeading": "How we work in Margate",
+  "howItWorksIntro": "Our process is straightforward from first contact to scaffold removal.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Margate property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Design and planning",
+      "body": "We design the scaffold around your specific property and project."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Safe erection by CISRS-carded scaffolders with written inspection record."
+    },
+    {
+      "id": "hw4",
+      "step": "Inspection and adaptation",
+      "body": "Regular inspections throughout the hire period."
+    },
+    {
+      "id": "hw5",
+      "step": "Dismantling and clearance",
+      "body": "Prompt dismantling and site clearance on completion."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffolding Services for Margate?",
+  "whyItems": [
+    {
+      "id": "w5",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Experience on coastal and period properties"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Margate",
+  "localAreasIntro": "We cover Margate and the surrounding Thanet area.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Margate Old Town",
+      "body": "CT9 — the historic core and conservation area."
+    },
+    {
+      "id": "la2",
+      "name": "Cliftonville",
+      "body": "CT9 — to the east of Margate."
+    },
+    {
+      "id": "la3",
+      "name": "Westgate-on-Sea",
+      "body": "CT8 — coastal town to the west."
+    },
+    {
+      "id": "la4",
+      "name": "Birchington",
+      "body": "CT7 — village to the west."
+    },
+    {
+      "id": "la5",
+      "name": "Garlinge",
+      "body": "CT9 — to the south-west of Margate."
+    }
+  ],
+  "localAreasBody": "We cover CT9 and the surrounding postcodes.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Ramsgate",
+      "href": "/scaffolding-in-ramsgate"
+    },
+    {
+      "id": "nl2",
+      "label": "Broadstairs",
+      "href": "/scaffolding-in-broadstairs"
+    },
+    {
+      "id": "nl3",
+      "label": "Whitstable",
+      "href": "/scaffolding-in-whitstable"
+    },
+    {
+      "id": "nl4",
+      "label": "Herne Bay",
+      "href": "/scaffolding-in-herne-bay"
+    },
+    {
+      "id": "nl5",
+      "label": "Canterbury",
+      "href": "/scaffolding-in-canterbury"
+    },
+    {
+      "id": "nl6",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "nl7",
+      "label": "Sittingbourne",
+      "href": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "nl8",
+      "label": "Deal",
+      "href": "/scaffolding-in-deal"
+    }
+  ],
+  "serviceLinksHeading": "Our scaffolding services",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Roof repair scaffolding",
+      "href": "/roof-repair-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl6",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl7",
+      "label": "Loft conversion scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl8",
+      "label": "Extension scaffolding",
+      "href": "/extension-scaffolding"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Margate",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. Free site visits and written quotations across Margate.",
+  "faqHeading": "Frequently asked questions — scaffolding in Margate",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Margate?",
+      "a": "Yes. We cover Margate and the surrounding Thanet area across CT9."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you reach Margate from your base?",
+      "a": "Margate is approximately 60–70 minutes from our Hextable base via the M2/A299."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide commercial scaffolding in Margate?",
+      "a": "Yes. We provide commercial scaffolding for retail, office and commercial premises across Margate. We hold Constructionline Gold and Achilles accreditation."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you provide emergency scaffolding in Margate?",
+      "a": "Yes. We provide emergency scaffolding in Margate for storm damage and structural emergencies. Call us on 07956 491594."
+    },
+    {
+      "id": "faq5",
+      "q": "Are you insured to work in Margate?",
+      "a": "Yes. We carry £10m public liability insurance and our scaffolders hold CISRS cards."
+    },
+    {
+      "id": "faq6-affolding_in_margate",
+      "q": "What types of scaffolding work do you carry out in Margate?",
+      "a": "We carry out all types of scaffolding work in Margate, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Margate is a coastal town in Thanet with a mix of Georgian and Victorian terraced properties, many of which require regular maintenance due to coastal exposure. The town has a significant stock of heritage buildings. We provide a free quotation for any scaffolding project in Margate — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-affolding_in_margate",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Margate?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Margate. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-affolding_in_margate",
+      "q": "Do you need a highway licence for scaffolding in Margate?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Margate with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Kent County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-affolding_in_margate",
+      "q": "How long does scaffolding typically stay up in Margate?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Margate, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-affolding_in_margate",
+      "q": "How far is Margate from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Margate is within our coverage area, and we serve Ramsgate, Broadstairs, Herne Bay and the Thanet coast as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Finding scaffolding contractors in Margate",
+  "geoSearchBody": [
+    "Margate has a number of scaffolding contractors, but not all hold the accreditations required for commercial work.",
+    "All Scaffolding Services Kent Ltd holds Constructionline Gold and Achilles accreditation. We are based in Hextable, Swanley, approximately 60–70 minutes from Margate via the M2/A299."
+  ],
+  "renewablesHeading": "Scaffolding for renewable energy in Margate",
+  "renewablesBody1": "We provide scaffolding for solar panel installations, heat pump installations and external wall insulation projects across Margate."
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Multi-Trade Renovation Scaffolding | All Scaffolding Kent",
+    "description": "Scaffolding for full house renovations and multi-trade projects across Kent and South East London. Coordinated access for roofers, renderers, bricklayers, window fitters and painters on a single scaffold."
+  },
+  "hero": {
+    "eyebrow": "Multi-Trade Renovation Scaffolding",
+    "headline": "Multi-Trade Renovation Scaffolding",
+    "subheadline": "A single scaffold designed to give simultaneous access to roofers, renderers, bricklayers, window fitters and painters — reducing hire periods and coordination costs for full house renovations across Kent and South East London."
+  },
+  "service": {
+    "name": "Multi-Trade Renovation Scaffolding",
+    "description": "Coordinated scaffold access for multi-trade renovation projects, designed to give simultaneous access to multiple trades on a single hire period."
+  },
+  "breadcrumb_label": "Multi-Trade Renovation",
+  "why_items": [
+    "Single scaffold designed for multiple trades",
+    "Coordinated hire period planning",
+    "Mid-project scaffold modifications",
+    "Principal contractor and trade liaison",
+    "Scafftag 7-day inspection records",
+    "100% CISRS-certified operatives",
+    "£10 million Public Liability Insurance",
+    "Over 34 years of scaffolding industry experience"
+  ],
+  "sectors": [
+    "Full house renovations",
+    "Rear and side extensions",
+    "Loft conversions with external works",
+    "Re-roofing and rendering combined",
+    "Window and door replacement programmes",
+    "External insulation systems"
+  ],
+  "related": [
+    {
+      "label": "Loft Conversion Scaffolding",
+      "url": "/loft-conversion-scaffolding"
+    },
+    {
+      "label": "Rendering Scaffolding",
+      "url": "/rendering-scaffolding"
+    },
+    {
+      "label": "Scaffolding for Bricklayers",
+      "url": "/scaffolding-for-bricklayers"
+    },
+    {
+      "label": "Project Centre",
+      "url": "/project-centre"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "q": "Can multiple trades use the same scaffold?",
+        "a": "Yes. We design the scaffold to give safe simultaneous access to multiple trades. We discuss the sequence of works with the principal contractor or homeowner to ensure the scaffold meets all trade requirements from the outset."
+      },
+      {
+        "q": "How do you plan the hire period for a multi-trade project?",
+        "a": "We work with you to understand the full scope of works and the sequence of trades. We then agree a hire period that covers all works, with options to extend if the programme changes."
+      },
+      {
+        "q": "Can you adapt the scaffold as works progress?",
+        "a": "Yes. We can modify the scaffold during the hire period to accommodate changes in the programme, such as adding or removing lifts, extending the scaffold to a new elevation or installing additional access points."
+      },
+      {
+        "q": "Do you coordinate with the principal contractor?",
+        "a": "Yes. We liaise directly with the principal contractor or project manager to ensure the scaffold is available when each trade needs it and that any modifications are planned in advance."
+      },
+      {
+        "q": "What areas do you cover for renovation scaffolding?",
+        "a": "We cover Kent and South East London, including Bromley, Bexley, Dartford, Gravesend, Maidstone, Sevenoaks, Tonbridge, Tunbridge Wells and all surrounding areas."
+      }
+    ]
+  }
+}

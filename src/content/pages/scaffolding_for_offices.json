@@ -1,0 +1,254 @@
+{
+  "metaTitle": "Scaffolding for Office Buildings in Kent & SE London",
+  "metaDesc": "Scaffolding for office buildings across Kent and South East London. Working hours restrictions, tenant notification, access management. SSIP accredited.",
+  "breadcrumb": "Scaffolding for Offices",
+  "eyebrow": "Office Building Scaffolding",
+  "h1": "Scaffolding for Office Buildings in Kent & South East London",
+  "tagline": "Scaffolding for office buildings across Kent and South East London. Tenant notification, working hours managed, access maintained throughout.",
+  "introHeading": "Scaffolding for office buildings",
+  "introParagraphs": [
+    "Office buildings present a specific set of scaffolding challenges. Tenants expect to be able to access their offices without obstruction, and the building owner or managing agent has a duty to maintain the building while minimising disruption to tenants. Working hours are typically restricted to avoid disturbance during core business hours.",
+    "We work with commercial landlords, managing agents, facilities managers and maintenance contractors on office building scaffolding projects across Kent and South East London. We understand the requirements of the commercial office environment and the importance of maintaining tenant relationships throughout the works.",
+    "We are Constructionline Gold accredited and Achilles SSIP accredited, and we carry full public liability insurance to £10m."
+  ],
+  "constraintsHeading": "Office building scaffolding considerations",
+  "constraintsBody1": "Office building scaffolding requires careful coordination with the building manager and tenants. Working hours are typically restricted to avoid disturbance during core business hours, and tenant notification is required before work begins. The scaffold must maintain safe access to all entrances and emergency exits throughout the works.",
+  "constraintsBody2": "Where the scaffold extends over the public pavement, a licence from the local authority or highway authority is required. We manage this process on behalf of our customers.",
+  "constraintsItems": [
+    {
+      "id": "ci1",
+      "text": "Working hours agreed to avoid core business hours where possible"
+    },
+    {
+      "id": "ci2",
+      "text": "Tenant notification and communication throughout the works"
+    },
+    {
+      "id": "ci3",
+      "text": "All entrances and emergency exits maintained throughout"
+    },
+    {
+      "id": "ci4",
+      "text": "Car park and delivery access maintained where required"
+    },
+    {
+      "id": "ci5",
+      "text": "Pavement licences managed where scaffold extends over the highway"
+    },
+    {
+      "id": "ci6",
+      "text": "Secure scaffold to prevent unauthorised access"
+    }
+  ],
+  "workTypesHeading": "Typical office building scaffolding work",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Roof repair and replacement",
+      "body": "Full roof access scaffolding for flat roof replacement, pitched roof repair and plant room maintenance on office buildings."
+    },
+    {
+      "id": "wt2",
+      "heading": "External facade repair",
+      "body": "Full elevation scaffold for repointing, render repair, cladding replacement and facade maintenance on office buildings."
+    },
+    {
+      "id": "wt3",
+      "heading": "Window replacement",
+      "body": "Scaffold for window replacement programmes on office buildings. We work with window contractors and building managers to minimise disruption to tenants."
+    },
+    {
+      "id": "wt4",
+      "heading": "External decoration",
+      "body": "Scaffold for external painting and decoration on office buildings. We can phase the works to minimise the visual impact on the building."
+    },
+    {
+      "id": "wt5",
+      "heading": "Plant and equipment access",
+      "body": "Scaffold for HVAC plant replacement, lift shaft maintenance and other plant access requirements on office roofs and plant rooms."
+    },
+    {
+      "id": "wt6",
+      "heading": "Emergency works",
+      "body": "Emergency scaffolding for office buildings following storm damage or structural issues. We provide 24-hour emergency response."
+    }
+  ],
+  "pricingHeading": "Scaffolding costs for office buildings",
+  "pricingBody": "Office building scaffolding costs depend on the size of the building, the scope of the work, the access constraints and the duration of hire. We provide free, no-obligation quotes for all office building scaffolding projects.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Building size and number of elevations to be accessed"
+    },
+    {
+      "id": "pf2",
+      "text": "Working hours restrictions and tenant requirements"
+    },
+    {
+      "id": "pf3",
+      "text": "Pavement licence requirement and associated costs"
+    },
+    {
+      "id": "pf4",
+      "text": "Security requirements for the scaffold"
+    },
+    {
+      "id": "pf5",
+      "text": "Duration of hire and any phased access requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free quote or complete the form below.",
+  "areasHeading": "Areas we cover for office building scaffolding",
+  "areasBody": "We cover all of Kent and South East London from our base in Hextable, including all major office locations:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al4",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al5",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al6",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al7",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    },
+    {
+      "id": "al8",
+      "label": "Woolwich",
+      "href": "/scaffolding-in-woolwich"
+    },
+    {
+      "id": "al9",
+      "label": "Lewisham",
+      "href": "/scaffolding-in-lewisham"
+    },
+    {
+      "id": "al10",
+      "label": "Southwark",
+      "href": "/scaffolding-in-southwark"
+    },
+    {
+      "id": "al11",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "al12",
+      "label": "Kings Hill",
+      "href": "/scaffolding-in-kings-hill"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Scaffolding for Facilities Managers",
+      "href": "/scaffolding-for-facilities-managers"
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffolding for Property Managers",
+      "href": "/scaffolding-for-property-managers"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding for Hotels",
+      "href": "/scaffolding-for-hotels"
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffolding for Retail",
+      "href": "/scaffolding-for-retail"
+    },
+    {
+      "id": "rs6",
+      "label": "Sector Clients",
+      "href": "/sector-clients"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Can you scaffold an office building while it is occupied?",
+      "a": "Yes. We regularly scaffold occupied office buildings. We will agree working hours, tenant notification procedures and access arrangements with the building manager before work begins."
+    },
+    {
+      "id": "faq2",
+      "q": "What working hours do you operate for office building scaffolding?",
+      "a": "We typically work outside core business hours where noise or disruption is a concern. We will agree the working hours with the building manager and tenants before work begins."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you carry the right insurance for office building scaffolding?",
+      "a": "Yes. We carry full public liability insurance to £10m. We are Constructionline Gold accredited and Achilles SSIP accredited. We can provide insurance certificates and accreditation documentation as required."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide emergency scaffolding for an office building?",
+      "a": "Yes. We provide 24-hour emergency scaffolding response. Call 07956 491594 at any time for emergency scaffolding."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you work with commercial landlords and managing agents?",
+      "a": "Yes. We work regularly with commercial landlords, managing agents and facilities managers. We can provide the documentation and insurance certificates required."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for an office building that must remain occupied during the works?",
+      "a": "Yes. Maintaining safe access to the building for office workers is a key consideration, and we design the scaffold to preserve safe pedestrian access throughout the works. This typically involves a covered walkway or gantry over the main entrance, with clearly signed alternative access routes where necessary. We work with the building manager or facilities manager to agree the scaffold layout before erection and to communicate any access restrictions to occupants in advance."
+    },
+    {
+      "id": "faq7",
+      "q": "What documentation do you provide for scaffolding on a commercial office building?",
+      "a": "We provide a full pre-construction documentation pack including method statements, risk assessments, TG20 compliance sheets and, where required, structural calculations. We produce scaffold handover certificates on completion of erection and provide updated inspection records throughout the hire period. We hold Constructionline Gold membership and SSIP accreditation through Achilles, and we carry £10 million public liability insurance. For facilities managers with specific documentation requirements, we can provide documentation in the format required."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you provide scaffolding for a multi-storey office building?",
+      "a": "Yes. We are experienced in scaffolding multi-storey commercial buildings of all heights. For taller buildings, the scaffold design needs to take account of wind loads at height, the structural capacity of the building to accept scaffold ties, and the logistics of erecting and dismantling the scaffold safely. Where the scaffold is particularly tall or complex, we commission structural calculations from a qualified engineer. We will assess the specific requirements of your building at the survey stage and design the scaffold accordingly."
+    }
+  ]
+}

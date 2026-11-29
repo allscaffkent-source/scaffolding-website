@@ -1,0 +1,487 @@
+{
+  "metaTitle": "Scaffolding Hire Kent & South East London | All Scaffolding",
+  "metaDesc": "Scaffolding hire across Kent and South East London. Fully erected, inspected and dismantled. Domestic and commercial. SSIP accredited, £10m insured. Free quote.",
+  "h1": "Scaffolding Hire in Kent & South East London",
+  "eyebrow": "Scaffold Hire — Erected & Dismantled",
+  "breadcrumb": "Scaffolding Hire",
+  "tagline": "Professional scaffolding hire across Kent and South East London. Fully erected, inspected and dismantled. Domestic and commercial scaffold hire. SSIP accredited, £10m insured.",
+  "intro": "All Scaffolding Services Kent Ltd provides scaffolding hire across Kent and South East London for homeowners, contractors, builders, roofers and property managers. Every scaffold hire includes a free site survey, design, erection, inspection throughout the hire period, and dismantling and collection at the end of the works. We do not simply deliver scaffold components — we design, erect and manage the scaffold from start to finish, ensuring it is safe, compliant and fit for purpose throughout the hire period. Our scaffolding hire service covers domestic properties, commercial buildings, industrial sites and everything in between. Whether you need a simple front-elevation scaffold for a roof repair, a full wrap-around scaffold for a house renovation, or a bespoke access scaffold for a commercial project, we provide the right solution at a competitive price.",
+  "trustItems": [
+    {
+      "id": "t1",
+      "stat": "SSIP Accredited",
+      "detail": "Achilles SSIP — independently verified health & safety"
+    },
+    {
+      "id": "t2",
+      "stat": "£10m Liability",
+      "detail": "Fully insured for domestic and commercial projects"
+    },
+    {
+      "id": "t3",
+      "stat": "Constructionline Gold",
+      "detail": "Recognised supply chain standard"
+    },
+    {
+      "id": "t4",
+      "stat": "Achilles Silver Member",
+      "detail": "Verified contractor on the Achilles Network"
+    }
+  ],
+  "whatWeProvideHeading": "What Is Included in Scaffolding Hire?",
+  "whatWeProvideBody": "Our scaffolding hire service is a complete, managed service. The hire price includes everything from initial survey to final collection.",
+  "whatWeProvideItems": [
+    {
+      "id": "wp1",
+      "heading": "Free site survey and design",
+      "body": "We assess the site and design the scaffold before providing a quotation. No charge for the survey."
+    },
+    {
+      "id": "wp2",
+      "heading": "Erection by CISRS-qualified scaffolders",
+      "body": "All scaffolding is erected to TG20 standards by our qualified scaffolders. Competency cards available on request."
+    },
+    {
+      "id": "wp3",
+      "heading": "Scaffold handover certificate",
+      "body": "Provided on completion of erection, confirming the scaffold is safe to use before any work begins."
+    },
+    {
+      "id": "wp4",
+      "heading": "Regular inspections throughout hire",
+      "body": "We carry out all required inspections under the Work at Height Regulations 2005 and provide inspection records."
+    },
+    {
+      "id": "wp5",
+      "heading": "Adaptation and alteration",
+      "body": "We can modify the scaffold as the works progress if the scope changes — contact us to discuss."
+    },
+    {
+      "id": "wp6",
+      "heading": "Dismantling and collection",
+      "body": "We dismantle and remove the scaffold at the end of the hire, leaving the site clean and tidy."
+    }
+  ],
+  "servicesHeading": "Types of Scaffolding Available for Hire",
+  "services": [
+    {
+      "id": "s1",
+      "heading": "Front-elevation scaffold",
+      "body": "Single-elevation access scaffold for roof repairs, chimney works, pointing, rendering and window replacement on domestic and commercial properties."
+    },
+    {
+      "id": "s2",
+      "heading": "Wrap-around scaffold",
+      "body": "Full perimeter scaffold covering two or more elevations for whole-house renovations, re-rendering, re-roofing and external insulation installations."
+    },
+    {
+      "id": "s3",
+      "heading": "Scaffolding for roofers",
+      "body": "Roof-level access scaffold with edge protection for re-roofing, solar panel installation and roof maintenance. Designed to give roofers safe, unrestricted access."
+    },
+    {
+      "id": "s4",
+      "heading": "Chimney scaffold",
+      "body": "Bespoke scaffold designed to provide safe access to chimney stacks for repointing, flashing replacement, pot replacement and chimney removal."
+    },
+    {
+      "id": "s5",
+      "heading": "Roof scaffold with edge protection",
+      "body": "Scaffold incorporating BS EN 13374 compliant edge protection at the roof perimeter for re-roofing, solar panel installation and roof maintenance."
+    },
+    {
+      "id": "s6",
+      "heading": "Chimney and stack scaffold",
+      "body": "Specialist scaffold for chimney breast removal, stack repointing, pot replacement and flashing works on domestic and commercial properties."
+    },
+    {
+      "id": "s7",
+      "heading": "Temporary roof scaffold",
+      "body": "Scaffold supporting a temporary weatherproof roof for re-roofing projects where the building must remain weathertight during the works."
+    },
+    {
+      "id": "s8",
+      "heading": "Emergency scaffolding",
+      "body": "Rapid-response scaffolding for storm damage, structural emergencies and insurance claims. We aim to respond the same day wherever possible."
+    }
+  ],
+  "processHeading": "How the Scaffolding Hire Process Works",
+  "processSteps": [
+    {
+      "id": "ps1",
+      "step": "1",
+      "heading": "Contact us",
+      "body": "Call or message us to describe your project. We will ask about the property, the works and the expected duration."
+    },
+    {
+      "id": "ps2",
+      "step": "2",
+      "heading": "Free site survey",
+      "body": "We visit the site to assess access requirements, ground conditions and any highway considerations. We design the scaffold and prepare a quotation."
+    },
+    {
+      "id": "ps3",
+      "step": "3",
+      "heading": "Quotation and booking",
+      "body": "We provide a written quotation covering erection, hire, inspections and dismantling. Once accepted, we agree a start date."
+    },
+    {
+      "id": "ps4",
+      "step": "4",
+      "heading": "Erection",
+      "body": "Our CISRS-qualified scaffolders erect the scaffold to the agreed design. On completion we provide a scaffold handover certificate."
+    },
+    {
+      "id": "ps5",
+      "step": "5",
+      "heading": "Hire period",
+      "body": "The scaffold remains in place for the duration of the works. We carry out regular inspections and can adapt the scaffold if required."
+    },
+    {
+      "id": "ps6",
+      "step": "6",
+      "heading": "Dismantling",
+      "body": "When the works are complete, we dismantle and remove the scaffold. We leave the site clean and tidy."
+    }
+  ],
+  "areasHeading": "Areas We Cover for Scaffolding Hire",
+  "areasBody": "We provide scaffolding hire across a wide area of Kent and South East London, including Dartford, Gravesend, Swanley, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Sidcup, Welling, Orpington, Crayford, Erith, Chislehurst and South East London. If you are unsure whether we cover your area, please call us.",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "name": "Dartford",
+      "url": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "name": "Gravesend",
+      "url": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "name": "Swanley",
+      "url": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al4",
+      "name": "Sevenoaks",
+      "url": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al5",
+      "name": "Maidstone",
+      "url": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al6",
+      "name": "Medway",
+      "url": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al7",
+      "name": "Chatham",
+      "url": "/scaffolding-in-chatham"
+    },
+    {
+      "id": "al8",
+      "name": "Rochester",
+      "url": "/scaffolding-in-rochester"
+    },
+    {
+      "id": "al9",
+      "name": "Gillingham",
+      "url": "/scaffolding-in-gillingham"
+    },
+    {
+      "id": "al10",
+      "name": "Sittingbourne",
+      "url": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "al11",
+      "name": "Bromley",
+      "url": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al12",
+      "name": "Beckenham",
+      "url": "/scaffolding-in-beckenham"
+    },
+    {
+      "id": "al13",
+      "name": "Bexley",
+      "url": "/scaffolding-in-bexley"
+    },
+    {
+      "id": "al14",
+      "name": "Sidcup",
+      "url": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "al15",
+      "name": "Orpington",
+      "url": "/scaffolding-in-orpington"
+    },
+    {
+      "id": "al16",
+      "name": "Chislehurst",
+      "url": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al17",
+      "name": "Welling",
+      "url": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al18",
+      "name": "Crayford",
+      "url": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al19",
+      "name": "Erith",
+      "url": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al20",
+      "name": "Swanscombe",
+      "url": "/scaffolding-in-swanscombe"
+    },
+    {
+      "id": "59da4fb4",
+      "name": "Rainham",
+      "url": "/scaffolding-in-rainham"
+    },
+    {
+      "id": "a5290e20",
+      "name": "Brockley",
+      "url": "/scaffolding-in-brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "name": "Strood",
+      "url": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "name": "Faversham",
+      "url": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "name": "Tonbridge",
+      "url": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "name": "Thamesmead",
+      "url": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "name": "Eltham",
+      "url": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "name": "Greenwich",
+      "url": "/scaffolding-in-greenwich"
+    }
+  ],
+  "whyHeading": "Why Choose All Scaffolding Services Kent Ltd?",
+  "whyItems": [
+    {
+      "id": "w1",
+      "heading": "Complete managed service",
+      "body": "Survey, design, erection, inspection and dismantling all included. You do not need to manage separate contractors."
+    },
+    {
+      "id": "w2",
+      "heading": "CISRS-qualified scaffolders",
+      "body": "All scaffolding erected by qualified scaffolders to TG20 standards. Competency cards available on request."
+    },
+    {
+      "id": "w3",
+      "heading": "Scaffold handover certificate",
+      "body": "Provided on completion of every erection, confirming the scaffold is safe to use before any work begins."
+    },
+    {
+      "id": "w4",
+      "heading": "Regular inspections included",
+      "body": "We carry out all required inspections under the Work at Height Regulations 2005 throughout the hire period."
+    },
+    {
+      "id": "w5",
+      "heading": "Highway licence management",
+      "body": "We arrange the highway licence on your behalf if the scaffold needs to go over a pavement or road."
+    },
+    {
+      "id": "w6",
+      "heading": "Over 34 years of scaffolding industry experience",
+      "body": "All Scaffolding Services Kent Ltd has been providing scaffolding across Kent and South East London since 1990."
+    },
+    {
+      "id": "w7",
+      "heading": "Constructionline Gold accredited",
+      "body": "Pre-qualified for principal contractor supply chains. Copies of all accreditation certificates available on request."
+    },
+    {
+      "id": "w8",
+      "heading": "Public liability insurance to £10 million",
+      "body": "Full insurance cover throughout the hire period. Certificates provided on request."
+    },
+    {
+      "id": "w9",
+      "heading": "Free, no-obligation quotations",
+      "body": "We provide detailed written quotations following a free site survey. No pressure, no hidden costs."
+    }
+  ],
+  "faqHeading": "Scaffolding Hire — Frequently Asked Questions",
+  "faqs": [
+    {
+      "q": "How much does scaffolding hire cost?",
+      "a": "Scaffolding hire costs depend on the size of the scaffold, the building height, the duration of the hire and the access requirements. A simple front-elevation domestic scaffold typically costs between £400 and £800 for a two-week hire, but prices vary significantly depending on the project. We provide free site surveys and detailed written quotations. Contact us to discuss your requirements.",
+      "id": "faq1"
+    },
+    {
+      "q": "How long does it take to erect scaffolding?",
+      "a": "Most domestic scaffolding can be erected in half a day to a full day. Larger or more complex scaffolds may take longer. We will confirm the erection programme when we provide your quotation. We aim to minimise disruption to you and your neighbours during erection and dismantling.",
+      "id": "faq2"
+    },
+    {
+      "q": "Do I need planning permission for scaffolding?",
+      "a": "In most cases you do not need planning permission for temporary scaffolding on a domestic property. However, if the scaffold needs to go over a public pavement or road, a highway licence is required from the local authority. We manage the highway licence application on your behalf as part of the hire service.",
+      "id": "faq3"
+    },
+    {
+      "q": "How long can I hire scaffolding for?",
+      "a": "There is no fixed minimum or maximum hire period. Most domestic scaffolds are hired for two to six weeks. Longer hire periods are available for larger projects. If the works take longer than expected, we can extend the hire period — contact us as soon as possible to arrange this.",
+      "id": "faq4"
+    },
+    {
+      "q": "Is the scaffolding inspected during the hire period?",
+      "a": "Yes. Under the Work at Height Regulations 2005, scaffolding must be inspected by a competent person before first use, after any event that may have affected its integrity, and at intervals not exceeding seven days. We carry out all required inspections and provide inspection records throughout the hire period.",
+      "id": "faq5"
+    },
+    {
+      "q": "Is it better to hire scaffolding or buy it?",
+      "a": "For most homeowners and contractors, hiring scaffolding is far more practical and cost-effective than buying it. Purchasing scaffold components requires significant capital outlay, storage space, transport and the expertise to erect it safely. Hiring from us includes design, erection, inspection and dismantling by qualified scaffolders, with full insurance cover throughout.",
+      "id": "faq6"
+    },
+    {
+      "q": "Can I erect the scaffolding myself?",
+      "a": "Scaffolding must be erected by a competent person with the appropriate training and experience. Under the Work at Height Regulations 2005, the person erecting the scaffold must be competent to do so. We strongly advise against attempting to erect scaffolding without proper training and qualifications. Our CISRS-qualified scaffolders erect all scaffolding to TG20 standards.",
+      "id": "faq7"
+    },
+    {
+      "q": "What happens if the scaffold is damaged during the hire?",
+      "a": "If the scaffold is damaged during the hire period — for example by a vehicle or adverse weather — contact us immediately. We will arrange a site visit to assess the damage and carry out any necessary repairs. Do not use the scaffold until it has been inspected and confirmed safe by our team.",
+      "id": "faq8"
+    },
+    {
+      "q": "Can you adapt the scaffold if the scope of works changes?",
+      "a": "Yes. We can adapt, extend or modify the scaffold during the hire period if the scope of works changes. Contact us as soon as possible to discuss the changes required and we will arrange a site visit to carry out the alterations.",
+      "id": "faq9"
+    },
+    {
+      "q": "Do you cover my area for scaffolding hire?",
+      "a": "We cover the whole of Kent and South East London for scaffolding hire, including Dartford, Gravesend, Medway, Maidstone, Sevenoaks, Swanley, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Chatham, Rochester, Gillingham, Sittingbourne, Swanscombe and Swanley.",
+      "id": "faq10"
+    },
+    {
+      "q": "Do you provide scaffolding hire for commercial properties?",
+      "a": "Yes. We provide scaffolding hire for commercial properties including offices, retail units, warehouses, schools and public sector buildings. For commercial projects we can provide full documentation including method statements, risk assessments and scaffold handover certificates.",
+      "id": "faq11"
+    },
+    {
+      "q": "What is a scaffold handover certificate?",
+      "a": "A scaffold handover certificate is a document provided by the scaffolding contractor on completion of erection, confirming that the scaffold has been erected in accordance with the design and is safe to use. It records the date of erection, the scaffold design, the maximum load capacity and any restrictions on use. We provide a handover certificate for every scaffold we erect.",
+      "id": "faq12"
+    },
+    {
+      "id": "faq13",
+      "q": "What does TG20 compliance mean for me as a customer?",
+      "a": "TG20 is the industry guidance document produced by the National Access and Scaffolding Confederation (NASC) that sets out how tube-and-fitting scaffolding should be designed and erected to comply with British Standards and the Work at Height Regulations 2005. When we say a scaffold is erected to TG20 standards, it means the design, materials and erection method have followed this guidance. For you as a customer, TG20 compliance means the scaffold has been designed and built to a recognised industry standard, with appropriate load ratings, tie spacings, guardrail heights and base plate arrangements. We provide a TG20 compliance sheet or scaffold handover certificate for every scaffold we erect, which confirms the scaffold meets the required standard and is safe to use."
+    },
+    {
+      "id": "faq14",
+      "q": "What do the scaffold inspections during the hire period actually check?",
+      "a": "Under the Work at Height Regulations 2005, scaffolding must be inspected by a competent person before first use, after any event that may have affected its integrity (such as high winds, an impact or alterations), and at intervals not exceeding seven days. Each inspection checks that the scaffold is still in the condition it was when handed over: that all ties, braces, guardrails, toe boards and base plates are in place and secure; that no components have been removed, damaged or displaced; that the scaffold boards are properly supported and not overloaded; and that the access points and ladders are safe. We record the results of each inspection and provide you with a copy. If any defects are found, we return to rectify them before the scaffold is used again."
+    },
+    {
+      "id": "faq15",
+      "q": "What is the difference between tube-and-fitting scaffold and system scaffold, and which will I get?",
+      "a": "Tube-and-fitting scaffold is built from individual steel tubes and pressed-steel fittings, assembled on site to suit the specific shape and size of the building. It is highly adaptable and can be configured around bay windows, extensions, conservatories and irregular structures. System scaffold uses prefabricated components with built-in connection points, which makes erection faster on regular, straightforward structures. For most domestic and standard commercial hire jobs, tube-and-fitting is the most practical and cost-effective choice because it can be adapted to any building shape. We will use whichever system is most appropriate for your project and will confirm this when we provide your quotation."
+    }
+  ],
+  "ctaHeading": "Get a Free Scaffolding Hire Quote",
+  "ctaBody": "Contact our team for a free site survey and no-obligation scaffolding hire quotation. We cover the whole of Kent and South East London.",
+  "serviceLinks": [
+    {
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding",
+      "id": "sl1"
+    },
+    {
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "id": "sl2"
+    },
+    {
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "id": "sl3"
+    },
+    {
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "id": "sl4"
+    },
+    {
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "id": "sl5"
+    },
+    {
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers",
+      "id": "sl6"
+    },
+    {
+      "label": "Scaffolding for Builders",
+      "href": "/builders-scaffold-kent",
+      "id": "sl7"
+    },
+    {
+      "label": "All Services",
+      "href": "/core-services",
+      "id": "sl8"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent",
+      "subtitle": "Our full Kent coverage area"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London",
+      "subtitle": "Our full South East London coverage area"
+    }
+  ],
+  "pricingHeading": "Scaffolding Hire Pricing Factors",
+  "pricingFactors": [
+    "Size of the scaffold — the number of lifts, bays and elevations required determines the quantity of materials",
+    "Building height — taller buildings require more materials and longer erection and dismantling times",
+    "Duration of the hire — the hire period is a significant factor in the overall cost",
+    "Type of scaffold — standard access scaffolds, birdcage scaffolds and loading bay scaffolds have different cost profiles",
+    "Access to the site — restricted access, confined working space or difficult ground conditions increase erection time",
+    "Highway licence requirements — where the scaffold needs to go over a pavement or road, a licence is required from the local authority",
+    "Neighbour access requirements — where the scaffold needs to cross a boundary or use a neighbour's land",
+    "Edge protection requirements — BS EN 13374 compliant edge protection adds to the scope for roof-level work",
+    "Temporary roof requirements — where a weatherproof roof is needed in addition to the access scaffold",
+    "Alterations during the hire — changes to the scaffold design during the hire period are charged separately",
+    "Location within Kent or South East London — travel and logistics are factored into the quotation"
+  ]
+}

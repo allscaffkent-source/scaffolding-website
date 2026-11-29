@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for Gutter Cleaning | All Scaffolding Kent",
+    "description": "Safe scaffold access for gutter cleaning and maintenance in Kent and South East London. Constructionline Gold accredited. Free site surveys and written quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Gutter Cleaning",
+    "intro": "Gutter cleaning and maintenance on properties above single-storey height requires safe access to the gutters and downpipes at every level. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing scaffold access for gutter cleaning, gutter replacement, and fascia and soffit maintenance across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Gutter Cleaning Needs Scaffold Access",
+    "body": "Gutters on two and three-storey properties cannot be safely accessed from a ladder alone. A properly designed scaffold provides a stable working platform at gutter level, allows the operative to work safely along the full length of the gutter, and protects the public and adjacent properties during works."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Gutter-level platform",
+      "desc": "A working platform at gutter level providing safe access for cleaning, inspection, and repair of gutters and downpipes."
+    },
+    {
+      "id": "a2",
+      "title": "Multi-lift scaffold",
+      "desc": "A multi-lift scaffold providing access to gutters at every floor level on a three or four-storey property."
+    },
+    {
+      "id": "a3",
+      "title": "Fascia and soffit access",
+      "desc": "A scaffold providing safe access for fascia and soffit replacement alongside gutter works."
+    },
+    {
+      "id": "a4",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all working edges during gutter and fascia works."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the garden, driveway, and adjacent properties from falling debris."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for gutter cleaning?",
+      "a": "Yes. We provide scaffolding for gutter cleaning and maintenance across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with property maintenance contractors?",
+      "a": "Yes. We regularly work alongside property maintenance contractors, providing scaffolding that meets their programme requirements."
+    },
+    {
+      "id": "f3",
+      "q": "How quickly can you mobilise?",
+      "a": "We are based in Hextable, Swanley. For standard gutter cleaning projects we typically mobilise within 48-72 hours of quotation acceptance."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for gutter cleaning cost?",
+      "a": "Cost depends on the property size, building height, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/scaffolding-for-fascia-soffit",
+    "/scaffolding-for-guttering-replacement",
+    "/domestic-scaffolding",
+    "/scaffolding-for-maintenance-contractors"
+  ]
+}

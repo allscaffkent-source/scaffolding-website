@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding for Listed Buildings Guide | All Scaffolding Kent",
+    "description": "A guide to scaffolding for listed buildings in Kent and South East London. Planning consent, heritage considerations and specialist scaffolding requirements."
+  },
+  "hero": {
+    "eyebrow": "Heritage Guide",
+    "heading": "Scaffolding for Listed Buildings — What You Need to Know",
+    "intro": "Listed buildings require careful planning when it comes to scaffolding. This guide covers planning consent, heritage considerations, and the specialist scaffolding requirements for Grade I and Grade II listed properties in Kent and South East London."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Do You Need Planning Consent for Scaffolding on a Listed Building?",
+      "body": "In most cases, scaffolding on a listed building does not require listed building consent, provided it does not cause damage to the fabric of the building. However, if the scaffold requires fixings into the historic fabric, or if the works being carried out require listed building consent, you should consult your local planning authority before proceeding."
+    },
+    {
+      "id": "s2",
+      "heading": "Heritage Considerations",
+      "body": "When erecting scaffolding on a listed building, care must be taken to avoid damage to historic masonry, stonework, decorative features and render. Protective padding should be used at all contact points. Fixings should be made into mortar joints rather than stone or brick wherever possible."
+    },
+    {
+      "id": "s3",
+      "heading": "Specialist Scaffolding for Listed Buildings",
+      "body": "Some listed buildings require bespoke scaffold designs — for example, where standard tube-and-fitting scaffolding cannot be used without damaging the fabric of the building. In these cases, a bespoke design by a qualified scaffolding designer may be required. We have over 34 years of experience working on listed and heritage buildings across Kent and South East London."
+    },
+    {
+      "id": "s4",
+      "heading": "Working with Conservation Officers",
+      "body": "For complex listed building projects, it is advisable to consult the local authority conservation officer before work begins. We can provide documentation and method statements to support your application."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need listed building consent for scaffolding?",
+      "a": "In most cases, no. However, if the scaffold requires fixings into the historic fabric, or if the works require listed building consent, you should consult your local planning authority."
+    },
+    {
+      "id": "f2",
+      "q": "Can you erect scaffolding on a Grade I listed building?",
+      "a": "Yes. We have experience erecting scaffolding on Grade I and Grade II listed buildings across Kent and South East London. We use protective padding and take care to avoid damage to the historic fabric."
+    },
+    {
+      "id": "f3",
+      "q": "Do you provide method statements for listed building projects?",
+      "a": "Yes. We provide written risk assessments and method statements on every project, including listed buildings. These can be provided to your conservation officer or planning authority on request."
+    },
+    {
+      "id": "f4",
+      "q": "Do you work on heritage buildings in Kent?",
+      "a": "Yes. We work on listed buildings, conservation areas and heritage properties across Kent and South East London. Call 07956 491594 to discuss your project."
+    }
+  ]
+}

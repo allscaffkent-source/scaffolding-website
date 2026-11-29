@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Mews Houses | South East London & Kent",
+    "description": "Specialist scaffolding for mews houses across South East London and Kent. Safe access in restricted courtyards and narrow mews lanes. Free quotes from experienced contractors."
+  },
+  "hero": {
+    "heading": "Scaffolding for Mews Houses",
+    "intro": "Mews houses present some of the most challenging access conditions for scaffolding — narrow lanes, restricted courtyards, shared access roads and neighbouring properties on all sides. All Scaffolding Services Kent Ltd has over 34 years of scaffolding industry experience and provides specialist scaffolding for mews properties across South East London and Kent."
+  },
+  "whySection": {
+    "heading": "The Access Challenge of Mews Properties",
+    "body": "Mews houses were originally built as stables and coach houses behind larger properties, accessed via a narrow lane or courtyard. They are now predominantly residential, but the access constraints remain. Scaffolding in a mews requires careful planning to work within the restricted space, manage deliveries and erection in a narrow lane, and avoid disruption to neighbouring properties that share the same access. Highway licences may be required if the mews lane is adopted as a public highway."
+  },
+  "features": [
+    {
+      "id": "f1",
+      "title": "Restricted access planning",
+      "desc": "We survey the mews access before quoting to identify any constraints — lane width, overhead obstructions, turning circles for delivery vehicles — and design the scaffold accordingly."
+    },
+    {
+      "id": "f2",
+      "title": "Compact scaffold design",
+      "desc": "In a restricted mews courtyard, the scaffold must be designed to minimise its footprint while still providing safe, compliant access to all working areas."
+    },
+    {
+      "id": "f3",
+      "title": "Neighbour liaison",
+      "desc": "Mews properties share access with neighbours. We liaise with neighbouring residents and manage access arrangements to minimise disruption during erection and dismantling."
+    },
+    {
+      "id": "f4",
+      "title": "Highway licence management",
+      "desc": "If the mews lane is a public highway, a licence from the local authority may be required. We manage the licence application as part of our service."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you erect scaffolding in a narrow mews lane?",
+      "a": "Yes. We have extensive experience of working in restricted mews and courtyard environments. We survey the access before quoting and design the scaffold to work within the available space."
+    },
+    {
+      "id": "f2",
+      "q": "Do I need a highway licence for scaffolding in a mews?",
+      "a": "If the mews lane is adopted as a public highway, a licence from the local authority may be required. We will confirm this when we survey the site and manage the application if required."
+    },
+    {
+      "id": "f3",
+      "q": "What work typically requires scaffolding on a mews house?",
+      "a": "Common works requiring scaffolding on mews properties include roof repairs, chimney work, repointing, rendering, Velux installation, fascia and soffit replacement, and full renovation projects."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover South East London and Kent, including Bromley, Bexley, Greenwich, Lewisham, Dartford, Gravesend, Sevenoaks and surrounding areas."
+    }
+  ]
+}

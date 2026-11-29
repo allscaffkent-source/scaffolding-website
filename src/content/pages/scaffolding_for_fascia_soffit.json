@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Scaffolding for Fascia & Soffit Replacement | All Scaffolding Kent",
+    "description": "Safe, reliable scaffolding for fascia and soffit replacement across Kent and South East London. NASC accredited. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Fascia & Soffit Replacement",
+    "intro": "All Scaffolding Services Kent Ltd provides safe, fully compliant scaffolding for fascia board and soffit replacement projects across Kent and South East London. With over 34 years of scaffolding industry experience, we give your roofline contractors the safe working platform they need."
+  },
+  "whySection": {
+    "heading": "Why Proper Scaffolding Matters for Roofline Work",
+    "body": "Fascia and soffit replacement requires working at eaves height around the full perimeter of a property. A properly erected scaffold gives operatives a stable, level platform to work from, eliminating the risks associated with ladders or makeshift access. Our NASC-accredited scaffolding meets all Working at Height Regulations requirements."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Eaves-level scaffold",
+      "desc": "Full perimeter scaffold at eaves height, ideal for complete fascia and soffit replacement on detached and semi-detached properties."
+    },
+    {
+      "id": "at2",
+      "title": "Sectional scaffold",
+      "desc": "Erected in sections to match the roofline contractor's programme, reducing disruption and cost on larger properties."
+    },
+    {
+      "id": "at3",
+      "title": "Birdcage scaffold",
+      "desc": "Used where access is required to a flat roof or parapet alongside fascia and soffit works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for fascia and soffit replacement?",
+      "a": "For most two-storey and above properties, scaffolding is the safest and most efficient access method for fascia and soffit replacement. It gives roofline contractors a stable platform and complies with Working at Height Regulations."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffolding be up?",
+      "a": "For a typical semi-detached property, scaffolding for fascia and soffit replacement is usually in place for 3–5 days. We erect and dismantle around your roofline contractor's schedule."
+    },
+    {
+      "id": "f3",
+      "q": "Can you erect scaffolding at short notice?",
+      "a": "Yes. We aim to accommodate urgent requests wherever possible. Call us on 01322 800 333 to discuss your requirements."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover the whole of Kent?",
+      "a": "Yes. We cover all of Kent and South East London, including Dartford, Gravesend, Maidstone, Bromley, Bexley, and surrounding areas."
+    }
+  ]
+}

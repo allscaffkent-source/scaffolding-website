@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Scaffolding for Brickwork Repairs | All Scaffolding Kent",
+    "description": "Safe scaffolding for brickwork repairs and repointing across Kent and South East London. NASC accredited. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Brickwork Repairs",
+    "intro": "All Scaffolding Services Kent Ltd provides safe, fully compliant scaffolding for brickwork repairs, repointing, and rebuilding across Kent and South East London. With over 34 years of scaffolding industry experience, we give your bricklayers the safe working platform they need."
+  },
+  "whySection": {
+    "heading": "Why Proper Scaffolding Matters for Brickwork Repairs",
+    "body": "Brickwork repairs and repointing require close-access working at height. A properly erected scaffold provides a stable, level platform for bricklayers, meeting all Working at Height Regulations requirements and protecting the public from falling debris."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Independent tied scaffold",
+      "desc": "The standard access solution for brickwork repairs on two-storey and above properties."
+    },
+    {
+      "id": "at2",
+      "title": "Debris netting",
+      "desc": "Debris netting fitted to the scaffold to contain brick dust and debris during repairs."
+    },
+    {
+      "id": "at3",
+      "title": "Protective sheeting",
+      "desc": "Protective sheeting used to weatherproof the scaffold during extended brickwork repair projects."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for brickwork repairs?",
+      "a": "Yes. Brickwork repairs at first-floor level and above require safe access under the Work at Height Regulations 2005."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffolding be up?",
+      "a": "For a typical brickwork repair project, scaffolding is usually in place for 1–4 weeks depending on the scope of works."
+    },
+    {
+      "id": "f3",
+      "q": "Do you cover the whole of Kent?",
+      "a": "Yes. We cover all of Kent and South East London, including Dartford, Gravesend, Maidstone, Bromley, and Bexley."
+    }
+  ]
+}

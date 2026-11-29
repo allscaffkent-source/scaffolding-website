@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "What Is a Scaffolding Licence? | All Scaffolding Kent",
+    "description": "What is a scaffolding licence and when do you need one? A plain-English guide to Section 169 highway licences for scaffolding in Kent and South East London."
+  },
+  "hero": {
+    "eyebrow": "Scaffolding Guide",
+    "heading": "What Is a Scaffolding Licence?",
+    "intro": "A scaffolding licence — formally a Section 169 licence under the Highways Act 1980 — is required whenever scaffolding is erected on, over, or adjacent to the public highway. This guide explains when you need one and how we manage the process."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Is a Section 169 Licence?",
+      "body": "A Section 169 licence is a formal permission granted by the highway authority (the local council, or TfL for Red Routes in London) to place scaffolding on or over the public highway. It is a legal requirement under the Highways Act 1980."
+    },
+    {
+      "id": "s2",
+      "heading": "When Do You Need a Scaffolding Licence?",
+      "body": "A licence is required whenever any part of the scaffold — standards, boards, fans, or hoarding — is placed on the pavement or carriageway, or overhangs the public footway. This applies even if the scaffold base is on private land."
+    },
+    {
+      "id": "s3",
+      "heading": "How We Manage the Process",
+      "body": "All Scaffolding Services Kent Ltd manages the full licence application on your behalf. With over 34 years of scaffolding industry experience, we handle all documentation, fees, and liaison with the highway authority as part of our service."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need a licence if the scaffold is on private land?",
+      "a": "If any part of the scaffold overhangs the public footway, a Section 169 licence is required even if the base is on private land."
+    },
+    {
+      "id": "f2",
+      "q": "Who applies for the licence?",
+      "a": "We manage the full application process on your behalf. You do not need to contact the council directly."
+    },
+    {
+      "id": "f3",
+      "q": "How long does it take to get a scaffolding licence?",
+      "a": "Most highway authorities require 5–10 working days' notice. We factor this into our project planning."
+    },
+    {
+      "id": "f4",
+      "q": "What happens if scaffolding is erected without a licence?",
+      "a": "Erecting scaffolding on the highway without a licence is a criminal offence under the Highways Act 1980 and can result in prosecution and fines."
+    }
+  ]
+}

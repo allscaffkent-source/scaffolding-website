@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Scaffolding Permits — Thanet District Council | All Scaffolding",
+    "description": "How to obtain a scaffolding licence in Thanet. Covers Kent County Council highway authority requirements, coastal wind loading, fees, and timescales."
+  },
+  "hero": {
+    "eyebrow": "Council Permit Guide",
+    "heading": "Scaffolding Permits in Thanet",
+    "intro": "A practical guide to obtaining scaffolding licences in the Thanet District Council area — covering Kent County Council highway authority requirements, coastal exposure considerations, application process, fees and timescales."
+  },
+  "authoritySection": {
+    "heading": "Who Issues Scaffolding Licences in Thanet?",
+    "body": "Thanet falls within the administrative county of Kent. The highway authority for all public roads in Thanet — including the A28, A253, and local streets in Margate, Ramsgate, and Broadstairs — is Kent County Council (KCC). KCC issues scaffolding licences under Section 169 of the Highways Act 1980. Thanet District Council is the local planning authority and handles planning permission and environmental health, but does not issue highway scaffolding licences. Thanet is a coastal district and scaffold in exposed coastal locations must be designed to withstand higher wind loads than inland locations."
+  },
+  "timescales": [
+    {
+      "id": "t1",
+      "label": "Standard application",
+      "value": "5–10 working days"
+    },
+    {
+      "id": "t2",
+      "label": "Emergency application",
+      "value": "24–48 hours (higher fee)"
+    },
+    {
+      "id": "t3",
+      "label": "Licence duration",
+      "value": "Up to 3 months (renewable)"
+    },
+    {
+      "id": "t4",
+      "label": "Insurance minimum",
+      "value": "£5 million public liability"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need a permit for scaffolding in Thanet?",
+      "a": "Yes, if any part of the scaffold extends over or onto the public highway — including the pavement — you need a licence from Kent County Council as the highway authority."
+    },
+    {
+      "id": "f2",
+      "q": "Does coastal exposure affect my scaffold design?",
+      "a": "Yes — scaffold in coastal locations must be designed to withstand higher wind loads than inland locations. We take coastal exposure into account in all our scaffold designs for Thanet."
+    },
+    {
+      "id": "f3",
+      "q": "How long does a Thanet scaffolding permit take?",
+      "a": "KCC typically processes standard applications within 5–10 working days. We recommend applying at least two weeks before your intended start date."
+    },
+    {
+      "id": "f4",
+      "q": "Can All Scaffolding handle the permit application for me?",
+      "a": "Yes. We manage the full permit application process on your behalf for all works in the Thanet area, including preparation, liaison with KCC, and compliance with all conditions."
+    }
+  ]
+}

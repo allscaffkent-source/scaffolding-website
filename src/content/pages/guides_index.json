@@ -1,0 +1,111 @@
+{
+  "hero": {
+    "eyebrow": "Scaffolding Knowledge Hub",
+    "heading": "Scaffolding Guides and Industry Resources",
+    "intro": "Authoritative guides to scaffolding costs, compliance, temporary roof systems, highway permits, and local council rules — written from over 34 years of scaffolding industry experience."
+  },
+  "about": {
+    "heading": "About these guides",
+    "body1": "These guides are produced by All Scaffolding Services Kent Ltd, a scaffolding contractor with over 34 years of scaffolding industry experience operating across Kent and South East London.",
+    "body2": "Our commercial operating area is Kent and South East London. These guides are written to provide useful, accurate information for anyone in the UK who needs to understand scaffolding requirements, costs, and compliance — not just our local customers.",
+    "body3": "Where we cite legislation, industry standards, or guidance, we link to the authoritative source. We distinguish England-wide principles from local authority rules. We do not invent prices, standards, or compliance requirements."
+  },
+  "services": {
+    "heading": "Scaffolding services in Kent and South East London",
+    "body": "For domestic and commercial scaffolding enquiries across Kent and South East London, contact All Scaffolding Services Kent Ltd. Constructionline Gold and Achilles SSIP accredited."
+  },
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Commercial scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Domestic scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Chimney scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Areas we cover"
+    },
+    {
+      "id": "sl5",
+      "label": "About us and accreditations"
+    }
+  ],
+  "guides": [
+    {
+      "id": "g1",
+      "href": "/guides/scaffolding-hire-cost-uk",
+      "eyebrow": "Pricing guide",
+      "title": "UK Scaffolding Hire Costs and Pricing Guide 2026/2027",
+      "description": "Understand the factors that drive scaffolding hire costs across the UK — property types, building height, access complexity, hire periods, and what to look for when comparing quotes.",
+      "topics": [
+        "Domestic pricing factors",
+        "Commercial pricing factors",
+        "Hire periods",
+        "Temporary roof costs",
+        "Pavement licence costs"
+      ]
+    },
+    {
+      "id": "g2",
+      "href": "/guides/temporary-roof-scaffolding-guide",
+      "eyebrow": "Technical guide",
+      "title": "Temporary Roof Scaffolding Systems: Design, Spans and Costs",
+      "description": "A technical guide to temporary roof systems — when they are required, how they are designed and specified, structural and engineering considerations, and the factors that determine their cost.",
+      "topics": [
+        "System configurations",
+        "Design requirements",
+        "Structural loading",
+        "Weather protection",
+        "Safety and compliance"
+      ]
+    },
+    {
+      "id": "g3",
+      "href": "/guides/tg20-21-cdm-scaffolding-compliance",
+      "eyebrow": "Compliance guide",
+      "title": "TG20:21 and CDM 2015 Scaffolding Compliance Guide",
+      "description": "A practical guide to scaffolding compliance — covering TG20:21 compliance sheets, bespoke scaffold design, CDM 2015 duties, RAMS, scaffold inspections, and handover requirements.",
+      "topics": [
+        "TG20:21 compliance sheets",
+        "Bespoke design",
+        "CDM 2015 duties",
+        "RAMS",
+        "Scaffold inspection and handover"
+      ]
+    },
+    {
+      "id": "g4",
+      "href": "/guides/scaffolding-pavement-licence-uk",
+      "eyebrow": "Regulatory guide",
+      "title": "Scaffolding Pavement Licences and Highway Permits in England",
+      "description": "Everything you need to know about pavement licences and highway permits for scaffolding in England — the application process, fees, lead times, local authority differences, and responsibilities.",
+      "topics": [
+        "Legal basis",
+        "Application process",
+        "Fees and lead times",
+        "Pedestrian access",
+        "Traffic management"
+      ]
+    },
+    {
+      "id": "g5",
+      "href": "/guides/scaffolding-costs-and-permit-rules-kent",
+      "eyebrow": "Local pricing guide",
+      "title": "2026 Scaffolding Costs & Council Permit Rules | Kent & SE London",
+      "description": "Transparent 2026 guide prices for domestic scaffolding in Kent and South East London, plus council permit rules for Bexley, Bromley, Medway, and Kent County Council.",
+      "topics": [
+        "Domestic guide prices",
+        "Commercial pricing",
+        "Council permit rules",
+        "Bexley and Bromley",
+        "Medway and Kent"
+      ]
+    }
+  ]
+}

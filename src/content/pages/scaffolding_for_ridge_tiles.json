@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Ridge Tile Repair & Replacement | Kent & SE London",
+    "description": "Safe scaffolding for ridge tile repair and replacement across Kent and South East London. Domestic and commercial. Free quotes. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Ridge Tile Repair & Replacement",
+    "intro": "Ridge tile repair and replacement is one of the most common domestic roofing jobs in Kent and South East London. All Scaffolding Services Kent Ltd provides safe, compliant scaffolding for ridge tile work on all property types, with over 34 years of scaffolding industry experience."
+  },
+  "whySection": {
+    "heading": "Why Scaffolding Is Required for Ridge Tile Work",
+    "body": "Ridge tiles sit at the apex of a pitched roof — the highest and most exposed point. Working at ridge level requires a safe working platform that allows the roofer to work with both hands free, carry materials safely, and apply mortar or dry-fix components without risk of falling. The Working at Height Regulations 2005 require that all work at height is properly planned and that suitable access equipment is provided. For ridge tile work, scaffolding is the standard compliant solution."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full roof scaffold",
+      "desc": "A full scaffold around the property provides access to all elevations and the ridge, suitable for complete re-ridging or where multiple elevations need attention."
+    },
+    {
+      "id": "a2",
+      "title": "Single-elevation scaffold",
+      "desc": "Where only one elevation needs attention, a single-elevation scaffold reduces cost and disruption while still providing compliant access."
+    },
+    {
+      "id": "a3",
+      "title": "Ridge board or cat ladder",
+      "desc": "For minor repairs, a ridge board or roof ladder used from a scaffold platform at eaves level may be sufficient. We will advise on the most appropriate configuration."
+    },
+    {
+      "id": "a4",
+      "title": "Edge protection",
+      "desc": "Edge protection at eaves level is required for all ridge tile work to protect operatives from falls to the ground."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for ridge tile repair?",
+      "a": "Yes, in most cases. Ridge tiles are at the highest point of the roof and working at this height requires a safe working platform. The Working at Height Regulations 2005 require suitable access equipment for all work at height."
+    },
+    {
+      "id": "f2",
+      "q": "How long does scaffolding for ridge tile work take to erect?",
+      "a": "For a standard semi-detached or terraced house, scaffolding for ridge tile work can typically be erected in half a day to a full day. We will advise on timescales when we survey the site."
+    },
+    {
+      "id": "f3",
+      "q": "Can I combine ridge tile scaffolding with other roof work?",
+      "a": "Yes. If you are having other roof work carried out at the same time — such as chimney repointing, Velux installation or general re-tiling — we can design the scaffold to serve all trades simultaneously."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

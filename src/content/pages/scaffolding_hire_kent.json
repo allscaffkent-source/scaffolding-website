@@ -1,0 +1,212 @@
+{
+  "metaTitle": "Scaffolding Hire Kent | Scaffold Hire & Erection",
+  "metaDesc": "Scaffolding hire across Kent. Erected, maintained and struck by CISRS scaffolders. Domestic and commercial. SSIP accredited, £10m insured.",
+  "breadcrumb": "Scaffolding Hire Kent",
+  "eyebrow": "Scaffolding Hire — Kent",
+  "h1": "Scaffolding Hire in Kent",
+  "tagline": "Scaffolding hire across Kent. We erect, maintain and strike your scaffold. Domestic and commercial. CISRS scaffolders, SSIP accredited, £10m insured.",
+  "introHeading": "Scaffolding hire across Kent",
+  "introParagraphs": [
+    "We provide scaffolding hire across the whole of Kent, covering Dartford, Gravesend, Medway, Maidstone, Sevenoaks, Tonbridge, Faversham, Sittingbourne and all surrounding areas. Our scaffolding hire service includes erection, maintenance during the hire period and striking on completion — we do not simply deliver materials and leave you to manage the scaffold yourself.",
+    "All our scaffold is erected by CISRS-carded scaffolders and inspected regularly throughout the hire period. We provide a handover certificate on completion of erection and maintain the scaffold in a safe condition throughout the hire.",
+    "We are SSIP accredited, Constructionline Gold accredited and carry full public liability insurance to £10m."
+  ],
+  "whatIncludedHeading": "What is included in our scaffolding hire service",
+  "includedItems": [
+    {
+      "id": "ii1",
+      "text": "Site survey and scaffold design before erection"
+    },
+    {
+      "id": "ii2",
+      "text": "Erection by CISRS-carded scaffolders"
+    },
+    {
+      "id": "ii3",
+      "text": "Handover certificate on completion of erection"
+    },
+    {
+      "id": "ii4",
+      "text": "Regular inspection throughout the hire period"
+    },
+    {
+      "id": "ii5",
+      "text": "Adaptation and modification during the hire if required"
+    },
+    {
+      "id": "ii6",
+      "text": "Striking and removal on completion"
+    }
+  ],
+  "workTypesHeading": "Scaffolding hire for all project types in Kent",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Domestic scaffolding hire",
+      "body": "Scaffolding hire for homeowners across Kent. Roof repairs, chimney work, repointing, rendering, loft conversions and extensions."
+    },
+    {
+      "id": "wt2",
+      "heading": "Commercial scaffolding hire",
+      "body": "Scaffolding hire for commercial properties across Kent. Offices, retail, industrial, schools and all commercial building types."
+    },
+    {
+      "id": "wt3",
+      "heading": "Short-term hire",
+      "body": "Short-term scaffolding hire for projects requiring access for a few days or weeks. We are flexible on hire periods and will agree the duration with you when we quote."
+    },
+    {
+      "id": "wt4",
+      "heading": "Long-term hire",
+      "body": "Long-term scaffolding hire for extended projects including major refurbishments, new builds and phased maintenance programmes."
+    },
+    {
+      "id": "wt5",
+      "heading": "Trade hire",
+      "body": "Scaffolding hire for roofing contractors, builders, painters and other tradespeople working across Kent. We work with trades of all sizes."
+    },
+    {
+      "id": "wt6",
+      "heading": "Emergency hire",
+      "body": "Emergency scaffolding hire for urgent situations including storm damage and structural failure. We provide 24-hour emergency response."
+    }
+  ],
+  "areasHeading": "Scaffolding hire coverage across Kent",
+  "areasBody": "We cover the whole of Kent from our base in Hextable:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al4",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "al5",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al6",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al7",
+      "label": "Rochester",
+      "href": "/scaffolding-in-rochester"
+    },
+    {
+      "id": "al8",
+      "label": "Chatham",
+      "href": "/scaffolding-in-chatham"
+    },
+    {
+      "id": "al9",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "al10",
+      "label": "Sittingbourne",
+      "href": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "al11",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al12",
+      "label": "Hextable",
+      "href": "/scaffolding-in-hextable"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    },
+    {
+      "id": "rs2",
+      "label": "Domestic Scaffolding Kent",
+      "href": "/domestic-scaffolding-kent"
+    },
+    {
+      "id": "rs3",
+      "label": "Commercial Scaffolding Kent",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding Kent",
+      "href": "/scaffolding-kent"
+    },
+    {
+      "id": "rs5",
+      "label": "Emergency Scaffolding Kent",
+      "href": "/emergency-scaffolding-kent"
+    },
+    {
+      "id": "rs6",
+      "label": "Scaffolding Inspection Service",
+      "href": "/scaffolding-inspection-service"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "How much does scaffolding hire cost in Kent?",
+      "a": "Scaffolding hire costs in Kent depend on the size of the scaffold, the duration of hire and the type of project. We provide free, no-obligation quotes for all scaffolding hire projects across Kent. Call 07956 491594."
+    },
+    {
+      "id": "faq2",
+      "q": "Do you just deliver scaffolding or do you erect it?",
+      "a": "We erect, maintain and strike all our scaffold. We do not simply deliver materials. All scaffold is erected by CISRS-carded scaffolders and inspected regularly throughout the hire period."
+    },
+    {
+      "id": "faq3",
+      "q": "How long is the minimum hire period?",
+      "a": "We are flexible on hire periods and will agree the duration with you when we quote. We can accommodate short-term hire for projects requiring access for a few days as well as long-term hire for extended projects."
+    },
+    {
+      "id": "faq4",
+      "q": "What areas of Kent do you cover for scaffolding hire?",
+      "a": "We cover the whole of Kent from our base in Hextable. This includes Dartford, Gravesend, Sevenoaks, Tonbridge, Maidstone, Medway, Faversham, Sittingbourne and all surrounding areas."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding hire for tradespeople in Kent?",
+      "a": "Yes. We work regularly with roofing contractors, builders, painters and other tradespeople across Kent. We can provide scaffolding hire on a trade basis with competitive rates for regular customers."
+    },
+    {
+      "id": "faq6",
+      "q": "How much does scaffolding hire cost in Kent?",
+      "a": "Scaffolding hire costs in Kent depend on the size and height of the structure, the number of elevations, the access constraints, and the hire period. For a standard domestic scaffold on a two-storey property, hire costs typically range from £600 to £1,200 for a standard hire period. For larger or more complex structures, the cost will be higher. We provide fixed-price quotations that include erection, hire, inspections and dismantling. Contact us on 07956 491594 for a free quotation."
+    },
+    {
+      "id": "faq7",
+      "q": "How quickly can you deliver and erect scaffolding hire in Kent?",
+      "a": "In most cases we can erect scaffolding within two to five working days of receiving your order, subject to our current workload. For urgent jobs, we can often respond faster. We cover the whole of Kent from our base in Hextable, Swanley, and our over 34 years of scaffolding industry experience means we can assess and respond to most scaffolding hire requests quickly. Call us on 07956 491594 to discuss your timescale."
+    },
+    {
+      "id": "faq8",
+      "q": "What is included in a scaffolding hire contract in Kent?",
+      "a": "Our scaffolding hire contracts in Kent include the design and erection of the scaffold, a scaffold handover certificate on completion of erection, regular inspections throughout the hire period with written inspection records, any necessary adaptations to the scaffold during the hire period, and dismantling and removal at the end of the hire. We also provide method statements and risk assessments before work begins, and TG20 compliance sheets or structural calculations where required. All our scaffolding is erected by CISRS-qualified scaffolders."
+    }
+  ]
+}

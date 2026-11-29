@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Crash Deck Scaffolding Kent & SE London | All Scaffolding",
+    "description": "Crash decks and fan scaffolds for pedestrian protection and debris containment in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Crash Deck Scaffolding — Kent & South East London",
+    "intro": "Crash decks — also known as fan scaffolds or protective fans — are horizontal scaffold platforms erected over pedestrian areas, footpaths, and public spaces to protect the public from falling debris during overhead construction or maintenance work. All Scaffolding Services Kent has over 34 years of scaffolding industry experience designing and installing crash decks for local authorities, main contractors, and property owners across Kent and South East London."
+  },
+  "whatIsIt": {
+    "heading": "What Is a Crash Deck?",
+    "body": "A crash deck is a robust scaffold platform, typically boarded and netted, erected at a level below the working area to catch any tools, materials, or debris that might fall. It is distinct from a working platform — operatives work above the crash deck, not on it. Crash decks are required by the CDM Regulations 2015 wherever there is a risk of falling objects injuring members of the public or workers in the area below. They are commonly used over footpaths, building entrances, car parks, and live roads."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "Footpath and pavement protection",
+      "desc": "Protecting pedestrians on public footpaths adjacent to buildings undergoing repair, refurbishment, or demolition."
+    },
+    {
+      "id": "a2",
+      "title": "Building entrance canopies",
+      "desc": "Maintaining safe access to building entrances during overhead facade or roof work."
+    },
+    {
+      "id": "a3",
+      "title": "Car park and driveway protection",
+      "desc": "Protecting vehicles and pedestrians in car parks beneath elevated working areas."
+    },
+    {
+      "id": "a4",
+      "title": "Live road protection",
+      "desc": "Protecting traffic and pedestrians on live roads where overhead work cannot be stopped."
+    },
+    {
+      "id": "a5",
+      "title": "Demolition and strip-out",
+      "desc": "Containing debris during demolition, strip-out, and structural alteration works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Is a crash deck the same as a fan scaffold?",
+      "a": "Yes — the terms are used interchangeably. A fan scaffold or protective fan is a crash deck erected at an angle to deflect falling debris away from the protected area below."
+    },
+    {
+      "id": "f2",
+      "q": "When is a crash deck legally required?",
+      "a": "Under the CDM Regulations 2015, a crash deck is required wherever there is a foreseeable risk of falling objects injuring people below. This is a risk assessment decision, but in practice any overhead work above a public footpath, entrance, or occupied area will require one."
+    },
+    {
+      "id": "f3",
+      "q": "Do I need a highway licence for a crash deck?",
+      "a": "If the crash deck extends over a public highway — including a footpath — you will need a licence from the highway authority. We handle all licence applications as part of our service."
+    },
+    {
+      "id": "f4",
+      "q": "How much does a crash deck cost?",
+      "a": "Cost depends on the span, height, and duration of hire. Call us on 01322 800333 or use the contact form below for a free site visit and quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Can a crash deck be used as a working platform?",
+      "a": "A crash deck is designed as a protective platform, not a working platform. If operatives need to work at the crash deck level, it must be designed and loaded accordingly, and the appropriate edge protection and access arrangements must be in place."
+    }
+  ]
+}

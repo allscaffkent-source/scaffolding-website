@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Scaffolding Cost Guide South East London 2026 | All Scaffolding",
+    "description": "Typical scaffolding costs in South East London in 2026. Domestic, commercial and specialist scaffolding prices for Bromley, Bexley, Lewisham and surrounding areas."
+  },
+  "hero": {
+    "eyebrow": "Cost Guide",
+    "heading": "Scaffolding Costs in South East London — 2026 Guide",
+    "intro": "Scaffolding costs in South East London are influenced by urban access constraints, highway licence requirements, and the density of the built environment. This guide covers typical price ranges for Bromley, Bexley, Lewisham, Greenwich, and surrounding boroughs."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Domestic Scaffolding in South East London",
+      "body": "Domestic scaffolding in South East London typically costs between £500 and £1,200 for a standard two-week hire. Urban access restrictions, parking suspensions, and highway licences can add to the overall cost."
+    },
+    {
+      "id": "s2",
+      "heading": "Commercial Scaffolding in South East London",
+      "body": "Commercial scaffolding projects in South East London are priced on a project basis. TfL Red Route licences, London Borough highway licences, and traffic management requirements are factored into our quotes."
+    },
+    {
+      "id": "s3",
+      "heading": "Highway Licence Costs",
+      "body": "London Borough highway licence fees vary by borough and duration. We manage all licence applications on your behalf and pass fees on at cost."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Is scaffolding more expensive in London than Kent?",
+      "a": "Urban access constraints, parking suspensions, and highway licence requirements typically make scaffolding in South East London 10–20% more expensive than equivalent projects in Kent."
+    },
+    {
+      "id": "f2",
+      "q": "Do you cover all South East London boroughs?",
+      "a": "Yes. We cover Bromley, Bexley, Lewisham, Greenwich, Southwark, and surrounding areas."
+    },
+    {
+      "id": "f3",
+      "q": "How do I get a quote for South East London?",
+      "a": "Call us on 01322 800 333 or use our online enquiry form. We aim to provide quotes within 24 hours."
+    },
+    {
+      "id": "f4",
+      "q": "Do you manage TfL Red Route licences?",
+      "a": "Yes. We manage all TfL and London Borough highway licence applications on your behalf."
+    }
+  ]
+}

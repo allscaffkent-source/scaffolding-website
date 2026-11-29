@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Cladding Kent | All Scaffolding",
+    "description": "Safe scaffold access for cladding installation and replacement in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Cladding",
+    "intro": "Cladding installation and replacement projects in Kent and South East London require scaffold that can support heavy panel deliveries, provide safe working platforms at every level, and comply with fire safety and CDM requirements. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing robust scaffold systems for cladding projects on residential, commercial, and industrial buildings."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Cladding",
+    "body": "Cladding work involves heavy panels, complex fixing systems, and multiple trades working at height simultaneously. A properly designed cladding scaffold provides safe access at every level, integral loading bays for panel delivery, and a stable working platform that meets the loading requirements of the cladding system. CDM 2015 requires a pre-construction phase plan for notifiable cladding projects."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "System scaffold",
+      "desc": "A modular system scaffold — Cuplok or Layher — providing a rigid, adaptable structure for multi-storey cladding projects."
+    },
+    {
+      "id": "a2",
+      "title": "Loading bay scaffold",
+      "desc": "An integral loading bay providing a safe platform for delivering cladding panels to upper floors."
+    },
+    {
+      "id": "a3",
+      "title": "Suspended scaffold",
+      "desc": "A suspended working platform for cladding replacement on tall buildings where ground-based scaffold is impractical."
+    },
+    {
+      "id": "a4",
+      "title": "Shrink-wrap enclosure",
+      "desc": "A weatherproof enclosure protecting the building fabric and cladding materials during installation."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the public and adjacent properties from falling materials during cladding works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What type of scaffold is used for cladding?",
+      "a": "System scaffold — Cuplok or Layher — is most commonly used for cladding projects because of its rigidity, adaptability, and high load capacity. Tube-and-fitting scaffold is used for complex or irregular facades."
+    },
+    {
+      "id": "f2",
+      "q": "Do you work with cladding contractors?",
+      "a": "Yes — we work with cladding contractors and principal contractors on CDM-notifiable cladding projects, providing method statements, risk assessments, and handover certificates."
+    },
+    {
+      "id": "f3",
+      "q": "Can you provide a loading bay for panel delivery?",
+      "a": "Yes — we can design an integral loading bay into the scaffold to provide a safe platform for delivering cladding panels to upper floors."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for cladding cost?",
+      "a": "Cost depends on the size of the building, the number of lifts required, and the hire duration. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you comply with fire safety requirements for cladding scaffold?",
+      "a": "Yes — we are fully aware of the fire safety requirements for scaffold on buildings with combustible cladding and can advise on the appropriate scaffold design and materials."
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "metaTitle": "Scaffolding in Chichester, West Sussex | All Scaffolding Kent",
+  "metaDesc": "Professional scaffolding in Chichester, West Sussex. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained.",
+  "h1": "Scaffolding in Chichester",
+  "eyebrow": "West Sussex Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Chichester",
+  "tagline": "Reliable scaffolding across Chichester and the surrounding West Sussex area.",
+  "coreAreaHeading": "Scaffolding services across Chichester",
+  "coreAreaBody1": "All Scaffold Services provides professional scaffolding throughout Chichester, West Sussex. From the historic city centre to the surrounding residential areas and villages, our CISRS-trained operatives deliver safe, compliant access solutions for domestic and commercial projects of all sizes.",
+  "coreAreaBody2": "We cover all PO19 and PO20 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "Our team holds Constructionline Gold membership and Achilles SSIP accreditation, giving Chichester homeowners and contractors confidence in our safety standards.",
+  "domesticHeading": "Domestic scaffolding in Chichester",
+  "domesticBody1": "Chichester's housing stock is particularly diverse, including listed Georgian and Victorian properties within the city walls, period cottages in the surrounding villages, and modern residential developments on the city's outskirts. Listed and heritage properties require scaffold approaches that protect historic fabric.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Chichester."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Chichester."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Chichester properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Chichester homes, including temporary roof protection."
+    },
+    {
+      "id": "ds5",
+      "heading": "Listed building scaffolding",
+      "body": "Specialist scaffold approaches for listed and heritage properties within Chichester's conservation areas, protecting historic fabric."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Chichester",
+  "roofingBody1": "We provide roof-level access scaffolding for all roofing trades operating in Chichester and the surrounding West Sussex area.",
+  "roofingBody2": "Our roofing scaffolds include edge protection, toe boards and debris netting as standard, meeting all HSE requirements for work at height.",
+  "roofingBody3": "We work alongside Chichester's roofing contractors, providing erected and struck scaffolding to fit their project timelines.",
+  "loftExtensionHeading": "Loft conversion scaffolding in Chichester",
+  "loftExtensionBody1": "Loft conversions are a popular way to add space to Chichester's semi-detached and terraced properties. We provide the full scaffold package for dormer and Velux conversions.",
+  "loftExtensionBody2": "Our loft conversion scaffolds include temporary roof protection where required, protecting the interior during structural works.",
+  "loftExtensionBody3": "We coordinate directly with your builder to ensure the scaffold is in place when needed and struck promptly on completion.",
+  "commercialHeading": "Commercial scaffolding in Chichester",
+  "commercialBody1": "Chichester has a significant commercial base, including the city centre retail and hospitality sector, the Chichester Business Park, and public sector buildings including the hospital and university. We provide scaffolding for all commercial property types.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "commercialBody3": "We hold the accreditations required by most principal contractors, including Constructionline Gold membership and Achilles SSIP accreditation.",
+  "tradeHeading": "Trade scaffolding in Chichester",
+  "tradeBody1": "We provide scaffolding to the full range of building trades operating in Chichester, from sole-trader roofers to multi-trade contractors.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Chichester and the PO19/PO20 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers and stonemasons",
+      "body": "Working platforms for brickwork, stonework and masonry repairs on Chichester properties, including listed buildings."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Chichester."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Chichester homes and commercial buildings."
+    }
+  ],
+  "tradeBody2": "We offer competitive trade rates and reliable erection and striking schedules to keep your Chichester projects on programme.",
+  "tempRoofHeading": "Temporary roof scaffolding in Chichester",
+  "tempRoofBody1": "Temporary roof structures protect Chichester properties during major roofing works, allowing work to continue in all weather conditions.",
+  "tempRoofBody2": "We design and erect temporary roofs for full re-roofing projects, fire-damaged properties and buildings undergoing structural repairs.",
+  "tempRoofBody3": "Our temporary roof systems comply with BS EN 12811 and are designed to suit each project's specific requirements.",
+  "chimneyHeading": "Chimney scaffolding in Chichester",
+  "chimneyBody1": "We provide specialist chimney scaffolding for all types of chimney work across Chichester and the surrounding West Sussex area.",
+  "chimneyBody2": "Our chimney scaffolds include independent tied scaffolds, birdcage structures and hanging scaffolds depending on the chimney type.",
+  "chimneyBody3": "We cover repointing, flaunching, pot replacement, lead flashing repairs and full chimney rebuilds across Chichester.",
+  "hireHeading": "Scaffolding hire in Chichester",
+  "hireBody1": "We offer scaffolding hire packages for Chichester homeowners and contractors who need access equipment for extended periods.",
+  "hireBody2": "Our hire packages include erection, weekly hire and striking, with all equipment inspected and certified before delivery.",
+  "hireBody3": "Contact us to discuss your Chichester scaffolding hire requirements and we will provide a competitive written quotation.",
+  "emergencyHeading": "Emergency scaffolding in Chichester",
+  "emergencyBody1": "We provide emergency scaffolding in Chichester for storm damage, structural failures and other urgent situations requiring immediate access.",
+  "emergencyBody2": "Our emergency response team is available around the clock. Call 07956 491594 at any time for urgent scaffolding in Chichester.",
+  "propertyTypesHeading": "Scaffolding for all Chichester property types",
+  "propertyTypesBody1": "Chichester's housing stock is exceptionally diverse, from Roman-era and medieval buildings to modern residential developments.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Listed and heritage buildings",
+      "body": "Chichester has a significant stock of listed buildings within its conservation areas, requiring specialist scaffold approaches that protect historic fabric."
+    },
+    {
+      "id": "pt2",
+      "heading": "Georgian and Victorian properties",
+      "body": "The city centre and surrounding streets include many Georgian and Victorian properties requiring periodic maintenance scaffolding."
+    },
+    {
+      "id": "pt3",
+      "heading": "Modern residential estates",
+      "body": "Newer properties on Chichester's expanding residential areas, often requiring scaffolding for warranty repairs."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial and public buildings",
+      "body": "City centre commercial, retail, and public sector buildings requiring scaffolding with minimal disruption to operations."
+    }
+  ],
+  "highwaysHeading": "Highway licences for Chichester scaffolding",
+  "highwaysBody1": "Scaffolding on Chichester's public highways requires a licence from Chichester District Council. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "Our team has experience working on Chichester's historic city centre streets and residential roads, ensuring all highway scaffolding meets council requirements.",
+  "highwaysBody3": "We include highway licence costs in our quotations so there are no unexpected charges on your Chichester project.",
+  "highwayLinkText": "Learn about our highway licence service",
+  "highwayLinkUrl": "/highway-scaffolding-licences",
+  "howItWorksHeading": "How to get scaffolding in Chichester",
+  "howItWorksIntro": "Getting scaffolding erected in Chichester is straightforward with All Scaffold Services.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Chichester property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffold Services in Chichester?",
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Chichester",
+  "localAreasIntro": "We cover the full Chichester area and surrounding West Sussex towns and villages.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Chichester city centre",
+      "body": "PO19 — the historic heart of Chichester, including the cathedral and conservation area."
+    },
+    {
+      "id": "la2",
+      "name": "Selsey",
+      "body": "South of Chichester, PO20 — coastal peninsula with residential properties."
+    },
+    {
+      "id": "la3",
+      "name": "Tangmere",
+      "body": "East of Chichester — village with modern residential development."
+    },
+    {
+      "id": "la4",
+      "name": "Lavant",
+      "body": "North of Chichester — village with period properties."
+    },
+    {
+      "id": "la5",
+      "name": "Fishbourne",
+      "body": "West of Chichester — village with Roman heritage."
+    },
+    {
+      "id": "la6",
+      "name": "Bosham",
+      "body": "West of Chichester — historic harbour village."
+    }
+  ],
+  "localAreasBody": "We also cover Bognor Regis, Littlehampton, Worthing and other nearby towns.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Bognor Regis",
+      "href": "/scaffolding-in-bognor-regis"
+    },
+    {
+      "id": "nl2",
+      "label": "Littlehampton",
+      "href": "/scaffolding-in-littlehampton"
+    },
+    {
+      "id": "nl3",
+      "label": "Worthing",
+      "href": "/scaffolding-in-worthing"
+    },
+    {
+      "id": "nl4",
+      "label": "Crawley",
+      "href": "/scaffolding-in-crawley"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding services in Chichester",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Chichester",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all PO19 and PO20 postcodes and surrounding areas.",
+  "faqHeading": "Frequently asked questions — scaffolding in Chichester",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Chichester?",
+      "a": "Yes. We cover all Chichester PO19 and PO20 postcodes, as well as surrounding West Sussex areas including Selsey, Tangmere and Bosham."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Chichester?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you scaffold listed buildings in Chichester?",
+      "a": "Yes. We have experience working on listed and heritage buildings within Chichester's conservation areas, using scaffold approaches that protect historic fabric."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Chichester?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Chichester?",
+      "a": "Yes. We provide scaffolding for offices, retail units, public sector buildings and industrial premises throughout Chichester."
+    },
+    {
+      "id": "faq6-olding_in_chichester",
+      "q": "What types of scaffolding work do you carry out in Chichester?",
+      "a": "We carry out all types of scaffolding work in Chichester, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Chichester is a historic cathedral city in West Sussex within our extended coverage area. The city has a significant stock of listed and heritage buildings. We provide a free quotation for any scaffolding project in Chichester — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-olding_in_chichester",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Chichester?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Chichester. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-olding_in_chichester",
+      "q": "Do you need a highway licence for scaffolding in Chichester?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Chichester with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from West Sussex County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-olding_in_chichester",
+      "q": "How long does scaffolding typically stay up in Chichester?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Chichester, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-olding_in_chichester",
+      "q": "How far is Chichester from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Chichester is within our coverage area, and we serve Bognor Regis, Worthing, Arundel and the West Sussex coast as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding searches near Chichester",
+  "geoSearchBody": [
+    "Homeowners and contractors across Chichester search for scaffolding services covering the PO19 and PO20 postcode areas. All Scaffold Services covers the full Chichester area and surrounding West Sussex towns.",
+    "Whether you are searching for scaffolding in Selsey, Tangmere, Lavant or Bosham, our team can reach you quickly and provide a free written quotation."
+  ],
+  "renewablesHeading": "Solar panel and renewable energy scaffolding in Chichester",
+  "renewablesBody1": "Chichester homeowners are increasingly installing solar panels and heat pumps. We provide roof-level scaffolding for solar PV installations and air source heat pump installations across the city and surrounding villages."
+}

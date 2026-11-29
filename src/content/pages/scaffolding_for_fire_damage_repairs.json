@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Scaffolding for Fire Damage Repairs | All Scaffolding Kent",
+    "description": "Emergency and planned scaffolding for fire damage repairs across Kent and South East London. NASC accredited. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Fire Damage Repairs",
+    "intro": "All Scaffolding Services Kent Ltd provides emergency and planned scaffolding for fire damage repairs across Kent and South East London. With over 34 years of scaffolding industry experience, we respond rapidly to fire damage incidents and provide the safe working platform your contractors need."
+  },
+  "whySection": {
+    "heading": "Why Proper Scaffolding Matters for Fire Damage Repairs",
+    "body": "Fire damage repairs often require urgent access to structurally compromised buildings. A properly erected scaffold provides a safe working platform and can also provide temporary structural support where required. Our NASC-accredited scaffolding meets all Working at Height Regulations requirements."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Emergency scaffold",
+      "desc": "Rapid-response scaffold erected within 24–48 hours to provide immediate safe access following a fire."
+    },
+    {
+      "id": "at2",
+      "title": "Temporary propping",
+      "desc": "Temporary structural propping to stabilise fire-damaged structures during repair works."
+    },
+    {
+      "id": "at3",
+      "title": "Protective sheeting",
+      "desc": "Protective sheeting to weatherproof fire-damaged structures during the repair period."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you respond to fire damage emergencies?",
+      "a": "Yes. We offer a rapid-response emergency scaffolding service across Kent and South East London. Call us on 01322 800 333."
+    },
+    {
+      "id": "f2",
+      "q": "How quickly can you erect scaffolding after a fire?",
+      "a": "We aim to have emergency scaffolding in place within 24–48 hours of receiving your call."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with insurance companies?",
+      "a": "Yes. We are experienced in working with loss adjusters and insurance companies on fire damage repair projects."
+    }
+  ]
+}

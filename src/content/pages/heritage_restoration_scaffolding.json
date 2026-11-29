@@ -1,0 +1,697 @@
+{
+  "metaTitle": "Heritage & Restoration Scaffolding Kent | All Scaffolding",
+  "metaDesc": "Heritage and restoration scaffolding across Kent and the South East. Carefully planned access for historic, listed and period buildings, masonry and roofing.",
+  "breadcrumb": "Heritage & Restoration Scaffolding",
+  "h1": "Heritage & Restoration Scaffolding",
+  "heroSubheading": "Carefully planned access for historic, listed and period buildings.",
+  "heroIntro1": "Heritage and restoration projects require more than simply putting up a scaffold.",
+  "heroIntro2": "Historic buildings can present unusual elevations, delicate architectural features, restricted access and complex working conditions.",
+  "heroIntro3": "All Scaffolding Services Kent Ltd provides carefully planned scaffolding for restoration, repair and maintenance projects, working with contractors, builders, property professionals and other specialists to provide safe and practical access.",
+  "heroIntro4": "Where a project requires specialist structural calculations, engineering or other technical input, we can coordinate with appropriately qualified external specialists as part of the project planning process.",
+  "historicHeading": "Scaffolding for Historic & Listed Buildings",
+  "historicBody1": "Historic, listed and period buildings can require careful consideration of the building itself, access arrangements, working areas, surrounding property and the work being carried out.",
+  "historicBody2": "The scaffold arrangement needs to reflect the building's configuration, the work being undertaken and any specific requirements identified by the contractor, architect, surveyor or conservation professional involved in the project.",
+  "historicBody3": "Scaffolding requirements can be discussed with the relevant contractor, architect, surveyor, conservation professional or client as part of the wider project.",
+  "historicItems": [
+    {
+      "id": "h1",
+      "label": "Historic buildings"
+    },
+    {
+      "id": "h2",
+      "label": "Listed buildings"
+    },
+    {
+      "id": "h3",
+      "label": "Period properties"
+    },
+    {
+      "id": "h4",
+      "label": "Churches and historic structures"
+    },
+    {
+      "id": "h5",
+      "label": "Traditional masonry buildings"
+    },
+    {
+      "id": "h6",
+      "label": "Historic façades"
+    },
+    {
+      "id": "h7",
+      "label": "Decorative architectural features"
+    },
+    {
+      "id": "h8",
+      "label": "Roof restoration"
+    },
+    {
+      "id": "h9",
+      "label": "Masonry and stonework repairs"
+    },
+    {
+      "id": "h10",
+      "label": "Repointing and rendering"
+    },
+    {
+      "id": "h11",
+      "label": "Window and façade repairs"
+    },
+    {
+      "id": "h12",
+      "label": "General restoration and maintenance"
+    }
+  ],
+  "restorationHeading": "Restoration & Conservation Projects",
+  "restorationBody1": "Restoration work often involves multiple trades working around an existing building in a planned sequence. Scaffolding needs to provide practical access for each trade at the right stage of the project.",
+  "restorationBody2": "Coordinating scaffold access with the sequence of restoration work helps ensure each trade has the working platforms they need, when they need them, without unnecessary delays or conflicts on site.",
+  "restorationTrades": [
+    {
+      "id": "rt1",
+      "label": "Masonry contractors"
+    },
+    {
+      "id": "rt2",
+      "label": "Stone restoration specialists"
+    },
+    {
+      "id": "rt3",
+      "label": "Roofing contractors"
+    },
+    {
+      "id": "rt4",
+      "label": "Bricklayers"
+    },
+    {
+      "id": "rt5",
+      "label": "Renderers"
+    },
+    {
+      "id": "rt6",
+      "label": "Painters and decorators"
+    },
+    {
+      "id": "rt7",
+      "label": "Window specialists"
+    },
+    {
+      "id": "rt8",
+      "label": "General restoration contractors"
+    }
+  ],
+  "protectionHeading": "Protecting Sensitive Buildings During Restoration",
+  "protectionBody1": "Project planning for heritage and restoration scaffolding may need to consider the building's architectural features, the condition of the fabric and the specific requirements of the work being carried out.",
+  "protectionBody2": "Where fixing arrangements, loading, access or protection requirements require additional technical consideration, these can be identified during the planning stage and specialist input coordinated where appropriate.",
+  "protectionItems": [
+    {
+      "id": "pr1",
+      "label": "Decorative façades and cornices"
+    },
+    {
+      "id": "pr2",
+      "label": "Stonework and brickwork"
+    },
+    {
+      "id": "pr3",
+      "label": "Windows and rooflines"
+    },
+    {
+      "id": "pr4",
+      "label": "Architectural details"
+    },
+    {
+      "id": "pr5",
+      "label": "Fragile or sensitive areas"
+    },
+    {
+      "id": "pr6",
+      "label": "Restricted working spaces"
+    },
+    {
+      "id": "pr7",
+      "label": "Public areas and footways"
+    },
+    {
+      "id": "pr8",
+      "label": "Adjacent properties"
+    }
+  ],
+  "masonryHeading": "Access for Masonry, Stonework & Façade Repairs",
+  "masonryBody1": "Properly planned scaffold access can provide stable, practical working platforms for restoration trades carrying out masonry, stonework, façade and roofing work.",
+  "masonryBody2": "The scaffold arrangement can be designed around the specific work being undertaken, providing access to the areas required at each stage of the restoration.",
+  "masonryCta": "Planning a restoration project? Talk to us before the scaffold is required on site.",
+  "masonryItems": [
+    {
+      "id": "m1",
+      "label": "Stone repairs and restoration"
+    },
+    {
+      "id": "m2",
+      "label": "Brick repairs and repointing"
+    },
+    {
+      "id": "m3",
+      "label": "Masonry restoration"
+    },
+    {
+      "id": "m4",
+      "label": "Façade repairs"
+    },
+    {
+      "id": "m5",
+      "label": "Rendering and lime rendering"
+    },
+    {
+      "id": "m6",
+      "label": "Painting and decoration"
+    },
+    {
+      "id": "m7",
+      "label": "Window repairs"
+    },
+    {
+      "id": "m8",
+      "label": "Roof repairs and restoration"
+    },
+    {
+      "id": "m9",
+      "label": "Architectural restoration"
+    }
+  ],
+  "tempRoofHeading": "Temporary Roofs for Heritage & Restoration Projects",
+  "tempRoofBody1": "Temporary roof systems can sometimes provide weather protection when roof coverings are removed or major roof repairs are taking place. This can be particularly relevant on heritage and restoration projects where protecting the building fabric during works is an important consideration.",
+  "tempRoofBody2": "Whether a temporary roof is required depends on the individual project — the nature of the work, the programme, the building and the specific requirements of the contractor and client. Requirements can be discussed at the planning stage.",
+  "restrictedHeading": "Working Around Restricted & Sensitive Sites",
+  "restrictedBody1": "Heritage and restoration projects often take place in locations that present additional logistical challenges. Early scaffolding planning can help identify access, protection and logistical requirements before work starts on site.",
+  "restrictedItems": [
+    {
+      "id": "rs1",
+      "label": "Narrow access and restricted entrances"
+    },
+    {
+      "id": "rs2",
+      "label": "Occupied buildings"
+    },
+    {
+      "id": "rs3",
+      "label": "Public footways and busy roads"
+    },
+    {
+      "id": "rs4",
+      "label": "Adjacent properties"
+    },
+    {
+      "id": "rs5",
+      "label": "Sensitive architectural features"
+    },
+    {
+      "id": "rs6",
+      "label": "Other contractors on site"
+    },
+    {
+      "id": "rs7",
+      "label": "Limited storage and working space"
+    }
+  ],
+  "b2bHeading": "Heritage Scaffolding for Restoration Contractors",
+  "b2bBody1": "All Scaffolding Services Kent Ltd can become involved during the planning stage so scaffold requirements can be considered before the project reaches site. Early involvement allows access requirements, technical considerations and programme implications to be identified and addressed.",
+  "b2bItems": [
+    {
+      "id": "b1",
+      "heading": "Access planning",
+      "body": "Review of access requirements, scaffold configuration and working platform needs at the pre-construction stage."
+    },
+    {
+      "id": "b2",
+      "heading": "Working platforms",
+      "body": "Provision of stable, practical working platforms appropriate to the work being carried out and the trades involved."
+    },
+    {
+      "id": "b3",
+      "heading": "Loading considerations",
+      "body": "Assessment of loading requirements and any technical considerations arising from the scaffold configuration or site conditions."
+    },
+    {
+      "id": "b4",
+      "heading": "Public protection",
+      "body": "Planning of public protection measures, gantries and hoarding where required by the project or the local authority."
+    },
+    {
+      "id": "b5",
+      "heading": "Temporary roofs",
+      "body": "Assessment of temporary roof requirements and coordination of the technical information needed before erection."
+    },
+    {
+      "id": "b6",
+      "heading": "RAMS",
+      "body": "Preparation of project-specific risk assessments and method statements appropriate to the work and site conditions."
+    },
+    {
+      "id": "b7",
+      "heading": "Inspection and handover",
+      "body": "Completion of inspection and handover documentation confirming the scaffold is safe for use."
+    },
+    {
+      "id": "b8",
+      "heading": "Specialist coordination",
+      "body": "Coordination with appropriately qualified external specialists where structural calculations or technical engineering input is required."
+    }
+  ],
+  "b2bClients": [
+    {
+      "id": "bc1",
+      "label": "Restoration contractors"
+    },
+    {
+      "id": "bc2",
+      "label": "Main contractors"
+    },
+    {
+      "id": "bc3",
+      "label": "Conservation contractors"
+    },
+    {
+      "id": "bc4",
+      "label": "Roofing contractors"
+    },
+    {
+      "id": "bc5",
+      "label": "Masonry contractors"
+    },
+    {
+      "id": "bc6",
+      "label": "Builders"
+    },
+    {
+      "id": "bc7",
+      "label": "Developers"
+    },
+    {
+      "id": "bc8",
+      "label": "Property professionals"
+    },
+    {
+      "id": "bc9",
+      "label": "Estates"
+    },
+    {
+      "id": "bc10",
+      "label": "Building maintenance contractors"
+    }
+  ],
+  "technicalHeading": "Technical Planning & Specialist Coordination",
+  "technicalBody1": "Heritage projects can involve unusual structures, loading requirements, temporary works or access arrangements that require additional technical consideration.",
+  "technicalBody2": "Where additional structural calculations or specialist engineering input is required, All Scaffolding Services Kent Ltd can coordinate with appropriately qualified external specialists.",
+  "technicalBody3": "We do not describe ourselves as structural engineers or specialist scaffold designers. Where that input is required, we will identify the need and coordinate with the appropriate specialist.",
+  "approachHeading": "A Careful Approach to Heritage Scaffolding",
+  "approachBody": "The aim on every heritage and restoration project is to provide safe access, practical working platforms and appropriate protection, planned and installed with care and professionalism.",
+  "approachItems": [
+    {
+      "id": "ap1",
+      "heading": "Safe access",
+      "body": "Scaffolding erected and inspected to provide safe working access throughout the project."
+    },
+    {
+      "id": "ap2",
+      "heading": "Practical working platforms",
+      "body": "Working platforms planned around the work being carried out and the trades involved."
+    },
+    {
+      "id": "ap3",
+      "heading": "Appropriate protection",
+      "body": "Protection measures considered as part of the scaffold planning, appropriate to the building and the work."
+    },
+    {
+      "id": "ap4",
+      "heading": "Clear planning",
+      "body": "Access requirements, technical considerations and programme implications identified before work starts on site."
+    },
+    {
+      "id": "ap5",
+      "heading": "Good communication",
+      "body": "Clear communication with the client, contractor and other project professionals throughout the project."
+    },
+    {
+      "id": "ap6",
+      "heading": "Reliable installation",
+      "body": "Scaffolding erected by experienced operatives, inspected and handed over with the appropriate documentation."
+    },
+    {
+      "id": "ap7",
+      "heading": "Professional handover",
+      "body": "Handover documentation completed and the scaffold confirmed as safe for use before trades begin work."
+    },
+    {
+      "id": "ap8",
+      "heading": "Minimal disruption",
+      "body": "Working to minimise disruption to the building, the site and surrounding areas where reasonably achievable."
+    }
+  ],
+  "processHeading": "From Heritage Project Brief to Scaffold Handover",
+  "processSteps": [
+    {
+      "id": "ps1",
+      "num": "01",
+      "step": "Initial project discussion",
+      "body": "Talk through the project requirements, the building, access constraints, programme and any known technical considerations."
+    },
+    {
+      "id": "ps2",
+      "num": "02",
+      "step": "Review drawings, photographs and site information",
+      "body": "Review available project information to understand the building, the work being carried out and the access requirements."
+    },
+    {
+      "id": "ps3",
+      "num": "03",
+      "step": "Assess access and working requirements",
+      "body": "Assess the scaffold configuration, working platform requirements and access routes appropriate to the project."
+    },
+    {
+      "id": "ps4",
+      "num": "04",
+      "step": "Identify protection and technical considerations",
+      "body": "Identify any protection requirements, technical considerations or areas where specialist input may be required."
+    },
+    {
+      "id": "ps5",
+      "num": "05",
+      "step": "Coordinate specialist input where required",
+      "body": "Where structural calculations or specialist engineering are needed, coordinate with appropriately qualified external specialists."
+    },
+    {
+      "id": "ps6",
+      "num": "06",
+      "step": "Prepare project-specific RAMS",
+      "body": "Prepare risk assessments and method statements appropriate to the project, the building and the site conditions."
+    },
+    {
+      "id": "ps7",
+      "num": "07",
+      "step": "Erect and inspect the scaffold",
+      "body": "Erect the scaffold in accordance with the agreed configuration and RAMS, with inspection completed before handover."
+    },
+    {
+      "id": "ps8",
+      "num": "08",
+      "step": "Handover and ongoing project support",
+      "body": "Complete handover documentation and provide ongoing support during the project, including modifications and inspections."
+    }
+  ],
+  "whoWeWorkWithHeading": "Who We Work With",
+  "whoCards": [
+    {
+      "id": "wc1",
+      "title": "Restoration Contractors",
+      "body": "Working alongside restoration contractors as part of the wider project team, providing scaffold access for each stage of the restoration."
+    },
+    {
+      "id": "wc2",
+      "title": "Main Contractors",
+      "body": "Supporting main contractors on heritage and restoration projects with planned scaffold access, RAMS and technical coordination."
+    },
+    {
+      "id": "wc3",
+      "title": "Roofing Contractors",
+      "body": "Providing working access for roofing contractors carrying out roof restoration, repair and replacement on historic buildings."
+    },
+    {
+      "id": "wc4",
+      "title": "Masonry & Stone Contractors",
+      "body": "Providing stable working platforms for masonry, stone restoration, repointing and façade repair work."
+    },
+    {
+      "id": "wc5",
+      "title": "Property Developers",
+      "body": "Supporting developers on heritage and period property projects with scaffold access planned around the programme and the building."
+    },
+    {
+      "id": "wc6",
+      "title": "Building Owners",
+      "body": "Working with building owners and their appointed professionals to plan and provide scaffold access for restoration and maintenance projects."
+    },
+    {
+      "id": "wc7",
+      "title": "Architects & Project Professionals",
+      "body": "Engaging with architects, surveyors and project professionals at the planning stage to ensure scaffold requirements are considered early."
+    },
+    {
+      "id": "wc8",
+      "title": "Commercial Clients",
+      "body": "Providing scaffolding services for commercial heritage and restoration projects, with professional planning and documentation throughout."
+    }
+  ],
+  "regionHeading": "Heritage & Restoration Projects Across Kent",
+  "regionBody1": "Heritage and restoration projects occur across Kent and the South East — from period properties and traditional masonry buildings to churches, listed buildings and historic commercial premises.",
+  "regionBody2": "All Scaffolding Services Kent Ltd can discuss project requirements regardless of whether the project is residential, commercial or public-facing. The existing location pages continue to handle hyper-local search intent; this page is for specialist heritage and restoration enquiries across the region.",
+  "whyUsHeading": "Why All Scaffolding Services Kent Ltd?",
+  "whyUsItems": [
+    {
+      "id": "wu1",
+      "heading": "over 34 years of scaffolding industry experience",
+      "body": "More than 34 years providing scaffolding services across Kent and South East London, including complex and specialist projects."
+    },
+    {
+      "id": "wu2",
+      "heading": "Constructionline Gold",
+      "body": "Constructionline Gold accreditation, demonstrating compliance with procurement and health and safety requirements."
+    },
+    {
+      "id": "wu3",
+      "heading": "Achilles accreditation",
+      "body": "Current Achilles accreditation, providing independent verification of our health, safety and compliance standards."
+    },
+    {
+      "id": "wu4",
+      "heading": "£10 million public liability",
+      "body": "£10 million public liability insurance, providing appropriate cover for commercial and specialist projects."
+    },
+    {
+      "id": "wu5",
+      "heading": "CISRS-qualified operatives",
+      "body": "Scaffolding erected by CISRS-qualified operatives with the skills and experience required for complex and specialist work."
+    },
+    {
+      "id": "wu6",
+      "heading": "Specialist coordination",
+      "body": "Where structural calculations or specialist engineering input are required, we can coordinate with appropriately qualified external specialists."
+    }
+  ],
+  "ctaHeading": "Discuss Your Heritage or Restoration Project",
+  "ctaBody1": "Planning restoration work on a historic, listed or period property?",
+  "ctaBody2": "Talk to All Scaffolding Services Kent Ltd at the planning stage.",
+  "ctaBody3": "Send us your drawings, photographs, dimensions or project information and we'll discuss the access requirements and prepare a scaffolding proposal.",
+  "ctaBody4": "Where specialist technical or engineering input is required, we can coordinate with appropriately qualified specialists.",
+  "faqHeading": "Heritage & Restoration Scaffolding FAQs",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Can you provide scaffolding for listed buildings?",
+      "a": "Scaffolding can be provided for projects involving listed buildings, with requirements considered on a project-by-project basis. The scaffold arrangement will be discussed and coordinated with the relevant professionals involved in the restoration, including the contractor, architect, surveyor or conservation professional as appropriate."
+    },
+    {
+      "id": "faq2",
+      "q": "What is different about heritage scaffolding?",
+      "a": "Historic and period buildings can involve unusual elevations, sensitive architectural features, restricted access and specific restoration requirements that need careful scaffold planning. The scaffold arrangement needs to reflect the building's configuration, the work being undertaken and any specific requirements identified during the planning stage."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you provide scaffolding for stone and masonry restoration?",
+      "a": "Yes. Scaffolding can provide working access for masonry, stone, repointing and façade restoration work. The scaffold arrangement can be planned around the specific areas requiring access and the sequence of the restoration work."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide temporary roofs for restoration projects?",
+      "a": "Temporary roof systems can be considered where required for roof replacement, repair or other works exposed to weather. Whether a temporary roof is appropriate depends on the individual project — the nature of the work, the programme and the specific requirements of the contractor and client. Requirements can be discussed at the planning stage."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you work on churches and other tall historic buildings?",
+      "a": "Projects involving churches and tall historic buildings can be discussed and assessed based on access requirements, height, configuration, site restrictions and the specific work being carried out. Each project is considered on its own merits."
+    },
+    {
+      "id": "faq6",
+      "q": "Does heritage scaffolding require specialist design?",
+      "a": "Some configurations may require additional design or structural calculations depending on loading, dimensions, configuration and site conditions. Not every heritage project requires bespoke engineering — many can be addressed using standard guidance. Where additional design input is required, we can identify that need and coordinate with appropriately qualified specialists."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you arrange structural calculations?",
+      "a": "All Scaffolding Services Kent Ltd can coordinate with appropriately qualified external specialists where structural calculations or specialist engineering input are required. We will identify the need, engage the appropriate specialist and ensure the necessary information is available before erection begins."
+    },
+    {
+      "id": "faq8",
+      "q": "How do you plan scaffolding around sensitive buildings?",
+      "a": "The scaffold arrangement is considered around the building, the work being undertaken, access requirements, protection and other project constraints. Where fixing arrangements, loading, access or protection requirements require additional technical consideration, these can be identified during the planning stage and specialist input coordinated where appropriate."
+    },
+    {
+      "id": "faq9",
+      "q": "Can you work with restoration and conservation contractors?",
+      "a": "Yes. All Scaffolding Services Kent Ltd can work alongside contractors and project professionals as part of the wider restoration team, providing scaffold access planned around the sequence of the restoration work."
+    },
+    {
+      "id": "faq10",
+      "q": "Do you cover heritage projects across Kent?",
+      "a": "All Scaffolding Services Kent Ltd provides scaffolding services across Kent and the South East and can discuss heritage and restoration requirements on a project-by-project basis, regardless of whether the project is residential, commercial or public-facing."
+    },
+    {
+      "id": "faq11",
+      "q": "Can you provide scaffolding for a Grade I listed building?",
+      "a": "Yes. We have experience scaffolding Grade I, Grade II* and Grade II listed buildings across Kent and South East London, including churches, manor houses, historic commercial buildings and public buildings. Grade I listed buildings require the highest level of care, and we work closely with the conservation officer, the heritage contractor and the building owner to ensure the scaffold is designed and erected in a way that protects the historic fabric. We can provide references from previous listed building projects on request."
+    },
+    {
+      "id": "faq12",
+      "q": "Do you have experience working with lime mortar and traditional building materials?",
+      "a": "Yes. Heritage restoration projects often involve lime mortar pointing, traditional stone and brick repairs, and other traditional building techniques that require a different approach to modern construction. We are experienced in working alongside heritage contractors and conservation specialists on these projects, and we understand the importance of protecting the historic fabric during the scaffolding works. We use protective pads, boards and foam wrapping at all contact points to prevent damage to lime mortar joints, decorative stonework and other vulnerable features."
+    },
+    {
+      "id": "faq13",
+      "q": "Can you provide scaffolding for a heritage building in a conservation area?",
+      "a": "Yes. Conservation areas are common in Kent and South East London, and we are experienced in working in these environments. Conservation area status does not normally affect the scaffolding itself, but it may affect the works being carried out — for example, planning permission may be required for certain types of external alteration. We will advise at the survey stage on any considerations specific to your property and can work with your conservation officer where required."
+    }
+  ],
+  "areasHeading": "Heritage & Restoration Scaffolding Across Kent and South East London",
+  "areasBody": "We provide heritage and restoration scaffolding across Kent and South East London. Select your area for local information.",
+  "areaLinks": [
+    {
+      "id": "e98981e3",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "c8dd4dbf",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "20bb6bcb",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "8fdf9a75",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "e713a074",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "c7fdf0b6",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "83a4f56b",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "0f126c1b",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "0118ba30",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "7b5b20fe",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "564335c6",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "afad10a5",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "fbc98e33",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "fbebad10",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "931ada9e",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "c11065d8",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "bfb2acf0",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "241716f3",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "2baa0f5b",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "3131fa19",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "0db7e6fc",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "1585192e",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

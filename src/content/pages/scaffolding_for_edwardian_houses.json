@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Edwardian Houses | Kent & South East London",
+    "description": "Specialist scaffolding for Edwardian properties across Kent and South East London. Safe access for repointing, rendering, roof repairs and renovation on Edwardian houses. Free quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Edwardian Houses",
+    "intro": "Edwardian houses are among the most common property types in South East London and parts of Kent. Built between 1901 and 1910, they have distinctive features that affect scaffolding design. All Scaffolding Services Kent Ltd has over 34 years of scaffolding industry experience and provides specialist scaffolding for Edwardian properties across the region."
+  },
+  "whySection": {
+    "heading": "Edwardian Properties — Scaffolding Considerations",
+    "body": "Edwardian houses are typically larger than their Victorian predecessors, with higher ceilings, wider frontages and more elaborate external features including bay windows, decorative brickwork, terracotta detailing and prominent chimney stacks. These features affect scaffold design — bay windows require the scaffold to step out at lower levels, decorative cornices and string courses must be protected, and tall chimney stacks often require a separate chimney scaffold above the main roof scaffold."
+  },
+  "features": [
+    {
+      "id": "f1",
+      "title": "Bay window access",
+      "desc": "Edwardian bay windows project from the main facade and require the scaffold to step out at lower levels to provide access to the bay roof and upper sections."
+    },
+    {
+      "id": "f2",
+      "title": "Chimney stack access",
+      "desc": "Edwardian properties typically have prominent chimney stacks. A chimney scaffold above the main roof scaffold is often required for repointing, flaunching or removal."
+    },
+    {
+      "id": "f3",
+      "title": "Decorative brickwork protection",
+      "desc": "Edwardian facades often feature decorative terracotta, moulded brickwork and stone dressings. We use appropriate protection to prevent damage during scaffolding works."
+    },
+    {
+      "id": "f4",
+      "title": "Rear and side access",
+      "desc": "Many Edwardian properties have rear additions, outriggers and side returns that require separate scaffold configurations to provide full access."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Is scaffolding for an Edwardian house more complex than for a modern property?",
+      "a": "Edwardian houses often have more complex external features than modern properties — bay windows, prominent chimney stacks, decorative brickwork and higher eaves heights. These features can make scaffold design more complex, but our experienced team handles all property types."
+    },
+    {
+      "id": "f2",
+      "q": "What work typically requires scaffolding on an Edwardian house?",
+      "a": "Common works requiring scaffolding on Edwardian properties include repointing, rendering, chimney repointing or removal, roof repairs, ridge tile replacement, Velux installation, external wall insulation, fascia and soffit replacement, and full renovation projects."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work on listed Edwardian properties?",
+      "a": "Yes. We have experience of working on listed buildings and properties in conservation areas. We use appropriate methods and materials to protect historic fabric during scaffolding works."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

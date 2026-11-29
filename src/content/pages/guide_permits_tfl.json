@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Scaffolding Permits on TfL Red Routes — South East London | All Scaffolding",
+    "description": "How to obtain a TfL scaffolding licence for works on or adjacent to red routes in South East London. Covers application process, fees, timescales and which roads require TfL permits."
+  },
+  "hero": {
+    "eyebrow": "Council Permit Guide",
+    "heading": "Scaffolding Permits on TfL Red Routes",
+    "intro": "A practical guide to obtaining scaffolding licences for works on or adjacent to Transport for London red routes in South East London — covering which roads are affected, the TfL application process, fees and timescales."
+  },
+  "authoritySection": {
+    "heading": "What Are TfL Red Routes?",
+    "body": "Transport for London (TfL) manages the Strategic Road Network (SRN) in London, known as red routes. These are major arterial roads where stopping and parking are restricted. Any scaffolding on or adjacent to a TfL red route requires a licence from TfL's Streetspace team, in addition to any licence required from the local borough council for non-red-route sections of the same project."
+  },
+  "timescales": [
+    {
+      "id": "t1",
+      "label": "TfL standard application",
+      "value": "10–15 working days"
+    },
+    {
+      "id": "t2",
+      "label": "TfL emergency application",
+      "value": "48–72 hours (higher fee)"
+    },
+    {
+      "id": "t3",
+      "label": "Licence duration",
+      "value": "Up to 3 months (renewable)"
+    },
+    {
+      "id": "t4",
+      "label": "Insurance minimum",
+      "value": "£10 million public liability (TfL requirement)"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What is a TfL red route?",
+      "a": "TfL red routes are major roads in London managed by Transport for London rather than the local borough council. They are marked with red lines at the kerb. Any scaffolding on or adjacent to these roads requires a TfL licence."
+    },
+    {
+      "id": "f2",
+      "q": "Which roads in South East London are TfL red routes?",
+      "a": "Key red routes in South East London include the A2 (Old Kent Road to Dartford), A20 (Lee to Sidcup), A21 (Bromley to Sevenoaks), A205 (South Circular), A206 (Woolwich Road), A207 (Bexleyheath), A222 (Bromley to Sidcup), A232 (Croydon to Eltham) and A316. Always check with TfL or ask us to confirm."
+    },
+    {
+      "id": "f3",
+      "q": "Do I need both a TfL licence and a borough licence?",
+      "a": "If your scaffold affects both a TfL red route and a borough-managed road, you need licences from both TfL and the relevant borough council. All Scaffolding manages both applications as part of our service."
+    },
+    {
+      "id": "f4",
+      "q": "How long does a TfL red route scaffolding permit take?",
+      "a": "TfL typically processes standard applications within 10–15 working days. We recommend applying at least three weeks before your intended start date for red route works."
+    },
+    {
+      "id": "f5",
+      "q": "Can All Scaffolding handle the TfL permit application for me?",
+      "a": "Yes. We manage TfL licence applications for all our South East London projects, including both TfL and borough council applications where required."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding Erection Sequence Guide | All Scaffolding Kent",
+    "description": "A guide to the scaffolding erection sequence for homeowners and contractors in Kent and South East London. How scaffolding is erected safely and in the correct order."
+  },
+  "hero": {
+    "eyebrow": "Technical Guide",
+    "heading": "Scaffolding Erection Sequence — How It Works",
+    "intro": "Scaffolding must be erected in the correct sequence to ensure stability and safety. This guide explains the key stages of the erection process and what to expect when our team arrives on site."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Site Preparation",
+      "body": "Before erection begins, the site is prepared. This includes clearing the working area, checking for underground services, and setting out the base plates and sole boards. The scaffold must be erected on a firm, level base capable of supporting the imposed loads."
+    },
+    {
+      "id": "s2",
+      "heading": "Base Lift",
+      "body": "The base lift is the first lift of scaffolding erected from the ground. Standards (vertical tubes) are set on base plates and sole boards, and the first lift of ledgers (horizontal tubes) and transoms (cross tubes) are fixed. Bracing is added to provide lateral stability."
+    },
+    {
+      "id": "s3",
+      "heading": "Subsequent Lifts and Ties",
+      "body": "Each subsequent lift is erected in the same way. As the scaffold rises, ties are fixed to the building to prevent the scaffold from moving away from the structure. Ties must be installed at the correct intervals as specified in TG20:21 or the bespoke design."
+    },
+    {
+      "id": "s4",
+      "heading": "Working Platforms and Guardrails",
+      "body": "Once the scaffold has reached the required height, working platforms are boarded out and guardrails and toe boards are fitted. The scaffold is then inspected by a competent person and a handover certificate is issued before work begins."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "How long does it take to erect scaffolding?",
+      "a": "Erection time depends on the size and complexity of the scaffold. A standard domestic scaffold typically takes half a day to a full day. We will confirm the programme at the time of quotation."
+    },
+    {
+      "id": "f2",
+      "q": "What are scaffold ties?",
+      "a": "Scaffold ties are fixings that connect the scaffold to the building. They prevent the scaffold from moving away from the structure and are a critical safety component."
+    },
+    {
+      "id": "f3",
+      "q": "What is a working platform?",
+      "a": "A working platform is a fully boarded area of the scaffold from which work is carried out. It must be at least 600mm wide and have guardrails and toe boards on all open sides."
+    },
+    {
+      "id": "f4",
+      "q": "Do you erect scaffolding across Kent?",
+      "a": "Yes. We erect scaffolding across Kent and South East London. Call 07956 491594 for a free site survey and written quotation."
+    }
+  ]
+}

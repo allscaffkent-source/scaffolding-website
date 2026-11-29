@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Scaffolding for 1930s Houses | Kent & South East London",
+    "description": "Specialist scaffolding for 1930s semi-detached and detached houses across Kent and South East London. Safe access for repointing, rendering, roof repairs and renovation. Free quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for 1930s Houses",
+    "intro": "The 1930s semi-detached house is the most common property type across Kent and South East London. Built in large numbers during the interwar period, these properties have distinctive features that affect scaffolding design. All Scaffolding Services Kent Ltd provides specialist scaffolding for 1930s properties across the region, with over 34 years of scaffolding industry experience."
+  },
+  "whySection": {
+    "heading": "1930s Properties — Scaffolding Considerations",
+    "body": "1930s houses are typically two-storey semi-detached or detached properties with hipped or gabled roofs, bay windows, pebbledash or rendered facades, and prominent chimney stacks. The hipped roof configuration — where the roof slopes on all four sides — means that access to the roof is required from all elevations, and the scaffold must be designed accordingly. Pebbledash and rendered facades require careful protection to avoid damage during scaffolding works."
+  },
+  "features": [
+    {
+      "id": "f1",
+      "title": "Hipped roof access",
+      "desc": "Many 1930s houses have hipped roofs that slope on all four sides. A scaffold providing access to all elevations is required for full roof access."
+    },
+    {
+      "id": "f2",
+      "title": "Bay window access",
+      "desc": "1930s bay windows project from the main facade and require the scaffold to step out at lower levels to provide access to the bay roof and upper sections."
+    },
+    {
+      "id": "f3",
+      "title": "Pebbledash and render protection",
+      "desc": "Pebbledash and rendered facades are common on 1930s properties. We use appropriate protection to prevent damage during scaffolding works."
+    },
+    {
+      "id": "f4",
+      "title": "Semi-detached access', 'desc': 'Semi-detached properties share a party wall with the neighbouring property. We manage access and ensure the scaffold does not encroach on the neighbouring property without consent."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What work typically requires scaffolding on a 1930s house?",
+      "a": "Common works requiring scaffolding on 1930s properties include repointing, rendering or pebbledash repair, chimney repointing or removal, roof repairs, ridge tile replacement, Velux installation, external wall insulation, fascia and soffit replacement, and full renovation projects."
+    },
+    {
+      "id": "f2",
+      "q": "Do I need scaffolding on all four sides for a hipped roof?",
+      "a": "For full roof access on a hipped roof, scaffolding on all four elevations is typically required. For work limited to one or two elevations, a partial scaffold may be sufficient. We will advise on the most appropriate configuration when we survey the site."
+    },
+    {
+      "id": "f3",
+      "q": "Can I share scaffolding with my semi-detached neighbour?",
+      "a": "Yes. If your neighbour also needs scaffolding, sharing a scaffold can reduce costs for both parties. We can manage the shared scaffold arrangement and ensure both properties are covered."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

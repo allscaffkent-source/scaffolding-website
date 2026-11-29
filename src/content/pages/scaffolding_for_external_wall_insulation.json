@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for External Wall Insulation | All Scaffolding",
+    "description": "Safe scaffold access for external wall insulation (EWI) in Kent and South East London. Constructionline Gold accredited. Free site surveys and written quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for External Wall Insulation",
+    "intro": "External wall insulation (EWI) projects require scaffold that provides safe access to the entire external wall face, supports the weight of insulation boards and render, and allows multiple trades to work simultaneously. All Scaffolding Services Kent has over 34 years of scaffolding industry experience supporting EWI contractors and principal contractors on external wall insulation projects across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why EWI Projects Need Specialist Scaffolding",
+    "body": "External wall insulation involves fixing insulation boards to the entire external wall face, followed by a reinforced render coat and finish. A properly designed EWI scaffold provides a working platform at every level, integral loading bays for materials, and a stable structure that can support the weight of insulation boards and render equipment. CDM 2015 applies to most EWI projects."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full-height scaffold",
+      "desc": "A full-height scaffold providing access to the entire external wall face for insulation board fixing and render application."
+    },
+    {
+      "id": "a2",
+      "title": "Loading bay",
+      "desc": "An integral loading bay providing a safe platform for delivering insulation boards and render materials to upper floors."
+    },
+    {
+      "id": "a3",
+      "title": "Shrink-wrap enclosure",
+      "desc": "A weatherproof enclosure protecting the building fabric and insulation materials during installation."
+    },
+    {
+      "id": "a4",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the public and adjacent properties from falling materials during works."
+    },
+    {
+      "id": "a5",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all working edges during EWI installation."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for external wall insulation?",
+      "a": "Yes. We provide scaffolding for EWI projects across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with EWI contractors?",
+      "a": "Yes. We regularly work alongside EWI contractors and principal contractors, providing scaffolding that meets their programme requirements and CDM obligations."
+    },
+    {
+      "id": "f3",
+      "q": "Do you provide method statements for EWI projects?",
+      "a": "Yes. We provide written risk assessments and method statements on every project."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for EWI cost?",
+      "a": "Cost depends on the building size, number of lifts required, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/scaffolding-for-cladding",
+    "/scaffolding-for-insulation",
+    "/scaffolding-for-render-removal",
+    "/commercial-scaffolding"
+  ]
+}

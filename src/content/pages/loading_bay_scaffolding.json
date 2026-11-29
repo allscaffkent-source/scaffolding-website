@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Loading Bay Scaffolding Kent & SE London | All Scaffolding",
+    "description": "Scaffold loading bays for safe materials delivery on construction sites in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Loading Bay Scaffolding — Kent & South East London",
+    "intro": "A scaffold loading bay is a reinforced platform integrated into the main scaffold structure, designed to receive materials delivered by crane, hoist, or forklift. Loading bays allow materials to be delivered directly to the working level, eliminating the need to carry heavy loads up ladders and dramatically improving site productivity and safety. All Scaffolding Services Kent has over 34 years of scaffolding industry experience designing and installing loading bays for construction sites across Kent and South East London."
+  },
+  "whatIsIt": {
+    "heading": "What Is a Scaffold Loading Bay?",
+    "body": "A scaffold loading bay is a designated area within a scaffold structure that is designed and rated to accept the concentrated loads imposed by materials delivery. It typically features a reinforced platform, gates or barriers to prevent falls, and clear load rating signage. Loading bays must be designed by a competent person in accordance with TG20 and the relevant British Standards, and must be clearly marked with their safe working load. They are a standard feature on most multi-storey construction and refurbishment projects."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "Multi-storey new build",
+      "desc": "Receiving materials at each floor level on new-build residential and commercial developments."
+    },
+    {
+      "id": "a2",
+      "title": "Refurbishment and fit-out",
+      "desc": "Delivering materials to upper floors during refurbishment, fit-out, and M&E installation projects."
+    },
+    {
+      "id": "a3",
+      "title": "Roofing and cladding",
+      "desc": "Receiving roofing materials, cladding panels, and insulation at roof level."
+    },
+    {
+      "id": "a4",
+      "title": "Masonry and brickwork",
+      "desc": "Delivering bricks, blocks, and mortar to bricklayers working at height."
+    },
+    {
+      "id": "a5",
+      "title": "Plant and equipment installation",
+      "desc": "Receiving mechanical and electrical plant for installation at high level."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What load can a scaffold loading bay carry?",
+      "a": "Loading bay capacity depends on the design and the supporting scaffold structure. Standard loading bays are typically rated at 1.5 kN/m² to 6.0 kN/m² depending on the application. We design every loading bay to the specific load requirements of the project."
+    },
+    {
+      "id": "f2",
+      "q": "Does a loading bay need to be designed by an engineer?",
+      "a": "Yes. Loading bays impose concentrated loads on the scaffold structure and must be designed by a competent person — typically a scaffolding design engineer — in accordance with TG20 and BS EN 12811. We provide full design documentation for all loading bays."
+    },
+    {
+      "id": "f3",
+      "q": "What safety features does a loading bay need?",
+      "a": "A loading bay must have edge protection on all open sides, a gate or barrier that can be closed when the bay is not in use, clear load rating signage, and a safe means of access. We design all loading bays to comply with the Work at Height Regulations 2005 and CDM Regulations 2015."
+    },
+    {
+      "id": "f4",
+      "q": "Can a loading bay be added to an existing scaffold?",
+      "a": "Yes, in most cases. We will assess the existing scaffold structure and design the loading bay to integrate with it. In some cases, additional standards or bracing may be required to support the additional loads."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote for a loading bay?",
+      "a": "Call us on 01322 800333 or use the contact form below. We will visit the site, assess the structure and load requirements, and provide a full design and quotation."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Scaffolding for Facilities Management | All Scaffolding Kent",
+    "description": "Scaffolding for facilities management contractors and property managers across Kent and South East London. Reactive and planned access, SLA-driven response, Constructionline Gold documentation."
+  },
+  "hero": {
+    "eyebrow": "Facilities Management Scaffolding",
+    "headline": "Scaffolding for Facilities Management Contractors",
+    "subheadline": "Reactive and planned scaffolding access for FM contractors and property managers across Kent and South East London. SLA-driven response, Constructionline Gold and Achilles SSIP documentation."
+  },
+  "service": {
+    "name": "Scaffolding for Facilities Management",
+    "description": "Reactive and planned scaffolding for FM contractors with SLA-driven response, procurement documentation and Scafftag inspection records."
+  },
+  "breadcrumb_label": "Facilities Management",
+  "why_items": [
+    "Reactive and planned FM scaffolding access",
+    "SLA-driven response and mobilisation",
+    "Constructionline Gold procurement documentation",
+    "Achilles SSIP accreditation",
+    "Scafftag 7-day inspection records",
+    "Multi-site coordination across Kent and SE London",
+    "£10 million Public Liability Insurance",
+    "Over 34 years of scaffolding industry experience"
+  ],
+  "sectors": [
+    "Commercial property FM",
+    "Retail FM",
+    "Healthcare FM",
+    "Education FM",
+    "Industrial FM",
+    "Residential block management"
+  ],
+  "related": [
+    {
+      "label": "Scaffolding for Housing Associations",
+      "url": "/scaffolding-for-housing-associations"
+    },
+    {
+      "label": "Scaffolding for Retail",
+      "url": "/scaffolding-for-retail"
+    },
+    {
+      "label": "Scaffolding Insurance & Security",
+      "url": "/scaffolding-insurance-and-security"
+    },
+    {
+      "label": "Commercial Tender Centre",
+      "url": "/commercial-tender-centre"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "q": "Can you respond to reactive FM callouts?",
+        "a": "Yes. We understand the time pressures of reactive FM work. Contact us via the Project Centre or WhatsApp with your requirements and we will advise on mobilisation timescales."
+      },
+      {
+        "q": "Do you support planned preventive maintenance schedules?",
+        "a": "Yes. We work with FM contractors on PPM schedules, providing consistent pricing and documentation across multiple sites and properties."
+      },
+      {
+        "q": "What accreditations do you hold for FM procurement?",
+        "a": "We hold Constructionline Gold (Registration 1394354) and Achilles SSIP accreditation, which are accepted by most FM procurement frameworks. Full documentation is available on request."
+      },
+      {
+        "q": "Do you provide Scafftag inspection records?",
+        "a": "Yes. All scaffolds are inspected every 7 days and after adverse weather. Scafftag records are maintained throughout the hire period and are available to the FM contractor on request."
+      },
+      {
+        "q": "Can you work across multiple sites?",
+        "a": "Yes. We cover Kent and South East London and can coordinate scaffold across multiple FM sites within our operating area."
+      }
+    ]
+  }
+}

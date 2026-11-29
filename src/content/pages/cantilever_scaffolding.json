@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Cantilever Scaffolding | Kent & South East London",
+    "description": "Cantilever scaffolding for overhangs, restricted base conditions and sites where standard scaffolding cannot be erected at ground level. Kent and South East London. Free quotes."
+  },
+  "hero": {
+    "heading": "Cantilever Scaffolding",
+    "intro": "Cantilever scaffolding is used where standard scaffolding cannot be erected at ground level — for example, over a canopy, entrance, loading bay or other obstruction. All Scaffolding Services Kent Ltd designs and erects cantilever scaffolds across Kent and South East London, with over 34 years of scaffolding industry experience."
+  },
+  "whatIsIt": {
+    "heading": "What Is Cantilever Scaffolding?",
+    "body": "A cantilever scaffold is a scaffold that projects outward from a structure without support at the outer end. Instead of being supported on standards (vertical tubes) at ground level, the scaffold is supported by needles or beams that pass through or are fixed to the building, with the outer end cantilevering over the obstruction below. Cantilever scaffolds are used where the ground level is obstructed — for example, by a canopy, entrance, loading bay, basement light well, or public footway that cannot be closed."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "Over canopies and entrances",
+      "desc": "Where a building entrance or canopy cannot be obstructed, a cantilever scaffold provides access to the facade above without blocking the entrance."
+    },
+    {
+      "id": "a2",
+      "title": "Over loading bays",
+      "desc": "For commercial and industrial buildings where loading bay access must be maintained during facade or roof works."
+    },
+    {
+      "id": "a3",
+      "title": "Over basement light wells",
+      "desc": "Where a basement light well or area prevents standard scaffolding at ground level, a cantilever scaffold bridges the gap."
+    },
+    {
+      "id": "a4",
+      "title": "Over public footways', 'desc': 'Where the public footway cannot be closed, a cantilever scaffold can provide access to the facade above while maintaining pedestrian access below."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What is cantilever scaffolding used for?",
+      "a": "Cantilever scaffolding is used where standard scaffolding cannot be erected at ground level due to an obstruction — such as a canopy, entrance, loading bay, basement light well or public footway that must remain open."
+    },
+    {
+      "id": "f2",
+      "q": "How is cantilever scaffolding supported?",
+      "a": "A cantilever scaffold is supported by needles or beams that pass through or are fixed to the building, with the outer end cantilevering over the obstruction. The structural design must account for the cantilever loads and the fixing into the building."
+    },
+    {
+      "id": "f3",
+      "q": "Does cantilever scaffolding require a structural design?",
+      "a": "Yes. Cantilever scaffolds require a structural design by a qualified scaffolding designer, as the loading and fixing requirements are more complex than standard scaffolding. We provide full design and documentation as part of our service."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

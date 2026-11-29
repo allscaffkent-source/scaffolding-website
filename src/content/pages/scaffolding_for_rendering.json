@@ -1,0 +1,337 @@
+{
+  "renderSystemsHeading": "Scaffolding for Every Render System",
+  "renderSystemsBody": "Different render systems have different access requirements. We discuss the system being used at the quotation stage so the scaffold is designed to suit it — the right platform height, the right board width, and the right provision for hoses, hoppers and material delivery.",
+  "renderSystems": [
+    {
+      "id": "rs1",
+      "heading": "Monocouche Render",
+      "body": "Monocouche is a through-coloured, single-coat render applied by hand or machine. It requires a stable, level platform at the correct height for the renderer to apply and scratch the material in one continuous operation. We position platforms to allow the renderer to work in horizontal bands without repositioning ladders."
+    },
+    {
+      "id": "rs2",
+      "heading": "Silicone & Acrylic Render",
+      "body": "Silicone and acrylic renders are typically applied as a finish coat over a base coat or EWI system. They require a clean, stable platform and protection from contamination from above. We provide debris netting and sheeting where required to protect the finished surface."
+    },
+    {
+      "id": "rs3",
+      "heading": "K-Rend & Spray-Applied Systems",
+      "body": "K-Rend and similar spray-applied render systems require the compressor and hopper to be positioned at ground level with a clear, unobstructed route for the hose to reach all elevations. We plan the scaffold to allow the hose to run cleanly at each lift and agree the ground-level equipment position at the quotation stage."
+    },
+    {
+      "id": "rs4",
+      "heading": "External Wall Insulation (EWI) Systems",
+      "body": "EWI systems involve fixing insulation boards to the external wall, applying a base coat and mesh, and finishing with a render or silicone coat. The scaffold needs to support the weight of the insulation boards and give the installer access to fix them at the correct height. We provide loading bays and wide platforms for EWI installations."
+    },
+    {
+      "id": "rs5",
+      "heading": "Sand & Cement Render",
+      "body": "Traditional sand and cement render is heavy and requires a stable platform that can support the weight of the material and the operative. We provide five-board platforms and loading bays for sand and cement rendering jobs."
+    },
+    {
+      "id": "rs6",
+      "heading": "Lime Render",
+      "body": "Lime render is used on older properties and listed buildings. It requires careful application in thin coats and a scaffold that gives the renderer close, stable access to the wall surface. We have experience of scaffolding lime render projects on period properties across Kent and South East London."
+    },
+    {
+      "id": "rs7",
+      "heading": "Tyrolean, Pebbledash & Roughcast",
+      "body": "Tyrolean, pebbledash and roughcast finishes require a scaffold that gives the renderer stable access across the full elevation. Pebbledash removal — hacking off the existing coat before re-rendering — is a heavy, messy operation that requires robust platforms and debris netting to protect the property below."
+    },
+    {
+      "id": "rs8",
+      "heading": "Wet Dash & Dry Dash",
+      "body": "Wet dash and dry dash finishes are common on older properties across Kent and South East London, particularly in coastal and semi-rural areas. We provide scaffolding for both application of new wet dash or dry dash and for removal of existing dash coats prior to re-rendering."
+    },
+    {
+      "id": "rs9",
+      "heading": "Render Removal & Hack-Off",
+      "body": "Removing existing render — whether pebbledash, sand and cement, or a failed EWI system — requires scaffolding that can handle the debris and the physical demands of the work. We provide robust platforms with debris netting and sheeting to contain the material and protect the property and public below."
+    }
+  ],
+  "platformsHeading": "Platform Design for Rendering",
+  "platformsBody": "The platform height for rendering is critical. The renderer needs to be able to apply material at chest height and reach up to the soffit without overreaching. We position the first platform to suit the ground-floor elevation and add lifts at the correct intervals for the renderer to work efficiently up the building. Boards need to be positioned close to the wall to prevent render dripping onto the scaffold below and to give the renderer a stable, close working position.",
+  "platformItems": [
+    "Platform height set to suit the render system and operative",
+    "Five-board platforms as standard for rendering",
+    "Close-boarded platforms where required for EWI",
+    "Loading bays for material delivery to the platform",
+    "Debris netting to protect finished surfaces below",
+    "Sheeting available for weather protection during application",
+    "Scaffold boards inspected and replaced as required",
+    "Platforms level and stable — no movement under foot"
+  ],
+  "projectTypesHeading": "Types of Rendering Projects We Support",
+  "projectTypes": [
+    {
+      "id": "pt1",
+      "heading": "Full House Re-Rendering",
+      "body": "Complete re-rendering of all elevations of a domestic property. We provide scaffolding that covers all four elevations where required, with platforms at the correct height for each elevation and loading bays positioned to suit the site."
+    },
+    {
+      "id": "pt2",
+      "heading": "House Extensions",
+      "body": "New extensions being rendered to match the existing property. We provide scaffolding that covers the extension elevations and, where required, the junction with the existing building."
+    },
+    {
+      "id": "pt3",
+      "heading": "EWI Installations",
+      "body": "External wall insulation systems on domestic and commercial properties. We provide scaffolding designed to support the EWI installation process, with loading bays for board delivery and wide platforms for the installer."
+    },
+    {
+      "id": "pt4",
+      "heading": "Apartment Blocks & Commercial Buildings",
+      "body": "Larger rendering projects on apartment blocks, commercial buildings and public sector properties. We have the capacity and accreditation to work on principal contractor sites and provide scaffolding designed to the structural drawings."
+    },
+    {
+      "id": "pt5",
+      "heading": "Chimney Stacks",
+      "body": "Chimney stacks are a common rendering job — lime render, sand and cement and silicone render on stacks. We provide specialist chimney scaffolding for stacks that cannot be reached from a standard working platform."
+    },
+    {
+      "id": "pt6",
+      "heading": "Dormer Cheeks & Gable Ends",
+      "body": "Dormer cheeks and gable ends on loft conversions that need rendering after the brickwork is complete. We often provide this scaffolding as part of a loft conversion scaffold, keeping the scaffold in place for the renderer after the roofer and bricklayer have finished."
+    },
+    {
+      "id": "pt7",
+      "heading": "Pebbledash Removal & Re-Rendering",
+      "body": "Removing existing pebbledash, roughcast or failed render before applying a new system. This is one of the most physically demanding rendering jobs — the hack-off generates significant debris and requires robust scaffolding with debris netting throughout."
+    },
+    {
+      "id": "pt8",
+      "heading": "Heritage & Period Properties",
+      "body": "Lime render and traditional finishes on period properties, listed buildings and conservation area properties across Kent and South East London. We are experienced in working sensitively on older buildings and in coordinating with conservation officers where required."
+    }
+  ],
+  "safetyHeading": "Safety, Compliance & Accreditation",
+  "safetyItems": [
+    "TG20 compliant erection as standard",
+    "CISRS-qualified scaffolders on every job",
+    "Scaffold inspected and certified on handover",
+    "Weekly inspections available for longer hire periods",
+    "Brick guards and toe boards on all working lifts",
+    "Debris netting to protect finished surfaces",
+    "RAMS provided for all jobs on request",
+    "Full public liability and employers liability — £10m",
+    "SSIP accredited",
+    "Constructionline Gold registered"
+  ],
+  "whyParagraph": "Getting the rendering scaffolding right first time matters more than it might appear. If the lift heights are wrong, the renderer has to overreach or work in an awkward position, which affects both the quality of the finish and the pace of the job. If the boards are not close enough to the wall, render drips onto the platform below and creates a slip hazard as well as wasted material. We design the scaffold around the render programme before we erect it, so that the access is correct from the first lift rather than being adjusted on site.",
+  "whyItems": [
+    "Platforms designed for the render system being used",
+    "Fast response — we understand programme pressure",
+    "Trade accounts available for regular contractors",
+    "TG20 compliant — no pre-qualification issues",
+    "We adapt the scaffold as the project progresses",
+    "Competitive trade pricing across Kent and South East London",
+    "Handover certificates and RAMS provided",
+    "Mon–Sun 06:30–20:00 availability"
+  ],
+  "faqs": [
+    {
+      "id": "rend_faq_1",
+      "q": "Do I need scaffolding for a single-elevation render job?",
+      "a": "For most single-storey elevations, a tower or hop-up may be sufficient, but for anything above ground-floor height on a two-storey or taller property, a proper scaffold gives the renderer safe, stable access across the full elevation and is usually faster overall. We can advise at the quotation stage on the most appropriate access solution for your specific job."
+    },
+    {
+      "id": "rend_faq_2",
+      "q": "How many elevations does the scaffold need to cover for a full re-render?",
+      "a": "For a full house re-render the scaffold typically needs to cover all elevations being rendered. On a detached property this is usually all four elevations. On a semi-detached or terraced property it is typically the front, rear and any exposed side elevation. We discuss the scope at the quotation stage and design the scaffold to cover all the elevations required."
+    },
+    {
+      "id": "rend_faq_3",
+      "q": "How long does scaffolding for rendering typically stay up?",
+      "a": "For a standard domestic re-render the scaffold is typically in place for one to three weeks. Larger projects, EWI installations and commercial buildings may require the scaffold for longer. We agree the hire period at the outset and adapt it if the programme changes. We dismantle promptly once the work is complete."
+    },
+    {
+      "id": "rend_faq_4",
+      "q": "Can you provide sheeting to protect the scaffold during rendering?",
+      "a": "Yes. We can provide debris netting and sheeting to protect the scaffold and the finished render below from contamination and weather. Sheeting is particularly useful for monocouche and silicone renders that need to be applied in dry conditions. We discuss sheeting requirements at the quotation stage."
+    },
+    {
+      "id": "rend_faq_5",
+      "q": "Can you position the scaffold so it does not damage the finished render?",
+      "a": "Yes. We position boards close to the wall face and take care with any ties or fixings that contact the building. Where render has already been applied to lower lifts, we work around the finished surface when adapting or dismantling the scaffold. Any tie holes left in the render are the renderer's responsibility to make good, but we minimise the number and position them carefully."
+    },
+    {
+      "id": "rend_faq_6",
+      "q": "Do you provide scaffolding for EWI installations?",
+      "a": "Yes. We have experience of scaffolding EWI installations on domestic and commercial properties across Kent and South East London. EWI scaffolds require wide platforms, loading bays for board delivery and, on larger projects, a scaffold design that allows the boards to be lifted to the working platform efficiently. We discuss EWI requirements at the quotation stage."
+    },
+    {
+      "id": "rend_faq_7",
+      "q": "Do you handle the highway licence if the scaffold needs to go on the pavement?",
+      "a": "Yes. Where the scaffold needs to extend onto the public highway — which is common on terraced houses and commercial frontages — we apply for the highway licence with the relevant local authority on your behalf. This applies across our coverage area, including Bromley, Bexley, Kent County Council and Medway Council areas."
+    },
+    {
+      "id": "rend_faq_8",
+      "q": "Can you scaffold for K-Rend and machine-applied or spray render systems?",
+      "a": "Yes. K-Rend and other machine-applied render systems — including Parex, Weber and similar products — require the compressor and hopper to be positioned at ground level with clear, unobstructed access for the hose to reach all elevations. We take this into account when designing the scaffold, ensuring there is a clear route for the hose at each lift and that the ground-level equipment position does not conflict with the scaffold base. If you are using a spray system, let us know at the quotation stage so we can plan the access accordingly."
+    },
+    {
+      "id": "rend_faq_9",
+      "q": "What is the difference between scaffolding for rendering and scaffolding for repointing?",
+      "a": "Both require full-elevation access, but rendering scaffolding typically needs wider working platforms and lower lift heights because the renderer is applying material across the whole wall face rather than working on individual joints. Repointing can often be done from a narrower platform with slightly higher lifts. We design the scaffold to suit the specific work being carried out."
+    },
+    {
+      "id": "rend_faq_10",
+      "q": "Can you provide scaffolding for pebbledash removal?",
+      "a": "Yes. Pebbledash removal — hacking off the existing coat before re-rendering — is a heavy, messy operation that generates significant debris. We provide robust scaffolding with debris netting and sheeting to contain the material and protect the property and public below. The scaffold is designed to handle the physical demands of the hack-off as well as the subsequent re-rendering."
+    },
+    {
+      "id": "rend_faq_11",
+      "q": "Do you provide scaffolding for silicone render systems?",
+      "a": "Yes. Silicone render is typically applied as a finish coat over a base coat or EWI system. The scaffold needs to provide a clean, stable platform and protection from contamination from above. We provide debris netting and sheeting where required to protect the finished surface during application."
+    },
+    {
+      "id": "rend_faq_12",
+      "q": "Can you scaffold for lime render on a period or listed property?",
+      "a": "Yes. Lime render is used on older properties and listed buildings across Kent and South East London. It requires careful application in thin coats and a scaffold that gives the renderer close, stable access to the wall surface. We are experienced in working sensitively on period properties and in coordinating with conservation officers where required."
+    },
+    {
+      "id": "rend_faq_13",
+      "q": "Do you provide scaffolding for roughcast and wet dash or dry dash finishes?",
+      "a": "Yes. Roughcast, wet dash and dry dash finishes are common on older properties across Kent and South East London. We provide scaffolding for both the application of new finishes and for the removal of existing dash coats prior to re-rendering. The scaffold is designed to give the renderer stable access across the full elevation."
+    },
+    {
+      "id": "rend_faq_14",
+      "q": "How much does scaffolding for rendering cost?",
+      "a": "The cost depends on the number of elevations, the height of the building, the duration of the hire and any special requirements such as sheeting or loading bays. We provide free, no-obligation quotations for all rendering scaffolding jobs across Kent and South East London. Contact us on 07956 491594 or use the enquiry form to get a quote."
+    }
+  ],
+  "pricingHeading": "Scaffolding for Rendering — Pricing Factors",
+  "pricingFactors": [
+    "Number of elevations — full-perimeter rendering requires scaffolding on all four faces of the building",
+    "Building height — taller buildings require more materials and longer erection and dismantling times",
+    "Duration of the works — rendering projects can take one to four weeks depending on the scope",
+    "Sheeting requirements — where the scaffold needs to be sheeted to protect the render during application",
+    "EWI installation — external wall insulation systems require a wider scaffold platform than standard rendering",
+    "Pebbledash or render removal — hack-off work requires additional debris netting and robust platforms",
+    "Access to the site — restricted access or confined working space increases erection time",
+    "Highway licence requirements — where the scaffold needs to go over a pavement or road",
+    "Scaffold platform width — machine-applied and spray render systems require a wider working platform",
+    "Location within Kent or South East London — travel and logistics are factored into the quotation"
+  ],
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al4",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al5",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al6",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al7",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al8",
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley"
+    },
+    {
+      "id": "al9",
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "al10",
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington"
+    },
+    {
+      "id": "al11",
+      "label": "Welling",
+      "href": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al12",
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al13",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al14",
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al15",
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london"
+    },
+    {
+      "id": "05e1f062",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "1cd9e66f",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "1f5c4ef8",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "b7b03294",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "f0edcc0e",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "7fff5170",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "3e787ffd",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "c65d7e87",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

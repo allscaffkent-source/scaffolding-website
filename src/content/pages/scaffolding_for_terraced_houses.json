@@ -1,0 +1,282 @@
+{
+  "metaTitle": "Scaffolding for Terraced Houses in Kent & SE London",
+  "metaDesc": "Scaffolding for terraced houses across Kent and South East London. Shared walls, narrow access, party wall agreements. SSIP accredited. Free quote 07956 491594.",
+  "breadcrumb": "Scaffolding for Terraced Houses",
+  "eyebrow": "Terraced House Scaffolding",
+  "h1": "Scaffolding for Terraced Houses in Kent & South East London",
+  "tagline": "Specialist scaffolding for terraced houses across Kent and South East London. Shared party walls, narrow side access and pavement licences handled correctly.",
+  "introHeading": "Scaffolding for terraced houses",
+  "introParagraphs": [
+    "Terraced houses are the most common housing type across South East London and much of Kent. From the Victorian and Edwardian terraces of Lewisham, Deptford and Woolwich to the inter-war and post-war terraces of Sidcup, Bexleyheath and Dartford, terraced properties present a consistent set of scaffolding challenges that require experience and careful planning.",
+    "The defining characteristic of a terraced house from a scaffolding perspective is the shared party wall on both sides. This affects how the scaffold is tied, how access is managed, and how the scaffold is designed to avoid damage to neighbouring properties. Narrow or absent side access is also common, requiring the scaffold to be erected and struck from the front and rear.",
+    "We have been scaffolding terraced houses across Kent and South East London for over 34 years. We understand the practical and neighbourly considerations involved."
+  ],
+  "challengesHeading": "Terraced house scaffolding considerations",
+  "challengesBody1": "Terraced houses require a scaffold design that accounts for the shared party walls on both sides, the typically narrow or absent side access, and in many cases the need to work over the public pavement at the front of the property.",
+  "challengesBody2": "Where the scaffold extends over the pavement, a licence from the local authority or highway authority is required. We manage this process on behalf of our customers and ensure the scaffold is erected and maintained in accordance with the licence conditions.",
+  "challengesItems": [
+    {
+      "id": "ch1",
+      "text": "Shared party walls on both sides requiring careful tie design"
+    },
+    {
+      "id": "ch2",
+      "text": "Narrow or absent side access requiring front and rear erection"
+    },
+    {
+      "id": "ch3",
+      "text": "Pavement licences required where scaffold extends over the highway"
+    },
+    {
+      "id": "ch4",
+      "text": "Neighbour notification and consideration throughout the works"
+    },
+    {
+      "id": "ch5",
+      "text": "Rear garden access constraints and boundary considerations"
+    },
+    {
+      "id": "ch6",
+      "text": "Overhead cables and utilities requiring safe working distances"
+    }
+  ],
+  "workTypesHeading": "Typical work on terraced houses",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Roof replacement and repair",
+      "body": "Full roof access scaffolding for tile or slate replacement, felt renewal, ridge and hip work, and flat roof sections over bay windows and rear extensions."
+    },
+    {
+      "id": "wt2",
+      "heading": "Chimney repair",
+      "body": "Chimney scaffold for repointing, flaunching, pot replacement and removal. Victorian and Edwardian terraces typically have tall chimney stacks requiring careful access design."
+    },
+    {
+      "id": "wt3",
+      "heading": "Repointing and brickwork",
+      "body": "Full elevation scaffold for repointing, brick replacement and lime mortar work on front and rear elevations."
+    },
+    {
+      "id": "wt4",
+      "heading": "External rendering",
+      "body": "Scaffold for rendering, re-rendering and external insulation systems on front and rear elevations."
+    },
+    {
+      "id": "wt5",
+      "heading": "Loft conversions",
+      "body": "Scaffold for all phases of loft conversion work including structural, roofing, dormer construction and finishing."
+    },
+    {
+      "id": "wt6",
+      "heading": "Rear extensions",
+      "body": "Scaffold for rear extension construction including foundations, brickwork, roofing and finishing."
+    }
+  ],
+  "partyWallHeading": "Party walls and neighbours",
+  "partyWallBody1": "Working on a terraced house almost always involves the party wall. The scaffold ties into the party wall, and in some cases the scaffold may need to be erected partly on the neighbour's side of the boundary. We advise customers on the practical aspects of this and can help with neighbour communication.",
+  "partyWallBody2": "Where a Party Wall Agreement is required under the Party Wall etc. Act 1996, this is a matter between the property owner and their neighbour. We can advise on the scaffolding aspects but recommend customers seek advice from a party wall surveyor where required.",
+  "pricingHeading": "Scaffolding costs for terraced houses",
+  "pricingBody": "The cost of scaffolding a terraced house depends on the size of the property, the scope of the work, the access constraints and the duration of hire. We provide free, no-obligation quotes for all terraced house scaffolding projects across Kent and South East London.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Property size and number of elevations to be accessed"
+    },
+    {
+      "id": "pf2",
+      "text": "Chimney stack height and access requirements"
+    },
+    {
+      "id": "pf3",
+      "text": "Pavement licence requirement and associated costs"
+    },
+    {
+      "id": "pf4",
+      "text": "Rear access constraints and garden configuration"
+    },
+    {
+      "id": "pf5",
+      "text": "Duration of hire and any phased access requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free quote or complete the form below.",
+  "areasHeading": "Areas we cover for terraced house scaffolding",
+  "areasBody": "We cover all of Kent and South East London from our base in Hextable. Terraced housing is particularly concentrated in the following areas:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Lewisham",
+      "href": "/scaffolding-in-lewisham"
+    },
+    {
+      "id": "al2",
+      "label": "Deptford",
+      "href": "/scaffolding-in-deptford"
+    },
+    {
+      "id": "al3",
+      "label": "Woolwich",
+      "href": "/scaffolding-in-woolwich"
+    },
+    {
+      "id": "al4",
+      "label": "Peckham",
+      "href": "/scaffolding-in-peckham"
+    },
+    {
+      "id": "al5",
+      "label": "New Cross",
+      "href": "/scaffolding-in-new-cross"
+    },
+    {
+      "id": "al6",
+      "label": "Catford",
+      "href": "/scaffolding-in-catford"
+    },
+    {
+      "id": "al7",
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "al8",
+      "label": "Bexleyheath",
+      "href": "/scaffolding-in-bexleyheath"
+    },
+    {
+      "id": "al9",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al10",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al11",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al12",
+      "label": "Beckenham",
+      "href": "/scaffolding-in-beckenham"
+    },
+    {
+      "id": "al13",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "al14",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    },
+    {
+      "id": "al15",
+      "label": "Blackheath",
+      "href": "/scaffolding-in-blackheath"
+    },
+    {
+      "id": "al16",
+      "label": "Welling",
+      "href": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al17",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al18",
+      "label": "Plumstead",
+      "href": "/scaffolding-in-plumstead"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Repointing Scaffolding",
+      "href": "/repointing-scaffolding"
+    },
+    {
+      "id": "rs4",
+      "label": "Loft Conversion Scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "rs5",
+      "label": "Extension Scaffolding",
+      "href": "/extension-scaffolding"
+    },
+    {
+      "id": "rs6",
+      "label": "Scaffolding for Victorian Houses",
+      "href": "/scaffolding-for-victorian-houses"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you need a pavement licence to scaffold a terraced house?",
+      "a": "If the scaffold extends over the public pavement, a licence from the local authority or highway authority is required. This is common on terraced houses where the front garden is small or absent. We manage the licence application process and ensure the scaffold meets all licence conditions."
+    },
+    {
+      "id": "faq2",
+      "q": "How do you scaffold a terraced house with no side access?",
+      "a": "Where there is no side access, the scaffold is erected from the front and rear. The front scaffold is typically erected from the pavement (with a licence if required) and the rear scaffold from the garden. We will survey the site before quoting to confirm the most practical approach."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you need to notify neighbours before scaffolding a terraced house?",
+      "a": "It is good practice to notify neighbours before erecting scaffold, particularly where the scaffold is close to the party wall or boundary. We recommend customers inform their neighbours in advance. We will also take care to avoid damage to neighbouring properties during erection and striking."
+    },
+    {
+      "id": "faq4",
+      "q": "How long does it take to erect scaffolding on a terraced house?",
+      "a": "A standard terraced house scaffold typically takes half a day to a full day to erect, depending on the size and complexity. We will give you a realistic programme when we quote."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you scaffold a terraced house while it is occupied?",
+      "a": "Yes. We regularly scaffold occupied terraced houses. We will agree access arrangements with you and ensure the scaffold does not obstruct doors, windows or emergency exits. We maintain a tidy site throughout the works."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you scaffold a mid-terraced house with no side access?",
+      "a": "Yes. Mid-terraced houses with no side access are one of the most common scaffolding challenges in Kent and South East London. Where there is no side passage, the scaffold for the rear of the property typically needs to be erected over the roof of the rear extension or outbuilding, or through the house itself. We are experienced in designing scaffolds for mid-terraced properties with restricted access and will assess the specific constraints of your property at the survey stage."
+    },
+    {
+      "id": "faq7",
+      "q": "Do I need my neighbour's permission to erect scaffolding on a terraced house?",
+      "a": "You do not normally need your neighbour's permission to erect scaffolding on your own property, as long as the scaffold stays within your property boundary. However, if the scaffold needs to cross the boundary — for example, to access a shared gutter or a party wall — you will need your neighbour's agreement. If the works involve the party wall between your property and your neighbour's, you may also need to serve a Party Wall Notice under the Party Wall etc. Act 1996. We can advise on the scaffold layout and access requirements."
+    },
+    {
+      "id": "faq8",
+      "q": "How long does scaffolding for a terraced house typically stay up?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint, the scaffold may only be needed for one to two weeks. For a full re-roof, the hire period is typically two to three weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for three to six weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    }
+  ]
+}

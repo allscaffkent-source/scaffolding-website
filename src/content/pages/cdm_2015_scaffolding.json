@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "CDM 2015 Scaffolding — Compliance & RAMS | All Scaffolding Kent",
+    "description": "CDM 2015 compliant scaffolding across Kent and South East London. Site-specific RAMS, principal contractor liaison, pre-construction information and Scafftag inspection records for all notifiable projects."
+  },
+  "hero": {
+    "eyebrow": "CDM 2015 Compliance",
+    "headline": "CDM 2015 Scaffolding — Compliance & RAMS",
+    "subheadline": "Site-specific Risk Assessments and Method Statements, principal contractor liaison and pre-construction information for CDM 2015 notifiable projects across Kent and South East London."
+  },
+  "service": {
+    "name": "CDM 2015 Scaffolding",
+    "description": "CDM 2015 compliant scaffolding with site-specific RAMS, principal contractor liaison and Scafftag inspection records for notifiable construction projects."
+  },
+  "breadcrumb_label": "CDM 2015 Scaffolding",
+  "why_items": [
+    "CDM 2015 contractor compliance documentation",
+    "Site-specific RAMS for every project",
+    "TG20:21 scaffold design guidance",
+    "SG4:22 fall prevention compliance",
+    "Scafftag 7-day inspection records",
+    "Constructionline Gold pre-qualification documentation",
+    "£10 million Public Liability Insurance",
+    "Over 34 years of scaffolding industry experience"
+  ],
+  "sectors": [
+    "Notifiable construction projects",
+    "Principal contractor supply chain",
+    "New build residential",
+    "Commercial construction",
+    "Refurbishment and fit-out",
+    "Infrastructure works"
+  ],
+  "related": [
+    {
+      "label": "Commercial Tender Centre",
+      "url": "/commercial-tender-centre"
+    },
+    {
+      "label": "Scaffolding for Developers",
+      "url": "/scaffolding-for-developers"
+    },
+    {
+      "label": "Scaffolding for Housing Associations",
+      "url": "/scaffolding-for-housing-associations"
+    },
+    {
+      "label": "Scaffolding for Industrial Warehouses",
+      "url": "/scaffolding-for-industrial-warehouses"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "q": "What are your CDM 2015 responsibilities as a scaffolding contractor?",
+        "a": "Under CDM 2015, we act as a contractor. We produce site-specific RAMS, cooperate with the principal contractor and principal designer, comply with the construction phase plan, and report any health and safety concerns to the principal contractor."
+      },
+      {
+        "q": "Do you provide pre-construction information?",
+        "a": "We provide our Constructionline Gold certificate, Achilles SSIP accreditation, £10 million PLI certificate, CISRS operative cards and company health and safety policy as standard pre-construction documentation."
+      },
+      {
+        "q": "Do you produce site-specific RAMS?",
+        "a": "Yes. We produce site-specific Risk Assessments and Method Statements for every project. These address scaffold design, erection sequence, working at height, manual handling, public protection and any site-specific hazards."
+      },
+      {
+        "q": "Are your scaffolds TG20:21 compliant?",
+        "a": "We design and erect scaffolds in accordance with TG20:21 guidance where applicable. For complex or non-standard designs, we can arrange independent scaffold design by a qualified engineer."
+      },
+      {
+        "q": "What is a Scafftag and how often do you inspect?",
+        "a": "A Scafftag is a visual inspection record attached to the scaffold. We inspect all scaffolds every 7 days and after adverse weather, recording the inspection on the Scafftag. This record is available to the principal contractor on request."
+      }
+    ]
+  }
+}

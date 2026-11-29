@@ -1,0 +1,206 @@
+{
+  "hero": {
+    "eyebrow": "Hextable, Swanley — Kent & South East London",
+    "headline": "Constructionline Gold Scaffolding Contractors in Kent & South East London",
+    "cta_primary": "Get a Free Quote",
+    "cta_secondary": "Call 07956 491594",
+    "cta_secondary_href": "tel:07956491594",
+    "subheadline": "Family-run from our Hextable yard. Professional scaffolding for domestic, commercial and industrial projects — with the accreditations and insurance to back it up."
+  },
+  "trust_bar": [
+    {
+      "id": "tb1",
+      "stat": "Over 34 years of scaffolding industry experience"
+    },
+    {
+      "id": "tb2",
+      "stat": "Constructionline Gold & SSIP Accredited"
+    },
+    {
+      "id": "tb3",
+      "stat": "Free Site Surveys — No-Obligation Quotes"
+    }
+  ],
+  "about": {
+    "pull_quote": "Family-run from Hextable, Swanley — doing it properly.",
+    "body": "All Scaffolding Services Kent Ltd has been erecting scaffolding across Kent and South East London for over 34 years. We work for homeowners, roofing contractors, builders, main contractors and local authorities. Constructionline Gold accredited, Achilles SSIP accredited, £10m insured, and staffed entirely by CISRS card-holding scaffolders."
+  },
+  "bento_cards": [
+    {
+      "id": "bc1",
+      "title": "£10m Insured",
+      "body": "£10 million public liability insurance on every project, domestic or commercial."
+    },
+    {
+      "id": "bc2",
+      "title": "CISRS Certified",
+      "body": "All operatives hold current CISRS cards — the industry qualification for scaffolding in the UK."
+    },
+    {
+      "id": "bc3",
+      "title": "Free Site Surveys",
+      "body": "We visit the site, assess the job and provide a written quotation. No call centres, no guesswork."
+    }
+  ],
+  "credentials": {
+    "eyebrow": "Accreditations",
+    "headline": "Accredited. Insured. Trusted.",
+    "body": "We hold a range of recognised industry accreditations and memberships, demonstrating our commitment to health, safety, compliance and professional standards."
+  },
+  "coverage": {
+    "headline": "Covering Kent & South East London",
+    "body": "All Scaffolding Services Kent Ltd provides reliable scaffolding across Kent and South East London. We work with homeowners, developers and contractors on projects of all sizes. We cover Dartford, Bexley, Sidcup, Bromley, Chislehurst, Sevenoaks, Swanley, Gravesend, Crayford, Erith, Welling and surrounding areas — including scaffolding services across Medway. Contact us today for a free quote.",
+    "kentLinkText": "scaffolding firms in Kent"
+  },
+  "contact": {
+    "headline": "Request a Scaffolding Quote",
+    "subtext": "Call us on 07956 491594, email enquiries@allscaff.uk, or complete the form below. We offer free site surveys and written quotations across Kent and South East London. Most enquiries are responded to the same working day."
+  },
+  "homepageFaqs": [
+    {
+      "q": "What scaffolding services do you offer?",
+      "a": "Domestic and residential scaffolding, commercial scaffolding, industrial scaffolding, temporary roof systems, chimney scaffolding, edge protection, birdcage scaffolding, loft conversion scaffolding, and bespoke access solutions. We work for homeowners, roofing contractors, builders, main contractors and local authorities across Kent and South East London.",
+      "id": "Tc8mIxLVfDt1DyNJDrO1a"
+    },
+    {
+      "q": "Do you work on both residential and commercial properties?",
+      "a": "Yes — from a chimney scaffold on a terraced house in Dartford to a multi-storey commercial project in South East London. We adapt the scaffold design to the specific requirements of each site and client.",
+      "id": "4ZRirZc8oNBOJ6o_NjfvI"
+    },
+    {
+      "q": "Can you provide temporary roof systems?",
+      "a": "Yes. We design and erect temporary roof systems that provide full weather protection for re-roofing works, structural repairs and construction projects. Systems are designed to suit any roof shape or pitch and comply with current health and safety regulations.",
+      "id": "0EAKupKYytLtpzSSoGjwK"
+    },
+    {
+      "q": "Are you accredited and insured?",
+      "a": "We hold Constructionline Gold and Achilles SSIP accreditations. All operatives hold current CISRS cards. We carry £10 million Public Liability Insurance. All scaffolding is erected in accordance with the Work at Height Regulations 2005 and current British Standards.",
+      "id": "PEM0cfd7508EBpnvsha4N"
+    },
+    {
+      "q": "Do you offer emergency scaffolding?",
+      "a": "Yes. We offer emergency call-out for storm damage, structural failures and safety-critical access requirements. Call 07956 491594 directly — do not use the contact form for emergencies.",
+      "id": "ZkaTtqhQ6dDRFHqMzIooa"
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Call 07956 491594, email enquiries@allscaff.uk, or complete the contact form on this page. We offer free site surveys and written quotations. Most enquiries are responded to the same working day.",
+      "id": "arbbCUcfd4yQy9glqxeuu"
+    },
+    {
+      "q": "What insurance do you carry?",
+      "a": "We carry £10 million Public Liability Insurance on every project — domestic, commercial and industrial. Insurance certificates are available on request.",
+      "id": "vc8nIBYzdgQsc_LbGxPR0"
+    }
+  ],
+  "tabs": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "gsc",
+      "label": "Search Console"
+    },
+    {
+      "id": "health",
+      "label": "Health"
+    },
+    {
+      "id": "sf",
+      "label": "Screaming Frog"
+    },
+    {
+      "id": "psi",
+      "label": "PageSpeed"
+    },
+    {
+      "id": "schema",
+      "label": "Schema"
+    },
+    {
+      "id": "diff",
+      "label": "Compare weeks"
+    }
+  ],
+  "coreServices": [
+    {
+      "label": "Emergency Scaffolding",
+      "desc": "Rapid response for storm damage, structural failures and urgent access requirements.",
+      "href": "/emergency-scaffolding",
+      "highlight": true,
+      "id": "vHUgkWLxDG6DlOGLw1UtN"
+    },
+    {
+      "label": "Commercial Scaffolding",
+      "desc": "Constructionline Gold accredited. RAMS provided. For contractors, developers and public sector clients.",
+      "href": "/commercial-scaffolding",
+      "highlight": false,
+      "id": "1w5hY1DT_okkHQ5LwlY-R"
+    },
+    {
+      "label": "Domestic Scaffolding",
+      "desc": "Safe, reliable scaffolding for homeowners — roof repairs, extensions, chimney work and loft conversions.",
+      "href": "/domestic-scaffolding",
+      "highlight": false,
+      "id": "4m_POcKqJ8-3OH_DKkH3K"
+    }
+  ],
+  "secondaryServices": [
+    {
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding",
+      "desc": "Heavy-duty access solutions for factories, plant, utilities and large-scale industrial sites.",
+      "id": "VbkLf3rbBErBMmhzd1FEh"
+    },
+    {
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "desc": "Full-span Monarflex weatherproof roofs for re-roofing, structural repairs and construction.",
+      "id": "fqfHzYLjGUWTJXz0FNd1n"
+    },
+    {
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Flexible short- and long-term scaffold hire for trade contractors and self-build projects.",
+      "id": "yrnmtEFJL1t-hffsrwjXY"
+    },
+    {
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "desc": "Specialist chimney stack platforms for repointing, rebuilding, flashing and liner installation.",
+      "id": "F6Nk_JQTKsPQdMEqWnP2s"
+    },
+    {
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "TG20-compliant edge protection systems for flat roofs, mezzanines and leading-edge work.",
+      "id": "H1ytrJdw-A5O7JpzMU7I1"
+    },
+    {
+      "label": "Solar Panel Scaffolding",
+      "href": "/solar-panel-scaffolding",
+      "desc": "Safe, fast access scaffolding designed around solar PV installation programmes.",
+      "id": "p4tS8s5Urt8lUD9SGehcj"
+    },
+    {
+      "label": "Heritage Scaffolding",
+      "href": "/heritage-restoration-scaffolding",
+      "desc": "Sensitive access solutions for listed buildings, churches and historic structures.",
+      "id": "epZGWuTzYt5LmCwUsnBCN"
+    },
+    {
+      "label": "Refurbishment Scaffolding",
+      "desc": "Full-perimeter and internal access for large-scale refurbishment, cladding and facade works.",
+      "href": "/refurbishment-scaffolding",
+      "id": "kOO0ql5Y0LXF8O9KBB4_4"
+    }
+  ],
+  "coveragePoints": [
+    "Dartford, Gravesend & Swanley",
+    "Bexley, Sidcup & Chislehurst",
+    "Bromley, Orpington & Beckenham",
+    "Sevenoaks, Maidstone & Medway",
+    "South East London — Lewisham, Greenwich, Blackheath"
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "metaTitle": "Scaffolding for Data Centres | All Scaffold Services Kent",
+  "metaDesc": "Specialist scaffolding for data centres in Kent and South East London. Secure, low-disruption access for live facilities. Fully accredited, free quote.",
+  "breadcrumb": "Data Centres",
+  "eyebrow": "Sector Specialists",
+  "h1": "Scaffolding for Data Centres",
+  "tagline": "Secure, low-disruption scaffolding for live data centre facilities across Kent and South East London.",
+  "introHeading": "Why data centres demand specialist scaffolding",
+  "introParagraphs": [
+    "Data centres operate around the clock with zero tolerance for unplanned downtime. Any scaffolding contractor working on or around a live facility must understand the strict access controls, EMI sensitivity, and fire suppression systems that govern these buildings.",
+    "All Scaffolding Services Kent Ltd has experience working within the operational constraints of data centre environments — from external envelope repairs and roof access to internal plant room maintenance. We coordinate with facilities managers to ensure every erection and strike is planned around maintenance windows.",
+    "Our CISRS-trained operatives hold current CSCS cards and are accustomed to signing site-specific inductions, working under permit-to-work systems, and maintaining the clean, tidy working practices that data centre operators require."
+  ],
+  "constraintsHeading": "Key constraints we work within",
+  "constraintsBody1": "Data centres present a unique combination of physical and procedural constraints that standard scaffolding contractors are not equipped to handle. We plan every project around these requirements from the outset.",
+  "constraintsBody2": "Our pre-construction surveys identify cable routes, raised floor zones, cooling infrastructure, and fire suppression boundaries so that scaffold design avoids interference with critical systems.",
+  "constraintsItems": [
+    {
+      "id": "c1",
+      "text": "Strict access control — all operatives vetted and badged before site entry"
+    },
+    {
+      "id": "c2",
+      "text": "Permit-to-work compliance for hot works, working at height, and confined spaces"
+    },
+    {
+      "id": "c3",
+      "text": "No-spark tool requirements in zones with gaseous suppression systems"
+    },
+    {
+      "id": "c4",
+      "text": "Noise and vibration limits during live operations"
+    },
+    {
+      "id": "c5",
+      "text": "Coordination with on-site facilities and security teams at every stage"
+    },
+    {
+      "id": "c6",
+      "text": "Clean-down and debris management to protect raised floor environments"
+    }
+  ],
+  "workTypesHeading": "Scaffolding work types for data centres",
+  "workTypes": [
+    {
+      "id": "w1",
+      "heading": "External envelope access",
+      "body": "Cladding repairs, roof membrane replacement, and façade maintenance on data centre buildings require robust independent tied scaffolding designed to the specific loading of the structure."
+    },
+    {
+      "id": "w2",
+      "heading": "Roof plant access",
+      "body": "Cooling towers, CRAC units, and generator exhausts on data centre roofs require bespoke scaffold platforms that allow plant replacement without disrupting adjacent live equipment."
+    },
+    {
+      "id": "w3",
+      "heading": "Internal plant room access",
+      "body": "UPS bays, transformer rooms, and switchgear areas sometimes require internal scaffold towers or birdcage systems for overhead maintenance work within tight clearances."
+    },
+    {
+      "id": "w4",
+      "heading": "New-build and fit-out",
+      "body": "We support data centre construction and fit-out programmes with phased scaffold packages that keep pace with M&E installation and commissioning schedules."
+    },
+    {
+      "id": "w5",
+      "heading": "Emergency access",
+      "body": "Storm damage, roof leaks, or sudden plant failures may require rapid scaffold deployment. Our emergency response team can mobilise within hours to protect critical infrastructure."
+    },
+    {
+      "id": "w6",
+      "heading": "Temporary weatherproofing",
+      "body": "Temporary roof systems protect data centre buildings during re-roofing or cladding replacement, maintaining the weathertight envelope throughout the works."
+    }
+  ],
+  "pricingHeading": "Pricing for data centre scaffolding",
+  "pricingBody": "Data centre scaffolding is priced on a project-by-project basis following a detailed site survey. Factors that influence cost include access restrictions, working-hours limitations, security requirements, and the complexity of the scaffold design.",
+  "pricingFactors": [
+    {
+      "id": "p1",
+      "text": "Scaffold design complexity and structural loading requirements"
+    },
+    {
+      "id": "p2",
+      "text": "Security vetting and induction requirements for operatives"
+    },
+    {
+      "id": "p3",
+      "text": "Out-of-hours or weekend working to avoid operational impact"
+    },
+    {
+      "id": "p4",
+      "text": "Duration of hire and planned maintenance windows"
+    },
+    {
+      "id": "p5",
+      "text": "Temporary weatherproofing or sheeting requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free, no-obligation quote tailored to your data centre project.",
+  "areasHeading": "Areas we cover for data centre scaffolding",
+  "areasBody": "We serve data centre operators across Kent, South East London, Croydon, Surrey, and Essex. Key locations include Dartford, Gravesend, Maidstone, Bromley, Croydon, and the M25 corridor.",
+  "areaLinks": [
+    {
+      "id": "a1",
+      "href": "/scaffolding-kent",
+      "label": "Kent"
+    },
+    {
+      "id": "a2",
+      "href": "/scaffolding-south-east-london",
+      "label": "South East London"
+    },
+    {
+      "id": "a3",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "a4",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "a5",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "a6",
+      "href": "/scaffolding-in-croydon",
+      "label": "Croydon"
+    },
+    {
+      "id": "a7",
+      "href": "/scaffolding-essex",
+      "label": "Essex"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "r1",
+      "href": "/commercial-scaffolding",
+      "label": "Commercial scaffolding"
+    },
+    {
+      "id": "r2",
+      "href": "/industrial-scaffolding",
+      "label": "Industrial scaffolding"
+    },
+    {
+      "id": "r3",
+      "href": "/temporary-roof-systems",
+      "label": "Temporary roof systems"
+    },
+    {
+      "id": "r4",
+      "href": "/emergency-scaffolding",
+      "label": "Emergency scaffolding"
+    },
+    {
+      "id": "r5",
+      "href": "/scaffolding-for-warehouses",
+      "label": "Scaffolding for warehouses"
+    },
+    {
+      "id": "r6",
+      "href": "/sector-clients",
+      "label": "All sector clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you work on a live data centre without causing downtime?",
+      "a": "Yes. We plan all scaffold erection and striking around maintenance windows agreed with your facilities team. Our operatives are briefed on operational constraints before mobilisation."
+    },
+    {
+      "id": "f2",
+      "q": "Do your operatives require security vetting?",
+      "a": "All our CISRS operatives hold current CSCS cards and are accustomed to site-specific inductions and background checks. We can accommodate DBS checks and escorted access requirements."
+    },
+    {
+      "id": "f3",
+      "q": "Can you provide temporary weatherproofing during roof works?",
+      "a": "Yes. We design and install temporary roof systems that maintain the weathertight envelope throughout re-roofing or cladding replacement projects."
+    },
+    {
+      "id": "f4",
+      "q": "How quickly can you mobilise for an emergency?",
+      "a": "Our emergency scaffolding team can typically mobilise within 2–4 hours for urgent situations. Call 07956 491594 at any time."
+    },
+    {
+      "id": "f5",
+      "q": "What areas do you cover?",
+      "a": "We cover Kent, South East London, Croydon, Surrey, and Essex. Call us to confirm coverage for your specific location."
+    },
+    {
+      "id": "faq6",
+      "q": "What security considerations apply when scaffolding a data centre?",
+      "a": "Data centres have strict security requirements, and we work within the site's security protocols throughout the scaffolding contract. This typically involves advance vetting of all scaffolders who will work on site, compliance with the site's access control procedures, and restrictions on photography and the use of mobile devices on site. We are experienced in working on secure sites and can provide the documentation required by the data centre's security team, including DBS checks where required."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you provide scaffolding for a data centre that must remain operational during the works?",
+      "a": "Yes. Data centres must remain operational 24 hours a day, and we design the scaffold and plan the erection sequence to avoid any disruption to the building's critical systems. This includes careful planning of the scaffold erection sequence to avoid working near active cooling plant, UPS systems and cable routes, and coordination with the data centre's facilities team to agree safe working zones. We work within the site's permit-to-work system and can provide the documentation required by the facilities manager."
+    },
+    {
+      "id": "faq8",
+      "q": "What documentation do you provide for scaffolding on a data centre?",
+      "a": "We provide a full pre-construction documentation pack including method statements, risk assessments, TG20 compliance sheets and, where required, structural calculations. We produce scaffold handover certificates on completion of erection and provide updated inspection records throughout the hire period. For data centres with specific documentation requirements, we can provide documentation in the format specified by the facilities manager or principal contractor. We hold Constructionline Gold membership and SSIP accreditation through Achilles."
+    }
+  ]
+}

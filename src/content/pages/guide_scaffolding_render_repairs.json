@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding for Render Repairs Guide | All Scaffolding Kent",
+    "description": "A guide to scaffolding for render repairs in Kent and South East London. Access requirements, scaffold design and working with rendering contractors."
+  },
+  "hero": {
+    "eyebrow": "Render Guide",
+    "heading": "Scaffolding for Render Repairs — What You Need to Know",
+    "intro": "Render repairs require full access scaffolding to the affected elevations. This guide covers the scaffolding requirements for render repair projects in Kent and South East London, including access requirements, scaffold design and working with rendering contractors."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Why Do Render Repairs Need Scaffolding?",
+      "body": "Render repairs require safe access to the full height of the affected elevation. Under the Work at Height Regulations 2005, any work at height must be properly planned and appropriate fall prevention measures put in place. For most render repair projects, this means erecting full access scaffolding to the affected elevations."
+    },
+    {
+      "id": "s2",
+      "heading": "Scaffold Design for Render Repairs",
+      "body": "Render repair scaffolding must provide a working platform at the correct height for the rendering contractor to work from. The scaffold must be close enough to the wall to allow the renderer to apply the render without overreaching. We work closely with rendering contractors to ensure the scaffold meets their requirements."
+    },
+    {
+      "id": "s3",
+      "heading": "Render Removal Scaffolding",
+      "body": "If the existing render is being removed before new render is applied, the scaffold must be designed to contain falling debris. This typically involves fitting debris netting or sheeting to the scaffold. We can provide sheeted scaffolding for render removal projects."
+    },
+    {
+      "id": "s4",
+      "heading": "Render Repair Scaffolding in Kent",
+      "body": "We provide render repair scaffolding across Kent and South East London, including for patch repairs, full re-renders and render removal. With over 34 years of scaffolding industry experience, we have worked on render projects of all sizes. Call 07956 491594 for a free site survey."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for render repairs?",
+      "a": "In most cases, yes. Scaffolding is required to provide safe access to the full height of the affected elevation for the rendering contractor."
+    },
+    {
+      "id": "f2",
+      "q": "Can you provide scaffolding for render removal in Kent?",
+      "a": "Yes. We provide scaffolding for render removal, including sheeted scaffolding to contain falling debris. Call 07956 491594 for a free site survey."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with rendering contractors?",
+      "a": "Yes. We work closely with rendering contractors across Kent and South East London to ensure the scaffold meets their requirements."
+    },
+    {
+      "id": "f4",
+      "q": "How long does render repair scaffolding take to erect?",
+      "a": "Erection time depends on the size of the project. A standard domestic render repair scaffold typically takes half a day to a full day. We will confirm the programme at the time of quotation."
+    }
+  ]
+}

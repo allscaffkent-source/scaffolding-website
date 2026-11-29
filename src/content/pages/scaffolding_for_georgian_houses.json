@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Georgian Houses Kent & SE London | All Scaffolding",
+    "description": "Specialist scaffold for Georgian properties in Kent and South East London. Over 34 years of scaffolding industry experience with period buildings."
+  },
+  "hero": {
+    "heading": "Scaffolding for Georgian Houses",
+    "intro": "Georgian properties — built roughly between 1714 and 1830 — present specific scaffolding challenges. Their tall, symmetrical facades, sash windows, ornate cornices, and often-listed status require a scaffold that is carefully designed to avoid damage to delicate stonework and decorative features. All Scaffolding Services Kent has over 34 years of scaffolding industry experience working on Georgian and period properties across Kent and South East London."
+  },
+  "propertySection": {
+    "heading": "Georgian Properties — Scaffolding Considerations",
+    "body": "Georgian houses are typically three or four storeys tall with regular, symmetrical facades. They are often built in terraces, which means the scaffold must be designed to work within the constraints of the terrace without affecting neighbouring properties. Many Georgian properties are listed buildings or in conservation areas, which may impose restrictions on how the scaffold is fixed to the building. We have extensive experience working on listed Georgian properties and can advise on the appropriate fixing methods and any consents required."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full elevation independent scaffold",
+      "desc": "A free-standing scaffold that does not rely on the building for support — preferred for listed buildings where fixing into the masonry is restricted."
+    },
+    {
+      "id": "a2",
+      "title": "Tied scaffold with soft pads",
+      "desc": "A scaffold tied to the building using soft pads or proprietary fixings that do not damage the masonry — used where an independent scaffold is not practical."
+    },
+    {
+      "id": "a3",
+      "title": "Chimney scaffold",
+      "desc": "Access to the chimney stacks — a common requirement on Georgian properties where the stacks are tall and ornate."
+    },
+    {
+      "id": "a4",
+      "title": "Terrace scaffold",
+      "desc": "A scaffold designed to work within the constraints of a Georgian terrace, with careful attention to party wall boundaries and neighbouring properties."
+    },
+    {
+      "id": "a5",
+      "title": "Basement and area scaffold",
+      "desc": "Access to the basement area and lower ground floor — a feature of many Georgian town houses."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need listed building consent for scaffolding on a Georgian house?",
+      "a": "Scaffolding itself does not usually require listed building consent, but the fixing method may be restricted. We will advise on the appropriate fixing method for your property and can liaise with the local planning authority if required."
+    },
+    {
+      "id": "f2",
+      "q": "Can scaffold damage a Georgian facade?",
+      "a": "Scaffold erected and struck by a competent scaffolding contractor will not damage the facade. We use soft pads and proprietary fixings to protect delicate stonework and decorative features, and we take particular care when working on listed buildings."
+    },
+    {
+      "id": "f3",
+      "q": "How do you scaffold a Georgian terrace without affecting the neighbours?",
+      "a": "We design the scaffold to work within the boundaries of the property, using independent scaffold where possible. Where the scaffold must cross a party wall boundary, we will discuss the arrangements with the neighbouring property owner and obtain any necessary consents."
+    },
+    {
+      "id": "f4",
+      "q": "Do you have experience with listed Georgian buildings?",
+      "a": "Yes — we have extensive experience working on listed Georgian properties across Kent and South East London. We understand the specific requirements of listed building work and can advise on the appropriate scaffold design and fixing methods."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below for a free site visit and quotation."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "CREDENTIALS": [
+    {
+      "id": "constructionline",
+      "label": "Constructionline Gold",
+      "detail": "Registration 1394354",
+      "verifyUrl": "https://www.constructionline.co.uk/"
+    },
+    {
+      "id": "achilles",
+      "label": "Achilles SSIP",
+      "detail": "Achilles Network accredited supplier",
+      "verifyUrl": "https://www.achilles.com/"
+    },
+    {
+      "id": "pli",
+      "label": "\u00a310 Million Public Liability",
+      "detail": "Certificate available on request",
+      "verifyUrl": ""
+    },
+    {
+      "id": "cisrs",
+      "label": "100% CISRS-Certified Operatives",
+      "detail": "All operatives hold current CISRS cards",
+      "verifyUrl": "https://www.cisrs.org.uk/"
+    },
+    {
+      "id": "tg20",
+      "label": "TG20:21 Compliant",
+      "detail": "Working to current NASC guidance where applicable",
+      "verifyUrl": ""
+    },
+    {
+      "id": "sg4",
+      "label": "SG4:22 Compliant",
+      "detail": "Operative safety on scaffolding \u2014 current edition",
+      "verifyUrl": ""
+    }
+  ],
+  "PQQ_ITEMS": [
+    "Company registration details and registered address",
+    "Constructionline Gold certificate (Registration 1394354)",
+    "Achilles SSIP accreditation certificate",
+    "Public Liability Insurance certificate \u2014 \u00a310 million",
+    "Employers Liability Insurance certificate",
+    "CISRS card copies for all operatives on request",
+    "Health & Safety policy statement",
+    "Environmental policy statement",
+    "Equal opportunities policy statement",
+    "Method statement template (site-specific RAMS prepared per project)",
+    "Risk assessment framework (site-specific RAMS prepared per project)",
+    "TG20:21 compliance statement",
+    "SG4:22 compliance statement",
+    "Company bank details and payment terms on request"
+  ],
+  "VENDOR_INFO": [
+    {
+      "label": "Registered Company Name",
+      "value": "All Scaffolding Services Kent Ltd",
+      "id": "wFVcGkjjsGuBiHSFvMMN3"
+    },
+    {
+      "label": "Trading Name",
+      "value": "All Scaffolding Services Kent Ltd",
+      "id": "W0UHQK04-XjfxcChdI4cc"
+    },
+    {
+      "label": "Registered Address",
+      "value": "Hextable, Swanley, BR8 7RZ",
+      "id": "4_KzyUu_W5R41XtfNODo_"
+    },
+    {
+      "label": "Contact Email",
+      "value": "enquiries@allscaff.uk",
+      "id": "5i-L7fpu0wM5-cGubWunO"
+    },
+    {
+      "label": "Contact Telephone",
+      "value": "07956 491594",
+      "id": "AU5NLG47ymdljAenTZ5YK"
+    },
+    {
+      "label": "Constructionline Registration",
+      "value": "1394354 (Gold)",
+      "id": "0MejBX9j_QZo2bltqC3ge"
+    },
+    {
+      "label": "Achilles SSIP",
+      "value": "Accredited supplier",
+      "id": "Zztebqsd7Z5vqYxLQEErv"
+    },
+    {
+      "label": "Public Liability Insurance",
+      "value": "\u00a310,000,000",
+      "id": "i-pnfJHY16Gmp8Oa-LOam"
+    },
+    {
+      "label": "Trade",
+      "value": "Scaffolding contractor",
+      "id": "nh7nhTGdwl-aGfh5rW68W"
+    },
+    {
+      "label": "Service Area",
+      "value": "Kent, South East London and surrounding areas",
+      "id": "kxMcXB5SqLVziHyfBXvXg"
+    },
+    {
+      "label": "Payment Terms",
+      "value": "Available on request",
+      "id": "CEhO4UBrxrQNcqfslVMJo"
+    },
+    {
+      "label": "VAT Registration",
+      "value": "Available on request",
+      "id": "MBmN08dylwjArLbC9nRTC"
+    }
+  ]
+}

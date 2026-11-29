@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Scaffolding for Render Removal | All Scaffolding Kent",
+    "description": "Safe scaffolding for render removal and re-rendering across Kent and South East London. NASC accredited. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Render Removal",
+    "intro": "All Scaffolding Services Kent Ltd provides safe, fully compliant scaffolding for render removal and re-rendering projects across Kent and South East London. With over 34 years of scaffolding industry experience, we give your rendering contractors the safe working platform they need."
+  },
+  "whySection": {
+    "heading": "Why Proper Scaffolding Matters for Render Removal",
+    "body": "Render removal and re-rendering requires full access to the external walls of a property. A properly erected scaffold provides a safe working platform at every level, meeting all Working at Height Regulations requirements and protecting the public from falling debris."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Full house scaffold",
+      "desc": "Full perimeter scaffold providing access to all elevations for complete render removal and re-rendering."
+    },
+    {
+      "id": "at2",
+      "title": "Single-elevation scaffold",
+      "desc": "Erected to one elevation where render removal is limited to a single face of the building."
+    },
+    {
+      "id": "at3",
+      "title": "Debris netting",
+      "desc": "Debris netting fitted to the scaffold to contain falling render and protect the public and adjacent properties."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for render removal?",
+      "a": "Yes. Render removal at first-floor level and above requires safe access under the Work at Height Regulations 2005."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffolding be up?",
+      "a": "For a typical render removal and re-rendering project, scaffolding is usually in place for 2–6 weeks depending on the size of the property."
+    },
+    {
+      "id": "f3",
+      "q": "Do you provide debris netting?",
+      "a": "Yes. We can fit debris netting to contain falling render and protect the public and adjacent properties."
+    }
+  ]
+}

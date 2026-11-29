@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Roofing Contractors | Kent & South East London",
+    "description": "Trade scaffolding accounts for roofing contractors across Kent and South East London. Fast turnaround, CISRS-qualified operatives, full compliance. Open a trade account today."
+  },
+  "hero": {
+    "heading": "Scaffolding for Roofing Contractors",
+    "intro": "All Scaffolding Services Kent Ltd is the preferred scaffolding contractor for roofing contractors across Kent and South East London. With over 34 years of scaffolding industry experience, we understand the demands of roofing work — fast turnaround, reliable erection, and scaffolding that is designed for the job."
+  },
+  "whySection": {
+    "heading": "Why Roofing Contractors Choose All Scaffolding",
+    "body": "Roofing contractors need a scaffolding partner they can rely on — one that turns up when promised, erects a scaffold that is right for the job, and responds quickly when the programme changes. We work with roofing contractors of all sizes, from sole traders to regional roofing companies, providing scaffolding for domestic re-roofing, commercial roof repairs, flat roof replacement, chimney work and more."
+  },
+  "benefits": [
+    {
+      "id": "b1",
+      "title": "Fast turnaround",
+      "desc": "We understand that roofing programmes are weather-dependent. We offer fast erection and dismantling to keep your programme on track."
+    },
+    {
+      "id": "b2",
+      "title": "Trade account pricing",
+      "desc": "Regular roofing contractors can open a trade account with us, with competitive pricing and straightforward invoicing."
+    },
+    {
+      "id": "b3",
+      "title": "CISRS-qualified operatives",
+      "desc": "All our scaffolders hold current CISRS cards. We provide full documentation including handover certificates and inspection records."
+    },
+    {
+      "id": "b4",
+      "title": "Permit management",
+      "desc": "We manage highway licence applications for all works on or adjacent to the public highway, so you can focus on the roofing work."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can I open a trade account with All Scaffolding?",
+      "a": "Yes. We welcome trade accounts from roofing contractors of all sizes. Contact us to discuss your requirements and we will set up an account for you."
+    },
+    {
+      "id": "f2",
+      "q": "How quickly can you erect scaffolding for a roofing job?",
+      "a": "For standard domestic roofing jobs, we can typically erect scaffolding within 24–48 hours of booking, subject to availability. For larger or more complex projects, we will agree a programme with you in advance."
+    },
+    {
+      "id": "f3",
+      "q": "Do you provide handover certificates and inspection records?",
+      "a": "Yes. We provide a handover certificate on completion of erection and carry out regular inspections in accordance with the Working at Height Regulations 2005. All documentation is provided as standard."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my working area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

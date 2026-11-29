@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "heading": "Contact Us",
+    "intro": "Get in touch for a free, no-obligation scaffolding quote. We respond to most enquiries within a few hours — often the same day."
+  },
+  "getInTouch": {
+    "heading": "Get in Touch",
+    "phoneLabel": "Phone & WhatsApp",
+    "phoneNumber": "07956 491594",
+    "phoneNote": "Call or WhatsApp — we respond quickly",
+    "emailLabel": "Email",
+    "emailAddress": "enquiries@allscaff.uk",
+    "hoursLabel": "Opening Hours",
+    "hoursDays": "Monday – Sunday",
+    "hoursTimes": "06:30 – 20:00",
+    "addressLabel": "Based In",
+    "addressLine1": "The Coach House, Lower Road, Hextable",
+    "addressLine2": "Swanley, Kent, BR8 7RZ",
+    "mapsLinkText": "View on Google Maps",
+    "whatsappLabel": "WhatsApp Us",
+    "coverageHeading": "Coverage Area",
+    "coverageBody": "We cover Kent, South East London, parts of Essex and Surrey — including Dartford, Gravesend, Swanley, Bexley, Sidcup, Bromley, Sevenoaks, Maidstone, Medway, Blackheath, Greenwich, Lewisham and Central London.",
+    "coverageLinkText": "See all areas we cover →"
+  },
+  "enquiryForm": {
+    "heading": "Send an Enquiry"
+  }
+}

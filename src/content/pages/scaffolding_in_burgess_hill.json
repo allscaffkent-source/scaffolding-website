@@ -1,0 +1,312 @@
+{
+  "metaTitle": "Scaffolding in Burgess Hill, West Sussex",
+  "metaDesc": "Professional scaffolding in Burgess Hill, West Sussex. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained.",
+  "h1": "Scaffolding in Burgess Hill",
+  "eyebrow": "West Sussex Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Burgess Hill",
+  "tagline": "Reliable scaffolding across Burgess Hill and the surrounding mid-Sussex area.",
+  "coreAreaHeading": "Scaffolding services across Burgess Hill",
+  "coreAreaBody1": "All Scaffold Services provides professional scaffolding throughout Burgess Hill, West Sussex. From the town centre to the surrounding residential areas, our CISRS-trained operatives deliver safe, compliant access solutions for domestic and commercial projects of all sizes.",
+  "coreAreaBody2": "We cover all RH15 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "Our team holds Constructionline Gold membership and Achilles SSIP accreditation, giving Burgess Hill homeowners and contractors confidence in our safety standards.",
+  "domesticHeading": "Domestic scaffolding in Burgess Hill",
+  "domesticBody1": "Burgess Hill's housing stock includes Victorian and Edwardian properties in the older parts of town, inter-war semis, and significant areas of modern residential development. The town has grown substantially in recent decades, with a mix of property ages requiring different scaffold approaches.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Burgess Hill."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Burgess Hill."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Burgess Hill properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Burgess Hill homes, including temporary roof protection."
+    },
+    {
+      "id": "ds5",
+      "heading": "Painting and rendering",
+      "body": "Facade access scaffolding for external painting, rendering and insulation work across Burgess Hill."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Burgess Hill",
+  "roofingBody1": "We provide roof-level access scaffolding for all roofing trades operating in Burgess Hill and the surrounding mid-Sussex area.",
+  "roofingBody2": "Our roofing scaffolds include edge protection, toe boards and debris netting as standard, meeting all HSE requirements for work at height.",
+  "roofingBody3": "We work alongside Burgess Hill's roofing contractors, providing erected and struck scaffolding to fit their project timelines.",
+  "loftExtensionHeading": "Loft conversion scaffolding in Burgess Hill",
+  "loftExtensionBody1": "Loft conversions are a popular way to add space to Burgess Hill's semi-detached and terraced properties. We provide the full scaffold package for dormer and Velux conversions.",
+  "loftExtensionBody2": "Our loft conversion scaffolds include temporary roof protection where required, protecting the interior during structural works.",
+  "loftExtensionBody3": "We coordinate directly with your builder to ensure the scaffold is in place when needed and struck promptly on completion.",
+  "commercialHeading": "Commercial scaffolding in Burgess Hill",
+  "commercialBody1": "Burgess Hill has a growing commercial base, including the Burgess Hill Business Parks and retail areas. We provide scaffolding for offices, retail units, industrial buildings and public sector projects.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "commercialBody3": "We hold the accreditations required by most principal contractors, including Constructionline Gold membership and Achilles SSIP accreditation.",
+  "tradeHeading": "Trade scaffolding in Burgess Hill",
+  "tradeBody1": "We provide scaffolding to the full range of building trades operating in Burgess Hill, from sole-trader roofers to multi-trade contractors.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Burgess Hill and the RH15 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers",
+      "body": "Working platforms for brickwork, blockwork and masonry repairs on Burgess Hill properties."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Burgess Hill."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Burgess Hill homes and commercial buildings."
+    }
+  ],
+  "tradeBody2": "We offer competitive trade rates and reliable erection and striking schedules to keep your Burgess Hill projects on programme.",
+  "tempRoofHeading": "Temporary roof scaffolding in Burgess Hill",
+  "tempRoofBody1": "Temporary roof structures protect Burgess Hill properties during major roofing works, allowing work to continue in all weather conditions.",
+  "tempRoofBody2": "We design and erect temporary roofs for full re-roofing projects, fire-damaged properties and buildings undergoing structural repairs.",
+  "tempRoofBody3": "Our temporary roof systems comply with BS EN 12811 and are designed to suit each project's specific requirements.",
+  "chimneyHeading": "Chimney scaffolding in Burgess Hill",
+  "chimneyBody1": "We provide specialist chimney scaffolding for all types of chimney work across Burgess Hill and the surrounding mid-Sussex area.",
+  "chimneyBody2": "Our chimney scaffolds include independent tied scaffolds, birdcage structures and hanging scaffolds depending on the chimney type.",
+  "chimneyBody3": "We cover repointing, flaunching, pot replacement, lead flashing repairs and full chimney rebuilds across Burgess Hill.",
+  "hireHeading": "Scaffolding hire in Burgess Hill",
+  "hireBody1": "We offer scaffolding hire packages for Burgess Hill homeowners and contractors who need access equipment for extended periods.",
+  "hireBody2": "Our hire packages include erection, weekly hire and striking, with all equipment inspected and certified before delivery.",
+  "hireBody3": "Contact us to discuss your Burgess Hill scaffolding hire requirements and we will provide a competitive written quotation.",
+  "emergencyHeading": "Emergency scaffolding in Burgess Hill",
+  "emergencyBody1": "We provide emergency scaffolding in Burgess Hill for storm damage, structural failures and other urgent situations requiring immediate access.",
+  "emergencyBody2": "Our emergency response team is available around the clock. Call 07956 491594 at any time for urgent scaffolding in Burgess Hill.",
+  "propertyTypesHeading": "Scaffolding for all Burgess Hill property types",
+  "propertyTypesBody1": "Burgess Hill's housing stock is diverse, from Victorian town-centre properties to modern residential developments.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Victorian and Edwardian properties",
+      "body": "Older properties in the town centre and established residential streets, requiring periodic maintenance scaffolding."
+    },
+    {
+      "id": "pt2",
+      "heading": "Inter-war semis",
+      "body": "The stock of 1920s and 1930s semi-detached properties across Burgess Hill, often requiring roof and chimney access."
+    },
+    {
+      "id": "pt3",
+      "heading": "Modern residential estates",
+      "body": "Newer properties on Burgess Hill's expanding residential areas, often requiring scaffolding for warranty repairs."
+    },
+    {
+      "id": "pt4",
+      "heading": "Commercial and business park premises",
+      "body": "Business park and commercial buildings requiring scaffolding with minimal disruption to operations."
+    }
+  ],
+  "highwaysHeading": "Highway licences for Burgess Hill scaffolding",
+  "highwaysBody1": "Scaffolding on Burgess Hill's public highways requires a licence from Mid Sussex District Council. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "Our team has experience working on Burgess Hill's town centre streets and residential roads, ensuring all highway scaffolding meets council requirements.",
+  "highwaysBody3": "We include highway licence costs in our quotations so there are no unexpected charges on your Burgess Hill project.",
+  "highwayLinkText": "Learn about our highway licence service",
+  "highwayLinkUrl": "/highway-scaffolding-licences",
+  "howItWorksHeading": "How to get scaffolding in Burgess Hill",
+  "howItWorksIntro": "Getting scaffolding erected in Burgess Hill is straightforward with All Scaffold Services.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Burgess Hill property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffold Services in Burgess Hill?",
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Burgess Hill",
+  "localAreasIntro": "We cover the full Burgess Hill area and surrounding mid-Sussex towns.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Burgess Hill town centre",
+      "body": "RH15 — the commercial heart of Burgess Hill."
+    },
+    {
+      "id": "la2",
+      "name": "Keymer",
+      "body": "South Burgess Hill, RH15 — residential area with older properties."
+    },
+    {
+      "id": "la3",
+      "name": "Hassocks",
+      "body": "South of Burgess Hill — village with good rail links."
+    },
+    {
+      "id": "la4",
+      "name": "Hurstpierpoint",
+      "body": "West of Burgess Hill — village with period properties."
+    },
+    {
+      "id": "la5",
+      "name": "Wivelsfield",
+      "body": "North-east of Burgess Hill — rural residential area."
+    },
+    {
+      "id": "la6",
+      "name": "Ditchling",
+      "body": "South of Burgess Hill — historic village at the foot of the South Downs."
+    }
+  ],
+  "localAreasBody": "We also cover Haywards Heath, Crawley, Horsham and other nearby towns.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Haywards Heath",
+      "href": "/scaffolding-in-haywards-heath"
+    },
+    {
+      "id": "nl2",
+      "label": "Crawley",
+      "href": "/scaffolding-in-crawley"
+    },
+    {
+      "id": "nl3",
+      "label": "Horsham",
+      "href": "/scaffolding-in-horsham"
+    },
+    {
+      "id": "nl4",
+      "label": "East Grinstead",
+      "href": "/scaffolding-in-east-grinstead"
+    }
+  ],
+  "serviceLinksHeading": "Scaffolding services in Burgess Hill",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Burgess Hill",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all RH15 postcodes and surrounding areas.",
+  "faqHeading": "Frequently asked questions — scaffolding in Burgess Hill",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Burgess Hill?",
+      "a": "Yes. We cover all Burgess Hill RH15 postcodes, as well as surrounding mid-Sussex areas including Haywards Heath and Hassocks."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Burgess Hill?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Do I need a licence for scaffolding on the pavement in Burgess Hill?",
+      "a": "Yes. Scaffolding on Burgess Hill's public highways requires a licence from Mid Sussex District Council. We manage this process on your behalf."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Burgess Hill?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Burgess Hill?",
+      "a": "Yes. We provide scaffolding for offices, retail units, industrial buildings and public sector projects throughout Burgess Hill."
+    },
+    {
+      "id": "faq6-ding_in_burgess_hill",
+      "q": "What types of scaffolding work do you carry out in Burgess Hill?",
+      "a": "We carry out all types of scaffolding work in Burgess Hill, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Burgess Hill is a town in West Sussex within our extended coverage area. The town has a mix of Victorian terraces and modern residential development. We provide a free quotation for any scaffolding project in Burgess Hill — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-ding_in_burgess_hill",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Burgess Hill?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Burgess Hill. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-ding_in_burgess_hill",
+      "q": "Do you need a highway licence for scaffolding in Burgess Hill?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Burgess Hill with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from West Sussex County Council. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-ding_in_burgess_hill",
+      "q": "How long does scaffolding typically stay up in Burgess Hill?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Burgess Hill, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-ding_in_burgess_hill",
+      "q": "How far is Burgess Hill from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Burgess Hill is within our coverage area, and we serve Haywards Heath, Brighton, Lewes and the West Sussex towns as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Scaffolding searches near Burgess Hill",
+  "geoSearchBody": [
+    "Homeowners and contractors across Burgess Hill search for scaffolding services covering the RH15 postcode area. All Scaffold Services covers the full Burgess Hill area and surrounding mid-Sussex towns.",
+    "Whether you are searching for scaffolding in Keymer, Hassocks, Hurstpierpoint or Wivelsfield, our team can reach you quickly and provide a free written quotation."
+  ],
+  "renewablesHeading": "Solar panel and renewable energy scaffolding in Burgess Hill",
+  "renewablesBody1": "Burgess Hill homeowners are increasingly installing solar panels and heat pumps. We provide roof-level scaffolding for solar PV installations and air source heat pump installations across the town."
+}

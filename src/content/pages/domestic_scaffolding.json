@@ -1,0 +1,472 @@
+{
+  "pricingHeading": "What Affects the Cost of Domestic Scaffolding?",
+  "pricingFactors": [
+    "Property height — two-storey, three-storey or bungalow",
+    "Number of elevations to be scaffolded",
+    "Roof pitch and access complexity",
+    "Whether a chimney scaffold is required in addition to the main scaffold",
+    "Presence of a conservatory, extension or outbuilding",
+    "Whether the scaffold affects a public pavement (highway licence required)",
+    "Side passage width and rear access availability",
+    "Hire duration — longer programmes cost more",
+    "Whether debris netting or catch protection is needed",
+    "Whether a loading bay is required for heavy materials",
+    "Property type — terraced, semi-detached or detached",
+    "Distance from our base in Hextable, Swanley"
+  ],
+  "introHeading": "Domestic Scaffolding Specialists Across Kent & South East London",
+  "introBody1": "All Scaffolding Services Kent Ltd provides professional domestic scaffolding for homeowners and residential contractors throughout Kent and South East London. Whether you need a full house scaffold for a roof replacement, a chimney scaffold for repointing, or access for a loft conversion, our CISRS-qualified team designs, erects and dismantles every system to the highest safety standards.",
+  "introBody2": "Based in Hextable, we cover Dartford, Gravesend, Maidstone, Medway, Bromley, Bexley, Sidcup and the surrounding areas. We work directly with homeowners as well as roofing contractors, builders and tradespeople who need a reliable scaffolding partner for residential projects.",
+  "introBody3": "Every domestic scaffold we erect is fully compliant with TG20 and SG4 safety standards, inspected before handover, and covered by our £10m public liability insurance policy.",
+  "roofingHeading": "Roof Scaffolding for Homeowners",
+  "roofingBody1": "Roof work is one of the most common reasons homeowners need scaffolding. Whether your roofer is replacing a full roof covering, repairing storm damage, fitting new ridge tiles or installing solar panels, a properly erected scaffold provides the safe working platform they need to do the job efficiently and safely.",
+  "roofingBody2": "We erect scaffolding for all types of domestic roof work including felt and batten replacements, flat roof overlays, EPDM rubber roofing, and lead flashing repairs. Our scaffolders are experienced in working around all roof types — from Victorian terraces to modern detached homes — and we use protective pads and boards at every contact point to prevent damage to tiles, gutters and fascias.",
+  "roofingBody3": "Scaffolding is typically erected within 24–48 hours of booking and can be left in place for as long as your project requires. We arrange all council highway licences where scaffolding extends over a public pavement or road.",
+  "loftHeading": "Scaffolding for Loft Conversions & Extensions",
+  "loftBody1": "Loft conversions and rear extensions are among the most popular home improvement projects in Kent and South East London, and both require scaffolding at multiple stages. For a loft conversion, scaffolding is needed to install dormer windows, rooflights, and new roof sections safely. For extensions, it provides access for bricklayers, roofers and renderers working at height.",
+  "loftBody2": "We work closely with loft conversion specialists and building contractors to plan scaffold designs that give their teams maximum access without obstructing the site. Our scaffolds are designed to carry the working loads required for heavy materials such as roof trusses, concrete blocks and render.",
+  "loftBody3": "If your project involves multiple trades working in sequence, we can adapt the scaffold configuration between stages — for example, adding a loading bay for materials delivery or extending the scaffold to cover a new roof section.",
+  "chimneyHeading": "Chimney Scaffolding",
+  "chimneyBody1": "Chimney repointing, rebuilding and flashing repairs all require safe access to the chimney stack. A properly erected chimney scaffold — whether a full chimney lift or a birdcage scaffold — gives your mason or roofer a stable working platform at the correct height, with guardrails on all open sides.",
+  "chimneyBody2": "We erect chimney scaffolds for all types of domestic chimney work including repointing, rebuilding, flaunching replacement, lead flashing repairs and chimney pot replacement. We can also provide debris netting to protect your roof and garden from falling mortar and debris.",
+  "chimneyBody3": "Chimney scaffolds are typically smaller and faster to erect than full house scaffolds, and we can often install them within 24 hours of booking. Contact us for a free site survey and no-obligation quote.",
+  "renderingHeading": "Scaffolding for Rendering & External Wall Work",
+  "renderingBody1": "External rendering, pebbledash removal, brick cleaning and external insulation all require scaffolding that provides full access to the external walls of your property. We erect independent scaffolds that give renderers and plasterers a continuous working platform at the correct height, with boards at every level and guardrails throughout.",
+  "renderingBody2": "We work with rendering contractors across Kent and South East London and understand the specific requirements of render scaffolds — including the need for close-boarded lifts to prevent render splashing onto the scaffold boards, and the importance of maintaining clear access to windows and doors throughout the project.",
+  "hireHeading": "Scaffold Hire for Homeowners",
+  "hireBody1": "If you're a homeowner carrying out your own maintenance work — painting, gutter cleaning, window replacement or minor roof repairs — we offer scaffold hire on flexible terms. Our hire scaffolds are erected by our qualified team, inspected before handover, and dismantled when you're done.",
+  "hireBody2": "All hire scaffolds include a handover inspection certificate and are covered by our public liability insurance for the duration of the hire. We can extend the hire period if your project takes longer than expected — just give us a call.",
+  "hireBody3": "Scaffold hire is available across our full service area in Kent and South East London. Contact us for a free quote based on your property and the work you're planning.",
+  "propertyTypesHeading": "Scaffolding for All Domestic Property Types",
+  "propertyTypesBody1": "We erect scaffolding for all types of residential property across Kent and South East London.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Terraced Houses",
+      "body": "Independent scaffolds that don't rely on neighbouring properties for support, with careful planning to maintain access for neighbours."
+    },
+    {
+      "id": "pt2",
+      "heading": "Semi-Detached Houses",
+      "body": "Scaffolds designed to cover one side of a semi-detached property, with party wall considerations where required."
+    },
+    {
+      "id": "pt3",
+      "heading": "Detached Houses",
+      "body": "Full perimeter scaffolds for whole-house projects, or single-elevation scaffolds for targeted works."
+    },
+    {
+      "id": "pt4",
+      "heading": "Bungalows",
+      "body": "Low-level scaffolds for bungalow roof work, with minimal disruption to gardens and driveways."
+    },
+    {
+      "id": "pt5",
+      "heading": "Period & Listed Properties",
+      "body": "Sensitive scaffold designs for Victorian, Edwardian and listed properties, using soft ties and protective padding throughout."
+    }
+  ],
+  "howItWorksHeading": "How Our Domestic Scaffolding Service Works",
+  "howItWorksIntro": "From your first enquiry to scaffold removal, here's what to expect when you book with All Scaffolding Services Kent Ltd.",
+  "howItWorksSteps": [
+    {
+      "id": "hiw1",
+      "step": "Free Quote",
+      "body": "Contact us by phone, WhatsApp or our online form. We'll ask a few questions about your property and the work planned, and provide a free no-obligation quote — usually within a few hours."
+    },
+    {
+      "id": "hiw2",
+      "step": "Site Survey (if needed)",
+      "body": "For larger or more complex projects, we'll visit the site to assess access, ground conditions and any highway licence requirements before providing a final quote."
+    },
+    {
+      "id": "hiw3",
+      "step": "Booking & Scheduling",
+      "body": "Once you're happy with the quote, we'll agree an installation date. Most domestic scaffolds can be erected within 24–48 hours of booking."
+    },
+    {
+      "id": "hiw4",
+      "step": "Highway Licence (if required)",
+      "body": "If the scaffold extends over a public pavement or road, we apply for the council highway licence on your behalf. This typically takes 5–10 working days."
+    },
+    {
+      "id": "hiw5",
+      "step": "Scaffold Erection",
+      "body": "Our CISRS-qualified team arrives on the agreed date and erects the scaffold to the agreed design. Most domestic scaffolds are completed within a day."
+    },
+    {
+      "id": "hiw6",
+      "step": "Handover Inspection",
+      "body": "Before we leave, we carry out a full inspection and provide you with a handover certificate confirming the scaffold is safe to use."
+    },
+    {
+      "id": "hiw7",
+      "step": "Weekly Inspections",
+      "body": "For longer hire periods, we carry out weekly safety inspections and provide updated inspection records throughout."
+    },
+    {
+      "id": "hiw8",
+      "step": "Dismantling",
+      "body": "Once your contractor has finished, we return to dismantle and remove the scaffold promptly, leaving your property clean and tidy."
+    }
+  ],
+  "credentialsHeading": "Our Accreditations & Qualifications",
+  "credentialsBody": "All Scaffolding Services Kent Ltd holds the accreditations and qualifications that matter most to homeowners and contractors.",
+  "credentials": [
+    {
+      "id": "cr1",
+      "heading": "Constructionline Gold",
+      "body": "Gold-level membership of the UK's leading construction supply chain management service."
+    },
+    {
+      "id": "cr2",
+      "heading": "Achilles SSIP",
+      "body": "Independently assessed and accredited under the Safety Schemes in Procurement (SSIP) framework."
+    },
+    {
+      "id": "cr3",
+      "heading": "CISRS Qualified Scaffolders",
+      "body": "All our scaffolders hold current CISRS (Construction Industry Scaffolders Record Scheme) cards."
+    },
+    {
+      "id": "cr4",
+      "heading": "£10m Public Liability",
+      "body": "Fully insured with £10m public liability cover on every domestic and commercial project."
+    },
+    {
+      "id": "cr5",
+      "heading": "TG20 & SG4 Compliant",
+      "body": "All scaffolds designed and erected in accordance with current TG20 and SG4 safety guidance."
+    },
+    {
+      "id": "cr6",
+      "heading": "Over 34 Years of Scaffolding Industry Experience",
+      "body": "Over 34 years of scaffolding experience across residential and commercial projects in Kent and South East London."
+    }
+  ],
+  "whyHeading": "Why Homeowners Choose All Scaffolding Services Kent Ltd",
+  "whyItems": [
+    {
+      "id": "w5",
+      "text": "Fast 24–48 hour installation available"
+    },
+    {
+      "id": "w6",
+      "text": "Council highway licences arranged for you"
+    },
+    {
+      "id": "w7",
+      "text": "Flexible hire periods — extend if needed"
+    },
+    {
+      "id": "w8",
+      "text": "Protective pads and boards at all contact points"
+    },
+    {
+      "id": "w9",
+      "text": "Weekly safety inspections included"
+    },
+    {
+      "id": "w10",
+      "text": "Clean, tidy workmanship — property left spotless"
+    }
+  ],
+  "faqHeading": "Domestic Scaffolding — Frequently Asked Questions",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "How quickly can you install domestic scaffolding?",
+      "a": "Most domestic scaffolds can be erected within 24–48 hours of booking. For projects requiring a highway licence, allow an additional 5–10 working days for the council to process the application."
+    },
+    {
+      "id": "faq2",
+      "q": "Do I need a council permit for scaffolding?",
+      "a": "A highway licence is required if any part of the scaffold extends over a public pavement or road. We apply for this on your behalf and include the cost in our quote. If the scaffold is entirely within your property boundary, no licence is needed."
+    },
+    {
+      "id": "faq3",
+      "q": "Is your scaffolding insured?",
+      "a": "Yes — all work is fully covered by our £10m public liability insurance policy. We can provide a copy of our insurance certificate on request."
+    },
+    {
+      "id": "faq4",
+      "q": "How long can I keep the scaffold up?",
+      "a": "Hire periods are flexible and agreed at the time of booking. We can extend the hire if your project runs longer than expected — just give us a call before the agreed end date and we'll arrange an extension."
+    },
+    {
+      "id": "faq5",
+      "q": "Will the scaffolding damage my roof or gutters?",
+      "a": "No — we use protective pads and boards at all contact points to prevent damage to tiles, gutters and fascias. Our scaffolders are experienced in working around all types of domestic roof covering, including clay tiles, concrete tiles, slate and flat roofs."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you scaffold a terraced or semi-detached house?",
+      "a": "Yes — we regularly scaffold terraced, semi-detached and detached properties. Where access is restricted, we design independent scaffolds that do not rely on the building for support, and we plan carefully to maintain access for neighbours."
+    },
+    {
+      "id": "faq7",
+      "q": "Do you provide debris netting?",
+      "a": "Yes — debris netting is available on request and is particularly recommended for chimney work, repointing and rendering projects where falling debris could damage your garden, driveway or neighbouring properties."
+    },
+    {
+      "id": "faq8",
+      "q": "Can I get a quote without a site visit?",
+      "a": "For most standard domestic scaffolds, we can provide an accurate quote based on photos and a description of the work. For larger or more complex projects, we may recommend a free site visit to ensure the quote is accurate."
+    },
+    {
+      "id": "faq9",
+      "q": "Do you work with my roofer or builder directly?",
+      "a": "Yes — we're happy to liaise directly with your roofer, builder or other contractor to coordinate the scaffold installation around their schedule. Many of the contractors we work with book us regularly and we understand how to fit around their programmes."
+    },
+    {
+      "id": "faq10",
+      "q": "What areas do you cover for domestic scaffolding?",
+      "a": "We cover the whole of Kent and South East London, including Dartford, Gravesend, Maidstone, Medway, Bromley, Bexley, Sidcup, Orpington, Welling, Erith, Crayford, Swanley, Sevenoaks and surrounding areas."
+    },
+    {
+      "id": "faq11",
+      "q": "Can you provide scaffolding for solar panel installation?",
+      "a": "Yes. We provide scaffolding for solar panel installations across Kent and South East London. A typical solar scaffold gives the installation team safe roof-level access with edge protection to comply with the Work at Height Regulations 2005. Most solar scaffolds can be erected and dismantled within a day. See our dedicated solar panel scaffolding page for more detail."
+    },
+    {
+      "id": "faq12",
+      "q": "Do you have experience scaffolding period or heritage properties?",
+      "a": "Yes. We are experienced in scaffolding Victorian, Edwardian and older properties across Kent and South East London. Period buildings often present specific challenges: irregular roof lines, ornate brickwork that must be protected, and restricted access between terraced properties. We use protective pads and boards at all contact points and can advise on listed building considerations where relevant."
+    },
+    {
+      "id": "faq13",
+      "q": "What should I tell my contractor about the scaffolding before work starts?",
+      "a": "Before work starts, confirm with your contractor: the maximum load the scaffold is designed to carry (on the handover certificate), any restrictions noted at handover, the inspection schedule, and the agreed hire end date. If the scope changes and the scaffold needs adapting, they should contact us — scaffolding must only be altered by a competent scaffolder."
+    }
+  ],
+  "guidePricesHeading": "Typical 2026 Domestic Scaffolding Guide Prices (4–6 Weeks Hire)",
+  "guidePricesIntro": "Every property is different, and exact pricing depends on access, height, ground conditions, and London/ULEZ travel zones. For a standard 4-to-6-week hire, most residential jobs fall into these realistic ranges (all prices Ex. VAT):",
+  "guidePricesItems": [
+    { "id": "gp1", "job": "Chimney Stack Access", "range": "£550 – £850", "detail": "Front or gable elevation tower up to roof ridge" },
+    { "id": "gp2", "job": "Single Elevation (Gutter / Fascia)", "range": "£650 – £950", "detail": "Straight 2-storey run, front or rear" },
+    { "id": "gp3", "job": "3-Bed Semi-Detached (3 Elevations)", "range": "£1,150 – £1,650", "detail": "Wrap for re-roofing, rendering, or solar" },
+    { "id": "gp4", "job": "4-Bed Detached House (Full Perimeter)", "range": "£1,650 – £2,500+", "detail": "All 4 elevations with multi-lift platforms" },
+    { "id": "gp5", "job": "Conservatory / Extension Bridge", "range": "£850 – £1,350", "detail": "Specialist lattice beam bridge over fragile roofs" },
+    { "id": "gp6", "job": "Temporary Tin Roof", "range": "From £2,750+", "detail": "Full weatherproof roof cover, priced by span and wind load" }
+  ],
+  "guidePricesIncluded": "Delivery, 100% CISRS-qualified erection, statutory handover certificate, weekly safety inspections, £10m Public & Employers’ Liability insurance, and dismantle. Clear weekly extension rates apply if your builder runs over schedule.",
+  "guidePricesCta": "Need an exact fixed price today? Send a quick photo of your property and your postcode on WhatsApp to 07956 491594, or email enquiries@allscaff.uk.",
+  "areaLinksHeading": "Domestic Scaffolding by Area",
+  "areaLinksIntro": "We provide domestic scaffolding across Kent and South East London. Select your area for local information:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al4",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al5",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al6",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al7",
+      "label": "Rochester",
+      "href": "/scaffolding-in-rochester"
+    },
+    {
+      "id": "al8",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al9",
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley"
+    },
+    {
+      "id": "al10",
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup"
+    },
+    {
+      "id": "al11",
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington"
+    },
+    {
+      "id": "al12",
+      "label": "Welling",
+      "href": "/scaffolding-in-welling"
+    },
+    {
+      "id": "al13",
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al14",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al15",
+      "label": "Beckenham",
+      "href": "/scaffolding-in-beckenham"
+    },
+    {
+      "id": "al16",
+      "label": "Kent",
+      "href": "/scaffolding-kent"
+    },
+    {
+      "id": "32fdea08",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "68afdb17",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "4aff4bc4",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "c6c7ac09",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "58e79f2a",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "c38a08a4",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "al28",
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al29",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "serviceLinksHeading": "Related Scaffolding Services",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl5",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    },
+    {
+      "id": "sl6",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl7",
+      "label": "Scaffold for Bricklayers",
+      "href": "/scaffold-for-bricklayers"
+    },
+    {
+      "id": "sl8",
+      "label": "Scaffolding for Loft Conversions",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl9",
+      "label": "Scaffolding for Rendering",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "sl10",
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding"
+    },
+    {
+      "id": "sl11",
+      "label": "Edge Protection",
+      "href": "/edge-protection"
+    },
+    {
+      "id": "sl12",
+      "label": "Scaffolding for Builders",
+      "href": "/builders-scaffold-kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London",
+      "subtitle": "Our full South East London coverage area"
+    }
+  ]
+}

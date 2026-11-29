@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "Council Pavement Licences for Scaffolding — Kent & South East London | All Scaffolding",
+    "description": "Council pavement licence requirements for scaffolding in Kent and South East London. Dartford, Bromley, Bexley, Medway, Sevenoaks, Greenwich and more. Fees, timescales and application guidance."
+  },
+  "hero": {
+    "eyebrow": "Council Licence Directory — Kent & South East London",
+    "headline": "Council Pavement Licences for Scaffolding in Kent & South East London",
+    "subheadline": "When scaffolding overhangs a public footway or highway, a licence from the local council is required. This directory covers the key councils across our operating area — fees, timescales and application contacts."
+  },
+  "intro": {
+    "heading": "When Is a Pavement Licence Required?",
+    "body1": "A pavement licence (also called a scaffold licence, hoarding licence or temporary highway licence) is required whenever scaffolding, hoardings or other temporary structures encroach onto a public footway, carriageway or highway. This applies even if the encroachment is minor — for example a single standard extending over the pavement.",
+    "body2": "The licence is obtained from the local highway authority — usually the borough or district council. Fees, application timescales and specific requirements vary significantly between councils. All Scaffolding Services Kent Ltd can advise on the process for your specific location and, in most cases, manage the application on your behalf."
+  },
+  "councils": {
+    "heading": "Council Licence Directory — Kent & South East London",
+    "disclaimer": "Fees and timescales are indicative and subject to change. Always verify current requirements directly with the relevant council before submitting an application. Information correct to November 2026.",
+    "items": [
+      {
+        "id": "c1",
+        "council": "Dartford Borough Council",
+        "area": "Dartford, Swanley, Stone, Greenhithe",
+        "licenceName": "Scaffold/Hoarding Licence",
+        "typicalFee": "£150 – £300",
+        "typicalTimescale": "10–15 working days",
+        "notes": "Applications to Dartford BC Highways. Licence required for any encroachment onto public highway. Insurance certificate required with application.",
+        "contactUrl": "https://www.dartford.gov.uk"
+      },
+      {
+        "id": "c2",
+        "council": "London Borough of Bromley",
+        "area": "Bromley, Orpington, Beckenham, Chislehurst, Penge",
+        "licenceName": "Temporary Highway Licence",
+        "typicalFee": "£150 – £350",
+        "typicalTimescale": "10–15 working days",
+        "notes": "Bromley Highways manages temporary highway licences. Separate licence required for each location. Public liability insurance minimum £5m required.",
+        "contactUrl": "https://www.bromley.gov.uk/licences/temporary-highway-licences/5"
+      },
+      {
+        "id": "c3",
+        "council": "London Borough of Bexley",
+        "area": "Bexleyheath, Sidcup, Welling, Crayford, Erith, Thamesmead",
+        "licenceName": "Scaffold/Hoarding Licence",
+        "typicalFee": "£150 – £300",
+        "typicalTimescale": "10–15 working days",
+        "notes": "Bexley Highways. Applications require site plan, method statement and insurance. Licence period typically up to 3 months, renewable.",
+        "contactUrl": "https://www.bexley.gov.uk"
+      },
+      {
+        "id": "c4",
+        "council": "Medway Council",
+        "area": "Rochester, Chatham, Gillingham, Rainham, Strood",
+        "licenceName": "Scaffold/Hoarding Licence",
+        "typicalFee": "£100 – £250",
+        "typicalTimescale": "10–15 working days",
+        "notes": "Medway Council Highways. Licence required for any scaffold on or over public highway. CISRS-certified contractor required.",
+        "contactUrl": "https://www.medway.gov.uk"
+      },
+      {
+        "id": "c5",
+        "council": "Sevenoaks District Council",
+        "area": "Sevenoaks, Swanley, Edenbridge, Westerham",
+        "licenceName": "Scaffold Licence (via KCC)",
+        "typicalFee": "£100 – £200",
+        "typicalTimescale": "10–15 working days",
+        "notes": "Highway authority is Kent County Council (KCC) for most roads in Sevenoaks district. Applications via KCC Highways.",
+        "contactUrl": "https://www.kent.gov.uk/roads-and-travel/highway-licences"
+      },
+      {
+        "id": "c6",
+        "council": "Gravesham Borough Council",
+        "area": "Gravesend, Northfleet, Swanscombe",
+        "licenceName": "Scaffold Licence (via KCC)",
+        "typicalFee": "£100 – £200",
+        "typicalTimescale": "10–15 working days",
+        "notes": "Highway authority is Kent County Council for most roads. Applications via KCC Highways. Gravesham BC for town centre locations.",
+        "contactUrl": "https://www.kent.gov.uk/roads-and-travel/highway-licences"
+      },
+      {
+        "id": "c7",
+        "council": "Royal Borough of Greenwich",
+        "area": "Greenwich, Woolwich, Eltham, Blackheath, Charlton",
+        "licenceName": "Temporary Highway Licence",
+        "typicalFee": "£200 – £400",
+        "typicalTimescale": "15–20 working days",
+        "notes": "Greenwich Highways. Higher fees apply in town centre and conservation areas. Traffic management plan may be required for carriageway encroachment.",
+        "contactUrl": "https://www.royalgreenwich.gov.uk"
+      },
+      {
+        "id": "c8",
+        "council": "London Borough of Lewisham",
+        "area": "Lewisham, Catford, Deptford, Forest Hill, Sydenham",
+        "licenceName": "Temporary Highway Licence",
+        "typicalFee": "£200 – £400",
+        "typicalTimescale": "15–20 working days",
+        "notes": "Lewisham Highways. Applications require full scaffold design drawing for structures over 3m high. Insurance minimum £5m PLI.",
+        "contactUrl": "https://www.lewisham.gov.uk"
+      },
+      {
+        "id": "c9",
+        "council": "London Borough of Croydon",
+        "area": "Croydon, South Croydon, Purley, Thornton Heath",
+        "licenceName": "Temporary Highway Licence",
+        "typicalFee": "£200 – £450",
+        "typicalTimescale": "15–20 working days",
+        "notes": "Croydon Highways. Town centre applications subject to additional review. CLOCS compliance may be required for larger projects.",
+        "contactUrl": "https://www.croydon.gov.uk"
+      },
+      {
+        "id": "c10",
+        "council": "Kent County Council (KCC)",
+        "area": "All KCC-maintained roads across Kent",
+        "licenceName": "Highway Licence (Section 50/171)",
+        "typicalFee": "£100 – £300",
+        "typicalTimescale": "10–15 working days",
+        "notes": "KCC is the highway authority for A-roads and most roads outside London boroughs. Covers Tonbridge, Tunbridge Wells, Maidstone, Swanley and most of rural Kent.",
+        "contactUrl": "https://www.kent.gov.uk/roads-and-travel/highway-licences"
+      }
+    ]
+  },
+  "process": {
+    "heading": "The Application Process — What to Expect",
+    "steps": [
+      {
+        "id": "s1",
+        "step": "1",
+        "title": "Confirm the highway authority",
+        "body": "The highway authority is usually the borough or district council. In Kent (outside London), it is typically Kent County Council for A-roads and most other roads."
+      },
+      {
+        "id": "s2",
+        "step": "2",
+        "title": "Prepare the application",
+        "body": "Most councils require: a site plan showing the scaffold footprint, a method statement, public liability insurance certificate (minimum £5m), and the proposed start and end dates."
+      },
+      {
+        "id": "s3",
+        "step": "3",
+        "title": "Submit and pay the fee",
+        "body": "Applications are submitted to the council's highways department. Fees are paid at the time of application. Allow at least 10–15 working days for approval — longer in London boroughs."
+      },
+      {
+        "id": "s4",
+        "step": "4",
+        "title": "Receive the licence",
+        "body": "The licence will specify the approved footprint, any conditions (lighting, pedestrian protection, signage) and the licence period. The licence must be displayed on site."
+      },
+      {
+        "id": "s5",
+        "step": "5",
+        "title": "Renew if required",
+        "body": "If the scaffold needs to remain beyond the licence period, a renewal application must be submitted before expiry. We manage renewals for our clients."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Pavement Licence FAQs",
+    "items": [
+      {
+        "id": "fq1",
+        "q": "Can you manage the licence application for us?",
+        "a": "Yes. We manage pavement licence applications on behalf of our clients for most councils in our operating area. We prepare the required documentation and liaise with the council on your behalf."
+      },
+      {
+        "id": "fq2",
+        "q": "How long does a pavement licence take?",
+        "a": "Most councils require 10–15 working days. London boroughs often take 15–20 working days. We recommend applying as early as possible — ideally 3–4 weeks before the scaffold is needed."
+      },
+      {
+        "id": "fq3",
+        "q": "Is the council fee included in your scaffolding quotation?",
+        "a": "No. Council licence fees are charged directly by the local authority and are not included in our scaffolding quotation. We will advise you of the likely fee for your location."
+      },
+      {
+        "id": "fq4",
+        "q": "What happens if we erect scaffold without a licence?",
+        "a": "Erecting scaffold on or over a public highway without a licence is a criminal offence. The council can require immediate removal and issue a fixed penalty notice. We do not erect scaffold over public highways without the appropriate licence in place."
+      },
+      {
+        "id": "fq5",
+        "q": "Do I need a licence for scaffold entirely on private land?",
+        "a": "No. A licence is only required when the scaffold or any part of it (including standards, boards or ties) encroaches onto public highway. If the scaffold is entirely within the property boundary, no licence is required."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Need Help With a Pavement Licence?",
+    "body": "Call 07956 491594 or complete the form below. We can advise on the requirements for your specific location and manage the application process on your behalf."
+  }
+}

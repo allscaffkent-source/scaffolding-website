@@ -1,0 +1,232 @@
+{
+  "metaTitle": "Emergency Scaffolding Kent | 24-Hour Response",
+  "metaDesc": "Emergency scaffolding across Kent. Storm damage, structural failure, urgent access. 24-hour response, fast erection. SSIP accredited, £10m insured.",
+  "breadcrumb": "Emergency Scaffolding Kent",
+  "eyebrow": "Emergency Scaffolding — Kent",
+  "h1": "Emergency Scaffolding in Kent",
+  "tagline": "24-hour emergency scaffolding response across Kent. Storm damage, structural failure, urgent access. We respond fast and erect scaffold safely to make your property secure.",
+  "introHeading": "Emergency scaffolding across Kent",
+  "introParagraphs": [
+    "When a property in Kent suffers storm damage, structural failure or any other situation requiring urgent scaffolding, we respond 24 hours a day, 7 days a week. We cover the whole of Kent from our base in Hextable, including Dartford, Gravesend, Medway, Maidstone, Sevenoaks, Tonbridge, Faversham, Sittingbourne and all surrounding areas.",
+    "Emergency scaffolding is erected quickly to make the property safe and secure. This may involve propping a damaged roof, providing temporary weather protection, supporting a failing wall or providing safe access for emergency repairs. We work alongside insurance companies, loss adjusters, structural engineers and emergency contractors.",
+    "We are SSIP accredited, Constructionline Gold accredited and carry full public liability insurance to £10m. All our scaffolders hold current CISRS cards."
+  ],
+  "responseHeading": "Our emergency response process",
+  "responseItems": [
+    {
+      "id": "ri1",
+      "text": "Call 07956 491594 at any time — day or night, weekends and bank holidays"
+    },
+    {
+      "id": "ri2",
+      "text": "We assess the situation over the phone and mobilise immediately"
+    },
+    {
+      "id": "ri3",
+      "text": "We arrive on site as quickly as possible with the materials required"
+    },
+    {
+      "id": "ri4",
+      "text": "We erect the scaffold safely and efficiently to make the property secure"
+    },
+    {
+      "id": "ri5",
+      "text": "We provide documentation for insurance claims as required"
+    },
+    {
+      "id": "ri6",
+      "text": "We remain available throughout the emergency repair process"
+    }
+  ],
+  "situationsHeading": "Emergency scaffolding situations we cover",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Storm damage",
+      "body": "Scaffolding following storm damage to roofs, chimneys, walls and other structural elements. We provide temporary weather protection and safe access for emergency repairs."
+    },
+    {
+      "id": "wt2",
+      "heading": "Structural failure",
+      "body": "Scaffolding to support or prop failing structural elements including walls, roofs and floors. We work alongside structural engineers to implement emergency propping."
+    },
+    {
+      "id": "wt3",
+      "heading": "Fire damage",
+      "body": "Scaffolding following fire damage to provide safe access for assessment, demolition and repair. We work alongside fire investigators, structural engineers and insurance assessors."
+    },
+    {
+      "id": "wt4",
+      "heading": "Vehicle impact",
+      "body": "Scaffolding following vehicle impact damage to buildings. We provide emergency propping and access for structural assessment and repair."
+    },
+    {
+      "id": "wt5",
+      "heading": "Fallen chimney or masonry",
+      "body": "Emergency scaffolding following chimney collapse or falling masonry. We make the building safe and provide access for structural assessment."
+    },
+    {
+      "id": "wt6",
+      "heading": "Insurance work",
+      "body": "We work regularly with insurance companies and loss adjusters on emergency scaffolding claims across Kent. We provide the documentation required for insurance purposes."
+    }
+  ],
+  "areasHeading": "Emergency scaffolding coverage across Kent",
+  "areasBody": "We cover the whole of Kent from our base in Hextable. Our emergency response covers all Kent towns and villages including:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al4",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al5",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al6",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "al7",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "al8",
+      "label": "Sittingbourne",
+      "href": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "al9",
+      "label": "Rochester",
+      "href": "/scaffolding-in-rochester"
+    },
+    {
+      "id": "al10",
+      "label": "Chatham",
+      "href": "/scaffolding-in-chatham"
+    },
+    {
+      "id": "al11",
+      "label": "Gillingham",
+      "href": "/scaffolding-in-gillingham"
+    },
+    {
+      "id": "al12",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al13",
+      "label": "Northfleet",
+      "href": "/scaffolding-in-northfleet"
+    },
+    {
+      "id": "al14",
+      "label": "Ebbsfleet",
+      "href": "/scaffolding-in-ebbsfleet"
+    },
+    {
+      "id": "al15",
+      "label": "West Malling",
+      "href": "/scaffolding-in-west-malling"
+    },
+    {
+      "id": "al16",
+      "label": "Westerham",
+      "href": "/scaffolding-in-westerham"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffolding for Insurance Work",
+      "href": "/scaffolding-for-insurance-work"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding Kent",
+      "href": "/scaffolding-kent"
+    },
+    {
+      "id": "rs5",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "rs6",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "How quickly can you respond to an emergency scaffolding call in Kent?",
+      "a": "We aim to respond to emergency calls across Kent as quickly as possible. For most of our Kent coverage area we can be on site within a few hours of your call. Call 07956 491594 at any time."
+    },
+    {
+      "id": "faq2",
+      "q": "Do you provide emergency scaffolding at night and weekends?",
+      "a": "Yes. We provide 24-hour emergency scaffolding response, including nights, weekends and bank holidays. Call 07956 491594 at any time."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you provide documentation for an insurance claim?",
+      "a": "Yes. We provide documentation for insurance claims including photographs, method statements and invoices. We work regularly with insurance companies and loss adjusters across Kent."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you work with structural engineers on emergency propping?",
+      "a": "Yes. We work alongside structural engineers on emergency propping and temporary support works. We can implement engineer-designed propping schemes quickly and safely."
+    },
+    {
+      "id": "faq5",
+      "q": "What areas of Kent do you cover for emergency scaffolding?",
+      "a": "We cover the whole of Kent from our base in Hextable. This includes Dartford, Gravesend, Medway, Maidstone, Sevenoaks, Tonbridge, Faversham, Sittingbourne and all surrounding areas."
+    },
+    {
+      "id": "faq6",
+      "q": "How quickly can you respond to an emergency scaffolding call-out in Kent?",
+      "a": "We aim to respond to emergency scaffolding call-outs in Kent within two to four hours of your call, depending on our current workload and the location of the property. We cover the whole of Kent from our base in Hextable, Swanley, which gives us direct access to the M25 and M20. For the most urgent emergencies — where there is an immediate risk to life or property — call us on 07956 491594 and we will assess the situation and advise on the fastest response."
+    },
+    {
+      "id": "faq7",
+      "q": "What types of emergency scaffolding do you provide in Kent?",
+      "a": "We provide emergency scaffolding for all types of structural emergencies in Kent, including storm damage, fire damage, flood damage, vehicle impact, structural movement, failing parapet walls, and any situation where a building needs to be made safe urgently. We work with structural engineers, building surveyors, insurance loss adjusters and repair contractors on emergency cases and can provide written reports and photographs to support insurance claims."
+    },
+    {
+      "id": "faq8",
+      "q": "Do you work with insurance companies on emergency scaffolding in Kent?",
+      "a": "Yes. We work regularly with insurance companies, loss adjusters and claims handlers on emergency scaffolding cases across Kent. We can provide written reports, photographs and invoices in the format required by the insurer, and we are experienced in the documentation requirements of insurance-funded emergency works. We can liaise directly with the loss adjuster on your behalf to agree the scope and cost of the emergency scaffold. Call us on 07956 491594 to discuss your situation."
+    }
+  ]
+}

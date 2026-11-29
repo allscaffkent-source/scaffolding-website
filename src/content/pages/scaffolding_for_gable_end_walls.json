@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Gable End Walls | Kent & South East London",
+    "description": "Scaffolding for gable end wall repointing, rendering, repair and insulation across Kent and South East London. Safe access to gable elevations on all property types. Free quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Gable End Walls",
+    "intro": "Gable end walls present a specific access challenge — they rise to the full height of the roof ridge and are often the most exposed elevation on a property. All Scaffolding Services Kent Ltd provides purpose-designed scaffolding for gable end wall repointing, rendering, repair and insulation across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "The Access Challenge of Gable End Walls",
+    "body": "A gable end wall rises from ground level to the apex of the roof, often reaching heights of 8–10 metres or more on a two-storey property. The triangular profile means the scaffold must follow the slope of the roof to provide a working platform at all heights. Standard scaffold lifts are designed for vertical walls — a gable scaffold requires additional planning to ensure safe access to the full height of the gable, including the apex."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full-height gable scaffold",
+      "desc": "A scaffold following the full height of the gable elevation, with working platforms at each lift height and a platform at or near the apex."
+    },
+    {
+      "id": "a2",
+      "title": "Gable scaffold with roof access",
+      "desc": "Where the gable work is combined with roof repairs or ridge tile replacement, the scaffold can be extended to provide access to the roof slope as well."
+    },
+    {
+      "id": "a3",
+      "title": "End-of-terrace gable access",
+      "desc": "End-of-terrace properties often have a gable wall adjacent to a public footway or neighbouring property. We manage highway licences and neighbour access as part of our service."
+    },
+    {
+      "id": "a4",
+      "title": "Gable scaffold for rendering",
+      "desc": "Rendering a gable end requires a scaffold that provides a consistent working distance from the wall surface at all heights, allowing the renderer to work efficiently."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for gable end wall repointing?",
+      "a": "Yes. Gable end walls rise to the full height of the roof and working at this height requires a safe working platform. The Working at Height Regulations 2005 require suitable access equipment for all work at height."
+    },
+    {
+      "id": "f2",
+      "q": "Is gable end scaffolding more expensive than standard scaffolding?",
+      "a": "Gable end scaffolding can be slightly more complex than standard scaffolding due to the triangular profile of the wall. However, the cost depends on the height, access conditions and the scope of work. We provide free, no-obligation quotes for all projects."
+    },
+    {
+      "id": "f3",
+      "q": "Can I combine gable end scaffolding with other work?",
+      "a": "Yes. Gable end scaffolding is often combined with roof repairs, chimney work or external wall insulation. We can design the scaffold to serve all trades simultaneously."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

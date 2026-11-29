@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Tube & Fitting Scaffolding Kent & SE London | All Scaffolding",
+    "description": "Traditional tube-and-coupler scaffolding for complex structures in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Tube & Fitting Scaffolding — Kent & South East London",
+    "intro": "Tube-and-fitting (tube-and-coupler) scaffolding is the most versatile scaffolding system available. Because every joint is individually made up, it can be adapted to virtually any structure, regardless of shape, angle, or obstruction. All Scaffolding Services Kent has over 34 years of scaffolding industry experience erecting tube-and-fitting systems for domestic, commercial, and industrial clients across Kent and South East London."
+  },
+  "whatIsIt": {
+    "heading": "What Is Tube & Fitting Scaffolding?",
+    "body": "Tube-and-fitting scaffolding uses steel or aluminium tubes connected by individual couplers (swivel, right-angle, and putlog fittings) to create a bespoke structure. Unlike system scaffold, there are no proprietary components — every element is a standard tube or coupler, giving the scaffolder complete freedom to design around any obstacle. It is the traditional British scaffolding method and remains the system of choice for complex, irregular, or heritage structures."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "Complex and irregular structures",
+      "desc": "Buildings with unusual angles, curved facades, or multiple setbacks that system scaffold cannot accommodate."
+    },
+    {
+      "id": "a2",
+      "title": "Heritage and listed buildings",
+      "desc": "Structures where the scaffold must be designed around delicate stonework, ornate features, or restricted fixing points."
+    },
+    {
+      "id": "a3",
+      "title": "Industrial plant and equipment",
+      "desc": "Refineries, power stations, and process plant where access must be designed around existing pipework and machinery."
+    },
+    {
+      "id": "a4",
+      "title": "Confined and restricted sites",
+      "desc": "Narrow alleyways, courtyards, and sites with limited ground space where a bespoke design is essential."
+    },
+    {
+      "id": "a5",
+      "title": "Bridging and spanning",
+      "desc": "Situations where the scaffold must bridge over an obstruction — a doorway, vehicle access, or underground service."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What is the difference between tube-and-fitting and system scaffolding?",
+      "a": "System scaffolding uses proprietary components with fixed node points, making it faster to erect on regular structures. Tube-and-fitting uses individual tubes and couplers, giving complete design freedom for complex or irregular structures. We use whichever system is most appropriate for your project."
+    },
+    {
+      "id": "f2",
+      "q": "Is tube-and-fitting scaffolding stronger than system scaffold?",
+      "a": "Both systems can be designed to carry the same loads when erected correctly. Tube-and-fitting is often preferred for heavy-duty industrial applications because the design can be optimised for the specific load case."
+    },
+    {
+      "id": "f3",
+      "q": "How long does tube-and-fitting scaffolding take to erect?",
+      "a": "It typically takes longer than system scaffold because each joint is made up individually. However, for complex structures, it is often the only practical option and the additional erection time is offset by the design flexibility."
+    },
+    {
+      "id": "f4",
+      "q": "Do you use tube-and-fitting for domestic work?",
+      "a": "Yes. For straightforward domestic work we often use system scaffold for speed, but for properties with unusual shapes, restricted access, or heritage features, tube-and-fitting is the right choice."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below. We will visit the site, assess the structure, and recommend the most appropriate scaffolding system."
+    }
+  ]
+}

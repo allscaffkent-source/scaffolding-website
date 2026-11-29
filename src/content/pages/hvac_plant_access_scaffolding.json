@@ -1,0 +1,682 @@
+{
+  "metaTitle": "HVAC, Plant & High-Level Equipment Access Scaffolding Kent",
+  "metaDesc": "Scaffolding and access for HVAC contractors, air conditioning installers, ventilation and plant work across Kent and South East London. Call 07956 491594.",
+  "h1": "HVAC, Plant & High-Level Equipment Access Scaffolding in Kent & South East London",
+  "eyebrow": "HVAC, Plant & High-Level Equipment Access",
+  "tagline": "HVAC, ventilation and mechanical plant work can require safe temporary access to high-level equipment, rooftops, plant areas, ducts and building elevations. Scaffolding can provide working platforms and access for specialist contractors where a suitable scaffold solution is appropriate.",
+  "intro": "All Scaffolding Services Kent Ltd provides scaffolding and access for HVAC contractors, air-conditioning installers, ventilation contractors, mechanical contractors and building-services teams working at height across Kent and South East London. We provide the access infrastructure \u2014 the specialist contractor carries out their own mechanical work. With 34 years of experience, CISRS card-holding scaffolders and Achilles accreditation, we work on commercial, industrial and residential buildings where high-level equipment access is required.",
+  "introCredentials": [
+    "Over 34 years of scaffolding industry experience",
+    "CISRS card-holding scaffolders",
+    "Constructionline Gold registered",
+    "Achilles accreditation",
+    "\u00a310m public liability insurance",
+    "RAMS provided where required",
+    "Project-specific planning where required"
+  ],
+  "hvacHeading": "HVAC Access Scaffolding",
+  "hvacBody": "Where HVAC equipment is positioned at height \u2014 on rooftops, on building elevations or in locations where ground-level access is not suitable \u2014 scaffolding can provide a safe working platform for the HVAC contractor. The scaffold arrangement depends on the equipment, the building and the nature of the work.",
+  "hvacItems": [
+    {
+      "id": "hv1",
+      "heading": "New Equipment Installation",
+      "body": "Access for contractors installing new HVAC equipment at height, including rooftop units, wall-mounted equipment and external plant."
+    },
+    {
+      "id": "hv2",
+      "heading": "Maintenance & Servicing",
+      "body": "Access for planned maintenance and servicing of HVAC equipment where the equipment is positioned at a height that requires a working platform."
+    },
+    {
+      "id": "hv3",
+      "heading": "Repair Work",
+      "body": "Access for repair work on HVAC equipment that cannot be safely reached from ground level or by other means."
+    },
+    {
+      "id": "hv4",
+      "heading": "Equipment Replacement",
+      "body": "Access where existing HVAC equipment needs to be removed and replaced, including where the equipment is heavy or awkward to handle at height."
+    },
+    {
+      "id": "hv5",
+      "heading": "Inspection & Assessment",
+      "body": "Access for inspection and condition assessment of HVAC equipment at height."
+    },
+    {
+      "id": "hv6",
+      "heading": "External & Rooftop Equipment",
+      "body": "Access to external condenser units, rooftop HVAC units and equipment mounted on building elevations."
+    }
+  ],
+  "acHeading": "Air Conditioning Access Scaffolding",
+  "acBody": "External air-conditioning equipment \u2014 including condenser units, rooftop units and wall-mounted equipment \u2014 can be positioned at heights where a working platform is required. Scaffolding can provide safe access for air-conditioning contractors carrying out installation, maintenance, repair or replacement work.",
+  "acItems": [
+    {
+      "id": "ac1",
+      "heading": "External Condenser Units",
+      "body": "Access for contractors working on external condenser units positioned at height on building elevations or above extensions."
+    },
+    {
+      "id": "ac2",
+      "heading": "Rooftop Units",
+      "body": "Access to rooftop air-conditioning units on commercial and residential buildings where roof access is required."
+    },
+    {
+      "id": "ac3",
+      "heading": "Wall-Mounted Equipment",
+      "body": "Access for contractors working on wall-mounted air-conditioning equipment at height."
+    },
+    {
+      "id": "ac4",
+      "heading": "Commercial Air-Conditioning Systems",
+      "body": "Access for contractors working on commercial air-conditioning systems in offices, retail units, hotels, restaurants and other commercial premises."
+    },
+    {
+      "id": "ac5",
+      "heading": "Difficult-to-Reach Equipment",
+      "body": "Access where air-conditioning equipment is positioned in a location that cannot be safely reached by ladder or other means."
+    }
+  ],
+  "ventilationHeading": "Ventilation & Extraction Access Scaffolding",
+  "ventilationBody": "External ductwork, ventilation systems and extraction equipment can be positioned at height on commercial, industrial and residential buildings. Scaffolding can provide access for ventilation and extraction contractors where a working platform is required.",
+  "ventilationItems": [
+    {
+      "id": "ve1",
+      "heading": "External Ductwork",
+      "body": "Access for contractors working on external ventilation and extraction ductwork at height on building elevations."
+    },
+    {
+      "id": "ve2",
+      "heading": "Commercial Ventilation Systems",
+      "body": "Access for ventilation contractors working on commercial ventilation systems in offices, retail units, warehouses and other commercial premises."
+    },
+    {
+      "id": "ve3",
+      "heading": "Industrial Ventilation",
+      "body": "Access for contractors working on industrial ventilation systems in factories, warehouses and manufacturing facilities."
+    },
+    {
+      "id": "ve4",
+      "heading": "Restaurant & Catering Extraction",
+      "body": "Access for contractors working on extraction systems for restaurants, commercial kitchens and catering facilities."
+    },
+    {
+      "id": "ve5",
+      "heading": "High-Level Ducting",
+      "body": "Access for contractors working on high-level ducting on building elevations or above ground-floor level."
+    }
+  ],
+  "rooftopHeading": "Rooftop Plant Access Scaffolding",
+  "rooftopBody": "Rooftop plant \u2014 including HVAC units, ventilation plant, mechanical equipment and external plant rooms \u2014 can require scaffolding to provide safe working access for contractors. The scaffold arrangement depends on the equipment, the building, the roof construction, the access requirements and the work being undertaken.",
+  "rooftopItems": [
+    {
+      "id": "rp1",
+      "heading": "Rooftop HVAC Units",
+      "body": "Access around rooftop HVAC units for installation, maintenance, repair and replacement."
+    },
+    {
+      "id": "rp2",
+      "heading": "Ventilation Plant",
+      "body": "Access around rooftop ventilation plant and associated equipment."
+    },
+    {
+      "id": "rp3",
+      "heading": "Mechanical Equipment",
+      "body": "Access around mechanical equipment positioned on rooftops or at high level."
+    },
+    {
+      "id": "rp4",
+      "heading": "Plant Rooms",
+      "body": "Access to and around plant rooms at high level where the work requires a working platform."
+    },
+    {
+      "id": "rp5",
+      "heading": "High-Level Maintenance Areas",
+      "body": "Access to high-level maintenance areas on commercial and industrial buildings."
+    }
+  ],
+  "rooftopLoadNote": "Where equipment is to be placed on or supported by the scaffold, the intended loads must be identified during planning and the scaffold must be suitable for the intended use. Project-specific design may be required.",
+  "commercialHeading": "Commercial Buildings",
+  "commercialBody": "HVAC and plant access scaffolding is particularly relevant on commercial buildings where equipment is positioned at high level or where normal ground-level access is not suitable. We work on a wide range of commercial premises across Kent and South East London.",
+  "commercialPremises": [
+    "Offices and office buildings",
+    "Retail units and shops",
+    "Restaurants and pubs",
+    "Hotels and hospitality premises",
+    "Apartment blocks and residential developments",
+    "Care facilities and healthcare premises",
+    "Schools and educational buildings",
+    "Warehouses and distribution centres",
+    "Industrial units and factories",
+    "Workshops and commercial premises",
+    "Commercial developments"
+  ],
+  "externalEquipmentHeading": "High-Level External Equipment",
+  "externalEquipmentBody": "Contractors working on high-level external equipment may require a working platform where the equipment cannot be safely accessed from ground level. The appropriate access solution depends on the specific task, the equipment position and the site.",
+  "externalEquipmentItems": [
+    "External mechanical equipment on building elevations",
+    "Condenser units above ground-floor level",
+    "Ventilation equipment on building elevations",
+    "Extraction ducting at height",
+    "Fans and external plant",
+    "Equipment mounted above entrances",
+    "Rooftop service equipment",
+    "High-level service equipment"
+  ],
+  "workTypesHeading": "Installation, Maintenance, Repair & Replacement",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Installation",
+      "body": "Scaffolding access for contractors installing new HVAC, ventilation or mechanical plant equipment at height. The scaffold provides a safe working platform for the installation team."
+    },
+    {
+      "id": "wt2",
+      "heading": "Planned Maintenance",
+      "body": "Scaffolding access for planned servicing and maintenance of high-level equipment. Where maintenance is carried out regularly, the scaffold programme can be planned accordingly."
+    },
+    {
+      "id": "wt3",
+      "heading": "Repair",
+      "body": "Scaffolding access for repair work on HVAC, ventilation or plant equipment that cannot be safely reached by other means."
+    },
+    {
+      "id": "wt4",
+      "heading": "Replacement",
+      "body": "Scaffolding access where existing equipment needs to be removed and replaced. The scaffold arrangement needs to accommodate both the removal of the old equipment and the installation of the new."
+    },
+    {
+      "id": "wt5",
+      "heading": "Inspection",
+      "body": "Scaffolding access for inspection and condition assessment of high-level equipment, including where a stable working platform is required for a thorough inspection."
+    }
+  ],
+  "restrictedHeading": "Difficult & Restricted Access",
+  "restrictedBody": "Some HVAC and plant access situations involve narrow access, awkward building elevations or equipment positioned in locations where standard access methods are unsuitable. Site assessment is important where access is complex.",
+  "restrictedItems": [
+    {
+      "id": "ri1",
+      "heading": "Narrow Access",
+      "body": "Where access to the building or equipment is restricted, the scaffold erection programme needs to be planned around the available access."
+    },
+    {
+      "id": "ri2",
+      "heading": "Equipment Above Extensions",
+      "body": "Equipment positioned above single-storey extensions or outbuildings may require a scaffold arrangement that works around the existing structure."
+    },
+    {
+      "id": "ri3",
+      "heading": "Equipment Above Entrances",
+      "body": "Equipment positioned above building entrances requires a scaffold arrangement that maintains safe pedestrian access to the building."
+    },
+    {
+      "id": "ri4",
+      "heading": "Restricted Roof Access",
+      "body": "Where roof access is restricted by the building's design or by the presence of other equipment, the scaffold arrangement needs to be planned accordingly."
+    },
+    {
+      "id": "ri5",
+      "heading": "Occupied Buildings",
+      "body": "Where the building is occupied during the works, the scaffold arrangement needs to maintain access to the building and minimise disruption."
+    },
+    {
+      "id": "ri6",
+      "heading": "Equipment Where Ladders Are Unsuitable",
+      "body": "Where the nature of the work or the equipment position makes ladder access unsuitable, scaffolding can provide a stable working platform."
+    }
+  ],
+  "contractorsHeading": "Access for Mechanical Contractors",
+  "contractorsBody": "All Scaffolding Services Kent Ltd provides the scaffolding and access infrastructure. The specialist mechanical contractor carries out their own work. We can work directly with HVAC contractors, ventilation contractors and building-services teams to plan and provide the access they need.",
+  "contractors": [
+    "HVAC contractors",
+    "Air-conditioning installers and contractors",
+    "Ventilation contractors",
+    "Mechanical contractors",
+    "Ductwork contractors",
+    "Extraction contractors",
+    "Facilities-management contractors",
+    "Building-services contractors",
+    "Maintenance contractors"
+  ],
+  "maintenanceHeading": "High-Level Maintenance",
+  "maintenanceBody": "Where contractors need a stable working platform for planned maintenance of high-level equipment, temporary scaffolding access can be provided for the duration of the maintenance programme. Scaffolding is not always the correct solution \u2014 the appropriate access method depends on the specific task, the equipment position and the site.",
+  "safetyHeading": "Safety, Compliance & Accreditation",
+  "safetyBody": "All scaffolding is erected by CISRS card-holding scaffolders. We carry \u00a310m public liability insurance and hold Achilles accreditation and Constructionline Gold registration. RAMS are provided where required. Where the scaffold has unusual requirements or is outside a standard configuration, project-specific design may be required.",
+  "safetyItems": [
+    "CISRS card-holding scaffolders on every job",
+    "Site-specific risk assessment and method statement (RAMS) where required",
+    "Scaffold inspected and certified on handover",
+    "\u00a310m public liability insurance",
+    "Achilles accreditation",
+    "Constructionline Gold registered",
+    "Scaffold designed for intended use and loads where applicable",
+    "Coordination with the mechanical contractor and other trades",
+    "Safe erection, alteration and dismantling procedures"
+  ],
+  "designHeading": "Temporary Works & Design",
+  "designBody": "Scaffolding is a temporary works and access solution. Where the proposed scaffold is outside a recognised standard configuration, has unusual requirements, or where equipment loads are involved, project-specific design may be required. All Scaffolding Services Kent Ltd provides scaffolding and access \u2014 we do not provide structural engineering or HVAC system design.",
+  "occupiedHeading": "Working Around Occupied Buildings",
+  "occupiedBody": "HVAC and plant access work often takes place on occupied commercial buildings. Site access, pedestrian protection and coordination with the building occupier may be required depending on the project and the scaffold arrangement.",
+  "occupiedNote": "For pedestrian protection and gantry scaffolding on occupied commercial premises, see our Pedestrian Protection & Gantry Scaffolding page.",
+  "pricingHeading": "What Affects the Cost?",
+  "pricingBody": "Every HVAC and plant access project is different. The cost depends on the specific requirements of the equipment, the building and the work. We provide a clear quotation after assessing the requirements.",
+  "pricingFactors": [
+    "Height \u2014 the height of the equipment above ground level",
+    "Scaffold length and the number of elevations required",
+    "Location of the equipment on the building",
+    "Roof access requirements",
+    "Equipment position \u2014 wall-mounted, rooftop, above extensions",
+    "Access restrictions and site logistics",
+    "Number of working levels required",
+    "Hire duration",
+    "Required working platform size",
+    "Adaptations required during the hire period",
+    "Pedestrian protection requirements",
+    "Commercial operating hours and out-of-hours working",
+    "Complexity of the scaffold arrangement",
+    "Project-specific design requirements",
+    "Erection and dismantling requirements"
+  ],
+  "whoWeWorkWithHeading": "Who We Work With",
+  "whoWeWorkWithBody": "We work with a wide range of clients on HVAC, plant and high-level equipment access projects across Kent and South East London.",
+  "whoWeWorkWith": [
+    "HVAC contractors",
+    "Air-conditioning contractors and installers",
+    "Ventilation contractors",
+    "Mechanical contractors",
+    "Ductwork contractors",
+    "Extraction contractors",
+    "Building-services contractors",
+    "Facilities managers",
+    "Property managers",
+    "Landlords",
+    "Main contractors",
+    "Commercial contractors",
+    "Industrial contractors",
+    "Developers",
+    "Maintenance companies"
+  ],
+  "processHeading": "How We Approach an HVAC or Plant Access Project",
+  "processSteps": [
+    {
+      "id": "ps1",
+      "num": "1",
+      "step": "Enquiry",
+      "body": "Contact us with details of the equipment, the building and the work to be carried out. Photos of the equipment and its location are helpful at this stage."
+    },
+    {
+      "id": "ps2",
+      "num": "2",
+      "step": "Understand the equipment and work",
+      "body": "We discuss the equipment position, the nature of the work and the access requirements with the client or the mechanical contractor."
+    },
+    {
+      "id": "ps3",
+      "num": "3",
+      "step": "Review photos or drawings where available",
+      "body": "Where photos or drawings of the building and equipment are available, we review these to help plan the scaffold arrangement."
+    },
+    {
+      "id": "ps4",
+      "num": "4",
+      "step": "Site assessment where required",
+      "body": "For complex or unusual access situations, a site visit is the most reliable way to understand the constraints and plan the scaffold arrangement."
+    },
+    {
+      "id": "ps5",
+      "num": "5",
+      "step": "Identify access requirements",
+      "body": "We identify the access requirements for the mechanical contractor, including the working platform size, height and any special requirements."
+    },
+    {
+      "id": "ps6",
+      "num": "6",
+      "step": "Determine scaffold requirements",
+      "body": "We determine the scaffold arrangement required to provide safe access for the mechanical contractor."
+    },
+    {
+      "id": "ps7",
+      "num": "7",
+      "step": "Quotation",
+      "body": "We provide a clear quotation covering erection, hire and dismantling."
+    },
+    {
+      "id": "ps8",
+      "num": "8",
+      "step": "Schedule erection",
+      "body": "We schedule the scaffold erection to align with the mechanical contractor's programme."
+    },
+    {
+      "id": "ps9",
+      "num": "9",
+      "step": "Erect and hand over scaffold",
+      "body": "The scaffold is erected safely by our CISRS-qualified team and handed over to the mechanical contractor."
+    },
+    {
+      "id": "ps10",
+      "num": "10",
+      "step": "Adapt and dismantle when required",
+      "body": "Where the programme requires it, the scaffold can be adapted. Once the mechanical contractor confirms the scaffold is no longer needed, we dismantle and remove it."
+    }
+  ],
+  "areasHeading": "Areas Covered",
+  "areasBody": "We provide HVAC, plant and high-level equipment access scaffolding across Kent and South East London, including commercial and industrial areas throughout the region. Contact us to discuss your project.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you provide scaffolding for HVAC contractors?",
+      "a": "Yes. We provide scaffolding and access for HVAC contractors working at height across Kent and South East London. We provide the access infrastructure \u2014 the HVAC contractor carries out their own mechanical work."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you scaffold for air-conditioning installation?",
+      "a": "Yes. Where air-conditioning equipment is positioned at height and requires a working platform for installation, we can provide scaffolding access for the air-conditioning contractor."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you provide access to rooftop HVAC equipment?",
+      "a": "Yes. We can provide scaffolding access to rooftop HVAC equipment on commercial and residential buildings. The scaffold arrangement depends on the equipment, the building and the roof construction."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you scaffold around external air-conditioning units?",
+      "a": "Yes. Where external condenser units or other air-conditioning equipment is positioned at height on a building elevation or above an extension, we can provide scaffolding access for the contractor."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you provide scaffolding for ventilation ductwork?",
+      "a": "Yes. We can provide scaffolding access for ventilation contractors working on external ductwork at height. The scaffold arrangement is planned around the ductwork position and the work to be carried out."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you scaffold for extraction systems?",
+      "a": "Yes. We can provide scaffolding access for extraction contractors working on extraction systems, including restaurant and commercial kitchen extraction, at height."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you provide access to high-level mechanical plant?",
+      "a": "Yes. Where mechanical plant is positioned at height and requires a working platform for installation, maintenance, repair or replacement, we can provide scaffolding access for the mechanical contractor."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you scaffold around rooftop plant?",
+      "a": "Yes. We can provide scaffolding access around rooftop plant on commercial and industrial buildings. The scaffold arrangement depends on the plant, the building and the access requirements."
+    },
+    {
+      "id": "faq9",
+      "q": "Can you provide scaffolding for HVAC maintenance?",
+      "a": "Yes. Where planned maintenance of HVAC equipment requires a working platform, we can provide scaffolding access for the maintenance contractor. The scaffold can be erected for the duration of the maintenance programme."
+    },
+    {
+      "id": "faq10",
+      "q": "Can you provide scaffolding for equipment replacement?",
+      "a": "Yes. Where existing HVAC or plant equipment needs to be removed and replaced, we can provide scaffolding access for the contractor. The scaffold arrangement needs to accommodate both the removal of the old equipment and the installation of the new."
+    },
+    {
+      "id": "faq11",
+      "q": "Can you scaffold commercial buildings for mechanical contractors?",
+      "a": "Yes. We work on a wide range of commercial buildings across Kent and South East London, providing scaffolding access for mechanical contractors working on HVAC, ventilation and plant equipment."
+    },
+    {
+      "id": "faq12",
+      "q": "Can you work around occupied offices and shops?",
+      "a": "Yes. We regularly work on occupied commercial buildings. Where the building is occupied during the works, the scaffold arrangement needs to maintain access to the building and minimise disruption. Pedestrian protection may be required depending on the project."
+    },
+    {
+      "id": "faq13",
+      "q": "Can you provide scaffolding for industrial ventilation?",
+      "a": "Yes. We can provide scaffolding access for contractors working on industrial ventilation systems in factories, warehouses and manufacturing facilities across Kent and South East London."
+    },
+    {
+      "id": "faq14",
+      "q": "Can you provide access around difficult-to-reach equipment?",
+      "a": "Yes. Where equipment is positioned in a location that cannot be safely accessed by ladder or other means, scaffolding can provide a stable working platform. We assess each situation individually."
+    },
+    {
+      "id": "faq15",
+      "q": "Can scaffolding support mechanical equipment?",
+      "a": "Where equipment is to be placed on or supported by the scaffold, the intended loads must be identified during planning and the scaffold must be suitable for the intended use. Project-specific design may be required. We do not invent load ratings \u2014 this must be established for the specific scaffold and use."
+    },
+    {
+      "id": "faq16",
+      "q": "What information do you need to quote for HVAC access scaffolding?",
+      "a": "The most useful information is the location and height of the equipment, the nature of the work to be carried out, the building type and any access restrictions. Photos of the equipment and its location are helpful. For complex situations, a site visit may be required."
+    },
+    {
+      "id": "faq17",
+      "q": "How much does HVAC scaffolding cost?",
+      "a": "There is no fixed price. The cost depends on the height and location of the equipment, the scaffold arrangement required, the hire duration and any special requirements. We provide a clear quotation after assessing the requirements."
+    },
+    {
+      "id": "faq18",
+      "q": "Does rooftop plant scaffolding require special design?",
+      "a": "Where the scaffold is outside a standard configuration, has unusual requirements, or where equipment loads are involved, project-specific design may be required. We will advise on this as part of the quotation process."
+    },
+    {
+      "id": "faq19",
+      "q": "Can you work directly with the mechanical contractor?",
+      "a": "Yes. We regularly work directly with HVAC contractors, ventilation contractors and building-services teams. We can coordinate the scaffold programme with the mechanical contractor's programme and adapt the scaffold as required."
+    },
+    {
+      "id": "faq20",
+      "q": "Can you provide emergency access for failed high-level equipment?",
+      "a": "Yes. Where urgent access is required for failed high-level equipment, contact us on 07956 491594. We provide emergency scaffolding across Kent and South East London. See our Emergency Scaffolding page for more information."
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "Scaffolding for commercial buildings, offices and larger construction projects."
+    },
+    {
+      "id": "rs2",
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding",
+      "desc": "Scaffolding for industrial buildings, warehouses and manufacturing facilities."
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Short and long-term scaffold hire with full erection and dismantling."
+    },
+    {
+      "id": "rs4",
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "Edge protection systems for roofs and working at height."
+    },
+    {
+      "id": "rs5",
+      "label": "Design & Compliance",
+      "href": "/scaffolding-design-compliance",
+      "desc": "Pre-construction scaffolding design and compliance for complex projects."
+    },
+    {
+      "id": "rs6",
+      "label": "Pedestrian Protection & Gantry Scaffolding",
+      "href": "/pedestrian-protection-gantry-scaffolding",
+      "desc": "Scaffolding with pedestrian protection for occupied commercial premises."
+    },
+    {
+      "id": "rs7",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding",
+      "desc": "24/7 emergency scaffolding for urgent public protection and structural safety."
+    },
+    {
+      "id": "rs8",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "desc": "Temporary roof protection for properties exposed to the elements."
+    },
+    {
+      "id": "rs9",
+      "label": "Structural Steel & RSJ Scaffolding",
+      "href": "/structural-steel-rsj-scaffolding",
+      "desc": "Scaffolding for structural steelwork, RSJ installation and building alterations."
+    },
+    {
+      "id": "rs10",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers",
+      "desc": "Trade scaffolding for roofing contractors across Kent and SE London."
+    },
+    {
+      "id": "rs11",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "desc": "Specialist scaffolding for chimney repairs, repointing and rebuilding."
+    },
+    {
+      "id": "rs12",
+      "label": "Heritage & Restoration Scaffolding",
+      "href": "/heritage-restoration-scaffolding",
+      "desc": "Scaffolding for listed buildings, conservation areas and heritage restoration projects."
+    }
+  ],
+  "areaLinks": [
+    {
+      "id": "4045a837",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "5d3e9562",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "bab10aa1",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "1c871eaf",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "a6f8f227",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "6646d528",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "e7dfff8d",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "90035a7a",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "91b2e21e",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "62a9824d",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "3e1603ee",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "efc17a1b",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "bbc42ea4",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "2e0cc6aa",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "cb2bbc78",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "8640c9ff",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "903f38ab",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "29aad8c8",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "19a0245e",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "b3ee2b63",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "44669a62",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "dbbee0c3",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

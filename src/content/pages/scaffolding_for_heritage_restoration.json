@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Heritage Restoration Scaffolding Kent & SE London | All Scaffolding",
+    "description": "Specialist scaffolding for heritage and historic building restoration in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Heritage Restoration Scaffolding",
+    "intro": "Heritage and historic building restoration demands a scaffolding contractor who understands the unique challenges of working on sensitive structures. From medieval churches and Georgian town houses to Victorian civic buildings and converted barns, All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing specialist scaffold for heritage restoration projects across Kent and South East London."
+  },
+  "whatIsIt": {
+    "heading": "What Makes Heritage Scaffolding Different?",
+    "body": "Heritage scaffolding requires a higher level of care, planning, and expertise than standard domestic or commercial work. The scaffold must be designed to avoid damage to delicate stonework, decorative features, and historic fabric. Fixing methods must be appropriate for the structure — many historic buildings cannot accept standard scaffold ties without risk of damage. The scaffold may need to be designed around listed building consent conditions, conservation area requirements, and the specific requirements of the heritage contractor carrying out the restoration work."
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "title": "Churches and ecclesiastical buildings",
+      "desc": "Scaffold for church tower, nave, and chancel restoration — including internal birdcage scaffold for ceiling and roof structure work."
+    },
+    {
+      "id": "a2",
+      "title": "Listed residential properties",
+      "desc": "Scaffold for listed Georgian, Victorian, and Edwardian houses where fixing methods must be approved by the local planning authority."
+    },
+    {
+      "id": "a3",
+      "title": "Barn conversions and agricultural buildings",
+      "desc": "Scaffold for the conversion and restoration of historic barns and agricultural buildings, often with complex roof structures."
+    },
+    {
+      "id": "a4",
+      "title": "Civic and public buildings",
+      "desc": "Scaffold for the restoration of town halls, libraries, museums, and other civic buildings with ornate facades and complex geometry."
+    },
+    {
+      "id": "a5",
+      "title": "Converted churches and chapels",
+      "desc": "Scaffold for the conversion of redundant churches and chapels to residential or commercial use."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you have experience with listed buildings?",
+      "a": "Yes — we have extensive experience working on listed buildings of all grades across Kent and South East London. We understand the specific requirements of listed building work and can advise on appropriate fixing methods and any consents required."
+    },
+    {
+      "id": "f2",
+      "q": "What fixing methods do you use on historic buildings?",
+      "a": "We use a range of fixing methods appropriate to the structure, including soft pads, proprietary non-penetrating fixings, and independent scaffold designs that do not require ties to the building. We will always discuss the fixing method with the heritage contractor and the local planning authority before erecting the scaffold."
+    },
+    {
+      "id": "f3",
+      "q": "Can you work with heritage contractors and conservation architects?",
+      "a": "Yes — we regularly work alongside heritage contractors, conservation architects, and structural engineers on restoration projects. We understand the importance of communication and coordination on sensitive projects."
+    },
+    {
+      "id": "f4",
+      "q": "Do you provide scaffold design drawings for listed building applications?",
+      "a": "Yes — we can provide scaffold design drawings and method statements to support listed building consent applications and heritage contractor submissions."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below. We will arrange a site visit to assess the structure and discuss the project requirements."
+    }
+  ],
+  "propertySection": {
+    "heading": "Why Heritage Buildings Need Specialist Scaffolding",
+    "body": "Listed buildings, Victorian terraces, Georgian townhouses and medieval structures present unique challenges. Fragile stonework, ornate facades and restricted access require scaffolding systems that protect the fabric of the building while providing safe working platforms for conservation specialists."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Independent Tied Scaffold",
+      "desc": "Freestanding structure tied to the building without loading the facade — ideal for fragile masonry."
+    },
+    {
+      "id": "at2",
+      "title": "Birdcage Scaffold",
+      "desc": "Full-volume working platform for internal vaulted spaces, church naves and historic hall ceilings."
+    },
+    {
+      "id": "at3",
+      "title": "Cantilever Scaffold",
+      "desc": "Projects over sensitive ground features such as historic paving, graves or archaeological deposits."
+    },
+    {
+      "id": "at4",
+      "title": "Temporary Roof (Monopit)",
+      "desc": "Weatherproof enclosure protecting exposed historic fabric during long-term conservation works."
+    }
+  ]
+}

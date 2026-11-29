@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Scaffolding for Architects | Kent & South East London",
+    "description": "Scaffolding services for architects across Kent and South East London. Temporary works coordination, design-stage advice, compliance documentation and specification support."
+  },
+  "hero": {
+    "heading": "Scaffolding for Architects",
+    "intro": "Architects specifying or overseeing projects that require scaffolding need a contractor who understands temporary works coordination, CDM compliance, and the importance of getting the access strategy right at design stage. All Scaffolding Services Kent Ltd works with architects across Kent and South East London, providing design-stage advice, specification support and full compliance documentation."
+  },
+  "whySection": {
+    "heading": "Working with Architects at Design Stage",
+    "body": "The most effective scaffolding solutions are designed at the same time as the project itself — not added as an afterthought during construction. At design stage, we can advise on access strategy, temporary works coordination, the implications of different structural approaches for scaffolding design, and the likely programme and cost of scaffolding for the project. Early engagement avoids costly programme delays and ensures the scaffolding is designed to serve all trades efficiently."
+  },
+  "services": [
+    {
+      "id": "s1",
+      "title": "Design-stage access advice",
+      "desc": "We provide advice on access strategy and scaffolding implications at design stage, helping architects make informed decisions about structural and facade approaches."
+    },
+    {
+      "id": "s2",
+      "title": "Temporary works coordination",
+      "desc": "We work with structural engineers and CDM coordinators to ensure the scaffolding is properly coordinated with the temporary works strategy for the project."
+    },
+    {
+      "id": "s3",
+      "title": "Specification support",
+      "desc": "We can assist with scaffolding specification, including system selection, loading class, tie patterns and inspection requirements."
+    },
+    {
+      "id": "s4",
+      "title": "Compliance documentation",
+      "desc": "We provide full compliance documentation including design drawings, handover certificates, inspection records, method statements and risk assessments."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you provide scaffolding advice at design stage?",
+      "a": "Yes. We welcome early engagement with architects and design teams. We can advise on access strategy, temporary works coordination and the scaffolding implications of different design approaches."
+    },
+    {
+      "id": "f2",
+      "q": "Do you work with CDM coordinators and principal designers?",
+      "a": "Yes. We work regularly with CDM coordinators and principal designers to ensure the scaffolding is properly coordinated with the pre-construction information and the temporary works strategy."
+    },
+    {
+      "id": "f3",
+      "q": "Can you provide scaffolding for listed buildings and heritage projects?",
+      "a": "Yes. We have experience of working on listed buildings, conservation areas and heritage projects. We use appropriate methods and materials to protect historic fabric during scaffolding works."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my project area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

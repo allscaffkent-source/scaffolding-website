@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Scaffolding for Cladding Contractors | Kent & South East London",
+    "description": "Trade scaffolding for cladding contractors across Kent and South East London. Compliant access for cladding installation, replacement and remediation. Open a trade account today."
+  },
+  "hero": {
+    "heading": "Scaffolding for Cladding Contractors",
+    "intro": "Cladding contractors require scaffolding that provides safe, compliant access to the full external envelope of a building — from ground level to the highest point. All Scaffolding Services Kent Ltd provides specialist scaffolding for cladding installation, replacement and remediation across Kent and South East London, with over 34 years of scaffolding industry experience."
+  },
+  "whySection": {
+    "heading": "Cladding Work and Scaffolding Requirements",
+    "body": "The post-Grenfell regulatory environment has significantly increased demand for cladding remediation work across the UK. Cladding contractors working on remediation projects require scaffolding that meets the highest standards of compliance — full documentation, regular inspections, and a scaffold designed to provide safe access to the entire building envelope. All Scaffolding Services Kent Ltd holds Constructionline Gold and Achilles SSIP accreditation, and our scaffolding meets the requirements of the most demanding cladding remediation programmes."
+  },
+  "benefits": [
+    {
+      "id": "b1",
+      "title": "Full building envelope access",
+      "desc": "We design scaffolding to provide safe access to the complete external envelope, including all elevations, parapets and roof edges."
+    },
+    {
+      "id": "b2",
+      "title": "Compliance documentation', 'desc': 'We provide full documentation including design drawings, handover certificates, inspection records and method statements."
+    },
+    {
+      "id": "b3",
+      "title": "Constructionline Gold accreditation",
+      "desc": "Our Constructionline Gold accreditation demonstrates our commitment to health, safety and quality management."
+    },
+    {
+      "id": "b4",
+      "title": "Trade account pricing",
+      "desc": "Regular cladding contractors can open a trade account with us, with competitive pricing and straightforward invoicing."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for cladding remediation projects?",
+      "a": "Yes. We have experience of providing scaffolding for cladding remediation projects, including ACM cladding removal and replacement. We hold Constructionline Gold and Achilles SSIP accreditation."
+    },
+    {
+      "id": "f2",
+      "q": "Can I open a trade account with All Scaffolding?",
+      "a": "Yes. We welcome trade accounts from cladding contractors of all sizes. Contact us to discuss your requirements and we will set up an account for you."
+    },
+    {
+      "id": "f3",
+      "q": "Do you provide full compliance documentation?",
+      "a": "Yes. We provide design drawings, handover certificates, inspection records, method statements and risk assessments as standard on all projects."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover my working area?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Sevenoaks, Maidstone, Medway, Bromley, Bexley, Greenwich, Lewisham and surrounding areas."
+    }
+  ]
+}

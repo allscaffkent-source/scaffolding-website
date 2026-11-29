@@ -1,0 +1,307 @@
+{
+  "metaTitle": "Scaffolding Inspection Service Kent | All Scaffolding",
+  "metaDesc": "LOLER-compliant scaffolding inspections across Kent and SE London. Handover certificates, weekly inspections, TG20 compliance. Call 07956 491594.",
+  "breadcrumb": "Scaffolding Inspection Service",
+  "h1": "Scaffolding Inspection Service in Kent & South East London",
+  "eyebrow": "Scaffolding Inspections — LOLER & TG20 Compliance",
+  "tagline": "LOLER-compliant scaffolding inspections, handover certificates and weekly inspection reports across Kent and South East London.",
+  "introHeading": "Professional scaffolding inspection service",
+  "introParagraphs": [
+    "Scaffolding inspections are a legal requirement under the Lifting Operations and Lifting Equipment Regulations 1998 (LOLER) and the Work at Height Regulations 2005. All scaffolding must be inspected before first use, after any event that may have affected its integrity, and at intervals not exceeding seven days during use.",
+    "We provide a professional scaffolding inspection service across Kent and South East London. Our CISRS-trained scaffolders carry out thorough inspections and issue formal inspection reports and handover certificates. We inspect scaffolding erected by ourselves and, where required, scaffolding erected by other contractors.",
+    "We cover the full area from our base in Hextable, including all of Kent and South East London."
+  ],
+  "inspectionTypesHeading": "Types of scaffolding inspection we provide",
+  "inspectionTypesBody1": "We provide the full range of scaffolding inspections required under current regulations and industry guidance, including TG20 compliance checks.",
+  "inspectionTypesBody2": "All inspections are carried out by CISRS-trained scaffolders and documented on formal inspection reports.",
+  "inspectionTypes": [
+    {
+      "id": "it1",
+      "heading": "Handover inspection and certificate",
+      "body": "A formal inspection carried out before the scaffold is handed over for use. We issue a handover certificate confirming the scaffold is safe and compliant."
+    },
+    {
+      "id": "it2",
+      "heading": "Weekly inspections",
+      "body": "Inspections carried out at intervals not exceeding seven days during the hire period, as required by the Work at Height Regulations 2005."
+    },
+    {
+      "id": "it3",
+      "heading": "Post-event inspections",
+      "body": "Inspections carried out after any event that may have affected the integrity of the scaffold, such as high winds, impact damage or vandalism."
+    },
+    {
+      "id": "it4",
+      "heading": "TG20 compliance checks",
+      "body": "Checks to confirm the scaffold has been erected in accordance with TG20 guidance, the industry standard for tube and fitting scaffolding."
+    },
+    {
+      "id": "it5",
+      "heading": "Advanced inspection reports",
+      "body": "Detailed inspection reports for complex scaffolding structures, including birdcage scaffolds, suspended scaffolds and scaffolding on listed buildings."
+    },
+    {
+      "id": "it6",
+      "heading": "Third-party inspections",
+      "body": "Independent inspections of scaffolding erected by other contractors, providing an objective assessment of compliance and safety."
+    }
+  ],
+  "complianceHeading": "Regulatory requirements for scaffolding inspections",
+  "complianceBody1": "The Work at Height Regulations 2005 require that all scaffolding is inspected by a competent person before first use, after any event that may have affected its integrity, and at intervals not exceeding seven days. The results of each inspection must be recorded on a formal inspection report.",
+  "complianceBody2": "LOLER requires that any scaffold used as a lifting platform is subject to thorough examination. Our inspection service covers all relevant regulatory requirements.",
+  "complianceItems": [
+    {
+      "id": "ci1",
+      "text": "Inspection before first use — mandatory under Work at Height Regulations 2005"
+    },
+    {
+      "id": "ci2",
+      "text": "Weekly inspections — required at intervals not exceeding seven days"
+    },
+    {
+      "id": "ci3",
+      "text": "Post-event inspections — required after high winds, impact or other events"
+    },
+    {
+      "id": "ci4",
+      "text": "Formal inspection reports — required for all inspections"
+    },
+    {
+      "id": "ci5",
+      "text": "Handover certificates — issued before the scaffold is handed over for use"
+    }
+  ],
+  "whoNeedsHeading": "Who needs a scaffolding inspection service",
+  "whoNeedsBody": "Scaffolding inspections are required by law for all scaffolding used in the workplace. The following clients regularly use our inspection service:",
+  "whoNeedsItems": [
+    {
+      "id": "wn1",
+      "heading": "Principal contractors",
+      "body": "Principal contractors on construction sites require regular scaffolding inspections as part of their health and safety management system."
+    },
+    {
+      "id": "wn2",
+      "heading": "Facilities managers",
+      "body": "Facilities managers responsible for scaffolding on occupied commercial premises require regular inspections and documented compliance records."
+    },
+    {
+      "id": "wn3",
+      "heading": "Housing associations",
+      "body": "Housing associations with scaffolding on occupied residential properties require regular inspections and formal inspection reports."
+    },
+    {
+      "id": "wn4",
+      "heading": "Local authorities",
+      "body": "Local authorities with scaffolding on public buildings and housing stock require regular inspections and compliance documentation."
+    },
+    {
+      "id": "wn5",
+      "heading": "Property owners",
+      "body": "Property owners with scaffolding erected by a third-party contractor may require an independent inspection to confirm compliance."
+    }
+  ],
+  "pricingHeading": "Scaffolding inspection costs",
+  "pricingBody": "The cost of a scaffolding inspection depends on the size and complexity of the scaffold, the type of inspection required and the location. We provide free, no-obligation quotations for all inspection work.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Size and complexity of the scaffold"
+    },
+    {
+      "id": "pf2",
+      "text": "Type of inspection required (handover, weekly, post-event, advanced)"
+    },
+    {
+      "id": "pf3",
+      "text": "Location within our coverage area"
+    },
+    {
+      "id": "pf4",
+      "text": "Frequency of inspections required"
+    }
+  ],
+  "pricingCta": "Call us on 07956 491594 or use the contact form below for a free, no-obligation quote.",
+  "areasHeading": "Scaffolding inspection service across Kent and South East London",
+  "areasBody": "We provide scaffolding inspections across the full coverage area including Dartford, Gravesend, Maidstone, Medway, Rochester, Chatham, Gillingham, Sittingbourne, Sevenoaks, Swanley, Swanscombe, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Beckenham, Brockley, Greenwich, Eltham, Thamesmead, Strood, Faversham and Tonbridge.",
+  "areaLinks": [
+    {
+      "id": "al01",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "al02",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "al03",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "al04",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "al05",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "al06",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "al07",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "al08",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "al09",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "al10",
+      "href": "/scaffolding-in-greenwich",
+      "label": "Greenwich"
+    },
+    {
+      "id": "al11",
+      "href": "/scaffolding-in-eltham",
+      "label": "Eltham"
+    },
+    {
+      "id": "al12",
+      "href": "/scaffolding-in-lewisham",
+      "label": "Lewisham"
+    },
+    {
+      "id": "al13",
+      "href": "/scaffolding-in-woolwich",
+      "label": "Woolwich"
+    },
+    {
+      "id": "al14",
+      "href": "/scaffolding-in-bermondsey",
+      "label": "Bermondsey"
+    },
+    {
+      "id": "al15",
+      "href": "/scaffolding-in-southwark",
+      "label": "Southwark"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Scaffolding Design Compliance",
+      "href": "/scaffolding-design-compliance"
+    },
+    {
+      "id": "rs2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding for Facilities Managers",
+      "href": "/scaffolding-for-facilities-managers"
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffolding for Main Contractors",
+      "href": "/scaffolding-for-main-contractors"
+    },
+    {
+      "id": "rs6",
+      "label": "Scaffolding for Housing Associations",
+      "href": "/scaffolding-for-housing-associations"
+    },
+    {
+      "id": "rs7",
+      "label": "Edge Protection",
+      "href": "/edge-protection"
+    },
+    {
+      "id": "rs8",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq01",
+      "q": "Do you provide scaffolding inspections?",
+      "a": "Yes. We provide a professional scaffolding inspection service across Kent and South East London, including handover inspections, weekly inspections, post-event inspections and advanced inspection reports."
+    },
+    {
+      "id": "faq02",
+      "q": "How often does scaffolding need to be inspected?",
+      "a": "Under the Work at Height Regulations 2005, scaffolding must be inspected before first use, after any event that may have affected its integrity, and at intervals not exceeding seven days during use."
+    },
+    {
+      "id": "faq03",
+      "q": "What is a scaffolding handover certificate?",
+      "a": "A handover certificate is a formal document issued after a pre-use inspection, confirming that the scaffold has been erected in accordance with the design and is safe and compliant for use."
+    },
+    {
+      "id": "faq04",
+      "q": "Do you inspect scaffolding erected by other contractors?",
+      "a": "Yes. We can carry out independent inspections of scaffolding erected by other contractors, providing an objective assessment of compliance and safety."
+    },
+    {
+      "id": "faq05",
+      "q": "What is TG20 compliance?",
+      "a": "TG20 is the industry guidance document for tube and fitting scaffolding, published by the National Access and Scaffolding Confederation (NASC). TG20 compliance means the scaffold has been designed and erected in accordance with this guidance."
+    },
+    {
+      "id": "faq06",
+      "q": "Do you provide inspection reports?",
+      "a": "Yes. All inspections are documented on formal inspection reports, which are provided to the client. Inspection reports must be kept for a minimum of three months."
+    },
+    {
+      "id": "faq07",
+      "q": "What happens if the scaffold fails an inspection?",
+      "a": "If the scaffold fails an inspection, we will identify the defects and advise on the remedial action required. We can carry out the remedial work ourselves or advise the erecting contractor."
+    },
+    {
+      "id": "faq08",
+      "q": "Do you provide LOLER inspections?",
+      "a": "Yes. Where scaffolding is used as a lifting platform, LOLER requires a thorough examination. Our inspection service covers all relevant LOLER requirements."
+    },
+    {
+      "id": "faq09",
+      "q": "Are your inspectors CISRS-trained?",
+      "a": "Yes. All our scaffolding inspections are carried out by CISRS-trained scaffolders who are competent to assess scaffolding compliance and safety."
+    },
+    {
+      "id": "faq10",
+      "q": "Can you provide weekly inspections for a long-term scaffold?",
+      "a": "Yes. We can provide weekly inspections for scaffolding on long-term hire, issuing a formal inspection report after each visit."
+    },
+    {
+      "id": "faq11",
+      "q": "Do you cover South East London as well as Kent?",
+      "a": "Yes. We cover the full area from our base in Hextable, including Bromley, Bexley, Greenwich, Lewisham, Southwark and all surrounding South East London areas."
+    },
+    {
+      "id": "faq12",
+      "q": "How much does a scaffolding inspection cost?",
+      "a": "The cost depends on the size and complexity of the scaffold and the type of inspection required. Call us on 07956 491594 or use the contact form for a free, no-obligation quote."
+    }
+  ]
+}

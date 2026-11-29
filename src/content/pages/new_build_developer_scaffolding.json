@@ -1,0 +1,543 @@
+{
+  "metaTitle": "New Build & Developer Scaffolding | Kent & SE London",
+  "metaDesc": "New build and developer scaffolding for housing developments, extensions and commercial construction across Kent & South East London.",
+  "eyebrow": "Construction & Development Scaffolding",
+  "h1": "New Build & Developer Scaffolding in Kent & South East London",
+  "tagline": "Temporary access scaffolding for new-build houses, housing developments, commercial construction and development projects across Kent and South East London.",
+  "introParagraphs": [
+    "New-build construction projects require scaffolding at different stages of the build programme. From initial brickwork and blockwork through to roofing, external wall finishes, cladding, rendering, window installation and high-level finishing work, the scaffold needs to provide safe, practical access for the trades carrying out the work.",
+    "All Scaffolding Services Kent Ltd provides temporary access scaffolding for new-build and development projects across Kent and South East London. We work with property developers, house builders, main contractors and construction companies to provide the scaffold access their teams need — from single new-build houses to small residential developments and commercial construction projects.",
+    "Scaffold requirements vary from project to project. The arrangement depends on the building design, the construction programme, the trades involved and the site conditions. We do not claim that every new build requires the same scaffold setup."
+  ],
+  "whoWeWorkWithHeading": "Scaffolding for Developers, Builders & Main Contractors",
+  "whoWeWorkWithBody": "We work directly with professional construction clients across Kent and South East London. Our new-build scaffolding service is available to:",
+  "whoWeWorkWithItems": [
+    "Property developers — residential and commercial",
+    "House builders — individual plots and small developments",
+    "Residential developers — housing schemes and multiple-unit projects",
+    "Main contractors — managing scaffold as part of a wider construction programme",
+    "Construction companies — requiring reliable access for their site teams",
+    "Building contractors — domestic and commercial new-build work",
+    "Extension and development contractors — where new construction forms part of a larger project",
+    "Commercial developers — offices, retail, industrial and mixed-use schemes",
+    "Refurbishment and redevelopment contractors — where existing buildings are substantially rebuilt",
+    "Site managers and project managers — coordinating scaffold with the construction programme"
+  ],
+  "projectTypesHeading": "New Build Project Types",
+  "projectTypes": [
+    {
+      "id": "pt1",
+      "heading": "New Build Houses",
+      "body": "Detached, semi-detached and terraced new-build homes across Kent and South East London. Whether a single plot in Sevenoaks or a pair of new homes in Bexleyheath, the scaffold needs to provide access for the full range of trades working on the external envelope."
+    },
+    {
+      "id": "pt2",
+      "heading": "Small Residential Developments",
+      "body": "Small developments of several new homes where multiple buildings may require scaffold access, sometimes simultaneously. Coordinating scaffold across a small site requires an understanding of the construction sequence and the trades involved."
+    },
+    {
+      "id": "pt3",
+      "heading": "Housing Developments",
+      "body": "Larger residential developments where scaffolding needs to be planned and managed alongside the construction programme. We work with site managers and project managers to ensure scaffold access is available when and where it is needed."
+    },
+    {
+      "id": "pt4",
+      "heading": "New Build Extensions & Additional Dwellings",
+      "body": "Where new construction forms part of a larger property development — additional dwellings, annexes or extensions to existing buildings — the scaffold arrangement needs to reflect both the new construction and the existing structure."
+    },
+    {
+      "id": "pt5",
+      "heading": "Commercial New Builds",
+      "body": "Offices, retail premises, industrial buildings, commercial units and other new construction projects. Commercial new builds often involve greater heights, larger footprints and more complex access requirements than domestic projects."
+    },
+    {
+      "id": "pt6",
+      "heading": "Mixed-Use Developments",
+      "body": "Projects containing both residential and commercial elements, where scaffold access may need to serve different building types and different trades within the same development."
+    },
+    {
+      "id": "pt7",
+      "heading": "Replacement & Redevelopment Projects",
+      "body": "Where an existing building is substantially redeveloped and new construction requires temporary access. We provide the scaffolding for the new construction — we do not undertake demolition or construction work ourselves."
+    }
+  ],
+  "programmeHeading": "Scaffolding Through the Construction Programme",
+  "programmeIntro": "Scaffold requirements on a new-build project are rarely static. As the build progresses, the access needs change — and the scaffold arrangement may need to change with them. A typical sequence might involve:",
+  "programmeSteps": [
+    {
+      "id": "ps1",
+      "num": "1",
+      "step": "Initial project discussion",
+      "body": "We discuss the project with the developer, contractor or site manager — the building design, the construction programme and where scaffold access will be required."
+    },
+    {
+      "id": "ps2",
+      "num": "2",
+      "step": "Review of building design and programme",
+      "body": "We review the building layout, the number of storeys, the elevations involved and the anticipated construction sequence. Drawings and photographs are helpful where available."
+    },
+    {
+      "id": "ps3",
+      "num": "3",
+      "step": "Planning the scaffold arrangement",
+      "body": "We identify the scaffold arrangement suited to the building and the programme. Where the project requires a design-led arrangement, this is assessed accordingly."
+    },
+    {
+      "id": "ps4",
+      "num": "4",
+      "step": "Initial scaffold erection",
+      "body": "Our CISRS-qualified scaffolders erect the scaffold to the agreed arrangement. RAMS are provided where required."
+    },
+    {
+      "id": "ps5",
+      "num": "5",
+      "step": "Brickwork and blockwork access",
+      "body": "The scaffold provides a working platform for bricklayers and blockwork teams as the external walls rise. Upper-storey masonry, gable ends and difficult-access elevations all require safe working platforms."
+    },
+    {
+      "id": "ps6",
+      "num": "6",
+      "step": "Roof construction access",
+      "body": "As the build reaches roof level, the scaffold provides access around roof edges, eaves, gables and verges for roofing teams."
+    },
+    {
+      "id": "ps7",
+      "num": "7",
+      "step": "External envelope works",
+      "body": "Rendering, cladding, external insulation and facade finishing work may all require scaffold access to the external elevations."
+    },
+    {
+      "id": "ps8",
+      "num": "8",
+      "step": "Window and external finishing access",
+      "body": "Upper-floor window installation, external joinery, reveals and high-level finishing work may require continued scaffold access."
+    },
+    {
+      "id": "ps9",
+      "num": "9",
+      "step": "Adaptations where required",
+      "body": "Where the construction sequence requires changes to the scaffold arrangement — raising, extending or adapting the structure — we carry out the necessary alterations."
+    },
+    {
+      "id": "ps10",
+      "num": "10",
+      "step": "Snagging and remedial access",
+      "body": "Where snagging or remedial works require temporary access at height, the scaffold can remain in place or be re-erected as required."
+    },
+    {
+      "id": "ps11",
+      "num": "11",
+      "step": "Removal",
+      "body": "Once the scaffold is no longer required, we return to dismantle and remove it from site."
+    }
+  ],
+  "programmeNote": "Not every project follows this exact sequence. The scaffold programme is planned around the actual project requirements.",
+  "brickworkHeading": "New Build Brickwork & Blockwork Scaffolding",
+  "brickworkBody": "Bricklayers and blockwork teams on new-build projects need safe, stable working platforms as the external walls rise. Scaffold access is typically required for upper-storey external brickwork, cavity wall construction, gable-end masonry, blockwork around external openings and difficult-access elevations where ladder work is unsuitable for sustained construction activity. On a new-build project, the brickwork scaffold often serves as the primary access structure for the early stages of the build, before being adapted for roofing and external finishing work. See our dedicated page on scaffolding for bricklayers for more detail on how we support masonry teams.",
+  "roofingHeading": "Roofing Access on New Builds",
+  "roofingBody": "New-build roofing work requires safe access around roof edges, eaves, gables, verges and roof slopes. Depending on the building design, scaffold access may also be required for dormers, roof windows, flat-roof areas, chimneys and roof-level external details. We provide the scaffold access — the roofing work itself is carried out by the roofing contractor. See our scaffolding for roofers page for more detail.",
+  "externalFinishesHeading": "External Wall Finishes",
+  "externalFinishesBody": "Once the structural shell is in place, external wall finishes including rendering, external insulation, cladding and facade finishing may all require scaffold access to the elevations. On new-build projects, these trades often follow the brickwork and roofing stages, and the scaffold may need to be adapted to suit the specific requirements of each trade. We provide the access scaffold — the finishing work is carried out by the relevant contractors.",
+  "externalFinishesLinks": [
+    {
+      "id": "ef1",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "ef2",
+      "label": "External & Cavity Wall Insulation Scaffolding",
+      "href": "/external-cavity-wall-insulation-scaffolding"
+    },
+    {
+      "id": "ef3",
+      "label": "Cladding & Facade Scaffolding",
+      "href": "/cladding-facade-scaffolding"
+    }
+  ],
+  "windowsHeading": "Windows, Doors & External Joinery",
+  "windowsBody": "Upper-floor window installation, high-level glazing, external doors, window reveals and external joinery all require safe access at height. On a new-build project, window installation typically follows the structural and roofing stages, and the scaffold may already be in place from earlier construction activity. Where the scaffold needs to be adapted to suit window installation requirements, we carry out the necessary alterations. We provide the access — the installation work is carried out by the window and joinery contractors. See our Window Installation & High-Level Glazing Scaffolding page for more detail.",
+  "multipleTradesHeading": "Multiple Trades Using the Scaffold",
+  "multipleTradesBody": "On a new-build project, the same scaffold may need to support access requirements for several different trades during a particular phase of construction. Bricklayers, roofers, renderers, cladding contractors, insulation contractors, window installers, painters and external maintenance teams may all require access to the same elevations at different points in the programme — and sometimes simultaneously.",
+  "multipleTradesNote": "Discussing access requirements early in the project can help avoid unnecessary scaffold alterations and disruption to the construction programme. We do not claim guaranteed time or cost savings, but coordinating scaffold use across trades is a practical consideration on any new-build project.",
+  "siteAccessHeading": "Site Access & Difficult Sites",
+  "siteAccessBody": "New-build sites vary considerably in their access conditions. Tight development sites in areas like Dartford, Crayford or Orpington may involve restricted access, narrow side passages, rear elevations that are difficult to reach, neighbouring properties in close proximity and ground conditions that affect how the scaffold can be erected. On sites with public-facing construction activity — pedestrian routes, public footpaths or highway interfaces — appropriate protection arrangements may be required.",
+  "siteAccessItems": [
+    "Restricted access and narrow side passages",
+    "Rear elevations and difficult-access areas",
+    "Tight development sites with neighbouring properties",
+    "Awkward ground conditions and sloping sites",
+    "Multiple buildings on one site",
+    "Occupied neighbouring properties",
+    "Pedestrian routes and public-facing construction sites"
+  ],
+  "siteAccessNote": "The scaffold arrangement needs to reflect the actual site conditions. Where a project involves pedestrian routes or public areas, see our Pedestrian Protection & Gantry Scaffolding page.",
+  "contractorReqsHeading": "What Developers & Contractors Should Expect",
+  "contractorReqsBody": "Professional construction clients need a scaffolding contractor who understands how scaffold fits into a construction programme. Our approach to new-build and development projects includes:",
+  "contractorReqsItems": [
+    "Clear quotation based on the project information provided",
+    "Understanding of the construction programme and access requirements",
+    "Planned erection and dismantling coordinated with site management",
+    "Communication with site managers and project managers",
+    "Coordination with other trades where required",
+    "Scaffold adaptations when the construction sequence requires them",
+    "RAMS provided where required",
+    "CISRS-qualified scaffolders on site",
+    "Scaffold inspection and management during the project",
+    "Professional site conduct and reliable communication"
+  ],
+  "complianceHeading": "New Build Site Safety & Compliance",
+  "complianceBody": "Construction sites have specific health and safety requirements, and scaffolding on new-build projects must be erected, managed and dismantled to the appropriate standard. All Scaffolding Services Kent Ltd brings Over 34 years of scaffolding industry experience to new-build and development projects, with the credentials that professional construction clients require:",
+  "complianceItems": [
+    "Constructionline Gold — recognised by main contractors and developers",
+    "Achilles accreditation — supply chain compliance",
+    "CISRS-qualified scaffolders and card holders",
+    "£10 million public liability insurance",
+    "RAMS provided where required",
+    "Over 34 years of scaffolding industry experience across Kent and South East London"
+  ],
+  "complianceNote": "Where a particular scaffold arrangement requires project-specific design or compliance assessment, this is addressed as appropriate to the project. We do not claim NASC membership.",
+  "designPlanningHeading": "New Build Scaffolding Design & Planning",
+  "designPlanningBody": "The scaffold arrangement for a new-build project depends on the actual building and site conditions. Factors that influence the planning include:",
+  "designPlanningItems": [
+    "Building height and number of storeys",
+    "Building footprint and number of elevations",
+    "Construction sequence and programme",
+    "Access requirements at each stage",
+    "Ground conditions and site boundaries",
+    "Neighbouring buildings and occupied properties",
+    "Pedestrian interfaces and public areas",
+    "Materials being installed and trades involved",
+    "Duration and anticipated adaptations",
+    "Whether loading bays or material access points are required"
+  ],
+  "designPlanningNote": "We do not invent dimensions, tie patterns, loading capacities or engineering specifications. Where a project requires a design-led scaffold arrangement, this is assessed accordingly. See our Scaffolding Design & Compliance page for more detail.",
+  "smallDevelopersHeading": "Scaffolding for Small Developers",
+  "smallDevelopersBody": "Not every new-build project is a large housing estate. The same professional scaffolding service applies to one-off new builds, replacement dwellings, small residential developments, barn conversions where new construction is involved, property redevelopment projects and individual commercial units. Developers and contractors working on smaller projects in areas like Swanley, Hextable, Wilmington, Chislehurst or Sidcup can expect the same approach as larger construction clients — a clear quotation, competent scaffolders and a scaffold that works for the project.",
+  "pricingHeading": "New Build Scaffolding Cost",
+  "pricingBody": "There is no single price for new-build scaffolding. The cost depends on the specific project, and we do not publish standard rates. Factors that affect the price include:",
+  "pricingFactors": [
+    "Building size and height",
+    "Number of elevations to be scaffolded",
+    "Site access conditions",
+    "Scaffold complexity and arrangement",
+    "Construction programme and duration",
+    "Required adaptations during the build",
+    "Pedestrian protection requirements",
+    "Whether multiple buildings are involved",
+    "Whether loading bays or material access points are required",
+    "Whether other trades will use the scaffold simultaneously"
+  ],
+  "pricingCta": "To prepare an accurate quotation, it helps to have as much project information as possible. Drawings, building dimensions, photographs and details of the construction programme all help us understand the scaffold requirement.",
+  "quoteHeading": "How to Request a Quote",
+  "quoteBody": "To help us understand your new-build scaffolding requirement, please provide as much of the following as you have available:",
+  "quoteItems": [
+    "Site address and project location",
+    "Project type — new build house, small development, commercial new build, etc.",
+    "Drawings or plans where available",
+    "Building dimensions and number of storeys",
+    "Photographs of the site where available",
+    "Current construction stage",
+    "Anticipated scaffold period",
+    "Trades requiring scaffold access",
+    "Site access information — restrictions, narrow passages, neighbouring properties",
+    "Any pedestrian or highway requirements"
+  ],
+  "quoteNote": "Drawings are helpful but not mandatory. If you are at an early stage and do not yet have full project information, contact us and we will discuss what we need to provide a preliminary quotation.",
+  "areasHeading": "Areas Covered",
+  "areasBody": "We provide new-build and developer scaffolding across Kent and South East London. Our coverage includes Dartford, Gravesend, Swanley, Sevenoaks, Maidstone, Medway, Longfield, Hextable, Wilmington and surrounding Kent areas, as well as Bexley, Bexleyheath, Crayford, Erith, Welling, Sidcup, Bromley, Orpington, Chislehurst and surrounding South East London areas. If you are unsure whether we cover your development site, please get in touch.",
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What is new build scaffolding?",
+      "a": "New build scaffolding is temporary access scaffolding erected to allow construction teams to work safely at height during the construction of a new building. It provides working platforms for bricklayers, roofers, renderers, cladding contractors, window installers and other trades working on the external envelope of a new-build property."
+    },
+    {
+      "id": "f2",
+      "q": "Do new build houses need scaffolding?",
+      "a": "Most new-build houses require scaffolding at some stage of construction. The external walls, roof, external finishes and upper-floor windows all typically require safe working platforms at height. The specific scaffold arrangement depends on the building design, the construction sequence and the trades involved."
+    },
+    {
+      "id": "f3",
+      "q": "How much does new build scaffolding cost?",
+      "a": "The cost depends on the building size, height, number of elevations, site access, scaffold complexity, construction programme and duration. We do not publish standard prices. Contact us with project details — drawings, dimensions and photographs where available — for a no-obligation quotation."
+    },
+    {
+      "id": "f4",
+      "q": "Do you provide scaffolding for housing developments?",
+      "a": "Yes. We provide scaffolding for housing developments including small residential schemes and larger development projects across Kent and South East London. We work with developers, main contractors and site managers to coordinate scaffold access with the construction programme."
+    },
+    {
+      "id": "f5",
+      "q": "Do you work with property developers?",
+      "a": "Yes. We work directly with property developers on residential and commercial new-build projects. We can provide quotations based on drawings and project information, and we are familiar with the requirements of professional development clients."
+    },
+    {
+      "id": "f6",
+      "q": "Do you work with main contractors?",
+      "a": "Yes. We work with main contractors who require scaffolding as part of a wider construction programme. We hold Constructionline Gold and Achilles accreditation, which are commonly required by main contractors for supply chain compliance."
+    },
+    {
+      "id": "f7",
+      "q": "Can you scaffold several new-build houses on one site?",
+      "a": "Yes. Where a development involves multiple new-build houses, we can provide scaffold access across the site. The arrangement depends on the construction programme and the sequence in which the buildings are being constructed."
+    },
+    {
+      "id": "f8",
+      "q": "Can you scaffold new-build brickwork?",
+      "a": "Yes. Providing scaffold access for bricklayers and blockwork teams is a core part of new-build scaffolding. We provide working platforms for upper-storey masonry, gable ends, cavity wall construction and difficult-access elevations."
+    },
+    {
+      "id": "f9",
+      "q": "Can roofers use the scaffold?",
+      "a": "Yes. The scaffold erected for brickwork can often be adapted or extended to provide access for roofing teams. Roofers working on new-build projects may require access around roof edges, eaves, gables and verges."
+    },
+    {
+      "id": "f10",
+      "q": "Can renderers use the scaffold?",
+      "a": "Yes. Rendering contractors can use the scaffold to access external elevations. On new-build projects, rendering typically follows the structural and roofing stages, and the scaffold may need to be adapted to suit the renderer's requirements."
+    },
+    {
+      "id": "f11",
+      "q": "Can cladding contractors use the scaffold?",
+      "a": "Yes. Cladding and facade contractors can use the scaffold to access external elevations. We can adapt the scaffold arrangement to suit the specific requirements of the cladding system being installed."
+    },
+    {
+      "id": "f12",
+      "q": "Can window installers use the scaffold?",
+      "a": "Yes. Upper-floor window installation and high-level glazing work can be carried out from the scaffold. We can adapt the scaffold to provide the access required for window installation teams."
+    },
+    {
+      "id": "f13",
+      "q": "Can insulation contractors use the scaffold?",
+      "a": "Yes. External wall insulation contractors can use the scaffold to access the elevations. We work with insulation contractors on both new-build and refurbishment projects."
+    },
+    {
+      "id": "f14",
+      "q": "Can several trades use the same scaffold?",
+      "a": "Yes. On a new-build project, the same scaffold can serve multiple trades during a particular phase of construction. Discussing access requirements early helps ensure the scaffold arrangement suits all the trades involved."
+    },
+    {
+      "id": "f15",
+      "q": "Can scaffolding be adapted as construction progresses?",
+      "a": "Yes. As the build programme progresses, the scaffold may need to be raised, extended or adapted to suit the changing access requirements. We carry out scaffold alterations as required by the construction sequence."
+    },
+    {
+      "id": "f16",
+      "q": "Can you work on restricted-access development sites?",
+      "a": "Yes. We regularly work on sites with restricted access, narrow passages, tight boundaries and difficult ground conditions. The scaffold arrangement is planned to reflect the actual site conditions."
+    },
+    {
+      "id": "f17",
+      "q": "Can you provide scaffolding around new-build extensions?",
+      "a": "Yes. Where new construction forms part of a larger development — extensions, additional dwellings or new structures adjacent to existing buildings — we can provide scaffold access for the new construction."
+    },
+    {
+      "id": "f18",
+      "q": "Do you provide commercial new-build scaffolding?",
+      "a": "Yes. We provide scaffolding for commercial new-build projects including offices, retail premises, industrial buildings and mixed-use developments across Kent and South East London."
+    },
+    {
+      "id": "f19",
+      "q": "Do you work with small developers?",
+      "a": "Yes. We work with developers of all sizes, from one-off new builds and replacement dwellings to small residential developments and individual commercial units. Smaller projects receive the same professional service as larger construction clients."
+    },
+    {
+      "id": "f20",
+      "q": "Do you provide RAMS?",
+      "a": "Yes. Risk assessments and method statements are provided where required for the scaffolding works."
+    },
+    {
+      "id": "f21",
+      "q": "Are your scaffolders CISRS qualified?",
+      "a": "Yes. Our scaffolders hold CISRS qualifications and cards."
+    },
+    {
+      "id": "f22",
+      "q": "What areas do you cover?",
+      "a": "We cover Kent and South East London, including Dartford, Gravesend, Swanley, Sevenoaks, Maidstone, Medway, Longfield, Hextable, Wilmington, Bexley, Bexleyheath, Crayford, Erith, Welling, Sidcup, Bromley, Orpington, Chislehurst and surrounding areas."
+    },
+    {
+      "id": "f23",
+      "q": "How long can new-build scaffolding remain in place?",
+      "a": "The scaffold can remain in place for as long as the construction programme requires. We agree the expected duration at the outset and can extend the hire period if the project takes longer than anticipated."
+    },
+    {
+      "id": "f24",
+      "q": "What information do you need for a quotation?",
+      "a": "The more project information you can provide, the easier it is to understand the scaffold requirement. Useful information includes the site address, project type, drawings or plans, building dimensions, number of storeys, photographs, construction stage, anticipated scaffold period, trades requiring access and any site access restrictions."
+    },
+    {
+      "id": "f25",
+      "q": "Can you work from construction drawings?",
+      "a": "Yes. Where drawings are available, they help us understand the building layout, the number of elevations and the scaffold requirements at each stage of the build. Drawings are helpful but not mandatory — we can also work from photographs and site visits."
+    },
+    {
+      "id": "f26",
+      "q": "Do you provide scaffold design where required?",
+      "a": "Where a project requires a design-led scaffold arrangement, this is assessed as appropriate. See our Scaffolding Design & Compliance page for more detail."
+    },
+    {
+      "id": "f27",
+      "q": "Do you supply building materials?",
+      "a": "No. We are a scaffolding contractor. We provide temporary access scaffolding only. We do not supply bricks, blocks, roofing materials, cladding, insulation, windows or any other construction materials."
+    },
+    {
+      "id": "f28",
+      "q": "Do you build the houses?",
+      "a": "No. We provide the scaffolding and temporary access. The construction work is carried out by the builder or main contractor."
+    },
+    {
+      "id": "f29",
+      "q": "Do you install roofing?",
+      "a": "No. We provide scaffold access for roofing teams. The roofing work is carried out by the roofing contractor."
+    },
+    {
+      "id": "f30",
+      "q": "Do you install cladding or insulation?",
+      "a": "No. We provide scaffold access for cladding and insulation contractors. The installation work is carried out by the relevant specialist contractors."
+    }
+  ],
+  "areaLinks": [
+    {
+      "id": "554b2e3f",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "234f7e6c",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "abf7153f",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "73844d05",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "42f993d6",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "2faba1a7",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "d8527f6f",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "59607d04",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "f1ebaa20",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "4016a661",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "d7232b83",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "d5186423",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "ff9b735a",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "94e9a4e8",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "5ad070e0",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "63b67480",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "0bd0aa5a",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "017d8090",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "c020333e",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "14433469",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "76b0bb92",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "55ee29c1",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

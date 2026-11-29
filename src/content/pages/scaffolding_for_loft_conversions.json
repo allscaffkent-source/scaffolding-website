@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Loft Conversions Kent | All Scaffolding",
+    "description": "Safe scaffold access for dormer, hip-to-gable, and mansard loft conversions in Kent and South East London. Over 34 years of experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Loft Conversions",
+    "intro": "A loft conversion is one of the most effective ways to add living space to a home in Kent and South East London. Whether you are building a dormer, hip-to-gable, or mansard conversion, safe working-at-height access is essential for the structural work, roofing, and finishing trades. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for loft conversion projects of every type."
+  },
+  "whySection": {
+    "heading": "Why You Need Scaffold for a Loft Conversion",
+    "body": "Loft conversion work takes place at the highest point of the building, where falls from height pose the greatest risk. A properly erected scaffold provides a safe working platform for the structural engineer, carpenter, roofer, and other trades, protects the existing roof covering and gutters, and ensures compliance with the Work at Height Regulations 2005 and CDM 2015."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Dormer scaffold",
+      "desc": "A scaffold designed to provide access to the rear or side roof slope for dormer construction, including the flat dormer roof and cheeks."
+    },
+    {
+      "id": "a2",
+      "title": "Hip-to-gable scaffold",
+      "desc": "A scaffold covering the hip end of the roof for hip-to-gable conversion, including the new gable wall and verge."
+    },
+    {
+      "id": "a3",
+      "title": "Mansard scaffold",
+      "desc": "A full-perimeter scaffold for mansard conversions, providing access to the steeply pitched lower slope and the flat upper section."
+    },
+    {
+      "id": "a4",
+      "title": "Velux/roof light scaffold",
+      "desc": "A minimal scaffold providing safe access to the roof slope for Velux window installation without a full dormer."
+    },
+    {
+      "id": "a5",
+      "title": "Temporary roof",
+      "desc": "A weatherproof enclosure protecting the open roof structure during the conversion, essential in winter or wet weather."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for a loft conversion?",
+      "a": "Yes — all loft conversion types require scaffold. The type and extent of scaffold depends on the conversion type, the roof pitch, and the height of the building."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical dormer loft conversion, the scaffold is usually in place for six to twelve weeks. A mansard conversion may require the scaffold for twelve to twenty weeks."
+    },
+    {
+      "id": "f3",
+      "q": "Can the scaffold be used for other roof work at the same time?",
+      "a": "Yes — many homeowners use the scaffold for additional work such as chimney repointing, roof tile replacement, or gutter cleaning while it is in place."
+    },
+    {
+      "id": "f4",
+      "q": "Do I need a party wall agreement before the scaffold goes up?",
+      "a": "If the scaffold needs to be erected on or over a neighbour's land, you will need their permission and possibly a party wall agreement. We can advise on the access requirements."
+    },
+    {
+      "id": "f5",
+      "q": "How much does scaffold for a loft conversion cost?",
+      "a": "Cost depends on the conversion type, the height of the building, and the hire duration. Call us on 01322 800333 or use the contact form below for a free quotation."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding Wind Loading Guide | All Scaffolding Kent",
+    "description": "A guide to scaffolding wind loading in Kent and South East London. How wind affects scaffold design, TG20:21 requirements and what to do in high winds."
+  },
+  "hero": {
+    "eyebrow": "Technical Guide",
+    "heading": "Scaffolding Wind Loading — A Practical Guide",
+    "intro": "Wind loading is a critical factor in scaffold design. This guide explains how wind affects scaffolding, what TG20:21 requires, and what to do if high winds are forecast during your project."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Why Does Wind Loading Matter?",
+      "body": "Wind exerts significant lateral forces on scaffolding. If a scaffold is not designed to resist these forces, it can become unstable or collapse. TG20:21 — the industry standard for tube-and-fitting scaffolding — includes wind loading calculations as a core part of the design process."
+    },
+    {
+      "id": "s2",
+      "heading": "TG20:21 and Wind Loading",
+      "body": "TG20:21 provides a compliance sheet system that allows scaffolding contractors to check whether a standard scaffold configuration is adequate for a given wind exposure. For exposed sites — such as coastal locations, hilltops or tall buildings — a bespoke design by a qualified scaffolding designer may be required."
+    },
+    {
+      "id": "s3",
+      "heading": "Sheeted Scaffolds and Wind Loading",
+      "body": "Sheeted scaffolds (those covered with debris netting or scaffold sheeting) are significantly more susceptible to wind loading than open scaffolds. If your scaffold is to be sheeted, this must be taken into account in the design. We always consider sheeting requirements when designing and erecting scaffolding."
+    },
+    {
+      "id": "s4",
+      "heading": "What to Do in High Winds",
+      "body": "If high winds are forecast, do not use the scaffold until it has been inspected by a competent person. Under the Work at Height Regulations 2005, scaffolding must be inspected after any event that may have affected its stability. Contact us on 07956 491594 if you have concerns about your scaffold in high winds."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Does wind affect scaffolding safety?",
+      "a": "Yes. Wind exerts lateral forces on scaffolding. Scaffolding must be designed to resist wind loading in accordance with TG20:21 or a bespoke design."
+    },
+    {
+      "id": "f2",
+      "q": "What is TG20:21?",
+      "a": "TG20:21 is the NASC technical guidance document for tube-and-fitting scaffolding. It provides a compliance sheet system for checking whether standard scaffold configurations are adequate for a given wind exposure."
+    },
+    {
+      "id": "f3",
+      "q": "Can I use the scaffold in high winds?",
+      "a": "No. Do not use the scaffold in high winds. After any event that may have affected stability, the scaffold must be inspected by a competent person before use resumes."
+    },
+    {
+      "id": "f4",
+      "q": "Do you design scaffolding for exposed sites in Kent?",
+      "a": "Yes. We design and erect scaffolding for exposed sites across Kent and South East London, including coastal locations and tall buildings. Call 07956 491594 to discuss your project."
+    }
+  ]
+}

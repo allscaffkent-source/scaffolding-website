@@ -1,0 +1,254 @@
+{
+  "metaTitle": "Scaffolding for Warehouses & Industrial Units in Kent & SE",
+  "metaDesc": "Scaffolding for warehouses and industrial units across Kent and South East London. High-bay access, loading dock constraints, operational continuity. SSIP.",
+  "breadcrumb": "Scaffolding for Warehouses",
+  "eyebrow": "Warehouse & Industrial Scaffolding",
+  "h1": "Scaffolding for Warehouses & Industrial Units in Kent & South East London",
+  "tagline": "Scaffolding for warehouses, distribution centres and industrial units across Kent and South East London. High-bay access, loading dock management and operational continuity.",
+  "introHeading": "Scaffolding for warehouses and industrial units",
+  "introParagraphs": [
+    "Warehouses, distribution centres and industrial units present a distinct set of scaffolding challenges. The combination of large floor areas, high eaves, loading docks, racking systems, fork-lift operations and the requirement to maintain operational continuity throughout the works requires a scaffolding contractor with industrial experience.",
+    "We work with warehouse operators, logistics companies, industrial landlords and maintenance contractors on warehouse and industrial scaffolding projects across Kent and South East London. We understand the operational requirements of the warehouse environment and the importance of maintaining throughput throughout the works.",
+    "We are Constructionline Gold accredited and Achilles SSIP accredited, and we carry full public liability insurance to £10m."
+  ],
+  "constraintsHeading": "Warehouse scaffolding considerations",
+  "constraintsBody1": "Warehouse scaffolding requires careful coordination with the warehouse manager to maintain operational continuity. Fork-lift routes, loading dock access and racking systems all affect the scaffold design. Working hours may need to be restricted to avoid conflict with warehouse operations.",
+  "constraintsBody2": "External warehouse scaffolding must maintain access to loading docks, vehicle access roads and emergency exits throughout the works. We will survey the site before quoting to ensure the scaffold design is practical and does not disrupt operations.",
+  "constraintsItems": [
+    {
+      "id": "ci1",
+      "text": "Fork-lift and vehicle routes maintained throughout"
+    },
+    {
+      "id": "ci2",
+      "text": "Loading dock and delivery access maintained"
+    },
+    {
+      "id": "ci3",
+      "text": "Working hours agreed to avoid conflict with warehouse operations"
+    },
+    {
+      "id": "ci4",
+      "text": "Racking and internal equipment protected during works"
+    },
+    {
+      "id": "ci5",
+      "text": "Fire suppression systems protected and maintained"
+    },
+    {
+      "id": "ci6",
+      "text": "Emergency exit access maintained at all times"
+    }
+  ],
+  "workTypesHeading": "Typical warehouse and industrial scaffolding work",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Roof repair and replacement",
+      "body": "Full roof access scaffolding for industrial roof replacement, profiled sheet repair, rooflights and guttering on warehouse and industrial buildings. High eaves require specialist scaffold design."
+    },
+    {
+      "id": "wt2",
+      "heading": "Cladding replacement",
+      "body": "Scaffold for cladding replacement on warehouse and industrial buildings. We are experienced in working on occupied warehouses with complex access requirements."
+    },
+    {
+      "id": "wt3",
+      "heading": "External wall repair",
+      "body": "Scaffold for external wall repair, repointing and render repair on warehouse and industrial buildings."
+    },
+    {
+      "id": "wt4",
+      "heading": "Gutter and downpipe replacement",
+      "body": "Scaffold for gutter and downpipe replacement on warehouse and industrial buildings. High eaves require safe working platforms at height."
+    },
+    {
+      "id": "wt5",
+      "heading": "Plant and equipment access",
+      "body": "Scaffold for HVAC plant replacement, roof-mounted equipment maintenance and other plant access requirements on warehouse and industrial buildings."
+    },
+    {
+      "id": "wt6",
+      "heading": "New build and extension",
+      "body": "Scaffold for warehouse new build and extension projects. We work with principal contractors on industrial construction projects across Kent and South East London."
+    }
+  ],
+  "pricingHeading": "Scaffolding costs for warehouses and industrial units",
+  "pricingBody": "Warehouse and industrial scaffolding costs depend on the size of the building, the scope of the work, the access constraints and the duration of hire. We provide free, no-obligation quotes for all warehouse and industrial scaffolding projects.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Building size and eaves height"
+    },
+    {
+      "id": "pf2",
+      "text": "Operational constraints and working hours restrictions"
+    },
+    {
+      "id": "pf3",
+      "text": "Loading dock and vehicle access requirements"
+    },
+    {
+      "id": "pf4",
+      "text": "Internal racking and equipment protection requirements"
+    },
+    {
+      "id": "pf5",
+      "text": "Duration of hire and any phased access requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free quote or complete the form below.",
+  "areasHeading": "Areas we cover for warehouse and industrial scaffolding",
+  "areasBody": "We cover all of Kent and South East London from our base in Hextable, including all major industrial and logistics locations:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Swanscombe",
+      "href": "/scaffolding-in-swanscombe"
+    },
+    {
+      "id": "al4",
+      "label": "Northfleet",
+      "href": "/scaffolding-in-northfleet"
+    },
+    {
+      "id": "al5",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al6",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al7",
+      "label": "Sittingbourne",
+      "href": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "al8",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "al9",
+      "label": "Woolwich",
+      "href": "/scaffolding-in-woolwich"
+    },
+    {
+      "id": "al10",
+      "label": "Erith",
+      "href": "/scaffolding-in-erith"
+    },
+    {
+      "id": "al11",
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford"
+    },
+    {
+      "id": "al12",
+      "label": "Kings Hill",
+      "href": "/scaffolding-in-kings-hill"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffolding for Facilities Managers",
+      "href": "/scaffolding-for-facilities-managers"
+    },
+    {
+      "id": "rs4",
+      "label": "Cladding & Facade Scaffolding",
+      "href": "/cladding-facade-scaffolding"
+    },
+    {
+      "id": "rs5",
+      "label": "HVAC Plant Access Scaffolding",
+      "href": "/hvac-plant-access-scaffolding"
+    },
+    {
+      "id": "rs6",
+      "label": "Sector Clients",
+      "href": "/sector-clients"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Can you scaffold a warehouse while it is operational?",
+      "a": "Yes. We regularly scaffold operational warehouses. We will agree working hours, fork-lift routes and access arrangements with the warehouse manager before work begins."
+    },
+    {
+      "id": "faq2",
+      "q": "How do you scaffold a high-bay warehouse?",
+      "a": "High-bay warehouses require specialist scaffold design to reach the eaves and roof safely. We will survey the site before quoting and design the scaffold to suit the specific building configuration and operational requirements."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you carry the right insurance for warehouse scaffolding?",
+      "a": "Yes. We carry full public liability insurance to £10m. We are Constructionline Gold accredited and Achilles SSIP accredited. We can provide insurance certificates and accreditation documentation as required."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide emergency scaffolding for a warehouse?",
+      "a": "Yes. We provide 24-hour emergency scaffolding response. Call 07956 491594 at any time for emergency scaffolding."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you work with industrial landlords and facilities managers?",
+      "a": "Yes. We work regularly with industrial landlords, facilities managers and maintenance contractors. We can provide the documentation and insurance certificates required."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for a warehouse that must remain operational during the works?",
+      "a": "Yes. Maintaining warehouse operations during maintenance and repair works is a key consideration, and we design the scaffold to minimise disruption to the site's operations. This includes careful planning of the scaffold erection sequence to avoid blocking loading bays, forklift routes and emergency exits, and coordination with the site manager to agree safe working zones and working hours. We work within the site's permit-to-work system and are experienced in working on occupied industrial and logistics sites."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you provide scaffolding for a warehouse roof replacement?",
+      "a": "Yes. Warehouse roof replacement is one of the most common reasons industrial operators commission scaffolding. We can provide a full scaffold for roof access, including a temporary roof system where the building needs to remain weathertight during the works. For large warehouse roofs, we can design the scaffold to allow the roofing contractor to work in sections, maintaining weathertightness over the completed sections while the remaining sections are stripped and replaced."
+    },
+    {
+      "id": "faq8",
+      "q": "What documentation do you provide for scaffolding on a warehouse?",
+      "a": "We provide a full pre-construction documentation pack including method statements, risk assessments, TG20 compliance sheets and, where required, structural calculations. We produce scaffold handover certificates on completion of erection and provide updated inspection records throughout the hire period. We hold Constructionline Gold membership and SSIP accreditation through Achilles, and we carry £10 million public liability insurance. For facilities managers with specific documentation requirements, we can provide documentation in the format required."
+    }
+  ]
+}

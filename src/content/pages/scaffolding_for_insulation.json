@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Scaffolding for External Wall Insulation | All Scaffolding Kent",
+    "description": "Safe scaffolding for external wall insulation (EWI) installation across Kent and South East London. NASC accredited. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for External Wall Insulation",
+    "intro": "All Scaffolding Services Kent Ltd provides safe, fully compliant scaffolding for external wall insulation (EWI) installation across Kent and South East London. With over 34 years of scaffolding industry experience, we give your EWI contractors the safe working platform they need."
+  },
+  "whySection": {
+    "heading": "Why Proper Scaffolding Matters for EWI Installation",
+    "body": "External wall insulation installation requires full access to all elevations of a property. A properly erected scaffold provides a safe working platform at every level, meeting all Working at Height Regulations requirements and accommodating the additional loading from EWI materials."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Full house scaffold",
+      "desc": "Full perimeter scaffold providing access to all elevations for complete EWI installation."
+    },
+    {
+      "id": "at2",
+      "title": "Heavy-duty scaffold",
+      "desc": "Designed to accommodate the additional loading from EWI boards, adhesive, and render materials."
+    },
+    {
+      "id": "at3",
+      "title": "Debris netting",
+      "desc": "Debris netting fitted to the scaffold to contain dust and debris during installation."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffolding for external wall insulation?",
+      "a": "Yes. EWI installation at first-floor level and above requires safe access under the Work at Height Regulations 2005."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffolding be up?",
+      "a": "For a typical EWI project, scaffolding is usually in place for 3–8 weeks depending on the size of the property."
+    },
+    {
+      "id": "f3",
+      "q": "Can the scaffold support EWI materials?",
+      "a": "Yes. We design our scaffolds to accommodate the additional loading from EWI boards, adhesive, and render materials."
+    }
+  ]
+}

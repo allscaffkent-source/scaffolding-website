@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Scaffolding for Heritage Buildings | All Scaffolding Kent",
+    "description": "Specialist scaffolding for heritage buildings, listed structures, and conservation area properties across Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Heritage Buildings",
+    "intro": "All Scaffolding Services Kent Ltd provides specialist scaffolding for heritage buildings, listed structures, and conservation area properties across Kent and South East London. With over 34 years of scaffolding industry experience, we understand the unique requirements of heritage work."
+  },
+  "whySection": {
+    "heading": "Why Heritage Buildings Need Specialist Scaffolding",
+    "body": "Heritage buildings and listed structures require a careful approach to scaffolding. Fixings must not damage historic fabric, and scaffold design must accommodate unusual building geometries. Our experienced team works closely with conservation officers, architects, and specialist contractors to deliver compliant, sensitive access solutions."
+  },
+  "accessTypes": [
+    {
+      "id": "at1",
+      "title": "Freestanding scaffold",
+      "desc": "Used where fixings into historic fabric are not permitted. Freestanding systems are designed to be self-supporting without wall ties."
+    },
+    {
+      "id": "at2",
+      "title": "Putlog scaffold",
+      "desc": "Traditional putlog scaffold used on heritage masonry where appropriate, with care taken to avoid damage to historic joints."
+    },
+    {
+      "id": "at3",
+      "title": "Protective sheeting",
+      "desc": "Protective sheeting to weatherproof historic structures during repair and restoration works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you scaffold listed buildings?",
+      "a": "Yes. We have extensive experience of scaffolding for listed buildings and heritage structures across Kent and South East London."
+    },
+    {
+      "id": "f2",
+      "q": "Do you work with conservation officers?",
+      "a": "Yes. We work closely with conservation officers, architects, and specialist contractors on heritage projects."
+    },
+    {
+      "id": "f3",
+      "q": "How do you avoid damaging historic fabric?",
+      "a": "We use freestanding scaffold systems where fixings are not permitted, and take care to protect historic surfaces at all fixing points."
+    }
+  ]
+}

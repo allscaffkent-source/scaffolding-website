@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Scaffolding Over or Near a Neighbour's Property | All Scaffolding Kent",
+    "description": "Your rights and obligations when scaffolding crosses or abuts a neighbour's property in Kent and SE London. Party wall notices, access licences, and practical advice."
+  },
+  "hero": {
+    "heading": "Scaffolding Over or Near a Neighbour's Property",
+    "intro": "When scaffolding needs to cross a boundary or be erected close to a neighbouring property, the legal and practical arrangements can seem complicated. This guide explains your rights and obligations, and how we can help you manage the process smoothly."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "When Does Scaffold Cross a Boundary?",
+      "body": "Scaffold may need to cross a boundary when your property is a terraced or semi-detached house and the scaffold must extend beyond the party wall, when the scaffold needs to be erected on a neighbour's land to provide a stable base, or when the scaffold overhangs a neighbour's garden, driveway, or outbuilding. In all these cases, you will need your neighbour's permission before the scaffold can be erected."
+    },
+    {
+      "id": "s2",
+      "heading": "The Access to Neighbouring Land Act 1992",
+      "body": "The Access to Neighbouring Land Act 1992 gives you the right to apply to the court for an access order if your neighbour unreasonably refuses to allow access for essential maintenance work. However, this is a last resort — in practice, most neighbours are willing to give permission when the work is explained clearly and the arrangements are agreed in advance. We can help you draft a letter to your neighbour explaining the work and the scaffold arrangements."
+    },
+    {
+      "id": "s3",
+      "heading": "Party Wall Notices",
+      "body": "If the work involves the party wall itself — for example, cutting into it to insert a beam or making good after removing a chimney breast — you may need to serve a Party Wall Notice under the Party Wall etc. Act 1996. This is separate from the scaffold access question. A party wall surveyor can advise on whether a notice is required and manage the process on your behalf."
+    },
+    {
+      "id": "s4",
+      "heading": "Practical Arrangements with Neighbours",
+      "body": "The most important thing is to talk to your neighbour before the scaffold goes up. Explain what work is being done, how long the scaffold will be up, and what access arrangements are needed. Agree in writing what the scaffold will and will not do — for example, whether it will overhang their garden, whether it will restrict their access, and what will happen if any damage occurs. We can provide a standard neighbour access agreement for you to use."
+    },
+    {
+      "id": "s5",
+      "heading": "What If the Neighbour Refuses?",
+      "body": "If your neighbour refuses to give permission for the scaffold to cross their boundary, you may need to redesign the scaffold to avoid their land. In some cases this is possible — for example, by using a different scaffold configuration or erecting the scaffold entirely on your own land. In other cases, it may not be possible without the neighbour's cooperation. We will advise on the options available and help you find a practical solution."
+    }
+  ],
+  "checklist": [
+    {
+      "id": "c1",
+      "item": "Talk to your neighbour before the scaffold goes up"
+    },
+    {
+      "id": "c2",
+      "item": "Explain the work, the scaffold arrangements, and the expected duration"
+    },
+    {
+      "id": "c3",
+      "item": "Agree the arrangements in writing"
+    },
+    {
+      "id": "c4",
+      "item": "Check whether a Party Wall Notice is required"
+    },
+    {
+      "id": "c5",
+      "item": "Ensure the scaffold does not damage the neighbour's property"
+    },
+    {
+      "id": "c6",
+      "item": "Agree what will happen if any damage occurs"
+    },
+    {
+      "id": "c7",
+      "item": "Give the neighbour advance notice of the erection and strike dates"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need my neighbour's permission for scaffold on my own land?",
+      "a": "If the scaffold is entirely on your own land and does not overhang or encroach on your neighbour's land, you do not need their permission. However, it is good practice to let them know in advance, particularly if the scaffold will affect their access or light."
+    },
+    {
+      "id": "f2",
+      "q": "What if the scaffold needs to go on the neighbour's land?",
+      "a": "You will need your neighbour's written permission. If they refuse, you may be able to apply to the court for an access order under the Access to Neighbouring Land Act 1992, but this is a last resort. We can help you draft a letter to your neighbour explaining the arrangements."
+    },
+    {
+      "id": "f3",
+      "q": "Do I need a Party Wall Notice for scaffolding?",
+      "a": "A Party Wall Notice is required for work to the party wall itself, not for scaffolding. However, if the work involves the party wall — for example, removing a chimney breast or inserting a beam — a notice may be required. A party wall surveyor can advise."
+    },
+    {
+      "id": "f4",
+      "q": "What happens if the scaffold damages the neighbour's property?",
+      "a": "Our public liability insurance covers damage caused by our scaffold to third-party property. If any damage occurs, report it to us immediately and we will deal with the claim through our insurance."
+    },
+    {
+      "id": "f5",
+      "q": "Can you help me talk to my neighbour about the scaffold?",
+      "a": "Yes — we can provide a standard neighbour access agreement and advise on how to approach the conversation. Call us on 01322 800333 for advice."
+    }
+  ]
+}

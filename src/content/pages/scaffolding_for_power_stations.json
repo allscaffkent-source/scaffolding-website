@@ -1,0 +1,204 @@
+{
+  "metaTitle": "Scaffolding for Power Stations & Energy Facilities",
+  "metaDesc": "Specialist scaffolding for power stations, energy facilities, and utilities infrastructure in Kent and South East London. Fully accredited, free quotes.",
+  "breadcrumb": "Power Stations",
+  "eyebrow": "Sector Specialists",
+  "h1": "Scaffolding for Power Stations & Energy Facilities",
+  "tagline": "Accredited, safety-critical scaffolding for power stations, energy facilities, and utilities infrastructure across Kent and South East London.",
+  "introHeading": "Energy facilities demand the highest safety standards",
+  "introParagraphs": [
+    "Power stations, substations, and energy facilities are safety-critical environments where the consequences of a scaffolding failure could be catastrophic. Scaffolding contractors working on these sites must hold appropriate accreditations, operate under rigorous permit-to-work systems, and demonstrate a thorough understanding of the hazards present.",
+    "All Scaffolding Services Kent Ltd holds Achilles Constructionline Gold accreditation and SSIP certification. Our CISRS-trained operatives are experienced in working under permit-to-work systems in high-hazard environments. We carry £10m public liability insurance and maintain comprehensive RAMS documentation for all projects.",
+    "We work closely with energy company estates teams, principal contractors, and HSE-regulated project managers to plan every aspect of the scaffold programme. Our team understands the importance of zero-defect scaffold erection in environments where the consequences of failure are severe."
+  ],
+  "constraintsHeading": "Constraints specific to power station environments",
+  "constraintsBody1": "Power stations and energy facilities impose strict constraints on scaffolding contractors. Electrical hazards, permit-to-work systems, and the consequences of any failure require the highest standards of planning and execution.",
+  "constraintsBody2": "We carry out detailed pre-construction surveys to identify electrical hazards, exclusion zones, and access restrictions before producing our scaffold design.",
+  "constraintsItems": [
+    {
+      "id": "c1",
+      "text": "Electrical hazard awareness and exclusion zone compliance"
+    },
+    {
+      "id": "c2",
+      "text": "Permit-to-work compliance for all activities"
+    },
+    {
+      "id": "c3",
+      "text": "Achilles Constructionline Gold and SSIP accreditation"
+    },
+    {
+      "id": "c4",
+      "text": "CISRS-trained operatives with high-hazard environment experience"
+    },
+    {
+      "id": "c5",
+      "text": "Comprehensive RAMS documentation for all projects"
+    },
+    {
+      "id": "c6",
+      "text": "Coordination with energy company estates and HSE-regulated project teams"
+    }
+  ],
+  "workTypesHeading": "Scaffolding work types for power stations",
+  "workTypes": [
+    {
+      "id": "w1",
+      "heading": "Cooling tower access",
+      "body": "Cooling tower inspection, repair, and refurbishment require bespoke scaffold systems designed to the specific geometry and loading of the structure."
+    },
+    {
+      "id": "w2",
+      "heading": "Chimney and flue access",
+      "body": "Power station chimneys and flues require regular inspection and repair. We provide chimney scaffold systems that provide safe working platforms at stack level."
+    },
+    {
+      "id": "w3",
+      "heading": "Turbine hall and plant room access",
+      "body": "Internal scaffold systems for turbine hall and plant room maintenance require careful design to avoid interference with live plant and electrical infrastructure."
+    },
+    {
+      "id": "w4",
+      "heading": "Substation and switchgear building access",
+      "body": "External repairs and maintenance on substation and switchgear buildings require scaffold systems designed to maintain electrical exclusion zones."
+    },
+    {
+      "id": "w5",
+      "heading": "Temporary weatherproofing",
+      "body": "Temporary roof systems protect power station buildings during re-roofing or major repair works, maintaining the weathertight envelope throughout."
+    },
+    {
+      "id": "w6",
+      "heading": "Decommissioning support",
+      "body": "We support power station decommissioning programmes with scaffold packages designed to provide safe access for demolition and remediation works."
+    }
+  ],
+  "pricingHeading": "Pricing for power station scaffolding",
+  "pricingBody": "Power station scaffolding is priced following a detailed site survey and hazard assessment. Accreditation requirements, permit-to-work constraints, and scaffold complexity all influence the cost.",
+  "pricingFactors": [
+    {
+      "id": "p1",
+      "text": "Accreditation and vetting requirements"
+    },
+    {
+      "id": "p2",
+      "text": "Electrical hazard management and exclusion zone compliance"
+    },
+    {
+      "id": "p3",
+      "text": "Permit-to-work and CDM compliance requirements"
+    },
+    {
+      "id": "p4",
+      "text": "Scaffold system complexity and duration of hire"
+    },
+    {
+      "id": "p5",
+      "text": "RAMS documentation and HSE compliance requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 to discuss your power station or energy facility scaffolding requirements.",
+  "areasHeading": "Areas we cover for power station scaffolding",
+  "areasBody": "We serve power stations, substations, and energy facilities across Kent, South East London, Essex, and the surrounding region. The Thames Estuary and Medway areas have significant energy infrastructure.",
+  "areaLinks": [
+    {
+      "id": "a1",
+      "href": "/scaffolding-kent",
+      "label": "Kent"
+    },
+    {
+      "id": "a2",
+      "href": "/scaffolding-south-east-london",
+      "label": "South East London"
+    },
+    {
+      "id": "a3",
+      "href": "/scaffolding-essex",
+      "label": "Essex"
+    },
+    {
+      "id": "a4",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "a5",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "a6",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "r1",
+      "href": "/scaffolding-for-data-centres",
+      "label": "Scaffolding for data centres"
+    },
+    {
+      "id": "r2",
+      "href": "/industrial-scaffolding",
+      "label": "Industrial scaffolding"
+    },
+    {
+      "id": "r3",
+      "href": "/scaffolding-for-warehouses",
+      "label": "Scaffolding for warehouses"
+    },
+    {
+      "id": "r4",
+      "href": "/chimney-scaffolding",
+      "label": "Chimney scaffolding"
+    },
+    {
+      "id": "r5",
+      "href": "/temporary-roof-systems",
+      "label": "Temporary roof systems"
+    },
+    {
+      "id": "r6",
+      "href": "/sector-clients",
+      "label": "All sector clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you hold the accreditations required for power station work?",
+      "a": "Yes. We hold Achilles Constructionline Gold and SSIP accreditation. Our CISRS-trained operatives are experienced in working under permit-to-work systems in high-hazard environments."
+    },
+    {
+      "id": "f2",
+      "q": "How do you manage electrical hazards on site?",
+      "a": "We carry out detailed pre-construction surveys to identify electrical hazards and exclusion zones. Our scaffold designs are developed to maintain safe distances from live electrical infrastructure."
+    },
+    {
+      "id": "f3",
+      "q": "What areas do you cover?",
+      "a": "We cover Kent, South East London, Essex, and the surrounding region. Call us to confirm coverage for your facility."
+    },
+    {
+      "id": "faq4",
+      "q": "What safety requirements apply when scaffolding a power station?",
+      "a": "Power stations have strict safety requirements, and we work within the site's safety management system throughout the scaffolding contract. This typically involves compliance with the site's permit-to-work system, advance vetting of all scaffolders who will work on site, and compliance with the site's personal protective equipment requirements. We are experienced in working on high-hazard industrial sites and can provide the documentation required by the site's safety team, including COSHH assessments and hot work permits where required."
+    },
+    {
+      "id": "faq5",
+      "q": "What accreditations do you hold for working on power station sites?",
+      "a": "We hold Constructionline Gold membership and SSIP accreditation through Achilles, which are the standard pre-qualification requirements for most power generation contractor frameworks. We also hold £10 million public liability insurance and £10 million employers' liability insurance. We can provide certificates and pre-qualification documentation on request and are familiar with the procurement requirements of power generation operators and their principal contractors."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for a power station cooling tower or chimney stack?",
+      "a": "Yes. Cooling towers and chimney stacks are specialist scaffolding applications that require careful design to account for the curved surfaces, the height, and the wind loads involved. We are experienced in scaffolding large industrial structures and can design the scaffold to give safe access to the structure for inspection, maintenance and repair. Where the scaffold is particularly tall or complex, we commission structural calculations from a qualified engineer."
+    }
+  ]
+}

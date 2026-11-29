@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Post-War Houses Kent & SE London | All Scaffolding",
+    "description": "Scaffold for 1940s–1960s post-war properties in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Post-War Houses",
+    "intro": "Post-war houses — built between the 1940s and 1960s — make up a large proportion of the housing stock in Kent and South East London. These properties have their own characteristics and maintenance requirements, and the right scaffold makes all the difference to the quality and safety of the work. All Scaffolding Services Kent has over 34 years of scaffolding industry experience working on post-war properties of every type."
+  },
+  "propertySection": {
+    "heading": "Post-War Properties — Scaffolding Considerations",
+    "body": "Post-war houses were built quickly to address the housing shortage after the Second World War. They are typically two-storey semi-detached or terraced properties with rendered or brick facades, flat or low-pitch roofs, and relatively simple elevations. Many have been extended or altered over the years, which can create access challenges. Common maintenance requirements include render repair, roof replacement, chimney work, and window replacement. The scaffold requirements are generally straightforward, but access can be restricted by extensions, garages, and boundary walls."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full elevation scaffold",
+      "desc": "A scaffold covering the full front or rear elevation — the standard solution for most post-war house maintenance."
+    },
+    {
+      "id": "a2",
+      "title": "Scaffold over extension",
+      "desc": "A scaffold designed to bridge over a single-storey extension or garage — a common requirement on post-war properties."
+    },
+    {
+      "id": "a3",
+      "title": "Chimney scaffold",
+      "desc": "Access to the chimney stack for repointing, flaunching, or removal."
+    },
+    {
+      "id": "a4",
+      "title": "Flat roof edge protection",
+      "desc": "Edge protection for flat-roofed extensions and garages — a common feature of post-war properties."
+    },
+    {
+      "id": "a5",
+      "title": "Render scaffold",
+      "desc": "A scaffold designed for render repair or replacement, with platforms at the correct height for each coat."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "What are the most common scaffolding jobs on post-war houses?",
+      "a": "The most common jobs are render repair and replacement, roof tile replacement, chimney repointing or removal, window replacement, and fascia and soffit replacement. Many post-war properties also have flat-roofed extensions that need periodic maintenance."
+    },
+    {
+      "id": "f2",
+      "q": "My post-war house has a side extension — does that affect the scaffold?",
+      "a": "Yes — a side extension can restrict access and may require the scaffold to bridge over it. We will assess the site and design the scaffold to provide safe access to all areas that need attention."
+    },
+    {
+      "id": "f3",
+      "q": "How long does scaffold for a post-war house stay up?",
+      "a": "For a typical maintenance job, the scaffold is usually up for one to three weeks. For a major refurbishment, it may be up for several months."
+    },
+    {
+      "id": "f4",
+      "q": "Can I use the scaffold for multiple jobs at the same time?",
+      "a": "Yes — while the scaffold is up, it is a good opportunity to address multiple maintenance tasks. This is a cost-effective way to get the most out of the scaffold hire."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below for a free site visit and quotation."
+    }
+  ]
+}

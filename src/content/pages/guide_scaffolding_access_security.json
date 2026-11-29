@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "Scaffolding Access & Security Guide | All Scaffolding Kent",
+    "description": "How to secure scaffolding against unauthorised access in Kent and SE London. Ladder locks, alarm systems, insurance, and your responsibilities as a homeowner."
+  },
+  "hero": {
+    "heading": "Scaffolding Access & Security Guide",
+    "intro": "Scaffold erected at your property creates a means of access that would not otherwise exist. Securing the scaffold against unauthorised access is your responsibility as the homeowner — and it can affect your home insurance. This guide explains the practical steps you can take to keep your scaffold secure."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Why Scaffold Security Matters",
+      "body": "An unsecured scaffold provides easy access to upper floors and roof areas of your property. Burglars, vandals, and trespassers can use scaffold to access windows and doors that would otherwise be out of reach. In addition, if an unauthorised person is injured on your scaffold, you may be liable under the Occupiers' Liability Act 1984. Taking reasonable steps to secure the scaffold reduces both the risk of break-in and your potential liability."
+    },
+    {
+      "id": "s2",
+      "heading": "Ladder Security",
+      "body": "The most important security measure is to remove or lock the access ladder at the end of each working day. Removing the ladder entirely is the most effective option — without a ladder, the scaffold is much harder to access. If the ladder cannot be removed, it should be secured with a proprietary ladder lock or padlocked chain. We can advise on the most appropriate ladder security arrangement for your scaffold."
+    },
+    {
+      "id": "s3",
+      "heading": "Scaffold Alarm Systems",
+      "body": "For higher-risk properties or longer-duration scaffolds, a scaffold alarm system provides an additional layer of security. These systems use motion sensors attached to the scaffold to detect movement and trigger an alarm. They are battery-powered and can be installed quickly without any wiring. We can arrange scaffold alarm installation as part of our service."
+    },
+    {
+      "id": "s4",
+      "heading": "Insurance Implications",
+      "body": "Most home insurance policies require you to take reasonable steps to secure your property against unauthorised access. Having scaffold erected without taking security precautions may invalidate your insurance in the event of a break-in. Check your policy and notify your insurer that scaffold is being erected. Some insurers require specific security measures — such as ladder locks or alarms — as a condition of cover."
+    },
+    {
+      "id": "s5",
+      "heading": "Lighting and Visibility",
+      "body": "Good lighting around the scaffold base deters unauthorised access and is a legal requirement if the scaffold is on or adjacent to the public highway. Motion-activated security lights are a cost-effective deterrent. Ensure that the scaffold is clearly visible from the street and that any highway licence is displayed as required by the local authority."
+    }
+  ],
+  "checklist": [
+    {
+      "id": "c1",
+      "item": "Remove or lock the access ladder at the end of each working day"
+    },
+    {
+      "id": "c2",
+      "item": "Notify your home insurer that scaffold is being erected"
+    },
+    {
+      "id": "c3",
+      "item": "Check your insurance policy for any specific security requirements"
+    },
+    {
+      "id": "c4",
+      "item": "Consider a scaffold alarm system for higher-risk properties"
+    },
+    {
+      "id": "c5",
+      "item": "Ensure the scaffold base is well lit at night"
+    },
+    {
+      "id": "c6",
+      "item": "Display the highway licence if the scaffold is on the public highway"
+    },
+    {
+      "id": "c7",
+      "item": "Ensure children cannot access the scaffold"
+    },
+    {
+      "id": "c8",
+      "item": "Report any damage or security concerns to your scaffolding contractor immediately"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Who is responsible for securing the scaffold?",
+      "a": "The scaffolding contractor is responsible for erecting the scaffold safely. The homeowner is responsible for ensuring the scaffold is not misused and that unauthorised persons cannot access it. We will advise you on the appropriate security measures when we erect the scaffold."
+    },
+    {
+      "id": "f2",
+      "q": "Will having scaffold affect my home insurance?",
+      "a": "It may. Most home insurance policies require you to take reasonable steps to secure your property. Notify your insurer that scaffold is being erected and check whether any specific security measures are required as a condition of cover."
+    },
+    {
+      "id": "f3",
+      "q": "What is a scaffold alarm?",
+      "a": "A scaffold alarm is a battery-powered motion sensor system attached to the scaffold. It detects movement on the scaffold and triggers an audible alarm. It is a cost-effective deterrent against unauthorised access and can be installed quickly without any wiring."
+    },
+    {
+      "id": "f4",
+      "q": "Can I be held liable if someone is injured on my scaffold?",
+      "a": "Under the Occupiers' Liability Act 1984, you may have a duty of care to trespassers if you knew or ought to have known that they might access the scaffold. Taking reasonable security precautions — such as locking the ladder — reduces your potential liability."
+    },
+    {
+      "id": "f5",
+      "q": "How do I arrange a scaffold alarm?",
+      "a": "Call us on 01322 800333 or use the contact form below. We can arrange scaffold alarm installation as part of our service."
+    }
+  ]
+}

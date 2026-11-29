@@ -1,0 +1,204 @@
+{
+  "metaTitle": "Scaffolding for Libraries & Public Buildings",
+  "metaDesc": "Scaffolding for libraries, civic buildings, and public sector properties in Kent and South East London. Minimal disruption, competitive rates. Free quotes.",
+  "breadcrumb": "Libraries",
+  "eyebrow": "Sector Specialists",
+  "h1": "Scaffolding for Libraries & Public Buildings",
+  "tagline": "Reliable scaffolding for libraries, civic buildings, and public sector properties across Kent and South East London.",
+  "introHeading": "Public buildings need a contractor who respects the public",
+  "introParagraphs": [
+    "Libraries, civic centres, and public sector buildings are community assets that must remain accessible and welcoming throughout maintenance works. Scaffolding contractors working on these buildings must maintain safe public access, manage the visual impact of the scaffold, and work within the constraints of public sector procurement and CDM requirements.",
+    "All Scaffolding Services Kent Ltd works with local authorities, NHS trusts, and public sector clients across Kent and South East London. We understand the importance of clear communication, transparent pricing, and working within the constraints of public sector frameworks.",
+    "Many library and civic buildings are period or listed structures that require heritage-sensitive scaffolding techniques. Our team has the experience to work on both modern and historic public buildings, delivering the same high standard of scaffolding regardless of the building's age or complexity."
+  ],
+  "constraintsHeading": "Constraints specific to library and civic environments",
+  "constraintsBody1": "Libraries and civic buildings are public-facing environments where scaffolding must be managed carefully to maintain access and minimise visual impact.",
+  "constraintsBody2": "We work closely with building managers and local authority estates teams to plan works around opening hours and public events, and we provide full CDM documentation for all projects.",
+  "constraintsItems": [
+    {
+      "id": "c1",
+      "text": "Public access maintained — hoarding and debris netting as required"
+    },
+    {
+      "id": "c2",
+      "text": "Works scheduled around opening hours and public events"
+    },
+    {
+      "id": "c3",
+      "text": "CDM compliance and full documentation provided"
+    },
+    {
+      "id": "c4",
+      "text": "Heritage-sensitive techniques for period and listed buildings"
+    },
+    {
+      "id": "c5",
+      "text": "Coordination with local authority estates and facilities teams"
+    },
+    {
+      "id": "c6",
+      "text": "Competitive pricing for public sector clients"
+    }
+  ],
+  "workTypesHeading": "Scaffolding work types for libraries",
+  "workTypes": [
+    {
+      "id": "w1",
+      "heading": "Roof access and maintenance",
+      "body": "Roof repairs, re-roofing, and gutter replacement on library and civic buildings require safe scaffold access. We design systems appropriate to the building's structure and the scope of the works."
+    },
+    {
+      "id": "w2",
+      "heading": "Façade and stonework repairs",
+      "body": "Many library buildings are period structures with ornate stonework. We provide heritage-sensitive scaffolding with soft protection to prevent damage to decorative features."
+    },
+    {
+      "id": "w3",
+      "heading": "Window and door replacement",
+      "body": "Window and door replacement on public buildings often requires scaffold access to upper floors. We design systems that provide safe working platforms without blocking public entrances."
+    },
+    {
+      "id": "w4",
+      "heading": "External decoration and rendering",
+      "body": "External painting, rendering, and masonry repairs on civic buildings require independent tied scaffolding that provides safe working platforms at all elevations."
+    },
+    {
+      "id": "w5",
+      "heading": "Emergency access",
+      "body": "Storm damage or sudden structural failure at a library or civic building may require rapid scaffold deployment to make the building safe. Our emergency team can mobilise quickly."
+    },
+    {
+      "id": "w6",
+      "heading": "New-build and refurbishment",
+      "body": "We support library and civic building new-build and major refurbishment programmes with phased scaffold packages that keep pace with the construction programme."
+    }
+  ],
+  "pricingHeading": "Pricing for library and civic building scaffolding",
+  "pricingBody": "We offer competitive pricing for public sector clients. All quotes are free, no-obligation, and based on a site survey. We provide full CDM documentation and are experienced in public sector procurement processes.",
+  "pricingFactors": [
+    {
+      "id": "p1",
+      "text": "Building size and scaffold system complexity"
+    },
+    {
+      "id": "p2",
+      "text": "Heritage sensitivity and listed building requirements"
+    },
+    {
+      "id": "p3",
+      "text": "Programme constraints around opening hours and public events"
+    },
+    {
+      "id": "p4",
+      "text": "Duration of hire and phasing requirements"
+    },
+    {
+      "id": "p5",
+      "text": "CDM documentation and public sector compliance requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free, no-obligation quote for your library or civic building project.",
+  "areasHeading": "Areas we cover for library and civic building scaffolding",
+  "areasBody": "We serve libraries, civic centres, and public sector buildings across Kent, South East London, Croydon, Surrey, and Essex.",
+  "areaLinks": [
+    {
+      "id": "a1",
+      "href": "/scaffolding-kent",
+      "label": "Kent"
+    },
+    {
+      "id": "a2",
+      "href": "/scaffolding-south-east-london",
+      "label": "South East London"
+    },
+    {
+      "id": "a3",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "a4",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "a5",
+      "href": "/scaffolding-in-croydon",
+      "label": "Croydon"
+    },
+    {
+      "id": "a7",
+      "href": "/scaffolding-essex",
+      "label": "Essex"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "r1",
+      "href": "/scaffolding-for-schools",
+      "label": "Scaffolding for schools"
+    },
+    {
+      "id": "r2",
+      "href": "/scaffolding-for-community-centres",
+      "label": "Scaffolding for community centres"
+    },
+    {
+      "id": "r3",
+      "href": "/scaffolding-for-museums",
+      "label": "Scaffolding for museums"
+    },
+    {
+      "id": "r4",
+      "href": "/commercial-scaffolding",
+      "label": "Commercial scaffolding"
+    },
+    {
+      "id": "r5",
+      "href": "/scaffolding-for-period-properties",
+      "label": "Period property scaffolding"
+    },
+    {
+      "id": "r6",
+      "href": "/sector-clients",
+      "label": "All sector clients"
+    },
+    {
+      "id": "auto_scaffolding_services",
+      "href": "/core-services",
+      "label": "All Scaffolding Services"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you work with local authority clients?",
+      "a": "Yes. We work with local authorities, NHS trusts, and public sector clients across Kent and South East London. We are experienced in public sector procurement and CDM requirements."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work on a listed library building?",
+      "a": "Yes. We have extensive experience working on period and listed buildings. We use heritage-sensitive techniques and soft protection to prevent damage to historic fabric."
+    },
+    {
+      "id": "f3",
+      "q": "What areas do you cover?",
+      "a": "We cover Kent, South East London, Croydon, Surrey, and Essex. Call us to confirm coverage for your building."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide scaffolding for a library that must remain open during the works?",
+      "a": "Yes. Maintaining access to the library for users is a key consideration, and we design the scaffold to preserve safe pedestrian access throughout the works. This typically involves a covered walkway or gantry over the main entrance, with clearly signed alternative access routes where necessary. We work with the building manager to agree the scaffold layout before erection and to communicate any access restrictions to users in advance."
+    },
+    {
+      "id": "faq5",
+      "q": "What accreditations do you hold for working on publicly funded library buildings?",
+      "a": "We hold Constructionline Gold membership and SSIP accreditation through Achilles, which are the standard pre-qualification requirements for most publicly funded construction projects. We also hold £10 million public liability insurance and £10 million employers' liability insurance. We can provide certificates and pre-qualification documentation on request and are familiar with the procurement requirements of local authorities."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you have experience scaffolding listed or heritage library buildings?",
+      "a": "Yes. Many of the older library buildings in Kent and South East London are listed or in conservation areas, and we are experienced in scaffolding heritage public buildings. We use protective pads and boards at all contact points to prevent damage to historic fabric, and we design the scaffold to avoid loading on vulnerable features. If your library building is listed, we can advise on any scaffold-related considerations and work with your conservation officer where required."
+    }
+  ]
+}

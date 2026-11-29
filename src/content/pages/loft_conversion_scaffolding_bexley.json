@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "Loft Conversion Scaffolding Bexley | All Scaffolding Services",
+    "description": "Loft conversion scaffolding in Bexley (DA5). Constructionline Gold accredited. Free site surveys, written quotes. Call 07956 491594."
+  },
+  "hero": {
+    "heading": "Loft Conversion Scaffolding in Bexley",
+    "intro": "All Scaffolding Services Kent Ltd provides safe, compliant loft conversion scaffolding across Bexley and the surrounding DA5 area. Constructionline Gold and Achilles SSIP accredited, with over 34 years of scaffolding industry experience."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Loft Conversions in Bexley",
+    "body": "Loft conversions in Bexley require scaffold that provides safe access to the roof structure, supports the installation of dormer windows or roof lights, and protects the property and public during works. A properly designed loft conversion scaffold includes working platforms at eaves and ridge level, debris netting, and edge protection compliant with SG4:22. CDM 2015 applies to most loft conversion projects in London Borough of Bexley."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Eaves-level platform",
+      "desc": "A working platform at eaves level providing safe access for cutting through the roof structure and installing the dormer frame."
+    },
+    {
+      "id": "a2",
+      "title": "Ridge-level access",
+      "desc": "Scaffold providing access to the ridge for structural alterations, new ridge beam installation, and weatherproofing."
+    },
+    {
+      "id": "a3",
+      "title": "Dormer scaffold",
+      "desc": "A purpose-designed scaffold supporting the construction of dormer cheeks, roof, and windows at the correct working height."
+    },
+    {
+      "id": "a4",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all open edges of the roof during structural works, as required by SG4:22."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the garden, driveway, and adjacent properties from falling materials during the conversion."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide loft conversion scaffolding in Bexley?",
+      "a": "Yes. We provide loft conversion scaffolding across Bexley, DA5 and the surrounding area. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "How quickly can you mobilise in Bexley?",
+      "a": "We are based in Hextable, Swanley. For standard loft conversion projects we typically mobilise within 48-72 hours of quotation acceptance."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with loft conversion contractors?",
+      "a": "Yes. We regularly work alongside loft conversion specialists and builders in Bexley, providing scaffolding that meets their programme requirements."
+    },
+    {
+      "id": "f4",
+      "q": "Are you accredited and insured?",
+      "a": "Yes. We hold Constructionline Gold and Achilles SSIP accreditation. All operatives hold current CISRS cards. We carry £10 million Public Liability Insurance."
+    },
+    {
+      "id": "f5",
+      "q": "What does loft conversion scaffolding cost?",
+      "a": "Cost depends on the property size, roof type, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation in Bexley."
+    }
+  ],
+  "serviceHubUrl": "/loft-conversion-scaffolding",
+  "serviceHubLabel": "Loft Conversion Scaffolding",
+  "locationHubUrl": "/scaffolding-in-bexley",
+  "locationHubLabel": "Scaffolding in Bexley",
+  "datePublished": "2026-11-23"
+}

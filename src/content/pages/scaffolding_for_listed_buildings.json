@@ -1,0 +1,272 @@
+{
+  "metaTitle": "Scaffolding for Listed Buildings in Kent & SE London",
+  "metaDesc": "Scaffolding for listed buildings across Kent and South East London. Planning requirements, specialist fixings, conservation officer liaison. SSIP.",
+  "breadcrumb": "Scaffolding for Listed Buildings",
+  "eyebrow": "Listed Building Scaffolding",
+  "h1": "Scaffolding for Listed Buildings in Kent & South East London",
+  "tagline": "Specialist scaffolding for listed buildings across Kent and South East London. Conservation officer requirements, specialist fixings and historic fabric protection handled correctly.",
+  "introHeading": "Scaffolding for listed buildings",
+  "introParagraphs": [
+    "Listed buildings require a scaffolding contractor with specific experience of working within the planning and conservation framework that governs them. In Kent and South East London, listed buildings range from Grade II domestic properties to Grade I and Grade II* churches, country houses, industrial buildings and civic structures.",
+    "Working on a listed building is not simply a matter of erecting a scaffold. The scaffold design must protect the historic fabric of the building, the fixings must be appropriate for the materials involved, and in many cases Listed Building Consent will be required before work can begin. We work closely with conservation officers, architects and heritage consultants to ensure our scaffold meets all requirements.",
+    "We are Constructionline Gold accredited and Achilles SSIP accredited, and we carry full public liability insurance to £10m."
+  ],
+  "requirementsHeading": "Listed building scaffolding requirements",
+  "requirementsBody1": "Listed Building Consent may be required for scaffolding that involves fixing into the historic fabric of the building. This is particularly relevant where traditional tube-and-fitting scaffold is used and ties are required. We can advise on the consent requirements for your specific project and liaise with the local planning authority where necessary.",
+  "requirementsBody2": "Where consent is required, we will work with your architect or heritage consultant to ensure the scaffold design is acceptable to the conservation officer. We are experienced in providing the technical information required to support a Listed Building Consent application.",
+  "requirementsItems": [
+    {
+      "id": "ri1",
+      "text": "Listed Building Consent assessment and liaison with conservation officers"
+    },
+    {
+      "id": "ri2",
+      "text": "Specialist fixings that avoid damage to historic fabric"
+    },
+    {
+      "id": "ri3",
+      "text": "Protective measures for ornate stonework, brickwork and terracotta"
+    },
+    {
+      "id": "ri4",
+      "text": "Scaffold design that respects the character and appearance of the building"
+    },
+    {
+      "id": "ri5",
+      "text": "Coordination with architects, heritage consultants and conservation officers"
+    },
+    {
+      "id": "ri6",
+      "text": "Full documentation and method statements for the scaffold works"
+    }
+  ],
+  "workTypesHeading": "Types of listed building scaffolding work",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Domestic listed buildings",
+      "body": "Grade II listed houses, cottages and farmhouses requiring scaffolding for roof repair, chimney work, repointing and external decoration. We are experienced in working on occupied listed domestic properties."
+    },
+    {
+      "id": "wt2",
+      "heading": "Churches and ecclesiastical buildings",
+      "body": "Listed churches require specialist scaffold design to access steeples, towers, nave roofs and clerestory windows. We have extensive experience of church scaffolding across Kent and South East London."
+    },
+    {
+      "id": "wt3",
+      "heading": "Commercial and civic listed buildings",
+      "body": "Listed commercial buildings, civic buildings and industrial structures requiring scaffolding for repair, restoration and maintenance. We are experienced in working on occupied commercial listed buildings."
+    },
+    {
+      "id": "wt4",
+      "heading": "Heritage restoration projects",
+      "body": "Major restoration projects on listed buildings requiring complex scaffold design, phased access and close coordination with conservation specialists. We work alongside heritage contractors and specialist craftsmen."
+    },
+    {
+      "id": "wt5",
+      "heading": "Emergency works",
+      "body": "Emergency scaffolding for listed buildings following storm damage, structural failure or other urgent situations. We provide 24-hour emergency response and can erect scaffold quickly while protecting the historic fabric."
+    },
+    {
+      "id": "wt6",
+      "heading": "Inspection and survey access",
+      "body": "Scaffold for condition surveys, structural inspections and photographic recording of listed buildings. We provide safe access for architects, surveyors and conservation specialists."
+    }
+  ],
+  "gradesHeading": "Listed building grades in England",
+  "gradesBody1": "Listed buildings in England are graded according to their significance. Grade I buildings are of exceptional interest (around 2% of all listed buildings). Grade II* buildings are particularly important buildings of more than special interest (around 6%). Grade II buildings are nationally important and of special interest (around 92%).",
+  "gradesBody2": "All grades of listed building require Listed Building Consent for works that affect their character. The level of scrutiny from the local planning authority typically increases with the grade of listing. We are experienced in working on all grades of listed building.",
+  "pricingHeading": "Scaffolding costs for listed buildings",
+  "pricingBody": "Listed building scaffolding typically costs more than equivalent work on unlisted properties, reflecting the additional planning requirements, specialist fixings and protective measures involved. We provide free, no-obligation quotes for all listed building scaffolding projects.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Grade of listing and associated planning requirements"
+    },
+    {
+      "id": "pf2",
+      "text": "Specialist fixings and protective measures required"
+    },
+    {
+      "id": "pf3",
+      "text": "Complexity of scaffold design and access requirements"
+    },
+    {
+      "id": "pf4",
+      "text": "Coordination with conservation officers and heritage consultants"
+    },
+    {
+      "id": "pf5",
+      "text": "Duration of hire and any phased access requirements"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free quote or complete the form below.",
+  "areasHeading": "Areas we cover for listed building scaffolding",
+  "areasBody": "We cover all of Kent and South East London from our base in Hextable. Listed buildings are found throughout the area, with particular concentrations in:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "al3",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "al4",
+      "label": "Rochester",
+      "href": "/scaffolding-in-rochester"
+    },
+    {
+      "id": "al5",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al6",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al7",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    },
+    {
+      "id": "al8",
+      "label": "Blackheath",
+      "href": "/scaffolding-in-blackheath"
+    },
+    {
+      "id": "al9",
+      "label": "Westerham",
+      "href": "/scaffolding-in-westerham"
+    },
+    {
+      "id": "al10",
+      "label": "West Malling",
+      "href": "/scaffolding-in-west-malling"
+    },
+    {
+      "id": "al11",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al12",
+      "label": "Chatham",
+      "href": "/scaffolding-in-chatham"
+    },
+    {
+      "id": "al13",
+      "label": "Sittingbourne",
+      "href": "/scaffolding-in-sittingbourne"
+    },
+    {
+      "id": "al14",
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley"
+    },
+    {
+      "id": "al15",
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst"
+    },
+    {
+      "id": "al16",
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Heritage Restoration Scaffolding",
+      "href": "/heritage-restoration-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Church Scaffolding",
+      "href": "/church-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Scaffolding Design & Compliance",
+      "href": "/scaffolding-design-compliance"
+    },
+    {
+      "id": "rs4",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "rs5",
+      "label": "Repointing Scaffolding",
+      "href": "/repointing-scaffolding"
+    },
+    {
+      "id": "rs6",
+      "label": "Scaffolding for Victorian Houses",
+      "href": "/scaffolding-for-victorian-houses"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you need Listed Building Consent to erect scaffolding?",
+      "a": "It depends on the nature of the scaffold and the building. Scaffolding that involves fixing into the historic fabric of a listed building may require Listed Building Consent. We can advise on the consent requirements for your specific project and liaise with the local planning authority where necessary."
+    },
+    {
+      "id": "faq2",
+      "q": "What fixings do you use on listed buildings?",
+      "a": "We use specialist fixings that minimise damage to the historic fabric of the building. Options include through-window ties, raking shores, kentledge systems and other non-invasive fixing methods. The appropriate fixing method depends on the building and the scaffold design."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you provide method statements for listed building scaffolding?",
+      "a": "Yes. We provide full method statements and risk assessments for all listed building scaffolding projects. These can be provided to the local planning authority, conservation officer or heritage consultant as required."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you work with conservation officers?",
+      "a": "Yes. We are experienced in liaising with conservation officers at local planning authorities across Kent and South East London. We can provide the technical information required to support a Listed Building Consent application and attend pre-application meetings where required."
+    },
+    {
+      "id": "faq5",
+      "q": "How much does scaffolding for a listed building cost?",
+      "a": "Listed building scaffolding typically costs more than equivalent work on unlisted properties, reflecting the additional planning requirements, specialist fixings and protective measures involved. We provide free, no-obligation quotes for all listed building scaffolding projects."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you need listed building consent to erect scaffolding on a listed building?",
+      "a": "Scaffolding itself does not normally require listed building consent, as it is a temporary structure. However, if the scaffold needs to be fixed to the building in a way that could cause damage to the historic fabric — for example, by drilling into stonework or brickwork — this may require consent. In practice, most scaffold ties can be designed to avoid drilling into the historic fabric, using window reveals, doorways and other existing openings as tie points. We will advise at the survey stage on the tie arrangement and any consent implications."
+    },
+    {
+      "id": "faq7",
+      "q": "What special precautions do you take when scaffolding a listed building?",
+      "a": "We use protective pads, boards and foam wrapping at all contact points between the scaffold and the building to prevent damage to the historic fabric. We design the scaffold to avoid loading on vulnerable features such as decorative stonework, ornamental ironwork, historic windows and fragile masonry. We use non-marking materials where the scaffold is in contact with painted or rendered surfaces. We brief all scaffolders on the specific precautions required before work begins, and we inspect the building fabric at the start and end of the contract to confirm no damage has occurred."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you provide scaffolding for a Grade I listed building?",
+      "a": "Yes. We have experience scaffolding Grade I, Grade II* and Grade II listed buildings across Kent and South East London, including churches, manor houses, historic commercial buildings and public buildings. Grade I listed buildings require the highest level of care, and we work closely with the conservation officer, the heritage contractor and the building owner to ensure the scaffold is designed and erected in a way that protects the historic fabric. We can provide references from previous listed building projects on request."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Scaffolding Cost Guide Kent 2026 | All Scaffolding",
+    "description": "How much does scaffolding cost in Kent? Typical prices for domestic, commercial and specialist scaffolding projects across Kent in 2026."
+  },
+  "hero": {
+    "eyebrow": "Cost Guide",
+    "heading": "Scaffolding Costs in Kent — 2026 Guide",
+    "intro": "Scaffolding costs in Kent vary by project type, duration, and access requirements. This guide sets out typical price ranges for domestic, commercial, and specialist scaffolding across Kent, based on over 34 years of scaffolding industry experience."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Domestic Scaffolding Costs",
+      "body": "A standard eaves-level scaffold for a semi-detached house in Kent typically costs between £400 and £900 for a two-week hire. Full house scaffolding for a detached property ranges from £800 to £2,000 depending on height, access, and duration."
+    },
+    {
+      "id": "s2",
+      "heading": "Commercial Scaffolding Costs",
+      "body": "Commercial scaffolding is priced on a project basis. Factors include the number of lifts, bay width, loading requirements, and whether a highway licence is needed. Indicative day rates for labour start from £350 per scaffolder."
+    },
+    {
+      "id": "s3",
+      "heading": "Factors Affecting Price",
+      "body": "Key cost drivers include: scaffold height and number of lifts; access restrictions (narrow roads, conservation areas); duration of hire; loading requirements; and whether a Section 169 highway licence is required."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "How much does scaffolding cost for a roof repair in Kent?",
+      "a": "A typical domestic roof repair scaffold in Kent costs between £400 and £800 for a two-week hire, depending on the size of the property and access requirements."
+    },
+    {
+      "id": "f2",
+      "q": "Is scaffolding hire included in the price?",
+      "a": "Yes. Our quotes include erection, hire for the agreed period, and dismantling. Extended hire is charged at a weekly rate."
+    },
+    {
+      "id": "f3",
+      "q": "Do you charge extra for highway licences?",
+      "a": "Highway licence fees are passed on at cost. We manage the full application process on your behalf."
+    },
+    {
+      "id": "f4",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800 333 or use our online enquiry form. We aim to provide quotes within 24 hours."
+    }
+  ]
+}

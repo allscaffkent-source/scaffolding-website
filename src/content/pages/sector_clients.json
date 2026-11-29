@@ -1,0 +1,123 @@
+{
+  "metaTitle": "Scaffolding for Sector Clients | All Scaffolding Kent",
+  "metaDesc": "Specialist scaffolding for landlords, main contractors, housing associations, care homes, schools, developers and property managers. Kent and South East London.",
+  "breadcrumb": "Sector Clients",
+  "heroHeading": "Scaffolding for Every Sector",
+  "heroSubheading": "Accredited scaffolding contractors serving landlords, main contractors, housing associations, care homes, schools, developers, property managers and specialist trades across Kent and South East London.",
+  "introHeading": "The Right Scaffolding Partner for Your Sector",
+  "introBody": "Different sectors have different demands. A housing association managing a planned maintenance programme needs something different from a main contractor running a commercial development — and both need something different from a school that cannot afford disruption during term time. All Scaffolding Services Kent has 34 years of experience working across every sector, with Constructionline Gold and Achilles accreditation to back it up. We understand compliance requirements, procurement processes and the operational pressures that vary by client type. Browse the sectors below to find the service built around your specific needs.",
+  "sectors": [
+    {
+      "id": "s1",
+      "label": "Scaffolding for Landlords",
+      "href": "/scaffolding-for-landlords",
+      "desc": "Planned maintenance, reactive repairs and compliance works for private landlords and portfolio owners. Fast turnaround, minimal tenant disruption.",
+      "icon": "building"
+    },
+    {
+      "id": "s2",
+      "label": "Scaffolding for Main Contractors",
+      "href": "/scaffolding-for-main-contractors",
+      "desc": "Reliable scaffolding for main contractors on commercial, residential and mixed-use projects. Constructionline Gold accredited, with full documentation.",
+      "icon": "hardhat"
+    },
+    {
+      "id": "s3",
+      "label": "Scaffolding for Housing Associations",
+      "href": "/scaffolding-for-housing-associations",
+      "desc": "Scaffolding for planned maintenance programmes, improvement works and reactive repairs across housing association stock.",
+      "icon": "homes"
+    },
+    {
+      "id": "s4",
+      "label": "Scaffolding for Care Homes",
+      "href": "/scaffolding-for-care-homes",
+      "desc": "Specialist scaffolding for care homes and residential facilities. Quiet, safe and low-disruption — because residents' wellbeing comes first.",
+      "icon": "heart"
+    },
+    {
+      "id": "s5",
+      "label": "Scaffolding for Facilities Managers",
+      "href": "/scaffolding-for-facilities-managers",
+      "desc": "Planned and reactive scaffolding for facilities managers. We work around your operational schedule and provide full compliance documentation.",
+      "icon": "clipboard"
+    },
+    {
+      "id": "s6",
+      "label": "Scaffolding for Schools",
+      "href": "/scaffolding-for-schools",
+      "desc": "Safe, compliant scaffolding for schools and educational buildings. Works planned around term times to minimise disruption to pupils and staff.",
+      "icon": "school"
+    },
+    {
+      "id": "s7",
+      "label": "Scaffolding for Developers",
+      "href": "/scaffolding-for-developers",
+      "desc": "Scaffolding for property developers — new build, conversion and refurbishment. Programme-aware, with the accreditations your procurement team needs.",
+      "icon": "crane"
+    },
+    {
+      "id": "s8",
+      "label": "Scaffolding for Property Managers",
+      "href": "/scaffolding-for-property-managers",
+      "desc": "Reactive and planned maintenance scaffolding for property managers. Quick mobilisation, clear pricing and full handover documentation.",
+      "icon": "key"
+    },
+    {
+      "id": "s9",
+      "label": "Scaffolding for Insurance Work",
+      "href": "/scaffolding-for-insurance-work",
+      "desc": "Scaffolding for insurance-funded repairs. We provide the documentation, photographs and compliance records your insurer requires.",
+      "icon": "shield"
+    },
+    {
+      "id": "s10",
+      "label": "Refurbishment Scaffolding",
+      "href": "/refurbishment-scaffolding",
+      "desc": "Full and partial building refurbishment scaffolding for contractors and building owners. Flexible programmes to suit phased works.",
+      "icon": "tools"
+    },
+    {
+      "id": "s11",
+      "label": "Scaffolding for Maintenance Contractors",
+      "href": "/scaffolding-for-maintenance-contractors",
+      "desc": "Fast-turnaround scaffolding for maintenance contractors. We understand reactive programmes and can mobilise quickly across Kent and South East London.",
+      "icon": "wrench"
+    },
+    {
+      "id": "s12",
+      "label": "Demolition Scaffolding",
+      "href": "/demolition-scaffolding",
+      "desc": "Scaffolding for demolition, strip-out and structural removal projects. Designed to meet the specific safety requirements of demolition works.",
+      "icon": "excavator"
+    }
+  ],
+  "trustPoints": [
+    {
+      "id": "t1",
+      "text": "Constructionline Gold accredited"
+    },
+    {
+      "id": "t2",
+      "text": "Achilles SSIP & Network Silver accredited"
+    },
+    {
+      "id": "t3",
+      "text": "over 34 years of scaffolding industry experience serving Kent & South East London"
+    },
+    {
+      "id": "t4",
+      "text": "Full compliance documentation provided"
+    },
+    {
+      "id": "t5",
+      "text": "Works planned around your operational schedule"
+    },
+    {
+      "id": "t6",
+      "text": "Rapid mobilisation across the region"
+    }
+  ],
+  "ctaHeading": "Not sure which service fits your sector?",
+  "ctaBody": "Call us on 07956 491594 or send a message and we'll advise on the right scaffolding solution for your project and procurement requirements."
+}

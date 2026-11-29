@@ -1,0 +1,135 @@
+{
+  "metaTitle": "About All Scaffolding Services Kent",
+  "metaDesc": "Family-run scaffolding contractor in Kent and SE London. Stewart Smith, over 34 years of scaffolding industry experience. Constructionline Gold.",
+  "h1": "About All Scaffolding Services Kent Ltd",
+  "introP1": "All Scaffolding Services Kent Ltd is a family-run scaffolding contractor based in Kent, providing scaffolding services across Kent and South East London. The business was founded by Stewart Smith, who has over 34 years of scaffolding industry experience. We are a CISRS-qualified team with Constructionline Gold accreditation and public liability insurance to £10 million.",
+  "introP2": "We work with homeowners, roofing contractors, builders, developers, facilities managers and principal contractors across the region. Whether you need a simple domestic scaffold for a roof repair or a complex industrial access scaffold for a major refurbishment project, we provide the same level of service: a free site survey, a detailed written quotation, professional erection by qualified scaffolders, regular inspections throughout the hire period, and clean, efficient dismantling on completion.",
+  "experienceHeading": "Over 34 Years of Scaffolding Industry Experience",
+  "experienceP1": "Stewart Smith founded All Scaffolding Services Kent Ltd after more than three decades working in the scaffolding industry. That experience spans domestic, commercial and industrial scaffolding across Kent and South East London, including work on listed buildings, heritage structures, industrial plant, utilities infrastructure, commercial developments and thousands of domestic properties.",
+  "experienceP2": "Our long track record means we have encountered and solved virtually every scaffolding challenge — from restricted access sites and complex roof geometries to live industrial environments and heritage conservation projects. We bring that experience to every job, however large or small.",
+  "whatWeDoHeading": "What We Do",
+  "whatWeDoIntro": "We provide a full range of scaffolding services for domestic, commercial and industrial customers across Kent and South East London. Our core services are:",
+  "services": [
+    {
+      "id": "s1",
+      "name": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding",
+      "desc": "Rapid-response scaffolding for storm damage, structural emergencies and unsafe buildings."
+    },
+    {
+      "id": "s2",
+      "name": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "Accredited commercial scaffolding for contractors, developers and facilities managers."
+    },
+    {
+      "id": "s3",
+      "name": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding",
+      "desc": "Domestic scaffolding for homeowners and residential contractors across Kent and South East London."
+    },
+    {
+      "id": "s4",
+      "name": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding",
+      "desc": "Industrial scaffolding for factories, warehouses, plant rooms and utilities infrastructure."
+    },
+    {
+      "id": "s5",
+      "name": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "desc": "Temporary weatherproof roofs for re-roofing, storm damage and major roof works."
+    },
+    {
+      "id": "s6",
+      "name": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Professional scaffolding hire with free site survey, erection, inspection and dismantling included."
+    },
+    {
+      "id": "s7",
+      "name": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "desc": "Specialist chimney scaffolding for repointing, rebuilds, pot replacement and flashing repairs."
+    },
+    {
+      "id": "s8",
+      "name": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "BS EN 13374 compliant edge protection for domestic, commercial and industrial roofs."
+    }
+  ],
+  "whoWeWorkWithHeading": "Who We Work With",
+  "whoWeWorkWithP1": "We work with a wide range of customers across Kent and South East London, including homeowners arranging roof repairs and loft conversions, roofing contractors and builders looking for a reliable trade scaffolding partner, developers and principal contractors managing commercial and residential developments, facilities managers responsible for planned maintenance programmes, and insurance loss adjusters arranging emergency weatherproofing for storm-damaged properties.",
+  "whoWeWorkWithP2": "We are equally comfortable working on a domestic property for a homeowner as we are working within a principal contractor's supply chain on a large commercial project. Our accreditations and documentation capabilities mean we can meet the requirements of both.",
+  "approachHeading": "Our Approach",
+  "approachP1": "Every job starts with a free site survey. We visit the site, assess the access requirements and design the scaffold before providing a written quotation. We do not quote blind from a description — we need to see the site to give you an accurate price and design the right scaffold for the job.",
+  "approachP2": "Once the job is booked, we agree a start date and confirm the programme. Our CISRS-qualified scaffolders erect the scaffold to the agreed design and provide a scaffold handover certificate on completion. We carry out regular inspections throughout the hire period and are available to adapt the scaffold if the scope of works changes. At the end of the hire, we dismantle and remove the scaffold, leaving the site clean and tidy.",
+  "approachP3": "We are a direct-contact business. When you call us, you speak to the people who will be doing the work — not a call centre or an account manager. We believe that direct communication is the foundation of a good working relationship, and we work hard to be responsive, reliable and easy to deal with.",
+  "areasHeading": "Areas We Cover",
+  "areasP1": "We provide scaffolding services across the whole of Kent and South East London. Our core coverage area includes Dartford, Gravesend, Swanley, Sevenoaks, Maidstone, Medway (Chatham, Rochester, Gillingham), Sittingbourne, Swanscombe, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith and Chislehurst.",
+  "areasP2": "If you are not sure whether we cover your area, contact us and we will confirm. We regularly travel beyond our core coverage area for the right job.",
+  "ctaHeading": "Get in Touch",
+  "ctaP1": "Contact us for a free site survey and no-obligation quotation. We cover the whole of Kent and South East London.",
+  "ctaP2": "Call 07956 491594 or use the contact form below. Mon–Sun, 06:30–20:00.",
+  "accreditationsHeading": "Accreditations and Insurance",
+  "accreditations": [
+    "Constructionline Gold — pre-qualified for principal contractor supply chains",
+    "Achilles SSIP accreditation — independently assessed health and safety pre-qualification",
+    "CISRS-qualified scaffolders — competency cards available on request",
+    "Public liability insurance to £10 million — certificates provided on request",
+    "Employers liability insurance — certificates provided on request"
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "How long has All Scaffolding Services Kent Ltd been trading?",
+      "a": "All Scaffolding Services Kent Ltd was founded by Stewart Smith, who has over 34 years of scaffolding industry experience. The business has been providing scaffolding services across Kent and South East London throughout that time."
+    },
+    {
+      "id": "faq2",
+      "q": "What accreditations do you hold?",
+      "a": "We hold Constructionline Gold accreditation and Achilles SSIP accreditation. Our scaffolders hold CISRS cards and we carry public liability insurance to £10 million. Copies of all accreditation certificates are available on request."
+    },
+    {
+      "id": "faq3",
+      "q": "Are your scaffolders CISRS qualified?",
+      "a": "Yes. All our scaffolders hold CISRS (Construction Industry Scaffolders Record Scheme) cards, which confirm their competency to erect and dismantle scaffolding safely. CISRS is the industry standard for scaffolding competency in the UK. Competency cards are available on request."
+    },
+    {
+      "id": "faq4",
+      "q": "What areas do you cover?",
+      "a": "We cover the whole of Kent and South East London, including Dartford, Gravesend, Medway, Maidstone, Sevenoaks, Swanley, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Chatham, Rochester, Gillingham, Sittingbourne, Swanscombe and Swanley."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide free site surveys?",
+      "a": "Yes. We provide free site surveys for all jobs. We visit the site to assess the access requirements and design the scaffold before providing a written quotation. We do not quote blind from a description — we need to see the site to give you an accurate price."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you provide scaffold handover certificates?",
+      "a": "Yes. We provide a scaffold handover certificate for every scaffold we erect, confirming that the scaffold has been erected in accordance with the design and is safe to use. We also carry out regular inspections throughout the hire period and provide inspection records."
+    },
+    {
+      "id": "faq7",
+      "q": "Can you work on a principal contractor site?",
+      "a": "Yes. We hold Constructionline Gold accreditation and are pre-qualified for principal contractor supply chains. We can provide method statements, risk assessments, COSHH assessments and scaffold handover certificates as required by the principal contractor."
+    },
+    {
+      "id": "faq8",
+      "q": "Do you provide emergency scaffolding?",
+      "a": "Yes. We provide emergency scaffolding for storm-damaged properties, structural emergencies and unsafe buildings. We aim to respond the same day wherever possible. Contact us on 07956 491594 for emergency scaffolding enquiries."
+    },
+    {
+      "id": "faq10",
+      "q": "Are you a member of any scaffolding trade associations?",
+      "a": "We hold Constructionline Gold membership and SSIP accreditation through Achilles, which are the standard pre-qualification requirements for most commercial and public sector contractor frameworks. All our scaffolders hold CISRS (Construction Industry Scaffolders Record Scheme) cards, which is the recognised industry qualification for scaffolders in the UK. We are committed to maintaining the highest standards of safety and workmanship on every project."
+    },
+    {
+      "id": "faq11",
+      "q": "What insurance do you carry?",
+      "a": "We carry £10 million public liability insurance and £10 million employers' liability insurance. Certificates are available on request and can be provided in the format required by your principal contractor, facilities manager or insurer. We are also Constructionline Gold accredited and SSIP accredited through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    }
+  ]
+}

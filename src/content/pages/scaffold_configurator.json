@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "Scaffold Configurator | All Scaffolding Services Kent Ltd",
+    "description": "Interactive technical explorer for scaffold types used in Kent and South East London. Independent tied scaffolds, chimney ridge saddles, conservatory lattice bridges, temporary roofs and pavement gantries."
+  },
+  "hero": {
+    "eyebrow": "Technical Tools",
+    "heading": "Scaffold Configurator",
+    "intro": "Explore scaffold configurations used across Kent and South East London. Toggle structural, safety and compliance layers. Click technical notes for compliance guidance.",
+    "disclaimer": "Conceptual illustrations only. These schematics are not approved engineering designs, structural calculations or site-specific RAMS. All scaffold designs must be prepared by a competent person for the specific project."
+  },
+  "svgCaption": "Conceptual schematic — not an approved engineering design",
+  "ctaHeading": "Need this configuration?",
+  "ctaBody": "Use the Project Centre to start your assessment and submit an enquiry.",
+  "ctaLabel": "Start Assessment"
+}

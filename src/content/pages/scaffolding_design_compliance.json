@@ -1,0 +1,501 @@
+{
+  "metaTitle": "Scaffolding Design, Calculations & RAMS Kent",
+  "metaDesc": "Technical scaffolding support across Kent and the South East — design coordination, RAMS, complex scaffold projects, temporary roofs and specialist engineering.",
+  "breadcrumb": "Scaffolding Design & Compliance",
+  "h1": "Scaffolding Design, Technical Layouts & Pre-Construction Compliance",
+  "intro1": "Not every scaffolding project is straightforward.",
+  "intro2": "Complex buildings, unusual access requirements, temporary roofs, cantilever arrangements, public protection, restricted sites and larger commercial projects can require additional technical planning before scaffolding is erected.",
+  "intro3": "All Scaffolding Services Kent Ltd provides experienced scaffolding planning and technical coordination for projects across Kent and the South East.",
+  "intro4": "Where a project requires specialist structural calculations, bespoke engineering or technical design beyond our direct scope, we can coordinate with appropriately qualified external specialists to help ensure the required information is available before work begins.",
+  "engineeringHeading": "Engineering & Technical Design Support",
+  "engineeringIntro": "We can help clients, contractors, builders and developers identify the technical requirements of a scaffolding project at the pre-construction stage — before commitments are made and before work begins on site.",
+  "engineeringItems": [
+    {
+      "id": "e1",
+      "heading": "Initial Access Assessment",
+      "body": "Review of access requirements, scaffold configuration options and site constraints at the earliest stage of project planning."
+    },
+    {
+      "id": "e2",
+      "heading": "Technical Coordination",
+      "body": "Coordination of the technical information required for the project, including liaison with structural engineers and other specialists where appropriate."
+    },
+    {
+      "id": "e3",
+      "heading": "Scaffold Configuration Planning",
+      "body": "Identification of the appropriate scaffold arrangement, access routes and working platform requirements for the project."
+    },
+    {
+      "id": "e4",
+      "heading": "Complex & Non-Standard Scaffolding",
+      "body": "Assessment of projects that fall outside standard configurations, including unusual dimensions, loading requirements or site conditions."
+    },
+    {
+      "id": "e5",
+      "heading": "Temporary Roof Requirements",
+      "body": "Review of temporary roof requirements, including configuration, loading and the technical information needed before erection."
+    },
+    {
+      "id": "e6",
+      "heading": "Cantilever & Suspended Access",
+      "body": "Identification of cantilever and suspended access requirements where site conditions or building configuration make standard scaffolding impractical."
+    },
+    {
+      "id": "e7",
+      "heading": "Public Protection & Gantries",
+      "body": "Planning of public protection measures, pedestrian gantries and hoarding arrangements where required by the project or the local authority."
+    },
+    {
+      "id": "e8",
+      "heading": "Restricted-Access Sites",
+      "body": "Assessment of access constraints, including narrow streets, occupied premises, listed buildings and sites with limited working space."
+    }
+  ],
+  "complexHeading": "Complex & Specialist Scaffolding",
+  "complexBody1": "Larger or unusual projects often require additional planning and coordination before scaffolding can be erected. The nature and extent of that planning depends on the project — not every complex project requires bespoke engineering, but some do.",
+  "complexBody2": "Where required, we can coordinate with appropriately qualified specialists to provide the necessary technical calculations or engineering input.",
+  "complexItems": [
+    {
+      "id": "c1",
+      "label": "Temporary roof systems"
+    },
+    {
+      "id": "c2",
+      "label": "Complex access scaffolds"
+    },
+    {
+      "id": "c3",
+      "label": "Cantilever scaffolds"
+    },
+    {
+      "id": "c4",
+      "label": "Suspended access arrangements"
+    },
+    {
+      "id": "c5",
+      "label": "Public protection structures"
+    },
+    {
+      "id": "c6",
+      "label": "Pedestrian gantries"
+    },
+    {
+      "id": "c7",
+      "label": "Difficult or restricted access"
+    },
+    {
+      "id": "c8",
+      "label": "Large commercial projects"
+    },
+    {
+      "id": "c9",
+      "label": "Industrial projects"
+    },
+    {
+      "id": "c10",
+      "label": "Heritage and unusual buildings"
+    },
+    {
+      "id": "c11",
+      "label": "Projects requiring specialist engineering input"
+    }
+  ],
+  "ramsHeading": "RAMS & Pre-Construction Planning",
+  "ramsBody1": "Project-specific risk assessments and method statements are an important part of pre-construction planning for scaffolding work. The appropriate content and level of detail depends on the nature of the project, the site conditions and the work being undertaken.",
+  "ramsBody2": "We prepare RAMS appropriate to the project, covering the key considerations for safe erection, use and dismantling of the scaffold.",
+  "ramsItems": [
+    {
+      "id": "r1",
+      "label": "Risk assessments"
+    },
+    {
+      "id": "r2",
+      "label": "Method statements"
+    },
+    {
+      "id": "r3",
+      "label": "Site-specific requirements"
+    },
+    {
+      "id": "r4",
+      "label": "Access and egress arrangements"
+    },
+    {
+      "id": "r5",
+      "label": "Public protection measures"
+    },
+    {
+      "id": "r6",
+      "label": "Erection and dismantling sequences"
+    },
+    {
+      "id": "r7",
+      "label": "Site restrictions and constraints"
+    },
+    {
+      "id": "r8",
+      "label": "Interface with other contractors"
+    },
+    {
+      "id": "r9",
+      "label": "Weather and environmental considerations"
+    },
+    {
+      "id": "r10",
+      "label": "Inspection and handover arrangements"
+    }
+  ],
+  "standardsHeading": "Scaffolding Standards & Technical Requirements",
+  "standardsBody1": "Scaffolding in the United Kingdom is designed and erected in accordance with recognised industry standards and guidance. The appropriate standard, guidance and design approach depends on the scaffold configuration, loading requirements and project conditions.",
+  "standardsBody2": "Relevant standards and guidance include TG20:21, the industry guidance document for tube-and-fitting scaffolding published by the NASC, and BS EN 12811-1, the European standard for temporary works equipment. TG20:21 provides a compliance sheet approach for standard configurations; projects outside those parameters may require a bespoke scaffold design.",
+  "standardsBody3": "Not every scaffold requires bespoke engineering design. Many projects can be addressed using standard configurations within recognised guidance. Where a project falls outside those parameters, additional design input may be required.",
+  "calcHeading": "Structural Calculations & Specialist Engineering",
+  "calcBody1": "Some scaffolding arrangements require specific structural calculations or specialist engineering input. When this is required, All Scaffolding Services Kent Ltd can coordinate with appropriately qualified external specialists to obtain the necessary technical information for the project.",
+  "calcBody2": "This may apply to unusual loading, non-standard dimensions, complex configurations, temporary roof systems, cantilever arrangements, suspended access or other situations where additional technical assessment is appropriate.",
+  "calcBody3": "We do not describe ourselves as structural engineers or specialist scaffold designers. Where that input is required, we will identify the need and coordinate with the appropriate specialist.",
+  "processHeading": "From Initial Enquiry to Scaffold Handover",
+  "processSteps": [
+    {
+      "id": "p1",
+      "num": "01",
+      "step": "Discuss the project",
+      "body": "Talk through the project requirements, access constraints, programme and any known technical considerations."
+    },
+    {
+      "id": "p2",
+      "num": "02",
+      "step": "Review access and site requirements",
+      "body": "Assess dimensions, access routes, site conditions and any restrictions that affect the scaffold configuration."
+    },
+    {
+      "id": "p3",
+      "num": "03",
+      "step": "Identify technical requirements",
+      "body": "Determine whether the project falls within standard configurations or requires additional design, calculations or specialist input."
+    },
+    {
+      "id": "p4",
+      "num": "04",
+      "step": "Coordinate specialist input where required",
+      "body": "Where structural calculations or specialist engineering are needed, coordinate with appropriately qualified external specialists."
+    },
+    {
+      "id": "p5",
+      "num": "05",
+      "step": "Prepare project-specific RAMS",
+      "body": "Prepare risk assessments and method statements appropriate to the project and site conditions."
+    },
+    {
+      "id": "p6",
+      "num": "06",
+      "step": "Plan the scaffold installation",
+      "body": "Confirm the scaffold configuration, programme, access arrangements and any interface requirements with other trades."
+    },
+    {
+      "id": "p7",
+      "num": "07",
+      "step": "Erect the scaffold",
+      "body": "Erect the scaffold in accordance with the agreed design, RAMS and programme, with CISRS-qualified operatives throughout."
+    },
+    {
+      "id": "p8",
+      "num": "08",
+      "step": "Handover and inspection",
+      "body": "Complete handover documentation and inspection arrangements, confirming the scaffold is safe for use."
+    },
+    {
+      "id": "p9",
+      "num": "09",
+      "step": "Ongoing support",
+      "body": "Provide ongoing support during the project, including modifications, inspections and adaptation to programme changes."
+    }
+  ],
+  "whoWeWorkWithHeading": "Who We Work With",
+  "whoWeWorkWithBody": "All Scaffolding Services Kent Ltd works with a wide range of clients on projects across Kent and South East London. We can become involved early in the project to help identify access requirements, technical considerations and programme implications before work starts on site.",
+  "whoItems": [
+    {
+      "id": "w1",
+      "label": "Main contractors"
+    },
+    {
+      "id": "w2",
+      "label": "Builders"
+    },
+    {
+      "id": "w3",
+      "label": "Roofing contractors"
+    },
+    {
+      "id": "w4",
+      "label": "Bricklayers"
+    },
+    {
+      "id": "w5",
+      "label": "Developers"
+    },
+    {
+      "id": "w6",
+      "label": "Property owners"
+    },
+    {
+      "id": "w7",
+      "label": "Commercial clients"
+    },
+    {
+      "id": "w8",
+      "label": "Industrial clients"
+    },
+    {
+      "id": "w9",
+      "label": "Construction professionals"
+    }
+  ],
+  "earlyInvolvementHeading": "Why Involve Your Scaffolding Contractor Early?",
+  "earlyInvolvementBody": "Discussing scaffolding requirements before construction starts can make a significant difference to project planning, programme and cost. Early involvement allows access requirements to be identified, technical considerations to be addressed and potential problems to be resolved before they affect the programme.",
+  "earlyItems": [
+    {
+      "id": "ei1",
+      "heading": "Identify access requirements early",
+      "body": "Understand the scaffold configuration, working platform requirements and access routes before other trades are committed."
+    },
+    {
+      "id": "ei2",
+      "heading": "Reduce surprises on site",
+      "body": "Address access constraints, site restrictions and technical requirements before work starts, rather than discovering them during erection."
+    },
+    {
+      "id": "ei3",
+      "heading": "Identify specialist design requirements",
+      "body": "Determine whether the project requires bespoke calculations or specialist engineering input, and allow time to obtain it."
+    },
+    {
+      "id": "ei4",
+      "heading": "Coordinate with other trades",
+      "body": "Plan scaffold requirements alongside other trades to avoid programme conflicts and ensure access is available when needed."
+    },
+    {
+      "id": "ei5",
+      "heading": "Plan public protection",
+      "body": "Identify public protection requirements early, including gantries, hoarding and highway licence requirements."
+    },
+    {
+      "id": "ei6",
+      "heading": "Consider temporary roof requirements",
+      "body": "Assess whether a temporary roof is required and identify the technical information needed before erection."
+    },
+    {
+      "id": "ei7",
+      "heading": "Improve project planning",
+      "body": "Provide clearer information for programme planning, tender documents and pre-construction meetings."
+    },
+    {
+      "id": "ei8",
+      "heading": "Clearer quotations",
+      "body": "Provide more accurate and complete quotations when access requirements and technical considerations are understood at the outset."
+    }
+  ],
+  "credentialsHeading": "Experienced Scaffolding Contractor in Kent",
+  "credentialsBody1": "All Scaffolding Services Kent Ltd has been providing scaffolding services across Kent and South East London for over 34 years. We are a family-run business with extensive experience across domestic, commercial and more complex scaffolding projects.",
+  "credentialsBody2": "We hold Constructionline Gold accreditation and Achilles accreditation, carry £10 million public liability insurance and work with CISRS-qualified operatives. We are based in Hextable, Swanley, and cover the whole of Kent and South East London.",
+  "ctaHeading": "Discuss Your Scaffolding Requirements",
+  "ctaBody1": "Planning a complex scaffolding project? Speak to All Scaffolding Services Kent Ltd before work starts.",
+  "ctaBody2": "Send us your drawings, dimensions, photographs or project information and we'll review the scaffolding requirements and let you know what is needed.",
+  "ctaBody3": "Where specialist calculations or engineering input is required, we can coordinate with appropriately qualified specialists.",
+  "faqHeading": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "When is specialist scaffolding design required?",
+      "a": "Additional design or engineering input may be required where a scaffold falls outside recognised standard configurations, or where loading, dimensions, location or site conditions require specific consideration. Not every project requires bespoke engineering — many can be addressed using standard guidance such as TG20:21. Where a project does require specialist input, we can identify that need and coordinate with appropriately qualified specialists."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you arrange structural calculations?",
+      "a": "All Scaffolding Services Kent Ltd can coordinate with appropriately qualified external specialists where structural calculations or specialist engineering input are required. We will identify the need, engage the appropriate specialist and ensure the necessary information is available before erection begins."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide RAMS?",
+      "a": "Project-specific risk assessments and method statements can be prepared as part of the pre-construction process, appropriate to the work being undertaken. The content and level of detail will reflect the nature of the project, the site conditions and the specific requirements of the client or principal contractor."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you help with temporary roof scaffolding?",
+      "a": "All Scaffolding Services Kent Ltd can discuss temporary roof requirements and coordinate the appropriate technical input where required. Temporary roof systems involve specific loading, configuration and design considerations, and we can help identify what is needed at the pre-construction stage."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you work on commercial and complex projects?",
+      "a": "Yes. We provide scaffolding services for domestic, commercial and more complex projects across Kent and South East London. We are experienced in working with main contractors, developers and construction professionals, and can discuss requirements at the planning stage to help ensure the project runs smoothly."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you work from drawings?",
+      "a": "Drawings, plans, photographs and project information can all be reviewed when preparing a scaffolding proposal. Providing this information at the outset helps us identify access requirements, technical considerations and any areas where specialist input may be needed, and allows us to provide a more accurate and complete quotation."
+    },
+    {
+      "id": "faq7",
+      "q": "When does scaffolding require a structural engineer's calculation?",
+      "a": "Most standard scaffolding — independent tied scaffolds on domestic and straightforward commercial properties — can be designed using TG20, the NASC guidance document, without the need for a structural engineer's calculation. A structural engineer's calculation is required when the scaffold falls outside the scope of TG20: for example, where the scaffold is particularly tall, where it carries heavy loads (such as a loading bay or a temporary roof), where it spans an unusual distance, where it is in an exposed location subject to high wind loads, or where it is used to support or prop a structure. We will advise at the survey stage whether a structural calculation is required for your project and can coordinate this with a qualified engineer."
+    },
+    {
+      "id": "faq8",
+      "q": "What is a scaffold handover certificate and why does it matter?",
+      "a": "A scaffold handover certificate is a document produced by the scaffolding contractor on completion of erection, confirming that the scaffold has been inspected and is safe to use. It records the date of erection, the maximum load the scaffold is designed to carry, any restrictions on use, and the name of the competent person who carried out the inspection. Under the Work at Height Regulations 2005, scaffolding must be inspected before first use by a competent person, and the results of that inspection must be recorded. The handover certificate is that record. It is important because it confirms the scaffold meets the required standard, provides a reference point for subsequent inspections, and forms part of the health and safety file for CDM-notifiable projects."
+    },
+    {
+      "id": "faq9",
+      "q": "What is CDM 2015 and how does it affect scaffolding?",
+      "a": "The Construction (Design and Management) Regulations 2015 (CDM 2015) set out the health and safety duties for construction projects in Great Britain. For scaffolding, CDM 2015 is relevant in two main ways. First, where a project is notifiable (lasting more than 30 working days with more than 20 workers simultaneously, or exceeding 500 person-days), the scaffolding contractor is a contractor under CDM and must cooperate with the principal contractor and provide pre-construction information. Second, the scaffolding design itself must take account of CDM requirements — the scaffold must be designed to be erected, used and dismantled safely, and the design must be communicated to the scaffolders carrying out the work. We are familiar with CDM requirements and can provide the documentation required for notifiable projects."
+    },
+    {
+      "id": "faq10",
+      "q": "What is a method statement and risk assessment for scaffolding?",
+      "a": "A method statement is a document that describes how the scaffolding will be erected, used and dismantled — the sequence of operations, the equipment to be used, and the safety measures to be followed. A risk assessment identifies the hazards associated with the scaffolding work and the measures taken to control them. Together, these documents form the basis of the safe system of work for the scaffolding operation. We produce method statements and risk assessments for all our projects, tailored to the specific conditions of each site. For commercial and CDM-notifiable projects, these documents are provided to the principal contractor before work begins and form part of the project's health and safety file."
+    }
+  ],
+  "areasHeading": "Scaffolding Design & Compliance Across Kent and South East London",
+  "areasBody": "We provide scaffolding design and compliance services across Kent and South East London. Select your area for local information.",
+  "areaLinks": [
+    {
+      "id": "2fc05c43",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "bbac9a36",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "686e8e28",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "d41301a7",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "b19e4ed6",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "beaea3e4",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "4520e939",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "0449a62f",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "84883192",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "bfc82e00",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "0274e946",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "de7e6c3d",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "cfbc993c",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "8b649f74",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "526c6501",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "6dec3171",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "8e8d7013",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "cbff1721",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "f59729bd",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "ee3a9513",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "f3f8d233",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "37a3c090",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

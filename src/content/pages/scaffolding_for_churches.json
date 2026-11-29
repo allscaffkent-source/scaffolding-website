@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Scaffolding for Churches & Ecclesiastical Buildings | All Scaffolding Kent",
+    "description": "Specialist scaffolding for churches, chapels and ecclesiastical buildings across Kent and South East London. Spire access, flint-faced walls, stonework repairs and grant-funded restoration projects."
+  },
+  "hero": {
+    "eyebrow": "Church & Ecclesiastical Scaffolding",
+    "headline": "Scaffolding for Churches & Ecclesiastical Buildings",
+    "subheadline": "Spire access, flint-faced wall repairs, stonework restoration and grant-funded church projects across Kent and South East London. Sensitive working methods and planning authority liaison."
+  },
+  "service": {
+    "name": "Scaffolding for Churches",
+    "description": "Specialist scaffolding for churches, chapels and ecclesiastical buildings including spire access, flint-faced walls and grant-funded restoration projects."
+  },
+  "breadcrumb_label": "Churches & Ecclesiastical",
+  "why_items": [
+    "Church spire and tower scaffold experience",
+    "Flint-faced and historic masonry expertise",
+    "Grant-funding body procurement documentation",
+    "Planning authority and Historic England liaison",
+    "Constructionline Gold accreditation",
+    "Achilles SSIP accreditation",
+    "£10 million Public Liability Insurance",
+    "Over 34 years of scaffolding industry experience"
+  ],
+  "sectors": [
+    "Church of England churches",
+    "Roman Catholic churches",
+    "Nonconformist chapels",
+    "Historic ecclesiastical buildings",
+    "Grant-funded restoration projects",
+    "Conservation area ecclesiastical buildings"
+  ],
+  "related": [
+    {
+      "label": "Scaffolding for Listed Buildings",
+      "url": "/scaffolding-for-listed-buildings"
+    },
+    {
+      "label": "CDM 2015 Scaffolding",
+      "url": "/cdm-2015-scaffolding"
+    },
+    {
+      "label": "Commercial Tender Centre",
+      "url": "/commercial-tender-centre"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "q": "Can you scaffold a church spire?",
+        "a": "Yes. We have experience on church spires and towers, including complex wrap-around designs for octagonal and round towers. We assess the structure and ground conditions before erection and liaise with the local planning authority where required."
+      },
+      {
+        "q": "Do you work on flint-faced church walls?",
+        "a": "Yes. We are experienced in working on flint-faced masonry, which requires careful tie placement to avoid damaging the historic fabric. We use appropriate anchor systems and can discuss the approach with the conservation officer."
+      },
+      {
+        "q": "Can you support grant-funded restoration projects?",
+        "a": "Yes. We provide the procurement documentation required by most grant-funding bodies, including Constructionline Gold, Achilles SSIP, RAMS and insurance certificates. We are experienced in working within the timescales and reporting requirements of grant-funded projects."
+      },
+      {
+        "q": "Do you need planning permission to scaffold a church?",
+        "a": "Most churches are listed buildings. Scaffolding itself does not usually require listed building consent, but fixings into the fabric may. We liaise with the local planning authority and Historic England where required."
+      },
+      {
+        "q": "Can you work while the church is in use?",
+        "a": "Yes. We plan scaffold erection and dismantling around services and events. We maintain safe pedestrian access to the church throughout and can install hoarding to separate the scaffold from public areas."
+      }
+    ]
+  }
+}

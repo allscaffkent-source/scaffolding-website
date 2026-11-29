@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Water Towers Kent | All Scaffolding",
+    "description": "Safe scaffold access for water tower and tank inspection, maintenance, and repair in Kent and South East London. Over 34 years of experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Water Towers",
+    "intro": "Water tower and tank inspection, maintenance, and repair projects in Kent and South East London require specialist scaffold that can access elevated cylindrical or rectangular structures safely. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for water tower and tank projects."
+  },
+  "whySection": {
+    "heading": "Why You Need Specialist Scaffold for Water Towers",
+    "body": "Water towers present unique scaffolding challenges — they are tall, often cylindrical, and located in exposed positions. A properly designed water tower scaffold provides safe access to the full circumference of the structure, complies with the Work at Height Regulations 2005, and is designed to withstand the wind loading at the exposed heights involved."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Independent scaffold",
+      "desc": "A freestanding scaffold surrounding the water tower, providing access to the full circumference of the structure."
+    },
+    {
+      "id": "a2",
+      "title": "Suspended scaffold",
+      "desc": "A suspended working platform for water tower work where ground-based scaffold is impractical."
+    },
+    {
+      "id": "a3",
+      "title": "Inspection scaffold",
+      "desc": "A minimal scaffold providing access for inspection and minor repairs without a full working platform."
+    },
+    {
+      "id": "a4",
+      "title": "Temporary works scaffold",
+      "desc": "A scaffold supporting temporary works during water tower repair or replacement."
+    },
+    {
+      "id": "a5",
+      "title": "Protection scaffold",
+      "desc": "A scaffold providing a protective deck below the work area to protect the public during maintenance works."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you have experience with water tower scaffold?",
+      "a": "Yes — we have experience providing scaffold for water tower inspection, maintenance, and repair projects across Kent and South East London."
+    },
+    {
+      "id": "f2",
+      "q": "Can you scaffold a cylindrical water tower?",
+      "a": "Yes — we design scaffold to follow the profile of cylindrical water towers, providing access to the full circumference of the structure."
+    },
+    {
+      "id": "f3",
+      "q": "How long will the scaffold be up?",
+      "a": "For a typical water tower inspection, the scaffold is usually in place for one to two weeks. Major repair works may require the scaffold for four to eight weeks."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for a water tower cost?",
+      "a": "Cost depends on the height, diameter, and duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you provide method statements and risk assessments?",
+      "a": "Yes — we provide full method statements, risk assessments, and handover certificates for all water tower scaffold projects."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "How Long Does Scaffolding Stay Up? Hire Duration Guide | All Scaffolding",
+    "description": "How long scaffolding typically stays up for different jobs in Kent and SE London. Typical hire periods, what affects duration, and how to reduce cost."
+  },
+  "hero": {
+    "heading": "How Long Does Scaffolding Stay Up? A Hire Duration Guide",
+    "intro": "One of the most common questions we are asked is: how long will the scaffold be up? The answer depends on the type of work, the size of the property, and the weather. This guide gives typical hire periods for the most common scaffolding jobs in Kent and South East London."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Affects Scaffold Hire Duration?",
+      "body": "The main factors are the type of work, the size of the property, the number of operatives working, and the weather. Wet weather can delay painting, rendering, and pointing work significantly. Unexpected discoveries — such as rotten timbers or structural defects — can also extend the hire period. We always recommend allowing a contingency of at least one week on top of the expected work duration."
+    },
+    {
+      "id": "s2",
+      "heading": "Typical Hire Periods by Job Type",
+      "body": "Roof tile replacement on a semi-detached house: 1–2 weeks. Chimney repointing: 1 week. Full house repointing: 2–4 weeks. Render repair or replacement: 2–3 weeks. Fascia and soffit replacement: 1 week. Window replacement (full house): 1–2 weeks. Loft conversion: 4–8 weeks. Extension: 4–12 weeks. New build (single house): 3–6 months. These are typical ranges — your specific project may be shorter or longer."
+    },
+    {
+      "id": "s3",
+      "heading": "How Scaffold Hire Is Charged",
+      "body": "Scaffold hire is typically charged in two parts: an erection and strike charge (a fixed cost for putting the scaffold up and taking it down) and a weekly hire charge for the period the scaffold is standing. The hire charge covers the cost of the scaffold materials and any inspections required during the hire period. Most contractors include the first week or two of hire in the erection charge."
+    },
+    {
+      "id": "s4",
+      "heading": "How to Reduce Scaffold Hire Cost",
+      "body": "The most effective way to reduce scaffold hire cost is to plan all the work that needs doing before the scaffold goes up, so that multiple jobs can be completed during a single hire period. For example, if you are having the roof repaired, it makes sense to also address any chimney, fascia, or pointing work at the same time. This spreads the erection and strike cost across multiple jobs."
+    },
+    {
+      "id": "s5",
+      "heading": "What Happens If the Work Takes Longer Than Expected?",
+      "body": "If the work takes longer than the agreed hire period, the scaffold hire can be extended. We will agree an extension with you and adjust the hire charge accordingly. We will always give you advance notice if the hire period is approaching its end, so you can plan accordingly."
+    }
+  ],
+  "jobDurations": [
+    {
+      "id": "j1",
+      "job": "Chimney repointing",
+      "typical": "1 week"
+    },
+    {
+      "id": "j2",
+      "job": "Roof tile replacement (semi-detached)",
+      "typical": "1–2 weeks"
+    },
+    {
+      "id": "j3",
+      "job": "Fascia & soffit replacement",
+      "typical": "1 week"
+    },
+    {
+      "id": "j4",
+      "job": "Window replacement (full house)",
+      "typical": "1–2 weeks"
+    },
+    {
+      "id": "j5",
+      "job": "Full house repointing",
+      "typical": "2–4 weeks"
+    },
+    {
+      "id": "j6",
+      "job": "Render repair or replacement",
+      "typical": "2–3 weeks"
+    },
+    {
+      "id": "j7",
+      "job": "Loft conversion",
+      "typical": "4–8 weeks"
+    },
+    {
+      "id": "j8",
+      "job": "Single-storey extension",
+      "typical": "4–8 weeks"
+    },
+    {
+      "id": "j9",
+      "job": "Two-storey extension",
+      "typical": "6–12 weeks"
+    },
+    {
+      "id": "j10",
+      "job": "New build (single house)",
+      "typical": "3–6 months"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can I keep the scaffold up longer than agreed?",
+      "a": "Yes — scaffold hire can be extended at any time. We will agree an extension with you and adjust the hire charge accordingly. Please give us as much notice as possible so we can plan our schedule."
+    },
+    {
+      "id": "f2",
+      "q": "What happens if the work finishes early?",
+      "a": "If the work finishes before the agreed hire period ends, we can strike the scaffold early. Depending on the terms of your hire agreement, you may receive a credit for the unused hire period."
+    },
+    {
+      "id": "f3",
+      "q": "Does bad weather extend the hire period?",
+      "a": "Yes — wet weather can delay painting, rendering, and pointing work significantly. We always recommend allowing a contingency of at least one week on top of the expected work duration."
+    },
+    {
+      "id": "f4",
+      "q": "How much does an extra week of scaffold hire cost?",
+      "a": "The weekly hire charge depends on the size and complexity of the scaffold. Call us on 01322 800333 for a specific quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Can I use the scaffold for multiple jobs to reduce cost?",
+      "a": "Yes — this is one of the most effective ways to reduce scaffold hire cost. Plan all the work that needs doing before the scaffold goes up, so that multiple jobs can be completed during a single hire period."
+    }
+  ]
+}

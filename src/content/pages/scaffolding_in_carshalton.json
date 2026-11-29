@@ -1,0 +1,246 @@
+{
+  "metaTitle": "Scaffolding in Carshalton, Surrey | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Carshalton, Surrey. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained operatives.",
+  "h1": "Scaffolding in Carshalton",
+  "eyebrow": "Surrey Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Carshalton",
+  "tagline": "Reliable scaffolding across Carshalton and the surrounding Surrey area.",
+  "coreAreaBody1": "All Scaffolding Services Kent Ltd provides professional scaffolding throughout Carshalton, in the London Borough of Sutton. From the historic village centre and ponds conservation area to the residential streets of Carshalton Beeches, Carshalton on the Hill and The Wrythe, our CISRS-trained operatives deliver safe, compliant access solutions for domestic and commercial projects of all sizes.",
+  "coreAreaBody2": "We cover all SM5 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "We hold Constructionline Gold membership and Achilles SSIP accreditation, carry £10m public liability insurance, and our scaffolders hold CISRS cards, giving Carshalton homeowners and contractors confidence in our safety standards.",
+  "domesticBody1": "Carshalton has a particularly attractive housing stock, including listed and period properties around the historic village centre and ponds, Victorian and Edwardian terraces, and inter-war semis in Carshalton Beeches. The conservation area around the ponds contains a number of listed buildings requiring specialist scaffold approaches.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works across Carshalton.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Carshalton."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Carshalton."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Carshalton properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Listed building scaffolding",
+      "body": "Specialist scaffold approaches for listed and heritage properties within Carshalton's conservation areas, particularly around the historic ponds."
+    },
+    {
+      "id": "ds5",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Carshalton homes, including temporary roof protection."
+    }
+  ],
+  "commercialBody1": "Carshalton has a village-style commercial centre with retail, hospitality and public sector buildings. We provide scaffolding for all commercial property types in the London Borough of Sutton.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Carshalton and the SM5 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers and stonemasons",
+      "body": "Working platforms for brickwork, stonework and masonry repairs on Carshalton properties, including listed buildings."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Carshalton."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Carshalton homes and commercial buildings."
+    }
+  ],
+  "highwaysBody1": "Scaffolding on Carshalton's public highways requires a licence from the London Borough of Sutton. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "We include highway licence costs in our quotations so there are no unexpected charges on your Carshalton project.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Carshalton property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Carshalton village centre",
+      "body": "SM5 — the historic village centre with the ponds conservation area."
+    },
+    {
+      "id": "la2",
+      "name": "Carshalton Beeches",
+      "body": "South Carshalton, SM5 — residential area with inter-war properties."
+    },
+    {
+      "id": "la3",
+      "name": "Carshalton on the Hill",
+      "body": "East Carshalton, SM5 — residential area."
+    },
+    {
+      "id": "la4",
+      "name": "The Wrythe",
+      "body": "North Carshalton, SM5 — residential area."
+    },
+    {
+      "id": "la5",
+      "name": "Hackbridge",
+      "body": "North Carshalton, SM6 — residential area."
+    },
+    {
+      "id": "la6",
+      "name": "Wallington",
+      "body": "East Carshalton, SM6 — residential and commercial area."
+    }
+  ],
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Wallington",
+      "href": "/scaffolding-in-wallington"
+    },
+    {
+      "id": "nl2",
+      "label": "Sutton",
+      "href": "/scaffolding-in-sutton"
+    },
+    {
+      "id": "nl3",
+      "label": "Epsom",
+      "href": "/scaffolding-in-epsom"
+    },
+    {
+      "id": "nl4",
+      "label": "Croydon",
+      "href": "/scaffolding-in-croydon"
+    },
+    {
+      "id": "nl5",
+      "label": "South East London hub",
+      "href": "/scaffolding-south-east-london"
+    }
+  ],
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all SM5 postcodes and surrounding areas.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Carshalton?",
+      "a": "Yes. We cover all Carshalton SM5 postcodes, as well as surrounding areas including Carshalton Beeches, The Wrythe and Hackbridge."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Carshalton?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you scaffold listed buildings in Carshalton?",
+      "a": "Yes. We have experience working on listed and heritage properties within Carshalton's conservation areas, including around the historic ponds."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Carshalton?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Carshalton?",
+      "a": "Yes. We provide scaffolding for offices, retail units, industrial buildings and public sector projects throughout Carshalton."
+    },
+    {
+      "id": "faq6-olding_in_carshalton",
+      "q": "What types of scaffolding work do you carry out in Carshalton?",
+      "a": "We carry out all types of scaffolding work in Carshalton, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Carshalton is a residential area in the London Borough of Sutton with a mix of Victorian terraces and Edwardian villas. The area has a significant stock of period properties requiring regular maintenance. We provide a free quotation for any scaffolding project in Carshalton — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-olding_in_carshalton",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Carshalton?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Carshalton. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-olding_in_carshalton",
+      "q": "Do you need a highway licence for scaffolding in Carshalton?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Carshalton with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from the London Borough of Sutton. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-olding_in_carshalton",
+      "q": "How long does scaffolding typically stay up in Carshalton?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Carshalton, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-olding_in_carshalton",
+      "q": "How far is Carshalton from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Carshalton is within our coverage area, and we serve Sutton, Wallington, Cheam and the Sutton borough as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchBody": [
+    "Homeowners and contractors across Carshalton search for scaffolding services covering the SM5 postcode area. All Scaffolding Services Kent Ltd covers the full Carshalton area and surrounding Surrey and South London towns.",
+    "Whether you are searching for scaffolding in Carshalton Beeches, Carshalton on the Hill, The Wrythe or Hackbridge, our team can reach you quickly and provide a free written quotation."
+  ]
+}

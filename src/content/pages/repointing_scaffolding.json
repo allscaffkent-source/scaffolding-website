@@ -1,0 +1,437 @@
+{
+  "metaTitle": "Repointing Scaffolding Kent & SE London | All Scaffolding",
+  "metaDesc": "Scaffolding for brick repointing, mortar repair and pointing work across Kent and South East London. over 34 years of scaffolding industry experience.",
+  "breadcrumb": "Repointing Scaffolding",
+  "h1": "Repointing Scaffolding in Kent & South East London",
+  "eyebrow": "Brickwork & Pointing Scaffolding",
+  "tagline": "Safe working access for brick repointing, mortar repair and pointing work on domestic and commercial properties across Kent and South East London.",
+  "introHeading": "Scaffolding for repointing and mortar repair",
+  "introParagraphs": [
+    "Brick repointing is one of the most common maintenance tasks on older properties across Kent and South East London. As mortar joints deteriorate over time, water penetrates the brickwork and causes damp, frost damage and structural problems. Repointing — removing the old mortar and replacing it with fresh mortar — is the standard repair, but it requires safe working access to every part of the affected elevation.",
+    "All Scaffolding Services Kent Ltd provides scaffolding for repointing and mortar repair work across the region. We work with bricklayers, pointing contractors and homeowners to provide a scaffold that gives safe, stable access to the full height of the elevation, from ground level to the eaves.",
+    "Repointing scaffolding needs to be configured differently from roofing or extension scaffolding. The working platform needs to be close to the wall face to allow the operative to work on the mortar joints, and the scaffold needs to be adapted as the work progresses up the elevation. We assess each project individually and provide a scaffold that works for the full height of the repointing job."
+  ],
+  "workTypesHeading": "Repointing and pointing work we scaffold",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Full elevation repointing",
+      "body": "Repointing the full height of a brick elevation — from ground level to the eaves — requires a scaffold that can be adapted as the work progresses. We provide a scaffold with multiple working levels to allow the operative to work efficiently up the full height of the wall."
+    },
+    {
+      "id": "wt2",
+      "heading": "Partial repointing and patch repairs",
+      "body": "Where only part of the elevation requires repointing — for example, the upper section where the mortar has deteriorated more quickly — we provide a scaffold that gives access to the affected area without scaffolding the full elevation."
+    },
+    {
+      "id": "wt3",
+      "heading": "Chimney repointing",
+      "body": "Chimney stacks are one of the most common locations for mortar deterioration, as they are exposed to the weather on all sides. We provide chimney scaffolding that gives access to all four faces of the stack for repointing and flaunching repairs."
+    },
+    {
+      "id": "wt4",
+      "heading": "Gable end repointing",
+      "body": "Gable ends are often the most exposed part of a property and the first to show mortar deterioration. We provide scaffolding to the gable end that gives access to the full height of the gable, including the verge and barge board area."
+    },
+    {
+      "id": "wt5",
+      "heading": "Parapet wall repointing",
+      "body": "Parapet walls on flat-roofed properties and commercial buildings require scaffolding that gives access to both the face and the top of the parapet. We provide the correct configuration for parapet repointing work."
+    },
+    {
+      "id": "wt6",
+      "heading": "Commercial and industrial repointing",
+      "body": "Commercial and industrial buildings often have large areas of brickwork requiring repointing. We provide scaffolding for commercial repointing projects of all sizes, including multi-storey buildings and buildings with complex access requirements."
+    }
+  ],
+  "tradesHeading": "Trades we support for repointing work",
+  "tradesBody": "Repointing is typically carried out by bricklayers and specialist pointing contractors. Our scaffold is designed to give them safe, efficient access to the full height of the elevation.",
+  "tradesItems": [
+    {
+      "id": "tr1",
+      "heading": "Bricklayers",
+      "body": "Bricklayers carrying out repointing work need a scaffold that is close to the wall face and at the correct height for the mortar joints they are working on. We provide a scaffold with the correct standoff and working height for brickwork pointing."
+    },
+    {
+      "id": "tr2",
+      "heading": "Specialist pointing contractors",
+      "body": "Specialist pointing contractors often work on larger commercial and heritage projects where the mortar specification is critical. We provide the scaffold configuration required for specialist pointing work, including access to difficult areas such as reveals and arches."
+    },
+    {
+      "id": "tr3",
+      "heading": "Restoration and heritage contractors",
+      "body": "Repointing on listed buildings and heritage properties requires careful access to avoid damage to the existing fabric. We work with heritage contractors to provide a scaffold that gives safe access without causing damage to the building."
+    },
+    {
+      "id": "tr4",
+      "heading": "Waterproofing and damp-proofing contractors",
+      "body": "Repointing is often carried out alongside other waterproofing work such as applying a masonry sealant or waterproof coating. We can provide a scaffold that gives access for both the repointing and the waterproofing work in a single erection."
+    }
+  ],
+  "domesticHeading": "Domestic repointing scaffolding",
+  "domesticBody": "The majority of our repointing scaffolding work is for domestic homeowners. Older properties across Kent and South East London — particularly Victorian and Edwardian terraces and semi-detached houses — often require repointing as part of routine maintenance.",
+  "domesticItems": [
+    {
+      "id": "d1",
+      "text": "Victorian and Edwardian terraced and semi-detached houses"
+    },
+    {
+      "id": "d2",
+      "text": "Detached properties with exposed brick elevations"
+    },
+    {
+      "id": "d3",
+      "text": "Bungalows with low eaves requiring eaves-level access"
+    },
+    {
+      "id": "d4",
+      "text": "Properties with chimney stacks requiring repointing"
+    },
+    {
+      "id": "d5",
+      "text": "Properties with gable ends requiring repointing"
+    },
+    {
+      "id": "d6",
+      "text": "Properties where damp is caused by failed mortar joints"
+    }
+  ],
+  "commercialHeading": "Commercial repointing scaffolding",
+  "commercialBody": "We provide repointing scaffolding for commercial properties of all types, from retail units and offices to care homes, schools and industrial buildings. Commercial repointing projects often require RAMS and may require a highway licence for front elevation access.",
+  "commercialItems": [
+    {
+      "id": "c1",
+      "text": "Retail units and commercial premises"
+    },
+    {
+      "id": "c2",
+      "text": "Office buildings and business parks"
+    },
+    {
+      "id": "c3",
+      "text": "Care homes and residential care facilities"
+    },
+    {
+      "id": "c4",
+      "text": "Schools and educational buildings"
+    },
+    {
+      "id": "c5",
+      "text": "Industrial units and warehouses"
+    },
+    {
+      "id": "c6",
+      "text": "Listed buildings and heritage properties"
+    }
+  ],
+  "accessHeading": "Access and safety for repointing scaffolding",
+  "accessBody": "Repointing scaffolding must comply with the Work at Height Regulations 2005. The scaffold needs to be close to the wall face to allow the operative to work on the mortar joints safely, and must be properly tied to the existing structure.",
+  "accessItems": [
+    {
+      "id": "a1",
+      "text": "Working platform close to the wall face for mortar joint access"
+    },
+    {
+      "id": "a2",
+      "text": "Multiple working levels for full-height elevation access"
+    },
+    {
+      "id": "a3",
+      "text": "Guard rails and toe boards on all working platforms"
+    },
+    {
+      "id": "a4",
+      "text": "Scaffold tied to the existing building at approved tie points"
+    },
+    {
+      "id": "a5",
+      "text": "Scaffold inspected weekly and after adverse weather"
+    },
+    {
+      "id": "a6",
+      "text": "RAMS provided for all commercial and heritage projects"
+    }
+  ],
+  "pricingHeading": "Repointing scaffolding costs",
+  "pricingBody": "The cost of repointing scaffolding depends on the size of the elevation, the height of the building, the number of elevations to be scaffolded, and the duration of the hire. Repointing is typically a longer hire than roofline work, as the operative works methodically across the full elevation.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Size of the elevation and height of the building"
+    },
+    {
+      "id": "pf2",
+      "text": "Number of elevations requiring scaffold"
+    },
+    {
+      "id": "pf3",
+      "text": "Duration of the hire"
+    },
+    {
+      "id": "pf4",
+      "text": "Access constraints including narrow passages"
+    },
+    {
+      "id": "pf5",
+      "text": "Highway licence requirements"
+    },
+    {
+      "id": "pf6",
+      "text": "Heritage or listed building requirements"
+    }
+  ],
+  "pricingCta": "Call us on 07956 491594 or use the contact form below for a free, no-obligation quote.",
+  "areasHeading": "Repointing scaffolding across Kent and South East London",
+  "areasBody": "We provide repointing scaffolding across the full coverage area including Dartford, Gravesend, Maidstone, Medway, Rochester, Chatham, Gillingham, Sittingbourne, Sevenoaks, Swanley, Swanscombe, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Beckenham, Rainham and Brockley.",
+  "areaLinks": [
+    {
+      "id": "8ae52394",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "349b4d4b",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "dd0b259a",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "61880b00",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "44854e21",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "e17026c9",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "0b4c4e4e",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "fe89aa00",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "f69d1de0",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "74372664",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "a42e6a80",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "d6436e45",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "dcbc9636",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "1a9433be",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "f51c9584",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "e22f008d",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "d0c7fee9",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "f9245f70",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "7d736c50",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "6dbcf282",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "e35eb8d1",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "09ea1c4e",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Scaffold for Bricklayers",
+      "href": "/scaffold-for-bricklayers"
+    },
+    {
+      "id": "rs2",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "rs4",
+      "label": "Heritage & Restoration Scaffolding",
+      "href": "/heritage-restoration-scaffolding"
+    },
+    {
+      "id": "rs5",
+      "label": "Rendering Scaffolding",
+      "href": "/rendering-scaffolding"
+    },
+    {
+      "id": "rs6",
+      "label": "Cladding & Facade Scaffolding",
+      "href": "/cladding-facade-scaffolding"
+    },
+    {
+      "id": "rs7",
+      "label": "High-Level Painting & Decorating",
+      "href": "/high-level-painting-decorating-scaffolding"
+    },
+    {
+      "id": "rs8",
+      "label": "Fascia, Soffit & Gutter Scaffolding",
+      "href": "/fascia-soffit-gutter-scaffolding"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do I need scaffolding for repointing?",
+      "a": "For most properties, yes. Repointing requires safe working access to every part of the affected elevation, from ground level to the eaves. The Work at Height Regulations 2005 require that work at height is carried out from a safe working platform. For properties where the mortar joints are above first-floor level, a scaffold is the safest and most practical solution."
+    },
+    {
+      "id": "faq2",
+      "q": "How long will the scaffold be up for repointing work?",
+      "a": "The duration depends on the size of the elevation and the extent of the repointing required. A typical domestic repointing project might require the scaffold for two to six weeks. Larger commercial projects will require the scaffold for longer. We can discuss the programme with your bricklayer or pointing contractor and agree a hire period."
+    },
+    {
+      "id": "faq3",
+      "q": "Can you scaffold a chimney for repointing?",
+      "a": "Yes. Chimney repointing is one of the most common repointing jobs we scaffold. We provide a chimney scaffold that gives access to all four faces of the stack for repointing, flaunching repairs and lead flashing work. See our dedicated chimney scaffolding page for more information."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you provide scaffolding for gable end repointing?",
+      "a": "Yes. Gable ends are often the most exposed part of a property and the first to show mortar deterioration. We provide scaffolding to the gable end that gives access to the full height of the gable, including the verge and barge board area."
+    },
+    {
+      "id": "faq5",
+      "q": "Can the scaffold be adapted as the repointing progresses up the wall?",
+      "a": "Yes. Repointing scaffolding is typically adapted as the work progresses — the working platform is raised as the operative works up the elevation. We can adapt the scaffold as required without a full strip and re-erect."
+    },
+    {
+      "id": "faq6",
+      "q": "Do you provide scaffolding for listed buildings and heritage properties?",
+      "a": "Yes. We work with heritage contractors and conservation specialists on listed buildings and heritage properties across Kent and South East London. We understand the care required when working on historic fabric and can provide a scaffold that gives safe access without causing damage."
+    },
+    {
+      "id": "faq7",
+      "q": "Do I need a licence to scaffold the front of my property for repointing?",
+      "a": "If the scaffold needs to be erected on the public pavement or highway — which is common for front elevation repointing — a licence from the local highway authority is required. We can advise on whether a licence is needed and assist with the application."
+    },
+    {
+      "id": "faq8",
+      "q": "Can the same scaffold be used for repointing and other repairs at the same time?",
+      "a": "Yes. If you have other work to carry out at the same time — such as rendering, painting or window replacement — we can design the scaffold to give access to all of these areas simultaneously, reducing the overall cost and disruption."
+    },
+    {
+      "id": "faq9",
+      "q": "How much does repointing scaffolding cost?",
+      "a": "The cost depends on the size of the elevation, the height of the building, the number of elevations and the duration of the hire. We provide free, no-obligation quotes for all repointing scaffolding projects. Call us on 07956 491594 or use the contact form to request a quote."
+    },
+    {
+      "id": "faq10",
+      "q": "Do you cover the whole of Kent and South East London for repointing scaffolding?",
+      "a": "Yes. We cover the full area including Dartford, Gravesend, Maidstone, Medway, Rochester, Chatham, Gillingham, Sittingbourne, Sevenoaks, Swanley, Swanscombe, Bromley, Bexley, Sidcup, Orpington, Welling, Crayford, Erith, Chislehurst, Beckenham, Rainham and Brockley."
+    },
+    {
+      "id": "faq11",
+      "q": "Are you insured for repointing scaffolding?",
+      "a": "Yes. We carry full public liability and employers liability insurance. We are Achilles-accredited and SSIP-certified. We can provide copies of our insurance certificates on request."
+    },
+    {
+      "id": "faq12",
+      "q": "What is the difference between repointing and rendering?",
+      "a": "Repointing involves removing and replacing the mortar joints between individual bricks, leaving the brick faces exposed. Rendering involves applying a continuous coat of mortar or render over the entire wall surface, covering both the bricks and the joints. Both require scaffolding for safe working access at height. See our dedicated rendering scaffolding page for more information about rendering projects."
+    },
+    {
+      "id": "faq13",
+      "q": "Can you provide RAMS for a commercial repointing project?",
+      "a": "Yes. We provide RAMS (risk assessment and method statement) for all commercial and heritage repointing projects. Our RAMS are reviewed and updated for each project and can be provided in advance of the scaffold erection."
+    }
+  ]
+}

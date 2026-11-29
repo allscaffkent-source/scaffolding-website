@@ -1,0 +1,306 @@
+{
+  "areaLinks": [
+    {
+      "label": "Dartford",
+      "href": "/scaffolding-dartford",
+      "id": "-L6KrKr087oQTp4Gwv9p0"
+    },
+    {
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend",
+      "id": "hynzswqEeDZn0iBMFLple"
+    },
+    {
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley",
+      "id": "BKRo4LSHf9gnG1493HES6"
+    },
+    {
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks",
+      "id": "LJcUIAD09t81gmOGaIgeA"
+    },
+    {
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone",
+      "id": "hTmaMB12gwd0csPtkuhjo"
+    },
+    {
+      "label": "Medway",
+      "href": "/scaffolding-in-medway",
+      "id": "YWQY1ae26rgtVQjul436H"
+    },
+    {
+      "label": "Bromley",
+      "href": "/scaffolding-in-bromley",
+      "id": "dJ3fLZLCPk2udbB7_5U4F"
+    },
+    {
+      "label": "Bexley",
+      "href": "/scaffolding-in-bexley",
+      "id": "2oVy2SybdJdAmBYojgdN3"
+    },
+    {
+      "label": "Sidcup",
+      "href": "/scaffolding-in-sidcup",
+      "id": "SCQzLwiVXY9hFcjRORg8G"
+    },
+    {
+      "label": "Orpington",
+      "href": "/scaffolding-in-orpington",
+      "id": "QJiA-KT-MViJbkQdl0GSY"
+    },
+    {
+      "label": "Welling",
+      "href": "/scaffolding-in-welling",
+      "id": "def5Ve5J_xLu9FJUcWzIh"
+    },
+    {
+      "label": "Crayford",
+      "href": "/scaffolding-in-crayford",
+      "id": "9pTHsHB0zCQerg3GoEmpS"
+    },
+    {
+      "label": "Erith",
+      "href": "/scaffolding-in-erith",
+      "id": "RxgyTcknjq6ttTYUFfb3w"
+    },
+    {
+      "label": "Chislehurst",
+      "href": "/scaffolding-in-chislehurst",
+      "id": "jKst8hlnD_ComVbO7YARm"
+    },
+    {
+      "label": "South East London",
+      "href": "/scaffolding-south-east-london",
+      "id": "gCEs9MZ45Mhc2xZ7qtQfZ"
+    },
+    {
+      "label": "Kent",
+      "href": "/scaffolding-kent",
+      "id": "KFnlf_p5lsAE8HUNGJXCR"
+    },
+    {
+      "id": "4b5d3d17",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "64363e2d",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "bd9e6e62",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "2fd7eecf",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "cab0f276",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "a2a1c640",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "b4dc3d6c",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "c95fa3be",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ],
+  "relatedServices": [
+    {
+      "label": "Scaffolding for Rendering",
+      "href": "/rendering-scaffolding",
+      "desc": "Roofers and renderers often work on the same project — re-roofing and re-rendering together",
+      "id": "tDesbUaE1S85PsXSo9RKN"
+    },
+    {
+      "label": "Scaffolding for Bricklayers",
+      "href": "/scaffolding-for-bricklayers",
+      "desc": "Brickwork and blockwork on extensions and new builds alongside roofing work",
+      "id": "loLJqFRN4LhHsz6G5R3mb"
+    },
+    {
+      "label": "Loft Conversion Scaffolding",
+      "href": "/loft-conversion-scaffolding",
+      "desc": "Roofing contractors working on loft conversion roof structures and coverings",
+      "id": "TRA6kS3jrQA2GrqcefED5"
+    },
+    {
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding",
+      "desc": "Specialist chimney access for repointing, flashing and stack repairs",
+      "id": "14VvYaxvdRJVLYMhXMIzO"
+    },
+    {
+      "label": "Domestic Scaffolding",
+      "href": "/domestic-scaffolding",
+      "desc": "General domestic scaffolding for homeowners across Kent and South East London",
+      "id": "0bG_W6J0zhWvGt2OHVRcG"
+    },
+    {
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "Commercial roofing projects and large-scale access requirements",
+      "id": "U-Gi7l4_wwUrb-4hqs5gC"
+    },
+    {
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "Edge protection for flat roofs and open perimeters on new build sites",
+      "id": "t7TsAztoChuj9fnEK4-dB"
+    },
+    {
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Scaffold erected and left for your own team to work from",
+      "id": "nKTB2wdOAd0tbWSv2ZKYT"
+    }
+  ],
+  "metaTitle": "Roofing Scaffolding Kent & South East London",
+  "metaDesc": "Roofing scaffold systems for re-roofing, repair, and chimney work across Kent and South East London. TG20 compliant, CISRS-trained, £10m insured. Free.",
+  "h1": "Roofing Scaffolding in Kent & South East London",
+  "eyebrow": "Roofing Scaffold Systems",
+  "breadcrumb": "Roofing Scaffolding",
+  "tagline": "Correctly designed roofing scaffold for re-roofing, repair, and chimney work — TG20 compliant, CISRS-trained operatives, free quotes across Kent and South East London.",
+  "introHeading": "Roofing scaffold designed for the work being carried out",
+  "introParagraphs": [
+    "Roofing work requires a scaffold that is designed specifically for the task — not a general-purpose access scaffold adapted to fit. The platform height, width, and loading capacity all need to be matched to the type of roof being worked on and the materials being handled. A scaffold that is too narrow, too low, or not rated for the load of new roof tiles will create unsafe working conditions and may fail a pre-work inspection.",
+    "All Scaffolding Services Kent Ltd designs and erects roofing scaffold across Kent and South East London. Every scaffold is designed around the specific roof geometry, the type of roofing work being carried out, and the materials involved. We work to TG20 compliance as standard, with bespoke design where the roof geometry or loading requirements fall outside the standard tube-and-fitting guidance.",
+    "Our CISRS-trained operatives are experienced in erecting roofing scaffold on all types of pitched roof — from simple two-storey terraces to complex multi-level roofs with hips, dormers, and valleys. We carry £10m public liability insurance and provide full handover documentation including a scaffold tag and inspection record."
+  ],
+  "systemsHeading": "Roofing scaffold systems",
+  "systemsBody": "The type of scaffold required for roofing work depends on the roof geometry, the height of the eaves, the type of work being carried out, and the access constraints of the site. The most common roofing scaffold configurations are described below.",
+  "systems": [
+    {
+      "name": "Eaves-level working platform",
+      "body": "The standard configuration for most domestic re-roofing work. A working platform is erected at eaves level, providing the roofer with a stable surface to work from and a safe place to stack materials. The platform width is determined by the working space required and the weight of materials to be stored — typically a minimum of 600mm clear working width, with wider platforms for heavier materials such as concrete tiles."
+    },
+    {
+      "name": "Ridge-level access",
+      "body": "Where work is required at or near the ridge — ridge tile replacement, lead flashing, or chimney work — additional scaffold is required to provide safe access at ridge level. This may be a separate chimney scaffold, a ladder beam bridging the roof slope, or a full scaffold to ridge height depending on the extent of the work."
+    },
+    {
+      "name": "Full perimeter scaffold",
+      "body": "For complete re-roofing projects or where work is required on all elevations, a full perimeter scaffold provides access to the entire roof from a continuous working platform. This is the most common configuration for larger domestic and commercial re-roofing projects, and allows materials to be loaded onto the scaffold from a single point and distributed around the building."
+    },
+    {
+      "name": "Temporary roof scaffold",
+      "body": "Where a roof needs to be stripped and replaced in stages, or where the weather is unpredictable, a temporary roof scaffold provides a weathertight enclosure over the existing roof structure. Aluminium scaffold frames support heavy-duty polythene sheeting to create a covered working environment, allowing roofing works to proceed in all weather conditions and protecting the building's interior from water ingress during the works."
+    }
+  ],
+  "loadingHeading": "Loading requirements for roofing scaffold",
+  "loadingBody": "Roofing materials are heavy. A pallet of concrete interlocking tiles weighs approximately 1,000kg, and a pallet of natural slate can weigh 800–1,200kg depending on the thickness. A roofing scaffold platform needs to be designed to carry the weight of the materials being stored on it, not just the weight of the operatives working from it.",
+  "loadingItems": [
+    "Standard scaffold boards are rated to 675kg/m² (medium duty) or 450kg/m² (light duty) — roofing scaffold should be specified to medium duty as a minimum",
+    "Pallet drops onto scaffold platforms are not permitted — materials must be hand-balled from the delivery vehicle to the platform or lifted using a materials hoist",
+    "The scaffold designer must account for the maximum anticipated load on each bay, including materials in transit and materials in storage",
+    "Where a materials hoist is used, the scaffold must be designed to carry the additional dynamic loads imposed by the hoist",
+    "All loading requirements are specified in the scaffold design and communicated to the principal contractor and roofing contractor before work begins"
+  ],
+  "safetyHeading": "Safety and compliance requirements",
+  "safetyBody": "Roofing work is classified as work at height under the Work at Height Regulations 2005. The scaffold must be designed, erected, and inspected in accordance with the relevant standards and guidance, including TG20 (the NASC guidance on tube-and-fitting scaffolding) and BS EN 12811 (the European standard for temporary works equipment).",
+  "safetyItems": [
+    "All roofing scaffold is erected to TG20 compliance or bespoke design as required by the roof geometry",
+    "Scaffold is inspected before first use, after any event that may have affected its stability (including high winds), and at intervals not exceeding seven days",
+    "Inspection records are provided to the client and retained for the duration of the hire period",
+    "All scaffold is fitted with toe boards, double guardrails, and brick guards where required to prevent materials falling from the platform",
+    "Where the scaffold is adjacent to a public pavement or highway, additional protection is provided in accordance with the highway licence conditions",
+    "Our scaffolders hold current CISRS cards — the industry standard qualification for scaffolding operatives in the UK",
+    "We carry £10m public liability insurance and employers liability insurance for all projects"
+  ],
+  "tg20Heading": "TG20 compliance and bespoke design",
+  "tg20Body": "TG20 is the NASC guidance document that sets out the standard configurations for tube-and-fitting scaffolding in the UK. A scaffold that falls within the TG20 standard configurations can be erected without a separate structural design — the TG20 guidance provides the design by reference. Where a scaffold falls outside the standard configurations — because of unusual loading, complex geometry, or proximity to other structures — a bespoke structural design is required.",
+  "tg20Items": [
+    "Most domestic roofing scaffold falls within the TG20 standard configurations and does not require a separate structural design",
+    "Commercial roofing scaffold, scaffold on tall buildings, and scaffold with unusual loading requirements may require a bespoke design",
+    "Where a bespoke design is required, we commission a structural engineer to produce the design and provide a copy to the client",
+    "All scaffold is erected in accordance with the design — whether TG20 or bespoke — and any deviation from the design must be approved before the scaffold is used"
+  ],
+  "inspectionHeading": "Scaffold inspection and handover",
+  "inspectionBody": "Before any roofing work begins, the scaffold must be inspected and a handover certificate issued. The handover certificate confirms that the scaffold has been erected in accordance with the design, that it is safe to use, and that it has been inspected by a competent person. The certificate must be retained on site for the duration of the works.",
+  "inspectionItems": [
+    "Pre-use inspection carried out by a CISRS-qualified scaffolder before the scaffold is handed over",
+    "Handover certificate issued to the principal contractor or client confirming the scaffold is safe to use",
+    "Weekly inspections carried out throughout the hire period and recorded on the scaffold inspection record",
+    "Post-event inspections carried out after any event that may have affected the scaffold's stability",
+    "Defects identified during inspection are rectified before the scaffold is returned to use"
+  ],
+  "ctaHeading": "Get a free roofing scaffold quote",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. Free site visits and written quotations across Kent and South East London.",
+  "faqHeading": "Frequently asked questions — roofing scaffolding",
+  "faqs": [
+    {
+      "q": "What is the difference between roofing scaffolding and general access scaffolding?",
+      "a": "Roofing scaffolding is designed specifically for work on pitched roofs. The platform height is set at eaves level to give the roofer safe access to the roof slope, the platform width is matched to the working space required and the weight of materials to be stored, and the scaffold is designed to carry the load of roofing materials. General access scaffolding may not be rated for the loads involved in roofing work and may not provide the correct platform height for safe roof access."
+    },
+    {
+      "q": "Does roofing scaffolding need to be TG20 compliant?",
+      "a": "Yes. All tube-and-fitting scaffolding in the UK should be erected to TG20 compliance or bespoke structural design. TG20 is the NASC guidance document that sets out the standard configurations for tube-and-fitting scaffolding. Where a scaffold falls within the standard configurations, TG20 compliance provides the design by reference. Where it falls outside the standard configurations, a bespoke structural design is required."
+    },
+    {
+      "q": "How wide does a roofing scaffold platform need to be?",
+      "a": "The minimum clear working width for a roofing scaffold platform is 600mm, but in practice most roofing scaffolds are wider than this to allow for material storage alongside the working space. The platform width is specified in the scaffold design and depends on the type of roofing work being carried out and the materials involved."
+    },
+    {
+      "q": "Can roofing materials be stored on the scaffold platform?",
+      "a": "Yes, but the scaffold must be designed to carry the weight of the materials being stored. Roofing materials are heavy — a pallet of concrete tiles can weigh 1,000kg — and the scaffold must be rated to medium duty (675kg/m²) as a minimum. Materials must be hand-balled onto the platform or lifted using a materials hoist; pallet drops onto scaffold platforms are not permitted."
+    },
+    {
+      "q": "How often does roofing scaffolding need to be inspected?",
+      "a": "Roofing scaffold must be inspected before first use, after any event that may have affected its stability (including high winds), and at intervals not exceeding seven days. Inspection records must be retained on site for the duration of the works."
+    },
+    {
+      "q": "Do I need a highway licence for roofing scaffolding?",
+      "a": "If the scaffold needs to be erected over a public pavement or highway, a licence from the relevant local authority is required. We manage all highway licence applications on behalf of our clients."
+    },
+    {
+      "q": "What areas do you cover for roofing scaffolding?",
+      "a": "We provide roofing scaffolding across Kent and South East London, including Dartford, Gravesend, Chatham, Rochester, Gillingham, Maidstone, Tonbridge, Sevenoaks, Bromley, Bexley, Sidcup, Erith, and all surrounding towns and villages."
+    }
+  ]
+}

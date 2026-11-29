@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for Underpinning | All Scaffolding Kent",
+    "description": "Safe scaffold access for underpinning works in Kent and South East London. Constructionline Gold accredited. Free site surveys and written quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Underpinning",
+    "intro": "Underpinning projects require scaffold that provides safe access to the foundation zone, supports temporary propping of the structure above, and protects the property and public during excavation and concrete works. All Scaffolding Services Kent has over 34 years of scaffolding industry experience supporting structural engineers and specialist contractors on underpinning projects across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Underpinning Projects Need Specialist Scaffolding",
+    "body": "Underpinning involves working at or below ground level adjacent to an existing structure. A properly designed scaffold provides safe access to the working area, supports temporary propping of the wall or floor above, and protects the public and adjacent properties. CDM 2015 applies to most underpinning projects."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Temporary propping",
+      "desc": "Temporary propping systems supporting the structure above during excavation and underpinning works."
+    },
+    {
+      "id": "a2",
+      "title": "Shoring scaffold",
+      "desc": "A shoring scaffold providing lateral support to the existing structure during underpinning."
+    },
+    {
+      "id": "a3",
+      "title": "Access scaffold",
+      "desc": "A working scaffold providing safe access to the underpinning zone for excavation, formwork, and concrete works."
+    },
+    {
+      "id": "a4",
+      "title": "Hoarding",
+      "desc": "Hoarding protecting the public and adjacent properties during excavation works."
+    },
+    {
+      "id": "a5",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all open excavations and working edges."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for underpinning?",
+      "a": "Yes. We provide scaffolding for underpinning projects across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with structural engineers?",
+      "a": "Yes. We regularly work alongside structural engineers and specialist underpinning contractors, providing scaffolding and temporary propping that meets the design requirements."
+    },
+    {
+      "id": "f3",
+      "q": "Do you provide method statements for underpinning?",
+      "a": "Yes. We provide written risk assessments and method statements on every project."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for underpinning cost?",
+      "a": "Cost depends on the scope of works, depth of excavation, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/scaffolding-for-party-wall-works",
+    "/scaffolding-for-extensions",
+    "/scaffolding-for-brickwork-repairs",
+    "/domestic-scaffolding"
+  ]
+}

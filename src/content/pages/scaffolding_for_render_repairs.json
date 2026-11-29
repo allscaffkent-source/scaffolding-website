@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Render Repairs Kent & SE London | All Scaffolding",
+    "description": "Scaffold access for render repair and replacement in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Render Repairs",
+    "intro": "Render repairs and full re-rendering require safe, stable access to the entire elevation. Whether you are patching blown render, applying a new base coat, or installing a through-coloured silicone render system, the right scaffold makes the job safer and faster. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing scaffold for rendering contractors and homeowners across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Render Repairs Need the Right Scaffold",
+    "body": "Rendering requires operatives to work across the full elevation in a consistent sequence — applying scratch coat, base coat, and finish coat in controlled lifts. The scaffold must provide a working platform at the correct height for each lift, with sufficient room to work and store materials. A poorly designed scaffold forces the renderer to work at awkward heights, compromising the quality of the finish. We work closely with rendering contractors to design scaffold that suits their working method."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Full elevation scaffold",
+      "desc": "A full independent scaffold covering the entire elevation — essential for whole-house re-rendering."
+    },
+    {
+      "id": "a2",
+      "title": "Partial elevation scaffold",
+      "desc": "A scaffold covering only the affected section — cost-effective for localised render repairs."
+    },
+    {
+      "id": "a3",
+      "title": "Reveal and return scaffold",
+      "desc": "Extended scaffold to cover window and door reveals and return elevations where render meets a corner."
+    },
+    {
+      "id": "a4",
+      "title": "Gable end scaffold",
+      "desc": "Access to the gable end for rendering the verge and upper masonry."
+    },
+    {
+      "id": "a5",
+      "title": "Scaffold with debris netting",
+      "desc": "Debris netting fitted to the scaffold to contain render splatter and protect the public and adjacent properties."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for render repairs?",
+      "a": "For any render work above ground level, scaffold is almost always required. Even for small patches, a stable working platform is essential for a good finish and for the safety of the operative."
+    },
+    {
+      "id": "f2",
+      "q": "How long does scaffold for rendering stay up?",
+      "a": "For a typical house, rendering takes three to seven days depending on the system and weather. The scaffold is usually hired for two to three weeks to allow for drying time and any remedial work."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with rendering contractors?",
+      "a": "Yes — we have established working relationships with rendering contractors across Kent and South East London. We understand the specific scaffold requirements for different render systems and can design the scaffold to suit the contractor's working method."
+    },
+    {
+      "id": "f4",
+      "q": "Can debris netting be added to the scaffold?",
+      "a": "Yes — we can fit debris netting, monarflex sheeting, or scaffold sheeting to contain render splatter and protect adjacent properties and the public."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below. We will visit the site and provide a free quotation."
+    }
+  ]
+}

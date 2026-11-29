@@ -1,0 +1,246 @@
+{
+  "metaTitle": "Scaffolding in Romford, Essex | All Scaffold Services",
+  "metaDesc": "Professional scaffolding in Romford, Essex. Domestic, commercial, roofing and emergency scaffolding. Free quotes, fully insured, CISRS-trained operatives.",
+  "h1": "Scaffolding in Romford",
+  "eyebrow": "Essex Scaffolding Contractor",
+  "breadcrumb": "Scaffolding in Romford",
+  "tagline": "Reliable scaffolding across Romford and the surrounding Essex area.",
+  "coreAreaBody1": "All Scaffolding Services Kent Ltd provides professional scaffolding throughout Romford, in the London Borough of Havering. Romford is a major commercial and residential centre on the Essex border, with a large and varied housing stock. We cover Romford town centre, Collier Row, Harold Wood, Harold Hill, Gidea Park, Rise Park and the surrounding areas.",
+  "coreAreaBody2": "We cover all RM1, RM2, RM3 and RM7 postcodes and the surrounding areas. Whether you need a single-lift domestic scaffold or a complex commercial structure, we provide free site visits and written quotations.",
+  "coreAreaBody3": "We hold Constructionline Gold membership and Achilles SSIP accreditation, carry £10m public liability insurance, and our scaffolders hold CISRS cards.",
+  "domesticBody1": "Romford's housing stock is extensive and varied, including Victorian and Edwardian terraces in the town centre, inter-war semis in Collier Row and Gidea Park, large post-war estates in Harold Hill, and modern residential developments. The London Borough of Havering has one of the largest housing stocks in outer London.",
+  "domesticBody2": "Our domestic service covers chimney scaffolding, roof access, extension scaffolding and full house wraps for major renovation works across Romford.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Romford."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Birdcage and independent chimney scaffolds for repointing, flaunching, pot replacement and chimney rebuilds in Romford."
+    },
+    {
+      "id": "ds3",
+      "heading": "Extension scaffolding",
+      "body": "Rear and side extension scaffolding for single and double-storey additions on Romford properties."
+    },
+    {
+      "id": "ds4",
+      "heading": "Loft conversion scaffolding",
+      "body": "Dormer and loft conversion scaffolding for Romford homes, including temporary roof protection."
+    },
+    {
+      "id": "ds5",
+      "heading": "Painting and rendering",
+      "body": "Facade access scaffolding for external painting, rendering and insulation work across Romford."
+    }
+  ],
+  "commercialBody1": "Romford has a major town centre with the Liberty Shopping Centre, extensive retail, office and public sector buildings. We provide scaffolding for all commercial property types in the London Borough of Havering.",
+  "commercialBody2": "Our commercial scaffolding team has experience working in live commercial environments with full method statements and risk assessments provided.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Romford and the RM1–RM7 postcode area."
+    },
+    {
+      "id": "ti2",
+      "heading": "Bricklayers",
+      "body": "Working platforms for brickwork, blockwork and masonry repairs on Romford properties."
+    },
+    {
+      "id": "ti3",
+      "heading": "Painters and decorators",
+      "body": "Facade access scaffolding for exterior painting and decorating contracts in Romford."
+    },
+    {
+      "id": "ti4",
+      "heading": "Solar installers",
+      "body": "Roof-level scaffolding for solar PV installations on Romford homes and commercial buildings."
+    }
+  ],
+  "highwaysBody1": "Scaffolding on Romford's public highways requires a licence from the London Borough of Havering. We manage the full licence application process on your behalf.",
+  "highwaysBody2": "We include highway licence costs in our quotations so there are no unexpected charges on your Romford project.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Romford property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Confirm and schedule",
+      "body": "Confirm the quote and we schedule erection at a time that suits you."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Our CISRS-trained team erects the scaffold and hands it over with a formal inspection certificate."
+    },
+    {
+      "id": "hw4",
+      "step": "Strike and clear",
+      "body": "When your work is complete, we strike the scaffold promptly and leave the site clean."
+    }
+  ],
+  "whyItems": [
+    {
+      "id": "w4",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Emergency response available 24 hours"
+    }
+  ],
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Romford town centre",
+      "body": "RM1 — the commercial heart of Romford with the Liberty Shopping Centre."
+    },
+    {
+      "id": "la2",
+      "name": "Collier Row",
+      "body": "RM5 — residential area with inter-war semis."
+    },
+    {
+      "id": "la3",
+      "name": "Harold Wood",
+      "body": "RM3 — residential area in north Romford."
+    },
+    {
+      "id": "la4",
+      "name": "Harold Hill",
+      "body": "RM3 — large post-war residential estate."
+    },
+    {
+      "id": "la5",
+      "name": "Gidea Park",
+      "body": "RM2 — residential area with Edwardian and inter-war properties."
+    },
+    {
+      "id": "la6",
+      "name": "Rise Park",
+      "body": "RM1 — residential area in north Romford."
+    }
+  ],
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Brentwood",
+      "href": "/scaffolding-in-brentwood"
+    },
+    {
+      "id": "nl2",
+      "label": "Thurrock",
+      "href": "/scaffolding-in-thurrock"
+    },
+    {
+      "id": "nl3",
+      "label": "Rainham",
+      "href": "/scaffolding-in-rainham"
+    },
+    {
+      "id": "nl4",
+      "label": "Hornchurch",
+      "href": "/scaffolding-in-hornchurch"
+    },
+    {
+      "id": "nl5",
+      "label": "Essex scaffolding hub",
+      "href": "/scaffolding-essex"
+    }
+  ],
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers"
+    },
+    {
+      "id": "sl4",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl6",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    }
+  ],
+  "ctaBody": "Call us on 07956 491594 or complete the form below. We cover all RM1–RM7 postcodes and surrounding areas.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Romford?",
+      "a": "Yes. We cover all Romford RM1, RM2, RM3 and RM7 postcodes, as well as surrounding areas including Collier Row, Harold Wood, Harold Hill and Gidea Park."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you erect scaffolding in Romford?",
+      "a": "For standard domestic projects we typically erect within 3–5 working days of confirmation. Emergency scaffolding is available 24 hours a day."
+    },
+    {
+      "id": "faq3",
+      "q": "Do I need a licence for scaffolding on the pavement in Romford?",
+      "a": "Yes. Scaffolding on Romford's public highways requires a licence from the London Borough of Havering. We manage this process on your behalf."
+    },
+    {
+      "id": "faq4",
+      "q": "Are you insured to work in Romford?",
+      "a": "Yes. We carry £10 million public liability insurance and all operatives are CISRS-trained and hold valid CSCS cards."
+    },
+    {
+      "id": "faq5",
+      "q": "Do you provide scaffolding for commercial projects in Romford?",
+      "a": "Yes. We provide scaffolding for offices, retail units, industrial buildings and public sector projects throughout Romford and the London Borough of Havering."
+    },
+    {
+      "id": "faq6-affolding_in_romford",
+      "q": "What types of scaffolding work do you carry out in Romford?",
+      "a": "We carry out all types of scaffolding work in Romford, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Romford is a town in the London Borough of Havering within our extended coverage area. The town has a mix of Victorian terraces and post-war housing. We provide a free quotation for any scaffolding project in Romford — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-affolding_in_romford",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Romford?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Romford. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-affolding_in_romford",
+      "q": "Do you need a highway licence for scaffolding in Romford?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Romford with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from the London Borough of Havering. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-affolding_in_romford",
+      "q": "How long does scaffolding typically stay up in Romford?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Romford, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-affolding_in_romford",
+      "q": "How far is Romford from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the A2, M25 and M20. Romford is within our coverage area, and we serve Brentwood, Hornchurch, Barking and the East London/Essex border as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchBody": [
+    "Homeowners and contractors across Romford search for scaffolding services covering the RM1–RM7 postcode areas. All Scaffolding Services Kent Ltd covers the full Romford area and surrounding Essex and East London towns.",
+    "Whether you are searching for scaffolding in Collier Row, Harold Wood, Harold Hill, Gidea Park or Rise Park, our team can reach you quickly and provide a free written quotation."
+  ]
+}

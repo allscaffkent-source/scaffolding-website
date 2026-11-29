@@ -1,0 +1,254 @@
+{
+  "metaTitle": "Scaffolding for New Builds in Kent & South East London",
+  "metaDesc": "Scaffolding for new build homes and self-build projects across Kent and South East London. All phases from groundworks to completion. SSIP accredited. Free.",
+  "breadcrumb": "Scaffolding for New Builds",
+  "eyebrow": "New Build Scaffolding",
+  "h1": "Scaffolding for New Build Homes in Kent & South East London",
+  "tagline": "Scaffolding for new build homes and self-build projects across Kent and South East London. All phases from brickwork through to roofing and completion.",
+  "introHeading": "Scaffolding for new build homes",
+  "introParagraphs": [
+    "Building a new home — whether as a self-builder, a small developer or a homeowner commissioning a replacement dwelling — requires scaffolding at multiple stages of the construction process. From the initial brickwork through to the roof, the scaffold needs to be designed to support each phase of the build and adapted as the work progresses.",
+    "We work with self-builders, small developers, architects and main contractors on new build home projects across Kent and South East London. We understand the programme requirements of new build construction and the importance of having the scaffold ready when each trade needs it.",
+    "This page covers scaffolding for individual new build homes and small residential developments. For larger developer projects, see our dedicated page for scaffolding for developers."
+  ],
+  "phasesHeading": "Scaffolding phases for a new build home",
+  "phasesBody": "A new build home typically requires scaffold at several distinct phases of construction. We plan the scaffold programme from the outset to ensure the scaffold is in place when each trade needs it.",
+  "phases": [
+    {
+      "id": "ph1",
+      "heading": "Brickwork and blockwork phase",
+      "body": "Scaffold for the brickwork and blockwork phase of the build, providing safe working platforms at each lift as the walls rise. The scaffold is adapted as the walls reach each storey."
+    },
+    {
+      "id": "ph2",
+      "heading": "Roof structure phase",
+      "body": "Scaffold for the roof structure phase, providing safe access for the carpenter or timber frame erector. The scaffold is designed to support the roof structure during erection."
+    },
+    {
+      "id": "ph3",
+      "heading": "Roofing phase",
+      "body": "Full roof access scaffold for the roofing contractor, providing safe working platforms, edge protection and ridge access for tile or slate laying."
+    },
+    {
+      "id": "ph4",
+      "heading": "External finishing phase",
+      "body": "Scaffold for external finishing works including rendering, cladding, window installation and external decoration. The scaffold may be adapted or partially struck as each trade completes."
+    },
+    {
+      "id": "ph5",
+      "heading": "Chimney and stack phase",
+      "body": "Chimney scaffold for the bricklayer and roofer to complete the chimney stack, flashing and pot installation."
+    },
+    {
+      "id": "ph6",
+      "heading": "Final completion",
+      "body": "The scaffold is struck on completion of all external works. We will agree the striking programme with you and ensure the scaffold is removed promptly to allow the site to be cleared."
+    }
+  ],
+  "typesHeading": "Types of new build scaffolding",
+  "workTypes": [
+    {
+      "id": "wt1",
+      "heading": "Self-build homes",
+      "body": "Scaffolding for self-build projects managed by the homeowner. We are experienced in working with self-builders and can advise on the scaffold programme and phasing."
+    },
+    {
+      "id": "wt2",
+      "heading": "Replacement dwellings",
+      "body": "Scaffolding for replacement dwelling projects where an existing property is demolished and a new home built on the same plot."
+    },
+    {
+      "id": "wt3",
+      "heading": "Small residential developments",
+      "body": "Scaffolding for small residential developments of two to ten units. We work with small developers and their main contractors."
+    },
+    {
+      "id": "wt4",
+      "heading": "Timber frame new builds",
+      "body": "Scaffolding for timber frame new builds, designed to support the frame erection and subsequent trades. We work with timber frame suppliers and erectors."
+    },
+    {
+      "id": "wt5",
+      "heading": "Barn conversions and new builds",
+      "body": "Scaffolding for barn conversion and new build projects in rural Kent. We are experienced in working on agricultural sites with restricted access."
+    },
+    {
+      "id": "wt6",
+      "heading": "Annexes and garden rooms",
+      "body": "Scaffolding for annexe and garden room construction. Smaller new build structures requiring safe access for brickwork and roofing."
+    }
+  ],
+  "pricingHeading": "Scaffolding costs for new build homes",
+  "pricingBody": "New build scaffolding costs depend on the size of the property, the number of phases required, the access constraints and the total duration of hire. We provide free, no-obligation quotes for all new build scaffolding projects.",
+  "pricingFactors": [
+    {
+      "id": "pf1",
+      "text": "Property size and number of storeys"
+    },
+    {
+      "id": "pf2",
+      "text": "Number of scaffold phases required"
+    },
+    {
+      "id": "pf3",
+      "text": "Site access constraints and ground conditions"
+    },
+    {
+      "id": "pf4",
+      "text": "Chimney stack and specialist access requirements"
+    },
+    {
+      "id": "pf5",
+      "text": "Total duration of hire from groundworks to completion"
+    }
+  ],
+  "pricingCta": "Call 07956 491594 for a free quote or complete the form below.",
+  "areasHeading": "Areas we cover for new build scaffolding",
+  "areasBody": "We cover all of Kent and South East London from our base in Hextable:",
+  "areaLinks": [
+    {
+      "id": "al1",
+      "label": "Dartford",
+      "href": "/scaffolding-dartford"
+    },
+    {
+      "id": "al2",
+      "label": "Gravesend",
+      "href": "/scaffolding-in-gravesend"
+    },
+    {
+      "id": "al3",
+      "label": "Sevenoaks",
+      "href": "/scaffolding-in-sevenoaks"
+    },
+    {
+      "id": "al4",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "al5",
+      "label": "Maidstone",
+      "href": "/scaffolding-in-maidstone"
+    },
+    {
+      "id": "al6",
+      "label": "Medway",
+      "href": "/scaffolding-in-medway"
+    },
+    {
+      "id": "al7",
+      "label": "Swanley",
+      "href": "/scaffolding-in-swanley"
+    },
+    {
+      "id": "al8",
+      "label": "Westerham",
+      "href": "/scaffolding-in-westerham"
+    },
+    {
+      "id": "al9",
+      "label": "West Malling",
+      "href": "/scaffolding-in-west-malling"
+    },
+    {
+      "id": "al10",
+      "label": "Paddock Wood",
+      "href": "/scaffolding-in-paddock-wood"
+    },
+    {
+      "id": "al11",
+      "label": "Snodland",
+      "href": "/scaffolding-in-snodland"
+    },
+    {
+      "id": "al12",
+      "label": "Longfield",
+      "href": "/scaffolding-in-longfield"
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "New Build Developer Scaffolding",
+      "href": "/new-build-developer-scaffolding"
+    },
+    {
+      "id": "rs2",
+      "label": "Timber Frame Scaffolding",
+      "href": "/timber-frame-scaffolding"
+    },
+    {
+      "id": "rs3",
+      "label": "Extension Scaffolding",
+      "href": "/extension-scaffolding"
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding for Developers",
+      "href": "/scaffolding-for-developers"
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffolding for Builders",
+      "href": "/builders-scaffold-kent"
+    },
+    {
+      "id": "rs6",
+      "label": "Chimney Scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "auto_scaffolding_kent",
+      "href": "/scaffolding-kent",
+      "label": "Scaffolding Across Kent"
+    },
+    {
+      "id": "auto_scaffolding_south_ea",
+      "href": "/scaffolding-south-east-london",
+      "label": "Scaffolding South East London"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "How many scaffold phases does a new build home need?",
+      "a": "A typical new build home requires scaffold at three to five phases: brickwork, roof structure, roofing, external finishing and chimney. The exact number of phases depends on the design and construction method. We will plan the scaffold programme with you from the outset."
+    },
+    {
+      "id": "faq2",
+      "q": "Can you provide scaffold for a self-build project?",
+      "a": "Yes. We work regularly with self-builders across Kent and South East London. We understand the programme requirements of self-build projects and can advise on the scaffold phasing."
+    },
+    {
+      "id": "faq3",
+      "q": "How long does new build scaffolding take to erect?",
+      "a": "The initial scaffold erection for a new build home typically takes one to two days, depending on the size of the property. Subsequent phases are typically quicker as the scaffold is adapted rather than erected from scratch."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you work with timber frame new builds?",
+      "a": "Yes. We are experienced in scaffolding timber frame new builds. We work with timber frame suppliers and erectors to ensure the scaffold is in place when the frame arrives on site."
+    },
+    {
+      "id": "faq5",
+      "q": "How much does scaffolding for a new build home cost?",
+      "a": "New build scaffolding costs depend on the size of the property, the number of phases required and the total duration of hire. We provide free, no-obligation quotes for all new build scaffolding projects. Call 07956 491594 or complete the form below."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide scaffolding for a new build that is being constructed in phases?",
+      "a": "Yes. Phased construction is common on larger new build projects, and we can provide scaffolding for each phase as it reaches the appropriate stage of construction. We work with the site manager to agree the scaffold programme for each phase and to ensure scaffolding is available when needed. We are experienced in working on managed construction sites and can provide the documentation required by the principal contractor."
+    },
+    {
+      "id": "faq7",
+      "q": "What is the difference between a new build scaffold and a refurbishment scaffold?",
+      "a": "A new build scaffold is designed to support the construction of a new structure from the ground up, providing access to each floor level as the building rises. It typically needs to carry heavier loads than a refurbishment scaffold, as it needs to support not just the workers but also the materials being lifted and stored on the scaffold. A refurbishment scaffold is designed to provide access to an existing building for repair, maintenance or alteration works, and is typically lighter in construction. We design every scaffold to the appropriate load specification for the work being carried out."
+    },
+    {
+      "id": "faq8",
+      "q": "Can you provide scaffolding for a new build self-build project?",
+      "a": "Yes. We work with self-builders as well as professional developers and contractors. For self-build projects, we provide the same standard of scaffolding, documentation and inspection service as for any other project. We can advise on the scaffold requirements for your specific design and provide a quotation based on the drawings or a site survey. We are happy to work directly with self-builders who are managing their own project without a main contractor."
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "metaTitle": "Scaffolding in Dover | All Scaffolding Services Kent",
+  "metaDesc": "Scaffolding company serving Dover CT16–CT17. Constructionline Gold, Achilles accreditation, fully insured. Domestic, commercial and trade. Free quotes.",
+  "h1": "Scaffolding in Dover",
+  "eyebrow": "Dover — CT16 to CT17",
+  "breadcrumb": "Scaffolding in Dover",
+  "tagline": "Professional scaffolding for homeowners, builders, roofers and contractors in Dover — fully insured, Achilles accreditation, Constructionline Gold.",
+  "coreAreaHeading": "Scaffolding across Dover",
+  "coreAreaBody1": "Dover is Kent's busiest port town, with a mix of Victorian terraces, Edwardian semis, post-war housing and commercial buildings. Our base in Hextable, Swanley is approximately 50–60 minutes from Dover via the A2/M2, giving us reliable access to the town and the surrounding villages.",
+  "coreAreaBody2": "Dover's housing stock includes a large number of Victorian and Edwardian properties in the town centre and surrounding streets, as well as post-war council housing and more recent developments. The town also has significant commercial and port-related infrastructure.",
+  "coreAreaBody3": "We hold Constructionline Gold accreditation and Achilles accreditation. We carry £10m public liability insurance and our scaffolders hold CISRS cards.",
+  "domesticHeading": "Domestic scaffolding in Dover",
+  "domesticBody1": "We provide domestic scaffolding across Dover for roof replacement, chimney work, loft conversions, extensions, rendering and repointing.",
+  "domesticBody2": "Dover's Victorian and Edwardian terraces are common in the town centre and require careful scaffold design on narrow streets.",
+  "domesticServices": [
+    {
+      "id": "ds1",
+      "heading": "Roof scaffolding",
+      "body": "Safe roof-level access for re-roofing, pitched roof repairs, flat roof replacement, and fascia, soffit and gutter work across Dover."
+    },
+    {
+      "id": "ds2",
+      "heading": "Chimney scaffolding",
+      "body": "Chimney repointing, pot replacement and lead flashing repairs on Dover's period properties."
+    },
+    {
+      "id": "ds3",
+      "heading": "Loft conversion scaffolding",
+      "body": "Scaffolding for loft conversions and dormer construction across Dover."
+    },
+    {
+      "id": "ds4",
+      "heading": "Extension scaffolding",
+      "body": "Single and two-storey extensions across Dover's housing stock."
+    },
+    {
+      "id": "ds5",
+      "heading": "Rendering and painting scaffolding",
+      "body": "Full elevation access for renderers and painters working on Dover properties."
+    },
+    {
+      "id": "ds6",
+      "heading": "Repointing scaffolding",
+      "body": "Brickwork repointing and repairs on Dover's period housing stock."
+    }
+  ],
+  "roofingHeading": "Roofing scaffolding in Dover",
+  "roofingBody1": "Dover has a large stock of period properties with pitched roofs requiring proper scaffold access for re-roofing and repair work.",
+  "roofingBody2": "We provide full roof-level access scaffolding for all types of roofing work in Dover.",
+  "roofingBody3": "We work regularly with roofing contractors in Dover. Call us on 07956 491594.",
+  "loftExtensionHeading": "Loft conversions and extensions in Dover",
+  "loftExtensionBody1": "Loft conversions and extensions are popular in Dover's Victorian and Edwardian properties.",
+  "loftExtensionBody2": "We provide scaffolding for loft conversions and extensions across Dover.",
+  "loftExtensionBody3": "Contact us to discuss your loft conversion or extension project in Dover.",
+  "commercialHeading": "Commercial scaffolding in Dover",
+  "commercialBody1": "Dover has significant commercial, retail and port-related premises requiring access scaffolding. We provide commercial scaffolding across Dover and the surrounding area.",
+  "commercialBody2": "We hold Constructionline Gold and Achilles accreditation, meeting the requirements of commercial clients.",
+  "commercialBody3": "For commercial scaffolding in Dover, call us on 07956 491594.",
+  "tradeHeading": "Scaffolding for trade contractors in Dover",
+  "tradeBody1": "We work regularly with roofing contractors, builders and bricklayers in Dover.",
+  "tradeItems": [
+    {
+      "id": "ti1",
+      "heading": "Roofing contractors",
+      "body": "Roof-level access scaffolding for roofers working across Dover."
+    },
+    {
+      "id": "ti2",
+      "heading": "Builders and main contractors",
+      "body": "Scaffolding for domestic and commercial builds across Dover. Constructionline Gold accredited."
+    },
+    {
+      "id": "ti3",
+      "heading": "Bricklayers",
+      "body": "Scaffolding for brickwork repairs and repointing across Dover."
+    },
+    {
+      "id": "ti4",
+      "heading": "Renderers and plasterers",
+      "body": "Full elevation access for renderers working across Dover."
+    }
+  ],
+  "tradeBody2": "Call us on 07956 491594 to discuss your trade requirements in Dover.",
+  "tempRoofHeading": "Temporary roof systems in Dover",
+  "tempRoofBody1": "We provide temporary roof systems for storm-damaged properties across Dover.",
+  "tempRoofBody2": "Temporary roof systems are also used during planned re-roofing projects.",
+  "tempRoofBody3": "For emergency temporary roof systems in Dover, call us on 07956 491594.",
+  "chimneyHeading": "Chimney scaffolding in Dover",
+  "chimneyBody1": "Dover's Victorian and Edwardian properties have chimney stacks requiring regular maintenance.",
+  "chimneyBody2": "We provide chimney scaffolding across Dover, designed around each specific property.",
+  "chimneyBody3": "For chimney scaffolding in Dover, call us on 07956 491594.",
+  "hireHeading": "Scaffolding hire in Dover",
+  "hireBody1": "We provide scaffolding hire across Dover for domestic and commercial projects.",
+  "hireBody2": "",
+  "hireBody3": "For scaffolding hire in Dover, call us on 07956 491594.",
+  "emergencyHeading": "Emergency scaffolding in Dover",
+  "emergencyBody1": "We provide emergency scaffolding across Dover for storm damage and structural emergencies.",
+  "emergencyBody2": "Call us on 07956 491594 for emergency scaffolding in Dover.",
+  "propertyTypesHeading": "Property types we work on in Dover",
+  "propertyTypesBody1": "Dover has a mix of Victorian, Edwardian and post-war housing alongside commercial and port-related buildings.",
+  "propertyTypes": [
+    {
+      "id": "pt1",
+      "heading": "Victorian and Edwardian terraces",
+      "body": "Common across Dover's town centre streets."
+    },
+    {
+      "id": "pt2",
+      "heading": "Post-war semi-detached houses",
+      "body": "Common across Dover's residential areas."
+    },
+    {
+      "id": "pt3",
+      "heading": "Commercial and retail premises",
+      "body": "Town centre and port-related commercial buildings."
+    },
+    {
+      "id": "pt4",
+      "heading": "Modern residential",
+      "body": "Post-war and new-build estates on the outskirts of Dover."
+    }
+  ],
+  "highwaysHeading": "Highways and pavement licences in Dover",
+  "highwaysBody1": "Scaffolding over a public pavement in Dover requires a licence from Dover District Council.",
+  "highwaysBody2": "",
+  "highwaysBody3": "Contact us to discuss highway licence requirements for your Dover project.",
+  "highwayLinkText": "Dover District Council highways",
+  "highwayLinkUrl": "https://www.dover.gov.uk",
+  "howItWorksHeading": "How we work in Dover",
+  "howItWorksIntro": "Our process is straightforward from first contact to scaffold removal.",
+  "howItWorksSteps": [
+    {
+      "id": "hw1",
+      "step": "Free site visit and quote",
+      "body": "We visit your Dover property and provide a written quotation at no charge."
+    },
+    {
+      "id": "hw2",
+      "step": "Design and planning",
+      "body": "We design the scaffold around your specific property and project."
+    },
+    {
+      "id": "hw3",
+      "step": "Erection and handover",
+      "body": "Safe erection by CISRS-carded scaffolders with written inspection record."
+    },
+    {
+      "id": "hw4",
+      "step": "Inspection and adaptation",
+      "body": "Regular inspections throughout the hire period."
+    },
+    {
+      "id": "hw5",
+      "step": "Dismantling and clearance",
+      "body": "Prompt dismantling and site clearance on completion."
+    }
+  ],
+  "whyHeading": "Why choose All Scaffolding Services for Dover?",
+  "whyItems": [
+    {
+      "id": "w5",
+      "text": "Free site visits and written quotations"
+    },
+    {
+      "id": "w6",
+      "text": "Covering Dover and the surrounding villages"
+    }
+  ],
+  "localAreasHeading": "Areas we cover in and around Dover",
+  "localAreasIntro": "We cover Dover and the surrounding villages.",
+  "localAreaItems": [
+    {
+      "id": "la1",
+      "name": "Dover town centre",
+      "body": "CT16 — the main commercial and residential area."
+    },
+    {
+      "id": "la2",
+      "name": "River and Kearsney",
+      "body": "CT16 — to the north of the town."
+    },
+    {
+      "id": "la3",
+      "name": "Temple Ewell",
+      "body": "CT16 — village to the north-west."
+    },
+    {
+      "id": "la4",
+      "name": "Whitfield",
+      "body": "CT16 — to the north of Dover."
+    },
+    {
+      "id": "la5",
+      "name": "Capel-le-Ferne",
+      "body": "CT18 — coastal village to the west."
+    }
+  ],
+  "localAreasBody": "We cover CT16–CT17 and the surrounding postcodes.",
+  "nearbyHeading": "Nearby areas we also cover",
+  "nearbyLinks": [
+    {
+      "id": "nl1",
+      "label": "Deal",
+      "href": "/scaffolding-in-deal"
+    },
+    {
+      "id": "nl2",
+      "label": "Folkestone",
+      "href": "/scaffolding-in-folkestone"
+    },
+    {
+      "id": "nl3",
+      "label": "Canterbury",
+      "href": "/scaffolding-in-canterbury"
+    },
+    {
+      "id": "nl4",
+      "label": "Ashford",
+      "href": "/scaffolding-in-ashford"
+    },
+    {
+      "id": "nl5",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "nl6",
+      "label": "Margate",
+      "href": "/scaffolding-in-margate"
+    },
+    {
+      "id": "nl7",
+      "label": "Ramsgate",
+      "href": "/scaffolding-in-ramsgate"
+    },
+    {
+      "id": "nl8",
+      "label": "Whitstable",
+      "href": "/scaffolding-in-whitstable"
+    }
+  ],
+  "serviceLinksHeading": "Our scaffolding services",
+  "serviceLinks": [
+    {
+      "id": "sl1",
+      "label": "Domestic scaffolding",
+      "href": "/domestic-scaffolding"
+    },
+    {
+      "id": "sl2",
+      "label": "Commercial scaffolding",
+      "href": "/commercial-scaffolding"
+    },
+    {
+      "id": "sl3",
+      "label": "Chimney scaffolding",
+      "href": "/chimney-scaffolding"
+    },
+    {
+      "id": "sl4",
+      "label": "Roof repair scaffolding",
+      "href": "/roof-repair-scaffolding"
+    },
+    {
+      "id": "sl5",
+      "label": "Temporary roof systems",
+      "href": "/temporary-roof-systems"
+    },
+    {
+      "id": "sl6",
+      "label": "Emergency scaffolding",
+      "href": "/emergency-scaffolding"
+    },
+    {
+      "id": "sl7",
+      "label": "Loft conversion scaffolding",
+      "href": "/scaffolding-for-loft-conversions"
+    },
+    {
+      "id": "sl8",
+      "label": "Extension scaffolding",
+      "href": "/extension-scaffolding"
+    }
+  ],
+  "ctaHeading": "Get a free scaffolding quote in Dover",
+  "ctaBody": "Call us on 07956 491594 or complete the form below. Free site visits and written quotations across Dover.",
+  "faqHeading": "Frequently asked questions — scaffolding in Dover",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "Do you cover Dover?",
+      "a": "Yes. We cover Dover and the surrounding villages across CT16–CT17."
+    },
+    {
+      "id": "faq2",
+      "q": "How quickly can you reach Dover from your base?",
+      "a": "Dover is approximately 50–60 minutes from our Hextable base via the A2/M2."
+    },
+    {
+      "id": "faq3",
+      "q": "Do you provide commercial scaffolding in Dover?",
+      "a": "Yes. We provide commercial scaffolding for retail, office and commercial premises across Dover. We hold Constructionline Gold and Achilles accreditation."
+    },
+    {
+      "id": "faq4",
+      "q": "Do you provide emergency scaffolding in Dover?",
+      "a": "Yes. We provide emergency scaffolding in Dover for storm damage and structural emergencies. Call us on 07956 491594."
+    },
+    {
+      "id": "faq5",
+      "q": "Are you insured to work in Dover?",
+      "a": "Yes. We carry £10m public liability insurance and our scaffolders hold CISRS cards."
+    },
+    {
+      "id": "faq6-dover",
+      "q": "What types of scaffolding work do you carry out in Dover?",
+      "a": "We carry out all types of scaffolding work in Dover, including domestic scaffolding for roof repairs, chimney repointing, loft conversions, extensions and external wall insulation; commercial scaffolding for offices, retail units, industrial buildings and managed properties; and specialist scaffolding for listed buildings, heritage properties and emergency situations. Dover is a major port town with a mix of Victorian terraces, post-war housing and commercial development. The town has a significant stock of older properties requiring regular maintenance, and the port area has industrial and commercial scaffolding requirements. We provide a free quotation for any scaffolding project in Dover — call us on 07956 491594."
+    },
+    {
+      "id": "faq7-dover",
+      "q": "Do you provide scaffolding for both domestic and commercial customers in Dover?",
+      "a": "Yes. We provide scaffolding for domestic customers (homeowners, landlords and private individuals), commercial customers (businesses, property managers, facilities managers and housing associations), and contractors of all sizes (roofers, bricklayers, builders and main contractors) in Dover. We hold Constructionline Gold membership and SSIP accreditation through Achilles, which means we are pre-qualified for most commercial and public sector supply chains."
+    },
+    {
+      "id": "faq8-dover",
+      "q": "Do you need a highway licence for scaffolding in Dover?",
+      "a": "A highway licence is required when scaffolding extends over or onto the public highway — the pavement, road or verge. For properties in Dover with a front garden or driveway, the scaffold can usually be erected within the property boundary and a highway licence is not required. For properties close to the pavement, a licence may be needed from Kent County Council or the relevant highway authority. We will advise at the survey stage whether a licence is needed and can apply for it on your behalf."
+    },
+    {
+      "id": "faq9-dover",
+      "q": "How long does scaffolding typically stay up in Dover?",
+      "a": "The hire period depends on the nature of the works. For a straightforward roof repair or chimney repoint in Dover, the scaffold may only be needed for one to two weeks. For a full re-roof or loft conversion, the hire period is typically two to four weeks. For larger projects such as external wall insulation or a full render, the scaffold may be in place for four to eight weeks. We agree the hire period with you at the time of quotation and can extend it if the works take longer than anticipated."
+    },
+    {
+      "id": "faq10-dover",
+      "q": "How far is Dover from your base?",
+      "a": "We are based in Hextable, Swanley, which gives us direct access to the M25 and M20. Dover is within our regular working area, and we cover Deal, Folkestone, Sandwich and the East Kent coast as well as the whole of Kent and South East London. Our over 34 years of scaffolding industry experience in the region means we are familiar with the local building stock, access conditions and any area-specific requirements. Call us on 07956 491594 to discuss your project."
+    }
+  ],
+  "geoSearchHeading": "Finding scaffolding contractors in Dover",
+  "geoSearchBody": [
+    "Dover has a number of scaffolding contractors, but not all hold the accreditations required for commercial work.",
+    "All Scaffolding Services Kent Ltd holds Constructionline Gold and Achilles accreditation. We are based in Hextable, Swanley, approximately 50–60 minutes from Dover via the A2/M2."
+  ],
+  "renewablesHeading": "Scaffolding for renewable energy in Dover",
+  "renewablesBody1": "We provide scaffolding for solar panel installations, heat pump installations and external wall insulation projects across Dover."
+}

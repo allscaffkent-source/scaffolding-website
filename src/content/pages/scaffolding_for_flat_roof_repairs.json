@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Flat Roof Repairs Kent & SE London | All Scaffolding",
+    "description": "Safe scaffold access for flat roof repair and replacement in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Flat Roof Repairs",
+    "intro": "Flat roof repairs and replacements require safe access to the roof surface and, in many cases, to the parapet walls and roof edges. Whether you are patching a felt roof, replacing a GRP system, or installing a new EPDM membrane, the right scaffold ensures the work is done safely and to a high standard. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing scaffold for flat roof projects across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Flat Roof Work Needs Scaffold",
+    "body": "Flat roofs present specific working-at-height risks. The roof surface itself is a working area, and the edges are unguarded. Under the Work at Height Regulations 2005, edge protection is required wherever there is a risk of falling from a flat roof. For most domestic and commercial flat roofs, this means erecting a scaffold with guardrails around the perimeter. In addition, scaffold provides a safe means of access to the roof and a platform for storing materials."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Perimeter edge protection scaffold",
+      "desc": "Guardrails and toe boards around the perimeter of the flat roof — the minimum requirement for most flat roof work."
+    },
+    {
+      "id": "a2",
+      "title": "Access scaffold with loading bay",
+      "desc": "A scaffold providing both edge protection and a loading bay for delivering roofing materials to the roof level."
+    },
+    {
+      "id": "a3",
+      "title": "Full elevation scaffold",
+      "desc": "A full scaffold covering the elevation below the flat roof — required where the parapet or fascia also needs attention."
+    },
+    {
+      "id": "a4",
+      "title": "Roof ladder and ridge hook",
+      "desc": "For very low-pitch or slightly sloped roofs, a roof ladder and ridge hook may be sufficient for short-duration tasks."
+    },
+    {
+      "id": "a5",
+      "title": "Temporary roof over flat roof",
+      "desc": "A temporary roof scaffold erected over the flat roof to allow work to continue in wet weather — particularly useful for felt and membrane replacement."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold for a flat roof repair?",
+      "a": "For any flat roof work where there is a risk of falling from the edge, scaffold edge protection is required under the Work at Height Regulations 2005. This applies to most domestic and commercial flat roofs. Your roofer will advise on what is needed."
+    },
+    {
+      "id": "f2",
+      "q": "What is the difference between edge protection and a full scaffold?",
+      "a": "Edge protection is a guardrail system around the perimeter of the roof. A full scaffold also provides access to the elevation below the roof and a means of getting materials to the roof level. For most flat roof repairs, edge protection alone is sufficient."
+    },
+    {
+      "id": "f3",
+      "q": "How long does scaffold for a flat roof stay up?",
+      "a": "For a typical domestic flat roof replacement, the work takes one to three days. The scaffold is usually hired for one to two weeks to allow for weather delays."
+    },
+    {
+      "id": "f4",
+      "q": "Can I use the scaffold for other work at the same time?",
+      "a": "Yes — if the scaffold covers the elevation below the flat roof, it can be used for gutter replacement, fascia painting, or other maintenance work at the same time."
+    },
+    {
+      "id": "f5",
+      "q": "How do I get a quote?",
+      "a": "Call us on 01322 800333 or use the contact form below for a free site visit and quotation."
+    }
+  ]
+}

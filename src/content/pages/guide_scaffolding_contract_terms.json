@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding Contract Terms Guide | All Scaffolding Kent",
+    "description": "A guide to scaffolding contract terms for homeowners and contractors in Kent and South East London. What to look for in a scaffolding quotation and contract."
+  },
+  "hero": {
+    "eyebrow": "Contract Guide",
+    "heading": "Scaffolding Contract Terms — What to Look For",
+    "intro": "Understanding your scaffolding contract is important before work begins. This guide explains the key terms you will find in a scaffolding quotation and contract, and what to look out for."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "What Should a Scaffolding Quotation Include?",
+      "body": "A written scaffolding quotation should include a description of the scaffold to be erected, the hire period, the erection and dismantling dates, the total price (including VAT), any assumptions or exclusions, and the contractor's insurance details. Always obtain a written quotation before work begins."
+    },
+    {
+      "id": "s2",
+      "heading": "Hire Period and Extension Charges",
+      "body": "The hire period is the period for which the scaffold is hired. If the scaffold is required beyond the agreed hire period, an extension charge will apply. Make sure you understand the extension charge rate before signing the contract. We provide clear, written quotations with transparent hire period terms."
+    },
+    {
+      "id": "s3",
+      "heading": "Damage and Liability",
+      "body": "The contract should set out who is responsible for damage to the scaffold during the hire period. In most cases, the client is responsible for damage caused by third parties or by the client's own operatives. Check your contract carefully and ensure you have adequate insurance in place."
+    },
+    {
+      "id": "s4",
+      "heading": "Cancellation Terms",
+      "body": "Check the cancellation terms before signing. Most scaffolding contracts include a cancellation charge if the contract is cancelled after erection has begun. We will always discuss cancellation terms with you before work starts."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Should I get a written scaffolding quotation?",
+      "a": "Yes. Always obtain a written quotation before work begins. A written quotation protects both you and the contractor and sets out the agreed scope of work and price."
+    },
+    {
+      "id": "f2",
+      "q": "What is a hire period?",
+      "a": "The hire period is the period for which the scaffold is hired. If the scaffold is required beyond the agreed hire period, an extension charge will apply."
+    },
+    {
+      "id": "f3",
+      "q": "Who is responsible for damage to the scaffold?",
+      "a": "In most cases, the client is responsible for damage caused by third parties or by the client's own operatives during the hire period. Check your contract carefully."
+    },
+    {
+      "id": "f4",
+      "q": "Do you provide written quotations in Kent?",
+      "a": "Yes. We provide written, fixed-price quotations on every project across Kent and South East London. Call 07956 491594 for a free site survey."
+    }
+  ]
+}

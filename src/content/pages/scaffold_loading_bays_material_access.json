@@ -1,0 +1,678 @@
+{
+  "metaTitle": "Scaffold Loading Bays & Material Access Kent",
+  "metaDesc": "Scaffold loading bays, loading platforms and material access for builders, roofers and bricklayers across Kent and South East London. Call 07956 491594.",
+  "h1": "Scaffold Loading Bays & Material Access in Kent & South East London",
+  "eyebrow": "Scaffold Loading Bays & Material Access",
+  "tagline": "Construction projects often need more than a standard working scaffold. Where significant quantities of materials need to be moved onto or around a scaffold, a dedicated loading bay or loading platform may provide a controlled area for landing, storing and distributing materials where appropriate.",
+  "intro": "All Scaffolding Services Kent Ltd provides scaffold loading bays, loading platforms and material access arrangements for builders, roofers, bricklayers and contractors across Kent and South East London. The loading arrangement must be suitable for its intended use and planned around the materials, the intended loads, the building, the scaffold, access arrangements, mechanical handling requirements where applicable, the project programme and site conditions. With 34 years of experience, CISRS card-holding scaffolders and Achilles accreditation, we work with contractors on projects of all sizes.",
+  "introCredentials": [
+    "Over 34 years of scaffolding industry experience",
+    "CISRS card-holding scaffolders",
+    "Constructionline Gold registered",
+    "Achilles accreditation",
+    "\u00a310m public liability insurance",
+    "RAMS provided where required",
+    "Project-specific planning where required"
+  ],
+  "whatIsHeading": "What Is a Scaffold Loading Bay?",
+  "whatIsBody": "A scaffold loading bay is a dedicated scaffold platform or structure intended for landing, temporary storage and distribution of construction materials or equipment where the load or use is not suitable for ordinary scaffold platforms. Loading bays can be attached to access scaffolding, built as standalone structures, positioned at suitable working levels and designed for particular project requirements. The exact arrangement depends on the project \u2014 there is no universal configuration that suits every site.",
+  "loadingBayTypes": [
+    {
+      "id": "lb1",
+      "heading": "Attached to Access Scaffolding",
+      "body": "A loading bay can be incorporated into an existing access scaffold, providing a dedicated material-landing area at one or more working levels."
+    },
+    {
+      "id": "lb2",
+      "heading": "Standalone Loading Structures",
+      "body": "Where a separate material-access structure is more appropriate, a standalone loading bay can be provided independently of the main access scaffold."
+    },
+    {
+      "id": "lb3",
+      "heading": "Multiple Working Levels",
+      "body": "Loading bays can be positioned at the working levels required by the project, allowing materials to be landed and distributed at the appropriate height."
+    },
+    {
+      "id": "lb4",
+      "heading": "Project-Specific Arrangements",
+      "body": "The loading bay arrangement is planned around the specific project requirements, including the materials, the building, the access constraints and the programme."
+    }
+  ],
+  "buildingWorkHeading": "Loading Platforms for Building Work",
+  "buildingWorkBody": "Loading platforms can assist contractors working on a wide range of building projects where materials need to be moved to working level. The platform arrangement is planned around the specific project and the materials to be handled.",
+  "buildingWorkItems": [
+    "New builds and housing developments",
+    "House extensions and two-storey extensions",
+    "Refurbishments and external renovation",
+    "Brickwork and blockwork",
+    "Roofing projects",
+    "Rendering and cladding",
+    "Commercial construction",
+    "Industrial construction",
+    "Large facade projects"
+  ],
+  "roofersHeading": "Loading Bays for Roofers",
+  "roofersBody": "Loading bays may assist roofing contractors with the controlled landing and distribution of suitable roofing materials at working level. The loading arrangement must be planned around the intended materials and loads \u2014 the suitability of any particular loading arrangement depends on the specific project requirements.",
+  "roofersMaterials": [
+    "Roof tiles and slates",
+    "Roofing materials and membranes",
+    "Insulation materials",
+    "Timber and battens",
+    "Roofing equipment and tools"
+  ],
+  "roofersNote": "For scaffolding specifically designed for roofing contractors, see our Scaffolding for Roofers page.",
+  "bricklayersHeading": "Loading Bays for Bricklayers & Builders",
+  "bricklayersBody": "A loading bay may be used to support material distribution during brickwork, blockwork and general building work. The arrangement is planned around the intended materials and the project requirements.",
+  "bricklayersItems": [
+    "Brickwork and blockwork",
+    "House extensions",
+    "New builds",
+    "Commercial construction",
+    "Refurbishment projects"
+  ],
+  "bricklayersNote": "For scaffolding specifically designed for bricklayers, see our Scaffold for Bricklayers page.",
+  "logisticsHeading": "Material Access & Site Logistics",
+  "logisticsBody": "The relationship between scaffold access and site logistics is an important consideration on many construction projects. A well-planned loading arrangement can assist with landing materials at working levels, controlled movement of materials around the project, coordinating material deliveries with scaffold access and keeping working areas organised. The specific arrangement depends on the site, the materials and the project programme.",
+  "logisticsItems": [
+    {
+      "id": "log1",
+      "heading": "Landing Materials at Working Level",
+      "body": "A loading bay provides a designated area for materials to be landed at the working level, reducing the need to carry materials up through the scaffold."
+    },
+    {
+      "id": "log2",
+      "heading": "Controlled Material Movement",
+      "body": "A dedicated loading area allows materials to be moved in a controlled manner, with clear access routes and defined loading/unloading areas."
+    },
+    {
+      "id": "log3",
+      "heading": "Coordinating Deliveries",
+      "body": "The loading arrangement can be planned around the project's material delivery schedule, ensuring materials can be received and distributed efficiently."
+    },
+    {
+      "id": "log4",
+      "heading": "Site-Specific Arrangements",
+      "body": "Every site is different. The loading arrangement is planned around the actual site conditions, access constraints and project requirements."
+    }
+  ],
+  "commercialHeading": "Loading Bays for Commercial & Industrial Projects",
+  "commercialBody": "Larger commercial and industrial projects may require dedicated material access arrangements. The scale and complexity of the loading arrangement is planned around the project requirements.",
+  "commercialItems": [
+    "Commercial developments and office refurbishment",
+    "Retail projects and mixed-use buildings",
+    "Apartment blocks and residential developments",
+    "Warehouses and distribution centres",
+    "Factories and industrial units",
+    "Large refurbishments and facade projects",
+    "New-build commercial developments",
+    "Major roofing projects"
+  ],
+  "commercialNote": "For commercial and industrial scaffolding, see our Commercial Scaffolding and Industrial Scaffolding pages.",
+  "mechanicalHeading": "Mechanical Handling & Forklift Access",
+  "mechanicalBody": "Some loading bay arrangements may be used in conjunction with mechanical handling equipment where the project permits. Any mechanical handling arrangement must be planned for the specific project \u2014 the suitability of a loading bay for forklift access or other mechanical handling depends on the design, the loads and the site conditions. All Scaffolding Services Kent Ltd provides the scaffolding \u2014 we do not supply or operate forklifts, cranes or hoists.",
+  "mechanicalItems": [
+    {
+      "id": "mh1",
+      "heading": "Forklift Handling",
+      "body": "Where forklift access to a loading bay is required, the arrangement must be specifically planned for that use. Not all loading bay configurations are suitable for forklift access."
+    },
+    {
+      "id": "mh2",
+      "heading": "Mechanical Lifting Equipment",
+      "body": "Where mechanical lifting equipment is used in conjunction with a loading bay, the arrangement must be planned around the specific equipment and the intended loads."
+    },
+    {
+      "id": "mh3",
+      "heading": "Loading Bay Gates & Edge Protection",
+      "body": "Loading bay gates and perimeter edge protection are used to maintain protection during loading and unloading operations, protecting operatives at exposed edges."
+    }
+  ],
+  "gatesHeading": "Loading Bay Gates & Protection",
+  "gatesBody": "Loading bay gates and edge protection are important features of a scaffold loading bay. Their purpose is to protect operatives at exposed edges, prevent falls of people and materials, provide controlled loading and unloading, and maintain perimeter protection when the loading bay is not in use.",
+  "gatesItems": [
+    {
+      "id": "g1",
+      "heading": "Protecting Operatives at Exposed Edges",
+      "body": "Loading bay gates and edge protection maintain protection at the open face of the loading bay, where operatives are at risk from falls."
+    },
+    {
+      "id": "g2",
+      "heading": "Preventing Falls of Materials",
+      "body": "Perimeter protection helps prevent materials from falling from the loading bay during loading and unloading operations."
+    },
+    {
+      "id": "g3",
+      "heading": "Controlled Loading & Unloading",
+      "body": "Gates allow the loading bay to be opened for loading and unloading and closed when not in use, maintaining protection throughout the operation."
+    },
+    {
+      "id": "g4",
+      "heading": "Safe Working Load Information",
+      "body": "Where applicable, clear information about the intended use and loading requirements should be displayed at the loading bay."
+    }
+  ],
+  "designHeading": "Loads & Project-Specific Design",
+  "designBody": "The intended use and loads must be established before the loading bay is used. The design may need to consider the material type, weight, load distribution, position of the load, scaffold configuration, supporting structure, access arrangements, mechanical handling and project conditions. Where the arrangement falls outside an appropriate recognised configuration, competent project-specific design may be required. All Scaffolding Services Kent Ltd provides scaffolding and access \u2014 we do not provide structural engineering services, but we can coordinate with appropriately qualified external specialists where required.",
+  "designFactors": [
+    "Material type and weight",
+    "Load distribution across the platform",
+    "Position of the load on the scaffold",
+    "Scaffold configuration and supporting structure",
+    "Access arrangements for loading and unloading",
+    "Mechanical handling requirements",
+    "Project conditions and site constraints"
+  ],
+  "accessHeading": "Access & Egress",
+  "accessBody": "Loading bays are part of a wider scaffold access arrangement. Safe access to and from the loading bay is an important consideration, including ladder access, stair towers, access towers and safe movement between working levels. The access arrangement is planned around the project requirements and the trades using the scaffold.",
+  "accessItems": [
+    {
+      "id": "ac1",
+      "heading": "Ladder Access",
+      "body": "Standard scaffold ladder access can be provided where appropriate for the project and the trades using the scaffold."
+    },
+    {
+      "id": "ac2",
+      "heading": "Stair Towers",
+      "body": "Where the project requires it, stair tower access can be provided, allowing safer movement of personnel and materials between working levels."
+    },
+    {
+      "id": "ac3",
+      "heading": "Access Towers",
+      "body": "Access towers can be incorporated into the scaffold arrangement where a dedicated access route is required."
+    },
+    {
+      "id": "ac4",
+      "heading": "Safe Movement Between Levels",
+      "body": "The access arrangement is planned to allow safe movement of personnel between working levels throughout the project."
+    }
+  ],
+  "accessDesignNote": "For projects with complex access or design requirements, see our Design & Compliance page.",
+  "tradesHeading": "Working with Different Trades",
+  "tradesBody": "Loading arrangements can be coordinated with the contractor using the scaffold. All Scaffolding Services Kent Ltd provides the scaffold loading bay and access \u2014 the specialist trade carries out their own work.",
+  "trades": [
+    "Builders and general contractors",
+    "Roofers and roofing contractors",
+    "Bricklayers and blocklayers",
+    "Renderers and cladding contractors",
+    "Window installers",
+    "Painters and decorators",
+    "Developers and main contractors",
+    "Commercial and industrial contractors"
+  ],
+  "newBuildsHeading": "New Builds & Extensions",
+  "newBuildsBody": "Loading bays can be provided for new build and extension projects where materials need to be moved to working level. The arrangement is planned around the specific project, the materials and the programme.",
+  "newBuildsItems": [
+    "House extensions and two-storey extensions",
+    "New houses and housing developments",
+    "Commercial new-build developments",
+    "Large refurbishments",
+    "Multi-storey construction projects"
+  ],
+  "difficultAccessHeading": "Difficult Access & Material Movement",
+  "difficultAccessBody": "Not every site has straightforward access for material delivery and distribution. Restricted sites, narrow access, large buildings, awkward elevations, limited storage areas, occupied premises and multi-storey projects all present different challenges. The loading arrangement must be planned around the actual site \u2014 a loading bay cannot solve every site logistics problem, and the suitability of any particular arrangement depends on the specific conditions.",
+  "difficultAccessItems": [
+    {
+      "id": "da1",
+      "heading": "Restricted Sites & Narrow Access",
+      "body": "Where site access is restricted, the loading arrangement must be planned around the available access routes and the constraints of the site."
+    },
+    {
+      "id": "da2",
+      "heading": "Large Buildings & Multi-Storey Projects",
+      "body": "Larger buildings may require loading bays at multiple levels or a more complex material access arrangement."
+    },
+    {
+      "id": "da3",
+      "heading": "Occupied Premises & Busy Sites",
+      "body": "Where the building is occupied or the site is busy, the loading arrangement must be planned to minimise disruption and maintain safe access for all users."
+    },
+    {
+      "id": "da4",
+      "heading": "Limited Storage Areas",
+      "body": "Where on-site storage is limited, the loading arrangement needs to accommodate the delivery and distribution of materials within the available space."
+    }
+  ],
+  "safetyHeading": "Safety, Compliance & Accreditation",
+  "safetyBody": "All scaffolding is erected by CISRS card-holding scaffolders. We carry \u00a310m public liability insurance and hold Achilles accreditation and Constructionline Gold registration. RAMS are provided where required. Loading bays must be used only for their intended purpose and within their specified design and load requirements.",
+  "safetyItems": [
+    "CISRS card-holding scaffolders on every job",
+    "Site-specific risk assessment and method statement (RAMS) where required",
+    "Scaffold inspected and certified on handover",
+    "\u00a310m public liability insurance",
+    "Achilles accreditation",
+    "Constructionline Gold registered",
+    "Loading bay protection and gates where required",
+    "Safe access and egress arrangements",
+    "Project-specific design where required",
+    "Safe erection, alteration and dismantling procedures"
+  ],
+  "pricingHeading": "What Affects the Cost?",
+  "pricingBody": "Every loading bay project is different. The cost depends on the specific requirements of the project, the materials, the site and the programme. We provide a clear quotation after assessing the requirements.",
+  "pricingFactors": [
+    "Overall scaffold size and configuration",
+    "Loading bay size and configuration",
+    "Height and number of loading levels required",
+    "Intended materials and loads",
+    "Location and site access",
+    "Access restrictions and site logistics",
+    "Hire duration",
+    "Number of trades using the scaffold",
+    "Loading bay gates and edge protection requirements",
+    "Adaptations required during the hire period",
+    "Mechanical handling requirements",
+    "Project-specific design requirements",
+    "Erection and dismantling requirements"
+  ],
+  "whoWeWorkWithHeading": "Who We Work With",
+  "whoWeWorkWithBody": "We work with a wide range of clients on loading bay and material access projects across Kent and South East London.",
+  "whoWeWorkWith": [
+    "Builders and general contractors",
+    "Roofers and roofing contractors",
+    "Bricklayers and blocklayers",
+    "Developers and property developers",
+    "Main contractors",
+    "Construction companies",
+    "Commercial and industrial contractors",
+    "Refurbishment contractors",
+    "Rendering and cladding contractors"
+  ],
+  "processHeading": "How We Approach a Loading Bay Project",
+  "processSteps": [
+    {
+      "id": "ps1",
+      "num": "1",
+      "step": "Enquiry",
+      "body": "Contact us with details of the project, the building and the materials you need to move. Photos of the building and site are helpful."
+    },
+    {
+      "id": "ps2",
+      "num": "2",
+      "step": "Understand the construction work",
+      "body": "We discuss the nature of the construction work, the trades involved and the programme with the client or contractor."
+    },
+    {
+      "id": "ps3",
+      "num": "3",
+      "step": "Identify materials and intended use",
+      "body": "We establish what materials need to be moved, at what height and how the loading bay will be used."
+    },
+    {
+      "id": "ps4",
+      "num": "4",
+      "step": "Review photographs or drawings where available",
+      "body": "Where photographs or drawings of the building and site are available, we review these to help plan the scaffold and loading arrangement."
+    },
+    {
+      "id": "ps5",
+      "num": "5",
+      "step": "Site assessment where required",
+      "body": "For complex or unusual access situations, a site visit is the most reliable way to understand the constraints and plan the arrangement."
+    },
+    {
+      "id": "ps6",
+      "num": "6",
+      "step": "Establish loading and access requirements",
+      "body": "We establish the loading bay configuration, the access arrangement and any special requirements for the project."
+    },
+    {
+      "id": "ps7",
+      "num": "7",
+      "step": "Quotation",
+      "body": "We provide a clear quotation covering erection, hire and dismantling."
+    },
+    {
+      "id": "ps8",
+      "num": "8",
+      "step": "Planning and design where required",
+      "body": "Where the project requires project-specific design, this is arranged before erection."
+    },
+    {
+      "id": "ps9",
+      "num": "9",
+      "step": "Erection and handover",
+      "body": "The scaffold and loading bay are erected safely by our CISRS-qualified team and handed over to the contractor."
+    },
+    {
+      "id": "ps10",
+      "num": "10",
+      "step": "Inspection, adaptation and dismantling",
+      "body": "The scaffold is inspected throughout the hire period. Where the programme requires it, the scaffold can be adapted. Once the work is complete, we dismantle and remove the scaffold."
+    }
+  ],
+  "areasHeading": "Areas Covered",
+  "areasBody": "We provide scaffold loading bays and material access arrangements across Kent and South East London, including commercial, industrial and residential projects throughout the region. Contact us to discuss your project.",
+  "faqs": [
+    {
+      "id": "faq1",
+      "q": "What is a scaffold loading bay?",
+      "a": "A scaffold loading bay is a dedicated scaffold platform or structure designed for landing, temporary storage and distribution of construction materials or equipment. It provides a controlled area for moving materials onto and around a scaffold where the load or use is not suitable for ordinary scaffold platforms."
+    },
+    {
+      "id": "faq2",
+      "q": "What is a scaffold loading platform?",
+      "a": "A scaffold loading platform is a platform within a scaffold structure designed to receive and distribute materials at a particular working level. It may be incorporated into an access scaffold or provided as a separate structure, depending on the project requirements."
+    },
+    {
+      "id": "faq3",
+      "q": "When would I need a loading bay?",
+      "a": "A loading bay may be appropriate where significant quantities of materials need to be moved to working level, where the intended load is not suitable for ordinary scaffold platforms, or where a dedicated material-landing area would assist the contractor's programme. Not every project requires a loading bay \u2014 the need depends on the specific work, the materials and the site."
+    },
+    {
+      "id": "faq4",
+      "q": "Can you provide loading bays for builders?",
+      "a": "Yes. We can provide scaffold loading bays and loading platforms for builders working on new builds, extensions, refurbishments and commercial construction projects across Kent and South East London."
+    },
+    {
+      "id": "faq5",
+      "q": "Can you provide loading bays for roofers?",
+      "a": "Yes. We can provide scaffold loading bays for roofing contractors where a dedicated material-landing area is required. The loading arrangement is planned around the intended materials and loads for the specific project."
+    },
+    {
+      "id": "faq6",
+      "q": "Can you provide loading bays for bricklayers?",
+      "a": "Yes. We can provide scaffold loading bays for bricklayers and blocklayers working on extensions, new builds and commercial construction projects. The arrangement is planned around the intended materials and the project requirements."
+    },
+    {
+      "id": "faq7",
+      "q": "Can a loading bay be attached to a scaffold?",
+      "a": "Yes. A loading bay can be incorporated into an existing access scaffold, providing a dedicated material-landing area at one or more working levels as part of the overall scaffold arrangement."
+    },
+    {
+      "id": "faq8",
+      "q": "Can a loading bay be standalone?",
+      "a": "Yes. Where a separate material-access structure is more appropriate, a standalone loading bay can be provided independently of the main access scaffold. The arrangement depends on the project requirements and the site."
+    },
+    {
+      "id": "faq9",
+      "q": "Can a loading bay be used for roofing materials?",
+      "a": "A loading bay may be used for roofing materials where the arrangement has been planned for that intended use. The suitability of any particular loading arrangement depends on the materials, the intended loads and the specific project design \u2014 we do not give generic safe working loads."
+    },
+    {
+      "id": "faq10",
+      "q": "Can a loading bay be used for bricks and blocks?",
+      "a": "A loading bay may be used for bricks and blocks where the arrangement has been planned for that intended use. The suitability depends on the intended loads and the specific project design. We do not give generic safe working loads."
+    },
+    {
+      "id": "faq11",
+      "q": "Can a loading bay be used with a forklift?",
+      "a": "Some loading bay arrangements may be used in conjunction with forklift handling where the project permits. The suitability of a loading bay for forklift access depends on the design, the loads and the site conditions. Any mechanical handling arrangement must be specifically planned for that use \u2014 not all loading bay configurations are suitable for forklift access."
+    },
+    {
+      "id": "faq12",
+      "q": "Do loading bays have a safe working load?",
+      "a": "Yes. The intended use and loads must be established before the loading bay is used. Where applicable, information about the intended use and loading requirements should be clearly indicated. We do not provide generic safe working load figures \u2014 the loading capacity depends on the specific design and project requirements."
+    },
+    {
+      "id": "faq13",
+      "q": "How are loading bays protected?",
+      "a": "Loading bays are protected with loading bay gates and perimeter edge protection. These protect operatives at exposed edges, prevent falls of people and materials, and provide controlled loading and unloading. The gates allow the loading bay to be opened for loading and closed when not in use."
+    },
+    {
+      "id": "faq14",
+      "q": "What is a loading bay gate?",
+      "a": "A loading bay gate is a protective barrier at the open face of a scaffold loading bay. It is opened to allow materials to be landed and closed when the loading bay is not in use, maintaining edge protection for operatives at all times."
+    },
+    {
+      "id": "faq15",
+      "q": "Can you provide loading bays for new builds?",
+      "a": "Yes. We can provide scaffold loading bays for new build projects, including new houses, housing developments and commercial new-build developments across Kent and South East London."
+    },
+    {
+      "id": "faq16",
+      "q": "Can you provide loading bays for extensions?",
+      "a": "Yes. We can provide scaffold loading bays for house extensions and two-storey extensions where a dedicated material-landing area is required."
+    },
+    {
+      "id": "faq17",
+      "q": "Can loading bays be used on commercial projects?",
+      "a": "Yes. We can provide loading bays for commercial projects, including office refurbishments, retail projects, apartment blocks and larger commercial developments. Larger projects may require dedicated material access arrangements at multiple levels."
+    },
+    {
+      "id": "faq18",
+      "q": "Do loading bays require specific design?",
+      "a": "Where the loading bay arrangement falls outside an appropriate recognised configuration, or where the intended use, loads or site conditions require it, project-specific design may be required. We will advise on this as part of the quotation process."
+    },
+    {
+      "id": "faq19",
+      "q": "What information do you need to quote for a loading bay?",
+      "a": "The most useful information is the type of construction work, the materials to be moved, the building height and the site access. Photos of the building and site are helpful. For complex situations, a site visit may be required."
+    },
+    {
+      "id": "faq20",
+      "q": "How much does scaffold loading bay hire cost?",
+      "a": "There is no fixed price. The cost depends on the scaffold size, the loading bay configuration, the height, the intended materials, the hire duration and any special requirements. We provide a clear quotation after assessing the requirements."
+    },
+    {
+      "id": "faq21",
+      "q": "Can you coordinate the loading bay with our builder or roofer?",
+      "a": "Yes. We regularly coordinate the scaffold and loading arrangement with the contractor using the scaffold. We can plan the loading bay position, access and programme around the contractor's requirements."
+    },
+    {
+      "id": "faq22",
+      "q": "Can loading bays be added to an existing scaffold?",
+      "a": "In many cases, yes. A loading bay can be incorporated into an existing scaffold arrangement where the scaffold configuration and the intended loads permit. We will assess the existing scaffold and advise on the most suitable arrangement."
+    }
+  ],
+  "relatedServices": [
+    {
+      "id": "rs1",
+      "label": "Scaffolding Hire",
+      "href": "/scaffolding-hire",
+      "desc": "Short and long-term scaffold hire with full erection and dismantling."
+    },
+    {
+      "id": "rs2",
+      "label": "Commercial Scaffolding",
+      "href": "/commercial-scaffolding",
+      "desc": "Scaffolding for commercial buildings, offices and larger construction projects."
+    },
+    {
+      "id": "rs3",
+      "label": "Industrial Scaffolding",
+      "href": "/industrial-scaffolding",
+      "desc": "Scaffolding for industrial buildings, warehouses and manufacturing facilities."
+    },
+    {
+      "id": "rs4",
+      "label": "Scaffolding for Roofers",
+      "href": "/scaffolding-for-roofers",
+      "desc": "Scaffolding designed for roofing contractors across Kent and South East London."
+    },
+    {
+      "id": "rs5",
+      "label": "Scaffold for Bricklayers",
+      "href": "/scaffold-for-bricklayers",
+      "desc": "Scaffolding for bricklayers and blocklayers on new builds, extensions and commercial projects."
+    },
+    {
+      "id": "rs6",
+      "label": "Scaffolding for Rendering",
+      "href": "/rendering-scaffolding",
+      "desc": "Scaffolding for rendering contractors across Kent and South East London."
+    },
+    {
+      "id": "rs7",
+      "label": "Structural Steel & RSJ Scaffolding",
+      "href": "/structural-steel-rsj-scaffolding",
+      "desc": "Scaffolding for structural steel and RSJ installation and replacement."
+    },
+    {
+      "id": "rs8",
+      "label": "Timber Frame Scaffolding",
+      "href": "/timber-frame-scaffolding",
+      "desc": "Scaffolding for timber frame construction across Kent and South East London."
+    },
+    {
+      "id": "rs9",
+      "label": "Pedestrian Protection & Gantry Scaffolding",
+      "href": "/pedestrian-protection-gantry-scaffolding",
+      "desc": "Scaffolding with pedestrian protection for occupied commercial premises."
+    },
+    {
+      "id": "rs10",
+      "label": "Edge Protection",
+      "href": "/edge-protection",
+      "desc": "Edge protection systems for roofs and working at height."
+    },
+    {
+      "id": "rs11",
+      "label": "Design & Compliance",
+      "href": "/scaffolding-design-compliance",
+      "desc": "Pre-construction scaffolding design and compliance for complex projects."
+    },
+    {
+      "id": "rs12",
+      "label": "Temporary Roof Systems",
+      "href": "/temporary-roof-systems",
+      "desc": "Temporary roof protection for properties exposed to the elements."
+    },
+    {
+      "id": "rs13",
+      "label": "Emergency Scaffolding",
+      "href": "/emergency-scaffolding",
+      "desc": "24/7 emergency scaffolding for urgent public protection and structural safety."
+    }
+  ],
+  "areaLinks": [
+    {
+      "id": "ab642c23",
+      "href": "/scaffolding-dartford",
+      "label": "Dartford"
+    },
+    {
+      "id": "fc3c5019",
+      "href": "/scaffolding-in-gravesend",
+      "label": "Gravesend"
+    },
+    {
+      "id": "691920e7",
+      "href": "/scaffolding-in-swanley",
+      "label": "Swanley"
+    },
+    {
+      "id": "dcee65d0",
+      "href": "/scaffolding-in-sevenoaks",
+      "label": "Sevenoaks"
+    },
+    {
+      "id": "67142177",
+      "href": "/scaffolding-in-maidstone",
+      "label": "Maidstone"
+    },
+    {
+      "id": "541c0461",
+      "href": "/scaffolding-in-medway",
+      "label": "Medway"
+    },
+    {
+      "id": "f44d5116",
+      "href": "/scaffolding-in-rochester",
+      "label": "Rochester"
+    },
+    {
+      "id": "e24a32f4",
+      "href": "/scaffolding-in-chatham",
+      "label": "Chatham"
+    },
+    {
+      "id": "bfedce22",
+      "href": "/scaffolding-in-gillingham",
+      "label": "Gillingham"
+    },
+    {
+      "id": "06612f8a",
+      "href": "/scaffolding-in-rainham",
+      "label": "Rainham"
+    },
+    {
+      "id": "146ada70",
+      "href": "/scaffolding-in-sittingbourne",
+      "label": "Sittingbourne"
+    },
+    {
+      "id": "8c9270d7",
+      "href": "/scaffolding-in-swanscombe",
+      "label": "Swanscombe"
+    },
+    {
+      "id": "347fba7b",
+      "href": "/scaffolding-in-bromley",
+      "label": "Bromley"
+    },
+    {
+      "id": "4df60bc4",
+      "href": "/scaffolding-in-bexley",
+      "label": "Bexley"
+    },
+    {
+      "id": "0c8dd21e",
+      "href": "/scaffolding-in-sidcup",
+      "label": "Sidcup"
+    },
+    {
+      "id": "df6ecc50",
+      "href": "/scaffolding-in-orpington",
+      "label": "Orpington"
+    },
+    {
+      "id": "462330ac",
+      "href": "/scaffolding-in-welling",
+      "label": "Welling"
+    },
+    {
+      "id": "007856c8",
+      "href": "/scaffolding-in-crayford",
+      "label": "Crayford"
+    },
+    {
+      "id": "af7afaed",
+      "href": "/scaffolding-in-erith",
+      "label": "Erith"
+    },
+    {
+      "id": "1a2e2514",
+      "href": "/scaffolding-in-chislehurst",
+      "label": "Chislehurst"
+    },
+    {
+      "id": "bfce913e",
+      "href": "/scaffolding-in-beckenham",
+      "label": "Beckenham"
+    },
+    {
+      "id": "6853c4c0",
+      "href": "/scaffolding-in-brockley",
+      "label": "Brockley"
+    },
+    {
+      "id": "a1b2c3d4",
+      "label": "Strood",
+      "href": "/scaffolding-in-strood"
+    },
+    {
+      "id": "e5f6a7b8",
+      "label": "Faversham",
+      "href": "/scaffolding-in-faversham"
+    },
+    {
+      "id": "c9d0e1f2",
+      "label": "Tonbridge",
+      "href": "/scaffolding-in-tonbridge"
+    },
+    {
+      "id": "b3c4d5e6",
+      "label": "Thamesmead",
+      "href": "/scaffolding-in-thamesmead"
+    },
+    {
+      "id": "f7a8b9c0",
+      "label": "Eltham",
+      "href": "/scaffolding-in-eltham"
+    },
+    {
+      "id": "gw01",
+      "label": "Greenwich",
+      "href": "/scaffolding-in-greenwich"
+    }
+  ]
+}

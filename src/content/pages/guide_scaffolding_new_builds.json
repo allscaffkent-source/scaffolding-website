@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Scaffolding for New Builds Guide | All Scaffolding Kent",
+    "description": "A guide to scaffolding for new build projects in Kent and South East London. Programme planning, scaffold design and working with developers and main contractors."
+  },
+  "hero": {
+    "eyebrow": "New Build Guide",
+    "heading": "Scaffolding for New Builds — A Contractor's Guide",
+    "intro": "New build projects require careful scaffolding programme planning. This guide covers the key considerations for scaffolding on new build developments in Kent and South East London, including programme planning, scaffold design and working with developers and main contractors."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Programme Planning",
+      "body": "Scaffolding on a new build project must be planned in advance and integrated into the overall construction programme. The scaffold must be available when the bricklayers, roofers and other trades need it, and must be adapted as the build progresses. We work closely with developers and main contractors to ensure the scaffold programme meets the needs of the project."
+    },
+    {
+      "id": "s2",
+      "heading": "Scaffold Design for New Builds",
+      "body": "New build scaffolding is typically designed to TG20:21 or a bespoke design, depending on the complexity of the project. For multi-storey developments, a bespoke design by a qualified scaffolding designer may be required. We have over 34 years of experience designing and erecting scaffolding for new build projects across Kent and South East London."
+    },
+    {
+      "id": "s3",
+      "heading": "Working with Main Contractors",
+      "body": "We are experienced in working within CDM 2015 frameworks and can provide all required documentation, including risk assessments, method statements, scaffold design drawings and handover certificates. We hold Constructionline Gold accreditation, which is accepted by most main contractors and developers."
+    },
+    {
+      "id": "s4",
+      "heading": "New Build Scaffolding in Kent",
+      "body": "We provide new build scaffolding across Kent and South East London, from single-plot self-builds to multi-unit residential developments. Call 07956 491594 to discuss your project."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for new build projects in Kent?",
+      "a": "Yes. We provide scaffolding for new build projects across Kent and South East London, from single-plot self-builds to multi-unit residential developments."
+    },
+    {
+      "id": "f2",
+      "q": "Are you Constructionline Gold accredited?",
+      "a": "Yes. We hold Constructionline Gold accreditation, which is accepted by most main contractors and developers."
+    },
+    {
+      "id": "f3",
+      "q": "Can you provide CDM documentation?",
+      "a": "Yes. We provide risk assessments, method statements, scaffold design drawings and handover certificates for all new build projects."
+    },
+    {
+      "id": "f4",
+      "q": "How do I get a quote for new build scaffolding?",
+      "a": "Call 07956 491594 or complete our contact form. We will arrange a free site survey and provide a written, fixed-price quotation."
+    }
+  ]
+}

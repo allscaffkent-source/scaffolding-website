@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for Party Wall Works | All Scaffolding",
+    "description": "Safe scaffold access for party wall works in Kent and South East London. Over 34 years of scaffolding industry experience. Free site surveys."
+  },
+  "hero": {
+    "heading": "Scaffolding for Party Wall Works",
+    "intro": "Party wall works — including underpinning, beam insertions, and structural alterations to shared walls — require scaffold that provides safe access to the party wall face, protects the adjoining property, and complies with the Party Wall etc. Act 1996. All Scaffolding Services Kent has over 34 years of scaffolding industry experience supporting party wall surveyors, structural engineers, and builders across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Party Wall Works Need Specialist Scaffolding",
+    "body": "Party wall works often involve working at height on or adjacent to a shared boundary. A properly designed scaffold provides safe access for the works, protects the adjoining owner's property from damage, and supports the requirements of the agreed party wall award. CDM 2015 applies to most notifiable party wall projects."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Boundary scaffold",
+      "desc": "A scaffold erected on or close to the party boundary, providing safe access to the party wall face without encroaching on the adjoining property."
+    },
+    {
+      "id": "a2",
+      "title": "Protective fans",
+      "desc": "Protective fans or netting preventing debris from falling onto the adjoining owner's property during works."
+    },
+    {
+      "id": "a3",
+      "title": "Temporary propping",
+      "desc": "Temporary propping systems supporting structural elements during beam insertions or wall alterations."
+    },
+    {
+      "id": "a4",
+      "title": "Hoarding",
+      "desc": "Hoarding protecting the adjoining property and the public during works on or near the party boundary."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting adjacent properties and the public from falling materials."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for party wall works?",
+      "a": "Yes. We provide scaffolding for party wall works across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with party wall surveyors?",
+      "a": "Yes. We regularly work alongside party wall surveyors and structural engineers, providing scaffolding that meets the requirements of the party wall award."
+    },
+    {
+      "id": "f3",
+      "q": "Do you provide method statements for party wall works?",
+      "a": "Yes. We provide written risk assessments and method statements on every project, which can be provided to the party wall surveyor as required."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for party wall works cost?",
+      "a": "Cost depends on the scope of works, access requirements, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/scaffolding-for-brickwork-repairs",
+    "/scaffolding-for-underpinning",
+    "/scaffolding-for-extensions",
+    "/domestic-scaffolding"
+  ]
+}

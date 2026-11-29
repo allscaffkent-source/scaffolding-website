@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "What Happens at a Scaffolding Site Survey | All Scaffolding Guide",
+    "description": "A plain-English guide to the scaffolding site survey process. What we look at, what to prepare, and how the survey informs your quotation and scaffold design."
+  },
+  "hero": {
+    "heading": "What Happens at a Scaffolding Site Survey",
+    "intro": "Before we can provide an accurate quotation for scaffolding, we carry out a free site survey. This guide explains what we look at during the survey, what you can do to prepare, and how the survey informs your quotation and scaffold design."
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Why Do We Carry Out a Site Survey?",
+      "body": "Every scaffolding project is different. The height of the building, the access conditions, the proximity to the highway, the nature of the work being carried out, and any specific requirements of the client all affect the scaffold design and cost. A site survey allows us to assess all these factors and provide an accurate, detailed quotation. It also allows us to identify any potential issues — such as restricted access, overhead power lines, or the need for a highway licence — before work begins."
+    },
+    {
+      "id": "s2",
+      "heading": "What We Look at During the Survey",
+      "body": "During the site survey, we assess: the height and configuration of the building; the access conditions (vehicle access, pedestrian access, neighbouring properties); the proximity to the public highway and whether a licence will be required; the nature of the work being carried out and the trades that will use the scaffold; any specific requirements such as loading bays, hoists or debris netting; and any potential hazards such as overhead power lines, underground services or fragile roofs."
+    },
+    {
+      "id": "s3",
+      "heading": "What to Prepare Before the Survey",
+      "body": "To get the most from the site survey, it helps to have the following information ready: the scope of work (what trades will be using the scaffold and what they need to do); the programme (when the scaffold is needed and for how long); any specific requirements (loading bays, hoists, debris netting, sheeting); and any known access constraints (narrow access, neighbouring properties, overhead obstructions)."
+    },
+    {
+      "id": "s4",
+      "heading": "What Happens After the Survey",
+      "body": "After the survey, we prepare a detailed written quotation. For straightforward projects, this is typically provided within 24–48 hours. For more complex projects, we may need to prepare a scaffold design before quoting. The quotation will include the erection cost, hire period, dismantling cost, and any permit or licence costs. We will also advise on the programme and any access arrangements that need to be made before work begins."
+    }
+  ],
+  "checklist": [
+    {
+      "id": "c1",
+      "item": "Scope of work confirmed (what trades will use the scaffold)"
+    },
+    {
+      "id": "c2",
+      "item": "Programme agreed (start date and hire period)"
+    },
+    {
+      "id": "c3",
+      "item": "Access arrangements confirmed (vehicle access, pedestrian access)"
+    },
+    {
+      "id": "c4",
+      "item": "Any specific requirements identified (loading bays, hoists, netting)"
+    },
+    {
+      "id": "c5",
+      "item": "Highway licence requirement confirmed"
+    },
+    {
+      "id": "c6",
+      "item": "Neighbouring property access requirements identified"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Is the site survey free?",
+      "a": "Yes. We carry out site surveys free of charge and with no obligation. Contact us to arrange a survey at a time that suits you."
+    },
+    {
+      "id": "f2",
+      "q": "How long does a site survey take?",
+      "a": "For a standard domestic project, a site survey typically takes 15–30 minutes. For larger or more complex projects, it may take longer."
+    },
+    {
+      "id": "f3",
+      "q": "Do I need to be present for the site survey?",
+      "a": "It is helpful if you or a representative can be present for the survey, as this allows us to discuss the project requirements in detail. However, if you cannot be present, we can carry out the survey independently and follow up with any questions."
+    },
+    {
+      "id": "f4",
+      "q": "How quickly will I receive a quotation after the survey?",
+      "a": "For straightforward projects, we typically provide a quotation within 24–48 hours of the survey. For more complex projects, we will advise on the expected timescale."
+    }
+  ]
+}

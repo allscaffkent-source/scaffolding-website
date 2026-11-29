@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Scaffolding for Lead Work | All Scaffolding Kent",
+    "description": "Safe scaffold access for lead work and lead roofing in Kent and South East London. Constructionline Gold accredited. Free site surveys and written quotes."
+  },
+  "hero": {
+    "heading": "Scaffolding for Lead Work",
+    "intro": "Lead work — including lead flashing replacement, lead valley repairs, and lead flat roof installation — requires scaffold that provides safe access to the roof and chimney areas where lead is used. All Scaffolding Services Kent has over 34 years of scaffolding industry experience supporting plumbers, roofers, and heritage contractors on lead work projects across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why Lead Work Needs Specialist Scaffold Access",
+    "body": "Lead work is typically carried out at height on roofs, around chimneys, and in valleys. A properly designed scaffold provides a stable working platform at the correct height, edge protection at all open edges, and protects the public and adjacent properties from falling materials. Heritage lead work on listed buildings may require additional planning considerations."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Chimney scaffold",
+      "desc": "A purpose-designed chimney scaffold providing safe access to the chimney stack for lead flashing replacement and pointing."
+    },
+    {
+      "id": "a2",
+      "title": "Valley scaffold",
+      "desc": "A scaffold providing safe access to roof valleys for lead valley replacement and repair."
+    },
+    {
+      "id": "a3",
+      "title": "Flat roof scaffold",
+      "desc": "A scaffold providing safe access to lead flat roofs for repair and replacement works."
+    },
+    {
+      "id": "a4",
+      "title": "Edge protection",
+      "desc": "Compliant edge protection at all open edges of the roof during works, as required by SG4:22."
+    },
+    {
+      "id": "a5",
+      "title": "Debris netting",
+      "desc": "Debris netting protecting the garden, driveway, and adjacent properties from falling materials."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you provide scaffolding for lead work?",
+      "a": "Yes. We provide scaffolding for lead work across Kent and South East London. Call 07956 491594 or complete our contact form for a free site survey and written quotation."
+    },
+    {
+      "id": "f2",
+      "q": "Can you work with plumbers and roofers?",
+      "a": "Yes. We regularly work alongside plumbers and roofers on lead work projects, providing scaffolding that meets their programme requirements."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work on listed buildings?",
+      "a": "Yes. We have experience providing scaffolding for lead work on listed and heritage buildings, working within the constraints of listed building consent."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffolding for lead work cost?",
+      "a": "Cost depends on the scope of works, access requirements, and hire duration. Call us on 01322 800333 or use the contact form for a free quotation."
+    }
+  ],
+  "relatedLinks": [
+    "/chimney-scaffolding",
+    "/roofing-scaffolding",
+    "/scaffolding-for-heritage-buildings",
+    "/domestic-scaffolding"
+  ]
+}

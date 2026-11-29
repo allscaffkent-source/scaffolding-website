@@ -1,0 +1,47 @@
+import { Helmet } from '@dr.pogodin/react-helmet';
+import { Link } from 'react-router';
+import { CheckCircle, Phone, Clock } from 'lucide-react';
+
+const siteUrl = 'https://allscaff.uk';
+const pageUrl = `${siteUrl}/trade-account/confirmed`;
+
+export default function TradeAccountConfirmedPage() {
+  return (
+    <>
+      <Helmet>
+        <title>Trade Account Application Received | All Scaffolding Services Kent Ltd</title>
+        <meta name="description" content="Your trade account application has been received. Our accounts team will review it within 2 working days." />
+        <link rel="canonical" href={pageUrl} />
+        <meta name="robots" content="noindex, nofollow" />
+      </Helmet>
+      <main>
+        <section className="min-h-[60vh] flex items-center justify-center py-20 bg-background">
+          <div className="max-w-lg mx-auto px-4 text-center">
+            <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-6">
+              <CheckCircle className="w-8 h-8 text-primary" />
+            </div>
+            <h1 className="text-3xl font-extrabold text-foreground mb-3" style={{ fontFamily: 'var(--font-heading)' }}>
+              Application received
+            </h1>
+            <p className="text-muted-foreground mb-6 leading-relaxed">
+              Thank you for applying for a trade account. Our accounts team will review your application within <strong className="text-foreground">2 working days</strong> and contact you to confirm your account details. Check your inbox for a confirmation email.
+            </p>
+            <div className="bg-card border border-border rounded-xl p-5 mb-8 text-left space-y-3">
+              <div className="flex items-center gap-3">
+                <Clock className="w-4 h-4 text-primary shrink-0" />
+                <span className="text-sm text-foreground">Review within 2 working days</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <Phone className="w-4 h-4 text-primary shrink-0" />
+                <span className="text-sm text-foreground">Questions? Call <a href="tel:07956491594" className="text-primary font-semibold hover:underline">07956 491594</a></span>
+              </div>
+            </div>
+            <Link to="/" className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-bold px-6 py-3 rounded-lg hover:bg-accent transition-colors">
+              Return to homepage
+            </Link>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}

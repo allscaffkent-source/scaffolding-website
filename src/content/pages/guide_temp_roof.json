@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "Temporary Roof Scaffolding Systems: Design & Costs | All Scaffolding",
+    "description": "When is a temporary roof system required? Design, engineering, span capabilities, weather protection and cost factors explained by Kent scaffolding specialists."
+  },
+  "hero": {
+    "eyebrow": "Technical Guide",
+    "heading": "Temporary Roof Scaffolding Systems: Design, Spans and Costs",
+    "intro": "A technical guide to temporary roof systems — when they are required, how they are designed and specified, structural and engineering considerations, and the factors that determine their cost."
+  },
+  "whatIs": {
+    "heading": "What is a temporary roof system?",
+    "body1": "A temporary roof system — also called a temporary roof scaffold, weather protection system, or temporary works roof — is a structure erected over a building to protect it from the weather during construction or refurbishment works that require the roof to be open.",
+    "body2": "Temporary roof systems allow works to proceed in all weather conditions, protect the building interior and its contents from rain and wind, and provide a safe working environment for operatives working on the roof.",
+    "body3": "Temporary roof systems are distinct from standard scaffolding. They are more complex to design and erect, require more materials, and are significantly more expensive than a standard scaffold. They are used where the works cannot be completed quickly enough to avoid weather exposure, or where the building contents or structure require protection from the elements."
+  },
+  "whenRequired": {
+    "heading": "When is a temporary roof system required?",
+    "intro": "A temporary roof system is typically required for:",
+    "scenarios": [
+      {
+        "id": "s1",
+        "title": "Full roof replacements",
+        "body": "Where the entire roof covering is being replaced, the building will be exposed to the weather for an extended period. A temporary roof system provides weather protection during the works."
+      },
+      {
+        "id": "s2",
+        "title": "Major structural roof works",
+        "body": "Where the roof structure itself is being repaired or replaced — for example, where rafters, purlins, or roof trusses are being replaced — a temporary roof system is required to protect the building during the works."
+      },
+      {
+        "id": "s3",
+        "title": "Heritage and listed buildings",
+        "body": "Works to listed buildings and heritage structures often require a temporary roof system to protect the building fabric from weather damage during the works. Historic England guidance may specify requirements for temporary protection."
+      },
+      {
+        "id": "s4",
+        "title": "Insurance reinstatement works",
+        "body": "Where a building has been damaged by fire, storm, or flood, insurance reinstatement works may require a temporary roof system to protect the building during the repair works."
+      },
+      {
+        "id": "s5",
+        "title": "Occupied buildings",
+        "body": "Where the building will remain occupied during the works, a temporary roof system may be required to protect the occupants and their belongings from weather exposure."
+      }
+    ]
+  },
+  "systemTypes": {
+    "heading": "Types of temporary roof system",
+    "intro": "There are several types of temporary roof system, each suited to different applications:",
+    "types": [
+      {
+        "id": "t1",
+        "title": "Monopitch systems",
+        "body": "A monopitch temporary roof slopes in one direction. It is the simplest and most economical type of temporary roof system and is suitable for smaller buildings or where weather protection is required on one side only."
+      },
+      {
+        "id": "t2",
+        "title": "Ridged (apex) systems",
+        "body": "A ridged temporary roof has a central ridge and slopes on both sides, similar to a conventional pitched roof. It provides weather protection across the full width of the building and is the most common type of temporary roof system for domestic properties."
+      },
+      {
+        "id": "t3",
+        "title": "Flat deck systems",
+        "body": "A flat deck temporary roof provides a level working platform over the building. It is used where a working platform is required at roof level, for example for chimney works or where materials need to be stored at roof level."
+      },
+      {
+        "id": "t4",
+        "title": "Bespoke systems",
+        "body": "For complex buildings — irregular footprints, multiple roof levels, or unusual geometries — a bespoke temporary roof system may be required. Bespoke systems are designed by a structural engineer and are more expensive than standard systems."
+      }
+    ]
+  },
+  "design": {
+    "heading": "Design and engineering requirements",
+    "body1": "Temporary roof systems must be designed to withstand the loads imposed on them, including the self-weight of the structure, wind loads, snow loads, and any imposed loads from operatives and materials working on the roof.",
+    "body2": "The supporting tube-and-fitting scaffold structure beneath a temporary roof system may be designed using a TG20:21 compliance sheet where it falls within the scope of TG20:21. The temporary roof system itself — the spanning structure and roof covering — must be addressed through the relevant proprietary manufacturer's design information or, where no standard design applies, through a project-specific structural design by a chartered structural engineer.",
+    "body3": "The design must comply with BS EN 12811 (Temporary works equipment — Scaffolds) and the relevant parts of BS EN 1991 (Eurocode 1 — Actions on structures). The design must also comply with the Work at Height Regulations 2005 and the Construction (Design and Management) Regulations 2015."
+  },
+  "spans": {
+    "heading": "Span capabilities",
+    "body1": "The span of a temporary roof system — the distance it can bridge without intermediate support — depends on the system type, the materials used, and the design loads. Some proprietary aluminium truss systems can achieve spans of up to approximately 30 metres without intermediate support, depending on the specific system, configuration, and design loads, though this is not a general standard capability and should be confirmed with the system manufacturer or structural engineer.",
+    "body2": "For domestic properties, the span required is typically the width of the building plus any overhang required to protect the walls and eaves. For a typical semi-detached house, this might be 8–12 metres. For a larger detached house or a commercial building, the span required may be significantly greater.",
+    "body3": "Where the span required exceeds the capability of a standard system, intermediate support columns can be used to reduce the effective span. However, intermediate columns must be positioned so as not to obstruct the works, which may limit their usefulness in some situations."
+  },
+  "weatherProtection": {
+    "heading": "Weather protection",
+    "body1": "The primary purpose of a temporary roof system is to provide weather protection. The roof covering is typically a proprietary sheeting system — polycarbonate, aluminium, or reinforced PVC — that provides protection from rain, wind, and snow.",
+    "body2": "The sides of the temporary roof system may also be sheeted to provide protection from wind-driven rain. Side sheeting is particularly important for occupied buildings and for works that are sensitive to moisture.",
+    "body3": "The temporary roof system must be designed to withstand the wind loads applicable to the site. In exposed locations — coastal sites, hilltop sites, or sites in areas of high wind speed — the wind loads may be significantly higher than in sheltered urban locations, which affects the design and cost of the system."
+  },
+  "costs": {
+    "heading": "Cost factors",
+    "body1": "Temporary roof systems are significantly more expensive than standard scaffolding. The cost depends on the span of the roof, the height of the building, the duration of the hire, the type of system, and whether bespoke design is required.",
+    "body2": "The main cost components of a temporary roof system are: the erect-and-dismantle cost (labour and transport), the hire charge for the materials, the cost of any bespoke structural design, and the cost of any traffic management or pavement licence required.",
+    "body3": "For a typical domestic property, a temporary roof system can add substantially to the overall scaffolding cost compared with a standard scaffold. For commercial properties, the cost can be considerably higher. It is important to obtain quotes from qualified scaffolding contractors and to ensure that the quotes include all necessary elements."
+  },
+  "cta": {
+    "heading": "Temporary roof systems in Kent and South East London",
+    "body": "All Scaffolding Services Kent Ltd designs and erects temporary roof systems for domestic and commercial projects across Kent and South East London. Constructionline Gold accredited. Over 34 years of scaffolding industry experience."
+  },
+  "relatedGuides": [
+    {
+      "id": "rg1",
+      "href": "/guides/scaffolding-hire-cost-uk",
+      "label": "UK Scaffolding Hire Costs"
+    },
+    {
+      "id": "rg2",
+      "href": "/guides/tg20-21-cdm-scaffolding-compliance",
+      "label": "TG20:21 and CDM Compliance"
+    },
+    {
+      "id": "rg3",
+      "href": "/guides/scaffolding-pavement-licence-uk",
+      "label": "Pavement Licences and Highway Permits"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Retail Properties Kent | All Scaffolding",
+    "description": "Scaffold for retail unit maintenance and refurbishment in Kent and South East London. Trading-while-working approach. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Retail Properties",
+    "intro": "Retail property maintenance and refurbishment requires a contractor who understands the importance of keeping the business trading during works. All Scaffolding provides scaffold for retail property owners, managing agents, and shopfitters across Kent and South East London."
+  },
+  "whySection": {
+    "heading": "Why choose All Scaffolding for retail projects?",
+    "body": "Working on a retail property requires careful planning to maintain trading during works. We work closely with retail tenants and managing agents to design scaffold that maintains access to shop entrances and minimises disruption to customers. Our scaffold is always neat, well-maintained, and can be fitted with branded hoarding to maintain the retail environment's appearance during works."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Shopfront scaffold",
+      "desc": "Scaffold for shopfront refurbishment, signage replacement, and facade maintenance."
+    },
+    {
+      "id": "a2",
+      "title": "Facade refurbishment scaffold",
+      "desc": "Scaffold for retail facade refurbishment, render, and cladding replacement."
+    },
+    {
+      "id": "a3",
+      "title": "Roof maintenance scaffold",
+      "desc": "Scaffold for retail roof maintenance, replacement, and repair."
+    },
+    {
+      "id": "a4",
+      "title": "Entrance protection scaffold",
+      "desc": "Scaffold designed to maintain access to shop entrances during works."
+    },
+    {
+      "id": "a5",
+      "title": "Branded hoarding scaffold",
+      "desc": "Scaffold with branded hoarding to maintain the retail environment's appearance during works."
+    },
+    {
+      "id": "a6",
+      "title": "Pavement licence scaffold",
+      "desc": "Highway-licensed scaffold for retail works on properties with no front garden."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Can you keep the shop trading during scaffold works?",
+      "a": "Yes. We work closely with retail tenants and managing agents to design scaffold that maintains access to shop entrances and minimises disruption to customers."
+    },
+    {
+      "id": "f2",
+      "q": "Can you fit branded hoarding to the scaffold?",
+      "a": "Yes. We can fit branded hoarding to our scaffold to maintain the retail environment's appearance during works."
+    },
+    {
+      "id": "f3",
+      "q": "Do you work with retail managing agents?",
+      "a": "Yes. We work with retail property owners, managing agents, and shopfitters on maintenance and refurbishment programmes across Kent and South East London."
+    },
+    {
+      "id": "f4",
+      "q": "Do you cover Kent and South East London?",
+      "a": "Yes. We cover the whole of Kent and South East London, including Dartford, Gravesend, Bromley, Bexley, Lewisham, and all surrounding areas."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Scaffolding for Guttering Replacement Kent | All Scaffolding",
+    "description": "Safe scaffold access for guttering and downpipe replacement in Kent and South East London. Over 34 years of scaffolding industry experience."
+  },
+  "hero": {
+    "heading": "Scaffolding for Guttering Replacement",
+    "intro": "Guttering and downpipe replacement is one of the most frequent reasons homeowners in Kent and South East London need scaffolding. Whether you are replacing plastic gutters on a two-storey house or cast-iron gutters on a Victorian terrace, safe working-at-height access is essential. All Scaffolding Services Kent has over 34 years of scaffolding industry experience providing the right scaffold for guttering projects of every size."
+  },
+  "whySection": {
+    "heading": "Why You Need Scaffold for Guttering Replacement",
+    "body": "Guttering replacement requires operatives to work at eaves height for extended periods, often carrying heavy cast-iron or uPVC sections. A ladder is impractical and unsafe for anything beyond a very minor repair. A properly erected scaffold provides a stable working platform at the correct height, allows the operative to work efficiently along the full run of guttering, and protects the public below."
+  },
+  "accessTypes": [
+    {
+      "id": "a1",
+      "title": "Single-lift eaves scaffold",
+      "desc": "A single working platform at eaves height — the standard solution for guttering replacement on a two-storey house."
+    },
+    {
+      "id": "a2",
+      "title": "Full elevation scaffold",
+      "desc": "A full independent scaffold covering the entire elevation — used when guttering replacement is combined with other works such as painting or repointing."
+    },
+    {
+      "id": "a3",
+      "title": "Chimney scaffold",
+      "desc": "A purpose-designed chimney scaffold providing access to the stack for lead valley and parapet gutter replacement."
+    },
+    {
+      "id": "a4",
+      "title": "Flat roof scaffold",
+      "desc": "A scaffold providing access to flat roof parapet gutters and box gutters."
+    },
+    {
+      "id": "a5",
+      "title": "Partial elevation scaffold",
+      "desc": "A scaffold covering only the affected section of elevation — cost-effective for replacing a single run of guttering."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do I need scaffold to replace gutters?",
+      "a": "For guttering on a two-storey house or above, scaffold is almost always required. A single-lift scaffold at eaves height is usually sufficient for straightforward guttering replacement."
+    },
+    {
+      "id": "f2",
+      "q": "How long will the scaffold be up?",
+      "a": "Guttering replacement on a typical semi-detached house takes one to two days. The scaffold is usually hired for one week to allow for any additional work identified once the scaffold is up."
+    },
+    {
+      "id": "f3",
+      "q": "Can I use the scaffold for other work at the same time?",
+      "a": "Yes — many homeowners use the scaffold for additional work such as fascia replacement, painting, or roof tile repairs while it is in place."
+    },
+    {
+      "id": "f4",
+      "q": "How much does scaffold for guttering replacement cost?",
+      "a": "Cost depends on the height, length of elevation, and duration of hire. Call us on 01322 800333 or use the contact form below for a free quotation."
+    },
+    {
+      "id": "f5",
+      "q": "Do you work with guttering contractors?",
+      "a": "Yes — we work with guttering and roofline contractors across Kent and South East London. If you need a recommendation, we are happy to help."
+    }
+  ]
+}
