@@ -1,0 +1,339 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png",
+    "searchQuery": "Recreate the existing All Scaffolding Services logo exactly — the red scaffoldin",
+    "alternatives": [],
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-original-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+    },
+    "landscapeMockupUrlMap": {},
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png": {
+        "sessionId": "9eaace6e-aeb9-48cf-a8c8-1150a26286e1",
+        "logoId": "9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8"
+      }
+    },
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-mug-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-card-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-tshirt-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-box-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-mug-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-card-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-tshirt-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-mockup-box-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+      }
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-08T17:26:42.092Z",
+    "lastUpdated": "2026-11-14T22:38:34.642Z",
+    "surfaceMode": "dark",
+    "generatedForSurfaceColor": "#0a0a0a",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8eb6729f-84d0-4e28-867d-b5650d229487/session/9eaace6e-aeb9-48cf-a8c8-1150a26286e1/horizontal-transparent-9d6ac3ba-04cf-4953-a496-85a9fa1bcfa8/logo-logo.png"
+  },
+  "pages/home/services-coverage": {
+    "requestedSize": {
+      "width": 1600,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1340888828",
+    "searchQuery": "scaffolding structure modern building facade construction workers safety gear",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2206703164",
+      "https://img1.wsimg.com/isteam/getty/2189260341",
+      "https://img1.wsimg.com/isteam/getty/1340885887",
+      "https://img1.wsimg.com/isteam/getty/1175550714"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-08T17:27:34.733Z",
+    "lastUpdated": "2026-09-08T17:27:34.733Z",
+    "gettyId": "1340888828",
+    "alternativeGettyIds": [
+      "2206703164",
+      "2189260341",
+      "1340885887",
+      "1175550714"
+    ]
+  },
+  "pages/home/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2269115684",
+    "searchQuery": "scaffolding on brick residential building facade UK",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2269115809",
+      "https://img1.wsimg.com/isteam/getty/2296119316",
+      "https://img1.wsimg.com/isteam/getty/2302746920",
+      "https://img1.wsimg.com/isteam/getty/2265803761"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-08T17:27:35.709Z",
+    "lastUpdated": "2026-11-14T21:14:39.675Z",
+    "gettyId": "2269115684",
+    "alternativeGettyIds": [
+      "2269115809",
+      "2296119316",
+      "2302746920",
+      "2265803761"
+    ]
+  },
+  "accreditations/achilles-ssip-badge": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/accreditations-achilles-ssip-badge-2b61c549.jpg",
+    "searchQuery": "achilles network accredited silver supplier certificate",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-10T13:47:56.295Z",
+    "lastUpdated": "2026-09-10T13:47:56.295Z",
+    "uploadSources": {
+      "/airo-assets/uploads/accreditations-achilles-ssip-badge-2b61c549.jpg": "r085bktyvt_1789047838764_file_6puaXJL_ie.jpg"
+    },
+    "uploadContentHash": "be9f1ad0d835b564c9afd6586622331ed450534fbf39088059d3471c5184f1de",
+    "caption": "achilles network accredited silver supplier certificate"
+  },
+  "accreditations/achilles-network-silver": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/accreditations-achilles-network-silver-364860a4.jpg",
+    "searchQuery": "achilles four star rating badge 2026",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-10T13:47:56.555Z",
+    "lastUpdated": "2026-09-10T13:47:56.555Z",
+    "uploadSources": {
+      "/airo-assets/uploads/accreditations-achilles-network-silver-364860a4.jpg": "r085bktyvt_1789047746919_file_BnX7O1XjSX.jpg"
+    },
+    "uploadContentHash": "45c2e2c24d34733deaa54ca7d6f00a17692140840df60712e1f08e2dfc43cc96",
+    "caption": "achilles four star rating badge 2026"
+  },
+  "pages/home/fleet-team": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-fleet-team-79506d85.jpg",
+    "searchQuery": "historic building under renovation scaffolding",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2191768424",
+      "https://img1.wsimg.com/isteam/getty/1548125970",
+      "https://img1.wsimg.com/isteam/getty/2288461911",
+      "https://img1.wsimg.com/isteam/getty/2263184301",
+      "https://img1.wsimg.com/isteam/getty/1731167699"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-12T08:58:24.433Z",
+    "lastUpdated": "2026-10-08T22:04:19.918Z",
+    "alternativeGettyIds": [
+      "2191768424",
+      "1548125970",
+      "2288461911",
+      "2263184301",
+      "1731167699"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-fleet-team-79506d85.jpg": "r085bktyvt_1790446854441_file_F76Do5NtUi.jpg"
+    },
+    "uploadContentHash": "4409265e5bd7e1a8b45357ecfcc5d644e964dbf04501fe294f7603afae650444",
+    "caption": "historic building under renovation scaffolding",
+    "resizedUrl": "/airo-assets/uploads/variants/a4deb0d71f41ee5319f2e135c0a0510d.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-fleet-team-79506d85.jpg",
+      "sourceBytes": 94916,
+      "requestedSize": {
+        "width": 800,
+        "height": 450,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/solar-panel-scaffolding/hero": {
+    "requestedSize": {
+      "width": 1400,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "best_match",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2193961796",
+    "searchQuery": "solar panels installed roof scaffolding tubes boards residential building front view",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2174225262",
+      "https://img1.wsimg.com/isteam/getty/2193961800",
+      "https://img1.wsimg.com/isteam/getty/2287210656",
+      "https://img1.wsimg.com/isteam/getty/2193311593",
+      "https://img1.wsimg.com/isteam/getty/1307884914",
+      "https://img1.wsimg.com/isteam/getty/1483860905",
+      "https://img1.wsimg.com/isteam/getty/2269626419",
+      "https://img1.wsimg.com/isteam/getty/1490708119",
+      "https://img1.wsimg.com/isteam/getty/1455403677"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-25T12:48:24.649Z",
+    "lastUpdated": "2026-09-25T13:18:41.791Z",
+    "gettyId": "2193961796",
+    "alternativeGettyIds": [
+      "2174225262",
+      "2193961800",
+      "2287210656",
+      "2193311593",
+      "1307884914",
+      "1483860905",
+      "2269626419",
+      "1490708119",
+      "1455403677"
+    ],
+    "aiGeneratedUrls": [
+      "/airo-assets/uploads/wide-landscape-photograph-of-a-uk-reside-hxCzwz.png"
+    ]
+  },
+  "generated/solar-panels-during-installation-detache-IKpCtl": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/solar-panels-during-installation-detache-ke2QSN.png",
+    "searchQuery": "solar panels installation detached home",
+    "caption": "solar panels installation detached home",
+    "alternatives": [],
+    "aiGeneratedUrls": [
+      "/airo-assets/uploads/solar-panels-during-installation-detache-ke2QSN.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-25T13:01:35.017Z",
+    "lastUpdated": "2026-09-25T13:01:35.017Z"
+  },
+  "pages/sidcup/roofing-tiling-bexley-lane": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-sidcup-roofing-tiling-bexley-lane-57a3bbf4.jpg",
+    "searchQuery": "brick house under construction scaffolding",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-26T12:28:29.080Z",
+    "lastUpdated": "2026-09-26T12:28:29.080Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-sidcup-roofing-tiling-bexley-lane-57a3bbf4.jpg": "r085bktyvt_1790425694994_file_BHaF6oXoK3.jpg"
+    },
+    "uploadContentHash": "873f6df11c24cd4431b306173f84dc36e0a2e46ae462c0eadcd6bca72ae6e5e1",
+    "caption": "brick house under construction scaffolding"
+  },
+  "pages/bromley/chimney-scaffolding": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-bromley-chimney-scaffolding-d168d808.jpg",
+    "searchQuery": "chimney repair scaffolding residential roofwork",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-27T10:11:33.782Z",
+    "lastUpdated": "2026-09-27T10:11:33.782Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-bromley-chimney-scaffolding-d168d808.jpg": "r085bktyvt_1790503848088_file_aa3Q4Ug7Mi.jpg"
+    },
+    "uploadContentHash": "dbeb7ce5e504205da1618657ac6daa7609f185834ace0a31e238e76fc1a4ea76",
+    "caption": "chimney repair scaffolding residential roofwork"
+  },
+  "pages/chimney-scaffolding/hanging-scaffold-chimney-stack": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-chimney-scaffolding-hanging-scaffold-chimney-stack-d333ab9d.jpg",
+    "searchQuery": "urban rooftop with metal scaffolding and chimneys",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-27T10:36:19.678Z",
+    "lastUpdated": "2026-09-27T10:36:19.678Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-chimney-scaffolding-hanging-scaffold-chimney-stack-d333ab9d.jpg": "r085bktyvt_1790505209239_file_z60IB98Jr4.jpg"
+    },
+    "uploadContentHash": "2321adf50967a90f437092f7020789f0626164c091f487ceba129e8006367cbf",
+    "caption": "urban rooftop with metal scaffolding and chimneys"
+  },
+  "pages/commercial-scaffolding/multi-storey-project": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-commercial-scaffolding-multi-storey-project-fe6439b3.jpg",
+    "searchQuery": "london street construction scaffolding historic building",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-27T11:04:01.864Z",
+    "lastUpdated": "2026-09-27T11:04:01.864Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-commercial-scaffolding-multi-storey-project-fe6439b3.jpg": "r085bktyvt_1790506991682_file_KVYCXPfYXq.jpg"
+    },
+    "uploadContentHash": "dc99607becf15820b4d243350445be381a95a4963dfee31272696333b03d7742",
+    "caption": "london street construction scaffolding historic building"
+  },
+  "pages/commercial-scaffolding/pavement-project-video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-commercial-scaffolding-pavement-project-video-a4815665.mp4",
+    "searchQuery": "white cottage with metal railings chimneys",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-28T07:23:34.729Z",
+    "lastUpdated": "2026-09-28T07:23:34.729Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-commercial-scaffolding-pavement-project-video-a4815665.mp4": "r085bktyvt_1790580203874_file_q8RM24FQfP.mp4"
+    },
+    "uploadContentHash": "a48156659013bf2b3b9f711806f784886189d1b3bdfa5e16673d1292eb3f911b",
+    "caption": "white cottage with metal railings chimneys"
+  },
+  "pages/bexley/bexleyheath-pavement-project-video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-bexley-bexleyheath-pavement-project-video-a4815665.mp4",
+    "searchQuery": "white cottage with metal railing balcony",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-28T07:32:05.152Z",
+    "lastUpdated": "2026-09-28T07:32:05.152Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-bexley-bexleyheath-pavement-project-video-a4815665.mp4": "r085bktyvt_1790580203874_file_q8RM24FQfP.mp4"
+    },
+    "uploadContentHash": "a48156659013bf2b3b9f711806f784886189d1b3bdfa5e16673d1292eb3f911b",
+    "caption": "white cottage with metal railing balcony"
+  }
+}
