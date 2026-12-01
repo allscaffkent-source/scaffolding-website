@@ -3,7 +3,6 @@ import { Helmet } from '@dr.pogodin/react-helmet';
 import { scaffolding_in_bexley, bexley_video_section } from 'virtual:content';
 import Tier1AreaPageTemplate from '@/components/allscaff/Tier1AreaPageTemplate';
 import NearbyAreasSection from '@/components/allscaff/NearbyAreasSection';
-import { Link } from 'react-router-dom';
 
 
 const slug = 'scaffolding-in-bexley';
@@ -85,7 +84,7 @@ function BexleyheathProjectVideo() {
         >
           <span>{bexley_video_section.closingPrompt}</span>{' '}
           <a href="#contact" className="text-primary font-semibold hover:underline">
-            <span>{bexley_video_section.closingLinkText}</span>
+            <span>{bexley_video_section.closingText}</span>
           </a>
         </p>
 
@@ -212,27 +211,27 @@ export default function ScaffoldingInBexley() {
               <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary mb-4">Costs, permits &amp; services</p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                  <Link
-                    to="/guides/scaffolding-costs-and-permit-rules-kent"
+                  <a
+                    href="/guides/scaffolding-costs-and-permit-rules-kent"
                     className="bg-card border border-border rounded-lg p-4 hover:border-primary transition-colors group"
                   >
                     <p className="font-bold text-foreground text-sm mb-1 group-hover:text-primary transition-colors">Kent &amp; SE London Costs &amp; Permit Rules</p>
                     <p className="text-xs text-muted-foreground">Council permit requirements and typical scaffolding costs across Kent and South East London.</p>
-                  </Link>
-                  <Link
-                    to="/domestic-scaffolding"
+                  </a>
+                  <a
+                    href="/domestic-scaffolding"
                     className="bg-card border border-border rounded-lg p-4 hover:border-primary transition-colors group"
                   >
                     <p className="font-bold text-foreground text-sm mb-1 group-hover:text-primary transition-colors">Domestic Scaffolding</p>
                     <p className="text-xs text-muted-foreground">Roof, chimney, extension and loft conversion scaffolding for homeowners.</p>
-                  </Link>
-                  <Link
-                    to="/commercial-scaffolding"
+                  </a>
+                  <a
+                    href="/commercial-scaffolding"
                     className="bg-card border border-border rounded-lg p-4 hover:border-primary transition-colors group"
                   >
                     <p className="font-bold text-foreground text-sm mb-1 group-hover:text-primary transition-colors">Commercial Scaffolding</p>
                     <p className="text-xs text-muted-foreground">Accredited scaffolding for commercial, industrial and managed properties.</p>
-                  </Link>
+                  </a>
                 </div>
               </div>
             </section>
