@@ -3,6 +3,8 @@ import { Helmet } from '@dr.pogodin/react-helmet';
 import { scaffolding_in_bexley, bexley_video_section } from 'virtual:content';
 import Tier1AreaPageTemplate from '@/components/allscaff/Tier1AreaPageTemplate';
 import NearbyAreasSection from '@/components/allscaff/NearbyAreasSection';
+import { Link } from 'react-router-dom';
+
 
 const slug = 'scaffolding-in-bexley';
 const siteUrl = 'https://allscaff.uk';
