@@ -251,7 +251,7 @@ export default function Header() {
                 <span className="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10">
                   <Phone className="w-4 h-4" />
                 </span>
-                01322 222 888 491594
+                01322 222 888
               </a>
               <a
                 href={quoteHref}
@@ -266,7 +266,7 @@ export default function Header() {
               <a
                 href="tel:01322 222 888491594"
                 className="inline-flex items-center gap-1.5 bg-primary text-primary-foreground font-bold text-xs px-3 py-2 rounded"
-                aria-label="Call 01322 222 888 491594"
+                aria-label="Call 01322 222 888"
               >
                 <Phone className="w-3.5 h-3.5" />
                 <span>Call Us</span>
@@ -407,7 +407,7 @@ export default function Header() {
                 className="flex items-center justify-center gap-3 w-full border-2 border-primary text-primary font-bold text-base px-5 py-4 rounded transition-colors hover:bg-primary hover:text-primary-foreground"
               >
                 <Phone className="w-5 h-5" />
-                01322 222 888 491594
+                01322 222 888
               </a>
               <a
                 href={quoteHref}
