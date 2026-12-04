@@ -231,7 +231,7 @@ export default function ScaffoldingAreasPage() {
                   <div className="mt-2 bg-card border border-border rounded px-4 py-4">
                     <p className="text-muted-foreground text-sm">
                       No exact match found for <strong className="text-foreground">"{query}"</strong>. We may still cover your area —{' '}
-                      <a href="tel:07956491594" className="text-primary hover:underline font-medium">call 07956 491594</a>{' '}
+                      <a href="tel:07956491594" className="text-primary hover:underline font-medium">call 01322 222 888 / 07956 491594</a>{' '}
                       or browse by region below.
                     </p>
                   </div>
@@ -249,7 +249,7 @@ export default function ScaffoldingAreasPage() {
                   className="inline-flex items-center justify-center gap-2 border border-border text-foreground font-semibold px-7 py-3.5 rounded text-sm hover:border-primary hover:text-primary transition-colors"
                 >
                   <Phone className="w-4 h-4" />
-                  Call 07956 491594
+                  Call 01322 222 888 / 07956 491594
                 </a>
               </div>
             </div>
@@ -287,7 +287,7 @@ export default function ScaffoldingAreasPage() {
                   <div className="flex items-center gap-3">
                     <Phone className="w-4 h-4 text-primary shrink-0" />
                     <a href="tel:07956491594" className="text-foreground text-sm font-semibold hover:text-primary transition-colors">
-                      07956 491594
+                      01322 222 888 / 07956 491594
                     </a>
                   </div>
                   <div className="flex items-center gap-3">
@@ -451,7 +451,7 @@ export default function ScaffoldingAreasPage() {
                 className="inline-flex items-center justify-center gap-2 border-2 border-primary-foreground text-primary-foreground font-bold px-8 py-4 rounded text-sm uppercase tracking-wider hover:bg-primary-foreground/10 transition-colors"
               >
                 <Phone className="w-4 h-4" />
-                07956 491594
+                01322 222 888 / 07956 491594
               </a>
             </div>
           </div>
@@ -482,7 +482,7 @@ export default function ScaffoldingAreasPage() {
                     <div>
                       <p className="text-xs text-muted-foreground uppercase tracking-wider">Phone</p>
                       <a href="tel:07956491594" className="text-foreground font-semibold hover:text-primary transition-colors">
-                        07956 491594
+                        01322 222 888 / 07956 491594
                       </a>
                     </div>
                   </div>
