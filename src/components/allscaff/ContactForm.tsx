@@ -197,7 +197,7 @@ export default function ContactForm({ nameLabelOverride, namePlaceholderOverride
       {status === 'success' && (
         <div role="status" className="bg-card border border-border text-foreground rounded p-4 text-sm">
           Thank you — we've received your enquiry and will be in touch shortly. For urgent jobs call{' '}
-          <strong className="text-primary">01322 222 000 or 01322 222 888 / 07956 491594</strong>.
+          <strong className="text-primary">01322 222 000 or 01322 222 888 / 01322 222 888 / 07956 491594</strong>.
         </div>
       )}
     </form>
