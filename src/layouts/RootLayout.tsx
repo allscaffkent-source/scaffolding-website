@@ -29,7 +29,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
       <GoogleAnalytics />
       <Helmet>
         <title>Scaffolding Kent & South East London | All Scaffolding</title>
-        <meta name="description" content="All Scaffolding Services Kent Ltd — Constructionline Gold & SSIP accredited scaffolding contractor. Domestic, commercial & industrial scaffolding across Dartford, Kent & South East London." />
+        <meta name="description" content="All Scaffolding Services Kent Ltd — Constructionline Gold & SSIP accredited scaffolding contractor. Domestic, commercial & industrial scaffolding across Dartford, Kent & South East London-call 01322 222 888 for a free quote." />
       </Helmet>
       <HomepageSameAsJsonLd />
       <ScrollRestoration />
