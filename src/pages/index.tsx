@@ -30,7 +30,7 @@ const jsonLd = {
       description:
         'All Scaffolding Services Kent Ltd is a professional, family-run scaffolding contractor providing fully compliant domestic, commercial, and industrial scaffolding solutions across Kent and South East London. With over 34 years of scaffolding industry experience, our fully insured (\u00a310m Public Liability) and CISRS-certified team operates strictly to TG20 and SG4 safety standards. Holding Constructionline Gold and Achilles SSIP accreditations, we specialise in access scaffolds, temporary roof systems, chimney scaffolding, edge protection, and bespoke design. Based near Swanley, we offer rapid mobilisation and free site surveys across Dartford, Bexleyheath, Sidcup, Chislehurst, Crayford, and surrounding areas.',
       url: siteUrl,
-      telephone: '+447956491594',
+      telephone: '+441322222888',
       email: 'enquiries@allscaff.uk',
       address: {
         '@type': 'PostalAddress',
@@ -296,11 +296,11 @@ export default function HomePage() {
                     Get a Free Quote
                   </a>
                   <a
-                    href="tel:07956491594"
+                    href="tel:+441322222888"
                     className="inline-flex items-center justify-center gap-2 border border-border text-foreground font-semibold px-6 py-3 rounded text-sm hover:border-primary hover:text-primary transition-colors"
                   >
                     <Phone className="w-4 h-4" />
-                    Call 07956 491594
+                    Call 01322 222 888
                   </a>
                 </div>
               </div>
@@ -482,7 +482,7 @@ export default function HomePage() {
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {([
-                  { label: 'Direct Office Contact', body: 'Call our Hextable yard direct — 07956 491594. No call centres, no automated systems. Speak to Stewart or the team.' },
+                  { label: 'Direct Office Contact', body: 'Call our Hextable yard direct — 01322 222 888. No call centres, no automated systems. Speak to Stewart or the team.' },
                   { label: 'Our Own Workforce', body: 'Every operative is directly employed by us, CISRS card-holding, and uniformed. No day-labour, no agency scaffolders.' },
                   { label: 'Our Own Vehicles', body: 'Company-branded lorries operating from our Hextable yard. We control our own scheduling and delivery.' },
                   { label: 'TG20:21 & CDM Compliant', body: 'Full handover documentation, weekly inspection records, and RAMS provided for every commercial project.' },
@@ -987,7 +987,7 @@ export default function HomePage() {
 
                 <div className="space-y-5">
                   <a
-                    href="tel:07956491594"
+                    href="tel:+441322222888"
                     className="flex items-center gap-4 group"
                   >
                     <span className="flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 group-hover:bg-primary/20 transition-colors">
@@ -995,7 +995,7 @@ export default function HomePage() {
                     </span>
                     <div>
                       <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">Phone</p>
-                      <p className="text-foreground font-bold text-lg group-hover:text-primary transition-colors">07956 491594</p>
+                      <p className="text-foreground font-bold text-lg group-hover:text-primary transition-colors">01322 222 888</p>
                     </div>
                   </a>
                   <a
