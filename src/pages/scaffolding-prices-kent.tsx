@@ -154,7 +154,7 @@ export default function ScaffoldingPricesKentPage() {
             <div className="mt-4 flex items-start gap-3 bg-muted rounded-lg p-4 border border-border">
               <Info className="w-5 h-5 text-primary shrink-0 mt-0.5" />
               <p className="text-sm text-muted-foreground">
-                Want a quick figure for your project? Use our <Link to="/#estimator" className="text-primary hover:underline">Instant Scaffolding Cost Estimator</Link> on our homepage, or call Stewart and our Hextable office on <a href="tel:07956491594" className="text-primary hover:underline">07956 491594</a> for a free site survey.
+                Want a quick figure for your project? Use our <Link to="/#estimator" className="text-primary hover:underline">Instant Scaffolding Cost Estimator</Link> on our homepage, or call Stewart and our Hextable office on <a href="tel:07956491594" className="text-primary hover:underline">01322 222 888 / 07956 491594</a> for a free site survey.
               </p>
             </div>
           </section>
@@ -268,7 +268,7 @@ export default function ScaffoldingPricesKentPage() {
                 { q: 'Do you charge for a site survey?', a: 'No. We provide free site surveys and fixed written quotations across Kent and South East London with zero obligation.' },
                 { q: 'How far in advance should I book scaffolding?', a: 'For standard domestic jobs on private land, booking 1 to 2 weeks ahead is ideal. If you need a council pavement permit, allow 2 to 3 weeks so we can secure council approval first.' },
                 { q: 'Do I pay the council permit fee separately?', a: 'Council highway licence fees (typically £75 to £350 depending on the council) are charged directly by the local authority. We handle all the paperwork and tell you the exact council fee upfront so there are no surprises.' },
-                { q: 'How do I get an exact price today?', a: 'Call Stewart and the team directly on 07956 491594, message us on WhatsApp, or email enquiries@allscaff.uk with your postcode and a quick photo or description of the work.' },
+                { q: 'How do I get an exact price today?', a: 'Call Stewart and the team directly on 01322 222 888 / 07956 491594, message us on WhatsApp, or email enquiries@allscaff.uk with your postcode and a quick photo or description of the work.' },
               ].map((item) => (
                 <div key={item.q} className="bg-card border border-border rounded-lg p-5">
                   <h3 className="font-semibold text-foreground mb-2">{item.q}</h3>
@@ -297,7 +297,7 @@ export default function ScaffoldingPricesKentPage() {
                   className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-bold px-6 py-3 rounded-lg hover:bg-accent transition-colors"
                 >
                   <Phone className="w-4 h-4" />
-                  07956 491594
+                  01322 222 888 / 07956 491594
                 </a>
               </div>
               <ContactForm />
