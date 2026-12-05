@@ -58,44 +58,48 @@
     ]
   },
   {
-    "id": "scaffolding-in-bromley",
-    "slug": "scaffolding-in-bromley",
-    "breadcrumb": "Scaffolding in Bromley",
-    "eyebrow": "London Borough of Bromley",
-    "h1": "Scaffolding in Bromley",
-    "tagline": "Professional scaffolding for domestic and commercial projects across Bromley",
-    "intro": "All Scaffolding Services Kent Ltd provides professional scaffolding in Bromley for domestic and commercial projects. We work with homeowners, builders, and contractors across Bromley, delivering safe, reliable, and fully compliant scaffolding tailored to your site, timeframe, and budget. As a trusted local scaffolding company covering Bromley, we are known for our fast response times, competitive pricing, and high standards of safety and workmanship.",
-    "metaTitle": "Scaffolding in Bromley | Scaffold Hire & Local Scaffolders",
-    "metaDesc": "Professional scaffolding in Bromley. Fully insured, SSIP accredited scaffolders. Free quotes, fast erection. Call 01322 222 888.",
-    "ctaHeading": "Get a Free Quote for Scaffolding in Bromley",
-    "localAreasIntro": "We also cover surrounding areas including:",
-    "localAreas": [
-      "Bromley town centre",
-      "Beckenham",
-      "Orpington",
-      "Chislehurst",
-      "Hayes",
-      "West Wickham",
-      "Petts Wood",
-      "Shortlands"
-    ],
-    "services": [
-      "Domestic scaffolding",
-      "Commercial scaffolding",
-      "Roofing and chimney scaffolding",
-      "Access scaffolding",
-      "Temporary works",
-      "Short- and long-term scaffold hire",
-      "Emergency scaffolding call-outs",
-      "Edge protection systems"
-    ],
-    "whyItems": [
-      "Fast response times",
-      "Competitive pricing",
-      "High standards of safety and workmanship",
-      "Fully insured – £10m public liability",
-      "CISRS-certified scaffolders",
-      "Trusted by local homeowners & contractors"
-    ]
-  }
+ "id": "scaffolding-in-bromley",
+ "slug": "scaffolding-in-bromley",
+ "breadcrumb": "Scaffolding in Bromley",
+ "eyebrow": "London Borough of Bromley • BR1–BR7",
+ "h1": "Scaffolding in Bromley (BR1–BR7)",
+ "tagline": "CISRS-qualified domestic and commercial scaffolding across Bromley, Beckenham, Bickley, Chislehurst, Orpington, and West Wickham.",
+ "intro": "All Scaffolding Services Kent Ltd provides safe, fully insured scaffolding across the London Borough of Bromley. Operating directly from our nearby Hextable yard on the Kent/Bromley border, we deliver fast turnaround times, TG20:21 compliant structures, and full council highway permit handling for homeowners, roofers, and principal contractors.",
+ "metaTitle": "Scaffolding in Bromley (BR1–BR7) | Local CISRS Scaffolders",
+ "metaDesc": "Trusted scaffolding company in Bromley, Bickley, Beckenham, Chislehurst & Orpington. £10m insured, Constructionline Gold & Achilles SSIP accredited. Call 01322 222 888.",
+ "ctaHeading": "Get a Free Scaffolding Quote in Bromley",
+ "body1": "From Victorian and Edwardian terraces in Shortlands and Beckenham to large detached properties in Bickley and Chislehurst, Bromley projects often involve narrow side alleyways, conservatory bridges, or conservation area guidelines. Where scaffolding needs to stand on a public pavement or road, we liaise directly with the London Borough of Bromley to arrange highway licences, pedestrian walkways, and warning lighting on your behalf.",
+ "localAreasIntro": "We cover all postcodes and neighbourhoods across the London Borough of Bromley (BR1–BR7), including:",
+ "localAreas": [
+ "Bromley Town Centre (BR1)",
+ "Bickley & Sundridge Park (BR1 / BR2)",
+ "Shortlands & Bromley South (BR2)",
+ "Beckenham & Eden Park (BR3)",
+ "West Wickham & Hayes (BR4 / BR2)",
+ "Petts Wood & St Mary Cray (BR5)",
+ "Orpington & Farnborough (BR6)",
+ "Chislehurst & Elmstead (BR7)"
+ ],
+ "services": [
+ "Domestic scaffolding for roof replacements, chimney stacks, and loft conversions",
+ "Temporary tin hat roofs to keep Bromley loft conversions watertight in all weathers",
+ "Bespoke tube-and-fitting access for Victorian terraces and narrow side alleys",
+ "Conservatory bridging beams and fragile-roof protection systems",
+ "Commercial scaffolding and edge protection for principal contractors and developers",
+ "London Borough of Bromley council pavement permit applications and lighting",
+ "24/7 emergency make-safe scaffolding for storm or structural damage",
+ "Flexible 4 to 6-week initial hire periods with low-cost weekly extensions"
+ ],
+ "whyItems": [
+ "Local Hextable yard just minutes from the Bromley border for fast mobilisation",
+ "Fully insured with £10 million Public and Employers' Liability cover",
+ "Constructionline Gold and Achilles SSIP accredited for commercial & council compliance",
+ "CISRS-qualified scaffolders erecting strictly to NASC TG20:21 safety standards",
+ "Full handling of London Borough of Bromley highway & pavement licences",
+ "Free site surveys across BR1–BR7 with clear, fixed-price written quotes",
+ "Statutory 7-day safety inspections and formal Handover Certificates included",
+ "Over 34 years of family-run experience serving Bromley homeowners and builders"
+ ]
+ }
+
 ]
