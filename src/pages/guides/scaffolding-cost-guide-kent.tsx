@@ -129,7 +129,7 @@ export default function Page() {
             <aside className="space-y-6">
               <div className="bg-primary rounded-lg p-6">
                 <h2 className="font-heading text-xl font-bold text-primary-foreground mb-2">Free Quote</h2>
-                <p className="text-sm text-primary-foreground/80 mb-4">Over 34 years of scaffolding industry experience. NASC accredited. Constructionline Gold.</p>
+                <p className="text-sm text-primary-foreground/80 mb-4">Over 34 years of scaffolding industry experience.  Constructionline Gold.</p>
                 <a href="tel:01322800333" className="flex items-center gap-2 bg-primary-foreground text-primary px-4 py-2.5 rounded font-semibold hover:bg-primary-foreground/90 transition-colors text-sm">
                   <Phone className="w-4 h-4" /> 01322 800 333
                 </a>
