@@ -1,16 +1,49 @@
 [
   {
-    "id": "scaffolding-dartford",
-    "slug": "scaffolding-dartford",
-    "breadcrumb": "Scaffolding Dartford",
-    "eyebrow": "Dartford, Kent",
-    "h1": "Scaffolding in Dartford",
-    "tagline": "Professional, fully insured scaffolding services in Dartford and the surrounding areas.",
-    "intro": "All Scaffolding Services Kent Ltd provides professional, fully insured scaffolding services in Dartford and the surrounding areas. We deliver safe and reliable access solutions for residential, commercial and industrial projects of all sizes. We understand that managing construction work can be stressful, which is why we provide a straightforward, well-managed scaffolding service from start to finish.",
-    "metaTitle": "Dartford Scaffolding Company | All Scaffolding Services Kent",
-    "metaDesc": "Local scaffolding company serving Dartford, DA1 and surrounding areas. Fully insured, SSIP accredited, fast response. Call 01322 222 888 for a free quote.",
-    "ctaHeading": "Free Scaffolding Quote in Dartford"
-  },
+"id": "scaffolding-dartford",
+"slug": "scaffolding-dartford",
+"breadcrumb": "Scaffolding Dartford",
+"eyebrow": "Dartford, Kent • DA1–DA4",
+"h1": "Scaffolding in Dartford (DA1–DA4)",
+"tagline": "CISRS-qualified domestic and commercial scaffolding across Dartford, Wilmington, Stone, Greenhithe, Swanscombe, and Hawley.",
+"intro": "All Scaffolding Services Kent Ltd provides safe, fully insured scaffolding across Dartford and North West Kent. With our registered office in Dartford (DA2) and our main yard minutes away in Hextable, we offer rapid mobilisation, NASC TG20:21 compliant structures, and full Kent County Council highway permit handling.",
+"metaTitle": "Scaffolding in Dartford (DA1–DA4) | Local CISRS Scaffolders",
+"metaDesc": "Local scaffolding company in Dartford, Wilmington, Greenhithe, Stone & Swanscombe. £10m insured, Constructionline Gold & Achilles SSIP accredited. Call 01322 222 888.",
+"ctaHeading": "Get a Free Scaffolding Quote in Dartford",
+"body1": "From Victorian terraces around Dartford Town Centre and West Hill to modern estates in Greenhithe, Ebbsfleet, and Bridge, we tailor every scaffold to your site's exact access and load requirements. Where scaffolding stands on a public footpath or road, we liaise directly with Kent County Council to secure pavement licences, pedestrian walkways, and warning lighting on your behalf.",
+"localAreasIntro": "We cover all postcodes and neighbourhoods across Dartford (DA1–DA4), including:",
+"localAreas": [
+"Dartford Town Centre & West Hill (DA1)",
+"Wilmington & Hawley (DA2 / DA1)",
+"Stone, Bean & Darenth (DA2)",
+"Greenhithe & Ingress Park (DA9 / DA2)",
+"Swanscombe & Ebbsfleet (DA10)",
+"Sutton-at-Hone & South Darenth (DA4)",
+"Farningham & Eynsford (DA4)",
+"Hextable & Swanley Border (BR8)"
+],
+"services": [
+"Domestic scaffolding for roof replacements, chimney stacks, and loft conversions",
+"Temporary tin hat roofs to keep Dartford renovations watertight in all weathers",
+"Bespoke tube-and-fitting access for Victorian terraces and narrow side alleys",
+"Conservatory bridging beams and fragile-roof protection systems",
+"Commercial scaffolding and edge protection for principal contractors and developers",
+"Kent County Council pavement permit applications, barriers, and lighting",
+"24/7 emergency make-safe scaffolding for storm or structural damage",
+"Flexible 4 to 6-week initial hire periods with low-cost weekly extensions"
+],
+"whyItems": [
+"Local Dartford registered office (DA2) and Hextable yard for fast response",
+"Fully insured with £10 million Public and Employers' Liability cover",
+"Constructionline Gold and Achilles SSIP accredited for commercial & council compliance",
+"CISRS-qualified scaffolders erecting strictly to NASC TG20:21 safety standards",
+"Full handling of Kent County Council highway & pavement licences",
+"Free site surveys across DA1–DA4 with clear, fixed-price written quotes",
+"Statutory 7-day safety inspections and formal Handover Certificates included",
+"Over 34 years of family-run experience serving Dartford homeowners and builders"
+]
+},
+
   {
     "id": "scaffolding-in-bexley",
     "slug": "scaffolding-in-bexley",
