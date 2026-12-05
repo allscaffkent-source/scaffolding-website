@@ -237,7 +237,7 @@ export default function CoreServicesPage() {
  <strong className="text-foreground">Free Site Survey &amp; Quote:</strong> We visit your property or commercial site to measure access points, check ground conditions, and identify obstacles like conservatories, fragile roofs, or public footpaths. You receive a clear, fixed-price quotation with no hidden extras.
  </li>
  <li>
- <strong className="text-foreground">Compliance &amp; Permit Handling:</strong> Standard configurations are engineered to NASC TG20:21 guidelines. If your job requires a bespoke load-bearing design, bridge, or cantilever, our structural engineers produce full calculations and drawings. Where scaffolds sit on a public highway or pavement, we handle the council licence application on your behalf.
+ <strong className="text-foreground">Compliance &amp; Permit Handling:</strong> Standard configurations are engineered to TG20:21 guidelines. If your job requires a bespoke load-bearing design, bridge, or cantilever, our structural engineers produce full calculations and drawings. Where scaffolds sit on a public highway or pavement, we handle the council licence application on your behalf.
  </li>
  <li>
  <strong className="text-foreground">Erection by CISRS-Qualified Scaffolders:</strong> Our experienced, CISRS-qualified and fully insured team arrives on schedule with well-maintained stock, using protective pads and boards to safeguard driveways, patios, and brickwork.
