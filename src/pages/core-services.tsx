@@ -222,6 +222,114 @@ export default function CoreServicesPage() {
             </ul>
           </div>
         </section>
+{/* Process, Comparison & FAQ */}
+ <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-20">
+ {/* Process Section */}
+ <section className="scaff-process-section">
+ <h2 className="text-3xl md:text-4xl font-extrabold text-foreground mb-3" style={{ fontFamily: 'var(--font-heading)' }}>
+ How Our Scaffolding Process Works
+ </h2>
+ <p className="text-muted-foreground text-base mb-8">
+ Every project across Kent and South East London follows a strict, safety-first workflow managed directly from our Hextable yard:
+ </p>
+ <ol className="list-decimal pl-6 space-y-4 text-muted-foreground leading-relaxed">
+ <li>
+ <strong className="text-foreground">Free Site Survey &amp; Quote:</strong> We visit your property or commercial site to measure access points, check ground conditions, and identify obstacles like conservatories, fragile roofs, or public footpaths. You receive a clear, fixed-price quotation with no hidden extras.
+ </li>
+ <li>
+ <strong className="text-foreground">Compliance &amp; Permit Handling:</strong> Standard configurations are engineered to NASC TG20:21 guidelines. If your job requires a bespoke load-bearing design, bridge, or cantilever, our structural engineers produce full calculations and drawings. Where scaffolds sit on a public highway or pavement, we handle the council licence application on your behalf.
+ </li>
+ <li>
+ <strong className="text-foreground">Erection by CISRS-Qualified Scaffolders:</strong> Our experienced, CISRS-qualified and fully insured team arrives on schedule with well-maintained stock, using protective pads and boards to safeguard driveways, patios, and brickwork.
+ </li>
+ <li>
+ <strong className="text-foreground">Handover Certificate &amp; Inspections:</strong> Upon completion, we issue a formal Handover Certificate confirming the structure is safe for use. For ongoing projects, we carry out statutory 7-day inspections and post-weather checks in line with Work at Height Regulations.
+ </li>
+ <li>
+ <strong className="text-foreground">Prompt Dismantle &amp; Clearance:</strong> Once your roofers, builders, or decorators finish, we schedule a fast strike to clear your site and leave everything tidy.
+ </li>
+ </ol>
+ </section>
+
+ {/* Comparison Section */}
+ <section className="scaff-comparison-section">
+ <h2 className="text-3xl md:text-4xl font-extrabold text-foreground mb-3" style={{ fontFamily: 'var(--font-heading)' }}>
+ Choosing the Right Scaffolding Setup
+ </h2>
+ <p className="text-muted-foreground text-base mb-8">
+ Not sure what type of access your project needs? Here is how we match the right system to your site:
+ </p>
+ <div className="overflow-x-auto rounded-lg border border-border">
+ <table className="w-full text-sm text-left">
+ <thead>
+ <tr className="bg-muted border-b border-border">
+ <th className="px-4 py-3 font-semibold text-foreground">Scaffold Type</th>
+ <th className="px-4 py-3 font-semibold text-foreground">Best Suited For</th>
+ <th className="px-4 py-3 font-semibold text-foreground">Key Benefits</th>
+ </tr>
+ </thead>
+ <tbody className="divide-y divide-border">
+ <tr className="hover:bg-muted/50 transition-colors">
+ <td className="px-4 py-3 font-medium text-foreground">Traditional Tube &amp; Fitting</td>
+ <td className="px-4 py-3 text-muted-foreground">Victorian terraces, awkward angles, chimney stacks, and extensions</td>
+ <td className="px-4 py-3 text-muted-foreground">Adapts to uneven ground, tight alleyways, and complex rooflines</td>
+ </tr>
+ <tr className="hover:bg-muted/50 transition-colors">
+ <td className="px-4 py-3 font-medium text-foreground">System Scaffolding (Cuplock / Kwikstage)</td>
+ <td className="px-4 py-3 text-muted-foreground">Large commercial facades, new-build developments, and long runs</td>
+ <td className="px-4 py-3 text-muted-foreground">Faster erection times and high load-bearing capacity for heavy trades</td>
+ </tr>
+ <tr className="hover:bg-muted/50 transition-colors">
+ <td className="px-4 py-3 font-medium text-foreground">Temporary Roofs (Tin Hat)</td>
+ <td className="px-4 py-3 text-muted-foreground">Full roof replacements, loft conversions, and fire/storm damage</td>
+ <td className="px-4 py-3 text-muted-foreground">Keeps the building completely watertight so trades work in all weathers</td>
+ </tr>
+ <tr className="hover:bg-muted/50 transition-colors">
+ <td className="px-4 py-3 font-medium text-foreground">Shoring &amp; Structural Support</td>
+ <td className="px-4 py-3 text-muted-foreground">Facade retention, structural alterations, and unstable walls</td>
+ <td className="px-4 py-3 text-muted-foreground">Engineered load-bearing support signed off with full design drawings</td>
+ </tr>
+ </tbody>
+ </table>
+ </div>
+ </section>
+
+ {/* FAQ Section */}
+ <section className="scaff-faq-section">
+ <h2 className="text-3xl md:text-4xl font-extrabold text-foreground mb-6" style={{ fontFamily: 'var(--font-heading)' }}>
+ Frequently Asked Questions About Our Services
+ </h2>
+ <div className="divide-y divide-border border-t border-b border-border">
+ <div className="py-5">
+ <h3 className="text-lg font-semibold text-foreground mb-2">Do you arrange council pavement permits?</h3>
+ <p className="text-muted-foreground leading-relaxed">
+ Yes. If scaffolding needs to stand on a public pavement or road, a local authority licence is legally required. We liaise directly with Kent County Council, Bexley, Bromley, Dartford, and surrounding boroughs to secure permits and arrange required lighting or pedestrian walkways.
+ </p>
+ </div>
+
+ <div className="py-5">
+ <h3 className="text-lg font-semibold text-foreground mb-2">How quickly can you put scaffolding up?</h3>
+ <p className="text-muted-foreground leading-relaxed">
+ For standard domestic and trade jobs across Kent and South East London, we typically erect within 2 to 5 working days of quote approval. For urgent structural make-safe work or storm damage, we offer a rapid emergency call-out service.
+ </p>
+ </div>
+
+ <div className="py-5">
+ <h3 className="text-lg font-semibold text-foreground mb-2">Are you insured for commercial and high-risk sites?</h3>
+ <p className="text-muted-foreground leading-relaxed">
+ Yes. All Scaffolding Services Kent Ltd carries £10 million Public and Employers&apos; Liability Insurance and holds Constructionline Gold and Achilles SSIP accreditations, meeting strict principal contractor and local authority compliance standards.
+ </p>
+ </div>
+
+ <div className="py-5">
+ <h3 className="text-lg font-semibold text-foreground mb-2">How long is the standard hire period?</h3>
+ <p className="text-muted-foreground leading-relaxed">
+ Our standard quotes include an initial 4 to 6-week hire period, giving your trades plenty of time to complete works without rushing. If bad weather or material delays push your schedule back, we offer flexible, low-cost weekly extensions.
+ </p>
+ </div>
+ </div>
+ </section>
+ </div>
 
         {/* ── Contact ── */}
         <section className="py-20 bg-card border-t border-border" id="contact">
